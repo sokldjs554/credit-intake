@@ -53,3 +53,18 @@ data/page_dataset.py는 제출본 7c4bbb80이다. records/03/submission.json은 
 notebooks/04-boundary.ipynb는 1~3단계 제출 코드와 동일한 가상 서식을 담는다. templates/boundary.py의 네 부분을 직접 작성해 현재 쪽만 사용하는 모드와 공유 CNN으로 두 쪽을 처리하는 모드를 구현한다. PyTorch, 호환되는 torchvision, NumPy, Pillow, IPython을 사용한다. 개발 환경에서 nbformat 5를 추가로 설치하고 `python -m tools.build_boundary`로 재생성할 수 있다.
 
 ResNet-18은 외부 가중치를 받지 않고 초기화한다. 작은 배치, 공유 가중치, 특징 결합, 이진 분류 손실 및 역전파 검사까지 수행한다. 가중치 갱신, 사전학습 모델의 입력 정규화, 학습·평가 자료 분리 실험과 성능 비교는 다음 작업이다.
+
+### 4단계 검증 기록
+
+models/boundary.py는 제출본 ec9b325b다. records/04/submission.json은 사용자가 실행한 10개 검사이며 records/04/recheck.json은 Codex의 재검증이다. 재현 명령은 `python -m tools.recheck_boundary`다. 가상 서식으로 출력 크기 1·3·8을 확인하고 입력, 첫 합성곱, 분류층의 기울기를 검사한다. 현재 쪽 모델은 오른쪽에만, 공유 인코더 모델은 양쪽 입력에 기울기가 전달됐다. 4단계 가중치 갱신은 0회다.
+
+## 5단계 학습 루프와 미세조정
+
+notebooks/05-training.ipynb에는 1~4단계 제출본, 가상 자료, 세 함수를 작성할 templates/train.py와 검사기가 들어 있다. 개발용 빌드는 `python -m tools.build_train`이다. CPU에서 Internet을 켜고 세 코드 셀을 순서대로 실행한다. 원본 가중치와 모델은 결과 ZIP에 넣지 않는다. Internet을 쓸 수 없을 때 RUN_TRANSFER=False로 코드 검사만 진행할 수 있다.
+
+- [torchvision ResNet-18](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html)의 IMAGENET1K_V1 가중치를 받아 SHA-256을 확인한다. 4단계 인코더에 fc를 제외한 가중치를 불러오고 분류층은 0으로 초기화한다. 3단계 흰색 패딩 처리 후 ImageNet 채널 평균·표준편차를 적용한다.
+- 디버깅 전용 가상 묶음 r1 6개에서 22개 고유 쌍을 추출한다. r2 확인용 6묶음의 65쌍은 중복을 제거하지 않는다. 원본 ID와 이미지 바이트의 교집합을 검사한다. 양식과 구성은 공유하므로 일반화 판단에 사용하지 않는다.
+- 두 모델에 동일한 배치를 전달한다. 분류층은 SGD 0.001로 3회, 이어서 분류층과 마지막 블록은 SGD 0.0001로 3회 갱신한다. 배치는 각 8쌍, 시드는 14~19다. BatchNorm 통계를 고정한다. 검증 전후 상태와 갱신한 파라미터 그룹을 해시로 대조한다.
+- 진단용 로짓 기준은 0이다. 누락된 동종·이종 경계, 과분할 수, 묶음 완전 일치 수와 원시 로짓을 보관한다. 독립 평가용 임계값을 이 자료에서 선택하지 않는다.
+
+개발 확인 과정에서 Codex는 임시 학습 함수로 로컬 Jupyter에서 05 노트북을 실행했다. 미세조정 후 현재 쪽 모델의 동종 경계 누락·이종 경계 누락·과분할은 2·19·0건, 두 쪽 모델은 0·14·11건이었다. 완전 일치는 각각 1/6묶음이었다. 코드 검사 10건, 기울기 초기화 누락과 BatchNorm 모드 오류 검출, ZIP 구성까지 점검했다. 임시 함수와 이 결과를 사용자 제출 코드나 독립 성능 기록으로 집계하지 않는다.

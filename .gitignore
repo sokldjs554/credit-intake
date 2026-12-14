@@ -9,3 +9,5 @@ pairs_stage01.py
 sampling_stage02.py
 page_dataset_stage03.py
 boundary_stage04.py
+train_stage05.py
+resnet18-f37072fd.pth
