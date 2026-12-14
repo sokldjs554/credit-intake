@@ -1,0 +1,57 @@
+{
+  "python": "3.12.14",
+  "torch": "2.11.0+cpu",
+  "torchvision": "0.26.0+cpu",
+  "hashes": {
+    "data/pairs.py": "8782b321b29806c6431668c78b93296b510f5f1aa1b552e66d6049a477f93cc7",
+    "data/sampling.py": "89bbfdda02e2a6697b9eaa39e6f5d5d5cfe88cb911bd9736b8f1f0622fd58179",
+    "data/page_dataset.py": "7c4bbb80426816e91155533faddce9ae41b936c7262ba902f98442eea1938d8b",
+    "models/boundary.py": "ec9b325b0a9720a1a4d79bc85ce99ae644343d6ef6811be2d18ce1f33bb07da0"
+  },
+  "synthetic": true,
+  "tests": [
+    "특징 결합 순서와 값",
+    "ResNet-18 한 개씩과 분류층 입력 폭",
+    "양쪽 순서와 공유 특징 추출",
+    "두 쪽 로짓에 추가 변환 없음",
+    "한 쪽은 오른쪽만 인코딩",
+    "배치 1 차원 유지",
+    "8쌍 입력과 출력",
+    "큰 로짓과 평균 손실",
+    "손실 기울기",
+    "CNN과 분류층까지 역전파"
+  ],
+  "summary": {
+    "single_input": 512,
+    "pair_input": 2048,
+    "batch_size": 8,
+    "backward_batch": 2
+  },
+  "extra": {
+    "single": {
+      "parameters": 11177025,
+      "checked_sizes": [
+        1,
+        3,
+        8
+      ],
+      "left_grad": false,
+      "right_grad": true,
+      "cnn_and_head_grad": true
+    },
+    "pair": {
+      "parameters": 11178561,
+      "checked_sizes": [
+        1,
+        3,
+        8
+      ],
+      "left_grad": true,
+      "right_grad": true,
+      "cnn_and_head_grad": true
+    }
+  },
+  "seed": 14,
+  "optimizer_steps": 0,
+  "weights": null
+}
