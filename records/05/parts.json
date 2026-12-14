@@ -1,0 +1,1172 @@
+[
+  {
+    "packet": "P01",
+    "page": 2,
+    "left": "ff9627e33e06921e",
+    "right": "a1544f7a45e8af2a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.028616419062018394,
+    "parts": {
+      "left": -0.00012687104754149914,
+      "right": 0.005412689875811338,
+      "absolute_difference": 0.0005794272292405367,
+      "product": 0.02270989865064621,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 3,
+    "left": "a1544f7a45e8af2a",
+    "right": "87b1a9137a6baf5e",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.034689705818891525,
+    "parts": {
+      "left": 0.0003260122612118721,
+      "right": 0.00505862245336175,
+      "absolute_difference": 0.0006470982334576547,
+      "product": 0.02861671894788742,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 4,
+    "left": "87b1a9137a6baf5e",
+    "right": "6d168612e80448e2",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "application",
+    "right_kind": "business",
+    "logit": 0.036028120666742325,
+    "parts": {
+      "left": 0.00020824093371629715,
+      "right": 0.00501122185960412,
+      "absolute_difference": 0.0015574493445456028,
+      "product": 0.029210038483142853,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 5,
+    "left": "6d168612e80448e2",
+    "right": "a9b0610c1544d1fb",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "business",
+    "right_kind": "financial",
+    "logit": -0.06656798720359802,
+    "parts": {
+      "left": -0.0004424781072884798,
+      "right": -0.01918356493115425,
+      "absolute_difference": 0.011941459961235523,
+      "product": -0.05892466753721237,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 6,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 7,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 8,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 9,
+    "left": "128e1c9042f32227",
+    "right": "f136b45e0a8eb434",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "financial",
+    "right_kind": "tax",
+    "logit": -0.06362444907426834,
+    "parts": {
+      "left": -0.027302993461489677,
+      "right": 0.005370897240936756,
+      "absolute_difference": 0.011858383193612099,
+      "product": -0.05359208583831787,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 10,
+    "left": "f136b45e0a8eb434",
+    "right": "4f3707f89f251387",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "tax",
+    "right_kind": "account",
+    "logit": -0.04165440425276756,
+    "parts": {
+      "left": -0.00029615918174386024,
+      "right": -0.015976818278431892,
+      "absolute_difference": 0.01051205676048994,
+      "product": -0.03593479096889496,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 11,
+    "left": "4f3707f89f251387",
+    "right": "a69ed4211fb731b0",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16284917294979095,
+    "parts": {
+      "left": -0.02424749732017517,
+      "right": -0.014643666334450245,
+      "absolute_difference": 0.001464623841457069,
+      "product": -0.12546388804912567,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 12,
+    "left": "a69ed4211fb731b0",
+    "right": "ac70469da96f32d6",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.15488754212856293,
+    "parts": {
+      "left": -0.021717604249715805,
+      "right": -0.015489352867007256,
+      "absolute_difference": 0.001394091872498393,
+      "product": -0.1191159039735794,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P01",
+    "page": 13,
+    "left": "ac70469da96f32d6",
+    "right": "f60853eb0e44c484",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16670818626880646,
+    "parts": {
+      "left": -0.022344645112752914,
+      "right": -0.01597142592072487,
+      "absolute_difference": 0.0008297276217490435,
+      "product": -0.12926313281059265,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 2,
+    "left": "ff9627e33e06921e",
+    "right": "a1544f7a45e8af2a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.028616419062018394,
+    "parts": {
+      "left": -0.00012687104754149914,
+      "right": 0.005412689875811338,
+      "absolute_difference": 0.0005794272292405367,
+      "product": 0.02270989865064621,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 3,
+    "left": "a1544f7a45e8af2a",
+    "right": "87b1a9137a6baf5e",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.034689705818891525,
+    "parts": {
+      "left": 0.0003260122612118721,
+      "right": 0.00505862245336175,
+      "absolute_difference": 0.0006470982334576547,
+      "product": 0.02861671894788742,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 4,
+    "left": "87b1a9137a6baf5e",
+    "right": "6d0b8d476a5113e9",
+    "target": 1,
+    "relation": "same_type",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.0333259291946888,
+    "parts": {
+      "left": 0.00020824093371629715,
+      "right": 0.005455255974084139,
+      "absolute_difference": 0.0010009828256443143,
+      "product": 0.026620231568813324,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 5,
+    "left": "6d0b8d476a5113e9",
+    "right": "62088b79e4d4a22a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.03234170004725456,
+    "parts": {
+      "left": 0.0001699165441095829,
+      "right": 0.005554713774472475,
+      "absolute_difference": 0.0006421045982278883,
+      "product": 0.025933682918548584,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 6,
+    "left": "62088b79e4d4a22a",
+    "right": "6d168612e80448e2",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "application",
+    "right_kind": "business",
+    "logit": 0.035479020327329636,
+    "parts": {
+      "left": 0.0005329402629286051,
+      "right": 0.00501122185960412,
+      "absolute_difference": 0.0013888227986171842,
+      "product": 0.028504744172096252,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 7,
+    "left": "6d168612e80448e2",
+    "right": "a9b0610c1544d1fb",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "business",
+    "right_kind": "financial",
+    "logit": -0.06656798720359802,
+    "parts": {
+      "left": -0.0004424781072884798,
+      "right": -0.01918356493115425,
+      "absolute_difference": 0.011941459961235523,
+      "product": -0.05892466753721237,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 8,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 9,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 10,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 11,
+    "left": "128e1c9042f32227",
+    "right": "f136b45e0a8eb434",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "financial",
+    "right_kind": "tax",
+    "logit": -0.06362444907426834,
+    "parts": {
+      "left": -0.027302993461489677,
+      "right": 0.005370897240936756,
+      "absolute_difference": 0.011858383193612099,
+      "product": -0.05359208583831787,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 12,
+    "left": "f136b45e0a8eb434",
+    "right": "4f3707f89f251387",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "tax",
+    "right_kind": "account",
+    "logit": -0.04165440425276756,
+    "parts": {
+      "left": -0.00029615918174386024,
+      "right": -0.015976818278431892,
+      "absolute_difference": 0.01051205676048994,
+      "product": -0.03593479096889496,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 13,
+    "left": "4f3707f89f251387",
+    "right": "a69ed4211fb731b0",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16284917294979095,
+    "parts": {
+      "left": -0.02424749732017517,
+      "right": -0.014643666334450245,
+      "absolute_difference": 0.001464623841457069,
+      "product": -0.12546388804912567,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 14,
+    "left": "a69ed4211fb731b0",
+    "right": "ac70469da96f32d6",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.15488754212856293,
+    "parts": {
+      "left": -0.021717604249715805,
+      "right": -0.015489352867007256,
+      "absolute_difference": 0.001394091872498393,
+      "product": -0.1191159039735794,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P02",
+    "page": 15,
+    "left": "ac70469da96f32d6",
+    "right": "f60853eb0e44c484",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16670818626880646,
+    "parts": {
+      "left": -0.022344645112752914,
+      "right": -0.01597142592072487,
+      "absolute_difference": 0.0008297276217490435,
+      "product": -0.12926313281059265,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 2,
+    "left": "ff9627e33e06921e",
+    "right": "a1544f7a45e8af2a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.028616419062018394,
+    "parts": {
+      "left": -0.00012687104754149914,
+      "right": 0.005412689875811338,
+      "absolute_difference": 0.0005794272292405367,
+      "product": 0.02270989865064621,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 3,
+    "left": "a1544f7a45e8af2a",
+    "right": "87b1a9137a6baf5e",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.034689705818891525,
+    "parts": {
+      "left": 0.0003260122612118721,
+      "right": 0.00505862245336175,
+      "absolute_difference": 0.0006470982334576547,
+      "product": 0.02861671894788742,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 4,
+    "left": "87b1a9137a6baf5e",
+    "right": "6d168612e80448e2",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "application",
+    "right_kind": "business",
+    "logit": 0.036028120666742325,
+    "parts": {
+      "left": 0.00020824093371629715,
+      "right": 0.00501122185960412,
+      "absolute_difference": 0.0015574493445456028,
+      "product": 0.029210038483142853,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 5,
+    "left": "6d168612e80448e2",
+    "right": "a9b0610c1544d1fb",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "business",
+    "right_kind": "financial",
+    "logit": -0.06656798720359802,
+    "parts": {
+      "left": -0.0004424781072884798,
+      "right": -0.01918356493115425,
+      "absolute_difference": 0.011941459961235523,
+      "product": -0.05892466753721237,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 6,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 7,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 8,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 9,
+    "left": "128e1c9042f32227",
+    "right": "4f3707f89f251387",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "financial",
+    "right_kind": "account",
+    "logit": -0.1974107027053833,
+    "parts": {
+      "left": -0.027302993461489677,
+      "right": -0.015976818278431892,
+      "absolute_difference": 0.0027895094826817513,
+      "product": -0.15696179866790771,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 10,
+    "left": "4f3707f89f251387",
+    "right": "a69ed4211fb731b0",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16284917294979095,
+    "parts": {
+      "left": -0.02424749732017517,
+      "right": -0.014643666334450245,
+      "absolute_difference": 0.001464623841457069,
+      "product": -0.12546388804912567,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 11,
+    "left": "a69ed4211fb731b0",
+    "right": "ac70469da96f32d6",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.15488754212856293,
+    "parts": {
+      "left": -0.021717604249715805,
+      "right": -0.015489352867007256,
+      "absolute_difference": 0.001394091872498393,
+      "product": -0.1191159039735794,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P03",
+    "page": 12,
+    "left": "ac70469da96f32d6",
+    "right": "f60853eb0e44c484",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16670818626880646,
+    "parts": {
+      "left": -0.022344645112752914,
+      "right": -0.01597142592072487,
+      "absolute_difference": 0.0008297276217490435,
+      "product": -0.12926313281059265,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 2,
+    "left": "ff9627e33e06921e",
+    "right": "a1544f7a45e8af2a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.028616419062018394,
+    "parts": {
+      "left": -0.00012687104754149914,
+      "right": 0.005412689875811338,
+      "absolute_difference": 0.0005794272292405367,
+      "product": 0.02270989865064621,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 3,
+    "left": "a1544f7a45e8af2a",
+    "right": "87b1a9137a6baf5e",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.034689705818891525,
+    "parts": {
+      "left": 0.0003260122612118721,
+      "right": 0.00505862245336175,
+      "absolute_difference": 0.0006470982334576547,
+      "product": 0.02861671894788742,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 4,
+    "left": "87b1a9137a6baf5e",
+    "right": "6d168612e80448e2",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "application",
+    "right_kind": "business",
+    "logit": 0.036028120666742325,
+    "parts": {
+      "left": 0.00020824093371629715,
+      "right": 0.00501122185960412,
+      "absolute_difference": 0.0015574493445456028,
+      "product": 0.029210038483142853,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 5,
+    "left": "6d168612e80448e2",
+    "right": "a9b0610c1544d1fb",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "business",
+    "right_kind": "financial",
+    "logit": -0.06656798720359802,
+    "parts": {
+      "left": -0.0004424781072884798,
+      "right": -0.01918356493115425,
+      "absolute_difference": 0.011941459961235523,
+      "product": -0.05892466753721237,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 6,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 7,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 8,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 9,
+    "left": "128e1c9042f32227",
+    "right": "528fb0f6b3dcdaba",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "financial",
+    "right_kind": "tax",
+    "logit": -0.06020688638091087,
+    "parts": {
+      "left": -0.027302993461489677,
+      "right": 0.005673673935234547,
+      "absolute_difference": 0.012005656026303768,
+      "product": -0.05062457174062729,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 10,
+    "left": "528fb0f6b3dcdaba",
+    "right": "f136b45e0a8eb434",
+    "target": 1,
+    "relation": "same_type",
+    "left_kind": "tax",
+    "right_kind": "tax",
+    "logit": 0.04656531289219856,
+    "parts": {
+      "left": 9.89444088190794e-05,
+      "right": 0.005370897240936756,
+      "absolute_difference": 0.0003037023707292974,
+      "product": 0.04075046628713608,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 11,
+    "left": "f136b45e0a8eb434",
+    "right": "4f3707f89f251387",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "tax",
+    "right_kind": "account",
+    "logit": -0.04165440425276756,
+    "parts": {
+      "left": -0.00029615918174386024,
+      "right": -0.015976818278431892,
+      "absolute_difference": 0.01051205676048994,
+      "product": -0.03593479096889496,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 12,
+    "left": "4f3707f89f251387",
+    "right": "a69ed4211fb731b0",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16284917294979095,
+    "parts": {
+      "left": -0.02424749732017517,
+      "right": -0.014643666334450245,
+      "absolute_difference": 0.001464623841457069,
+      "product": -0.12546388804912567,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 13,
+    "left": "a69ed4211fb731b0",
+    "right": "ac70469da96f32d6",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.15488754212856293,
+    "parts": {
+      "left": -0.021717604249715805,
+      "right": -0.015489352867007256,
+      "absolute_difference": 0.001394091872498393,
+      "product": -0.1191159039735794,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P04",
+    "page": 14,
+    "left": "ac70469da96f32d6",
+    "right": "f60853eb0e44c484",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16670818626880646,
+    "parts": {
+      "left": -0.022344645112752914,
+      "right": -0.01597142592072487,
+      "absolute_difference": 0.0008297276217490435,
+      "product": -0.12926313281059265,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P05",
+    "page": 2,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P05",
+    "page": 3,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P05",
+    "page": 4,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 2,
+    "left": "4f3707f89f251387",
+    "right": "a69ed4211fb731b0",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16284917294979095,
+    "parts": {
+      "left": -0.02424749732017517,
+      "right": -0.014643666334450245,
+      "absolute_difference": 0.001464623841457069,
+      "product": -0.12546388804912567,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 3,
+    "left": "a69ed4211fb731b0",
+    "right": "ac70469da96f32d6",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.15488754212856293,
+    "parts": {
+      "left": -0.021717604249715805,
+      "right": -0.015489352867007256,
+      "absolute_difference": 0.001394091872498393,
+      "product": -0.1191159039735794,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 4,
+    "left": "ac70469da96f32d6",
+    "right": "f60853eb0e44c484",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "account",
+    "right_kind": "account",
+    "logit": -0.16670818626880646,
+    "parts": {
+      "left": -0.022344645112752914,
+      "right": -0.01597142592072487,
+      "absolute_difference": 0.0008297276217490435,
+      "product": -0.12926313281059265,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 5,
+    "left": "f60853eb0e44c484",
+    "right": "f136b45e0a8eb434",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "account",
+    "right_kind": "tax",
+    "logit": -0.04656241461634636,
+    "parts": {
+      "left": -0.023087099194526672,
+      "right": 0.005370897240936756,
+      "absolute_difference": 0.010299844667315483,
+      "product": -0.03918738663196564,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 6,
+    "left": "f136b45e0a8eb434",
+    "right": "a9b0610c1544d1fb",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "tax",
+    "right_kind": "financial",
+    "logit": -0.060945358127355576,
+    "parts": {
+      "left": -0.00029615918174386024,
+      "right": -0.01918356493115425,
+      "absolute_difference": 0.012026969343423843,
+      "product": -0.05353393405675888,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 7,
+    "left": "a9b0610c1544d1fb",
+    "right": "ed610ad3cc866686",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.22052539885044098,
+    "parts": {
+      "left": -0.02818698063492775,
+      "right": -0.018402423709630966,
+      "absolute_difference": 0.0012208102270960808,
+      "product": -0.17519815266132355,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 8,
+    "left": "ed610ad3cc866686",
+    "right": "ed9b5db740dfe977",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21075403690338135,
+    "parts": {
+      "left": -0.026458146050572395,
+      "right": -0.018846383318305016,
+      "absolute_difference": 0.0012223473750054836,
+      "product": -0.16671307384967804,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 9,
+    "left": "ed9b5db740dfe977",
+    "right": "128e1c9042f32227",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "financial",
+    "right_kind": "financial",
+    "logit": -0.21845363080501556,
+    "parts": {
+      "left": -0.026497092097997665,
+      "right": -0.019272945821285248,
+      "absolute_difference": 0.000846643524710089,
+      "product": -0.17357154190540314,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 10,
+    "left": "128e1c9042f32227",
+    "right": "6d168612e80448e2",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "financial",
+    "right_kind": "business",
+    "logit": -0.06953608244657516,
+    "parts": {
+      "left": -0.027302993461489677,
+      "right": 0.00501122185960412,
+      "absolute_difference": 0.011776772327721119,
+      "product": -0.05906238406896591,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 11,
+    "left": "6d168612e80448e2",
+    "right": "ff9627e33e06921e",
+    "target": 1,
+    "relation": "cross_type",
+    "left_kind": "business",
+    "right_kind": "application",
+    "logit": 0.028949780389666557,
+    "parts": {
+      "left": -0.0004424781072884798,
+      "right": 0.0052210926078259945,
+      "absolute_difference": 0.0011070957407355309,
+      "product": 0.02302282303571701,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 12,
+    "left": "ff9627e33e06921e",
+    "right": "a1544f7a45e8af2a",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.028616419062018394,
+    "parts": {
+      "left": -0.00012687104754149914,
+      "right": 0.005412689875811338,
+      "absolute_difference": 0.0005794272292405367,
+      "product": 0.02270989865064621,
+      "bias": 4.1206509195035324e-05
+    }
+  },
+  {
+    "packet": "P06",
+    "page": 13,
+    "left": "a1544f7a45e8af2a",
+    "right": "87b1a9137a6baf5e",
+    "target": 0,
+    "relation": "continue",
+    "left_kind": "application",
+    "right_kind": "application",
+    "logit": 0.034689705818891525,
+    "parts": {
+      "left": 0.0003260122612118721,
+      "right": 0.00505862245336175,
+      "absolute_difference": 0.0006470982334576547,
+      "product": 0.02861671894788742,
+      "bias": 4.1206509195035324e-05
+    }
+  }
+]
