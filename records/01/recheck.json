@@ -1,0 +1,129 @@
+{
+  "source_sha256": "8782b321b29806c6431668c78b93296b510f5f1aa1b552e66d6049a477f93cc7",
+  "python": "3.12.14",
+  "tests": [
+    "빈 입력",
+    "한 쪽",
+    "8쪽 · 같은 종류의 새 문서",
+    "종류 변경과 이어짐 구분",
+    "순서 복원과 원본 보존",
+    "중복 쪽 번호 거부",
+    "중간 쪽 번호 누락 거부",
+    "시작 쪽 번호 검사",
+    "방향별 중복 집계",
+    "빈 집계",
+    "원본 ID 교집합 거부",
+    "집합 내부 반복 허용",
+    "묶음 간 경계 생성 금지"
+  ],
+  "synthetic": {
+    "packets": 12,
+    "pairs": 130,
+    "unique": 44,
+    "max_repeat": 6,
+    "labels": {
+      "continue": 88,
+      "cross_type": 38,
+      "same_type": 4
+    }
+  },
+  "revision": "730cea152f4f9bff64771cd9986d697372fdfb7c",
+  "csv_sha256": {
+    "mono/train": "e7ba8663cd0e108f761481beaf4f656bbf59bf85cd279731a6b97360bab50f3c",
+    "poly/train": "c9be53a170a5476e17f32041799794a69985dcd52a229600c89028d9bf55a8e8",
+    "mono/validation": "8f97397734e9df4be141aa0464af42297b80d648309a41c4e43ce8d7b0cbefa1",
+    "poly/validation": "22ac7d9f7bb8c7bce1396f4dc5e60b8f4c0910a783b9dc3c3626f58b2553c441"
+  },
+  "docsplit": {
+    "mono/train": {
+      "packets": 5305,
+      "pairs": 65852,
+      "unique": 11229,
+      "max_repeat": 225,
+      "labels": {
+        "same_type": 16038,
+        "continue": 49814
+      },
+      "unique_labels": {
+        "same_type": 10137,
+        "continue": 1092
+      }
+    },
+    "poly/train": {
+      "packets": 7840,
+      "pairs": 108864,
+      "unique": 23674,
+      "max_repeat": 739,
+      "labels": {
+        "cross_type": 25933,
+        "continue": 82931
+      },
+      "unique_labels": {
+        "cross_type": 22582,
+        "continue": 1092
+      }
+    },
+    "mono/validation": {
+      "packets": 966,
+      "pairs": 11937,
+      "unique": 1940,
+      "max_repeat": 55,
+      "labels": {
+        "continue": 9730,
+        "same_type": 2207
+      },
+      "unique_labels": {
+        "continue": 443,
+        "same_type": 1497
+      }
+    },
+    "poly/validation": {
+      "packets": 1834,
+      "pairs": 25964,
+      "unique": 5140,
+      "max_repeat": 455,
+      "labels": {
+        "continue": 20179,
+        "cross_type": 5785
+      },
+      "unique_labels": {
+        "continue": 444,
+        "cross_type": 4696
+      }
+    },
+    "train": {
+      "packets": 13145,
+      "pairs": 174716,
+      "unique": 33811,
+      "max_repeat": 961,
+      "labels": {
+        "same_type": 16038,
+        "continue": 132745,
+        "cross_type": 25933
+      },
+      "unique_labels": {
+        "same_type": 10137,
+        "continue": 1092,
+        "cross_type": 22582
+      },
+      "source_names": 519
+    },
+    "validation": {
+      "packets": 2800,
+      "pairs": 37901,
+      "unique": 6637,
+      "max_repeat": 455,
+      "labels": {
+        "continue": 29909,
+        "same_type": 2207,
+        "cross_type": 5785
+      },
+      "unique_labels": {
+        "continue": 444,
+        "same_type": 1497,
+        "cross_type": 4696
+      },
+      "source_names": 191
+    }
+  }
+}

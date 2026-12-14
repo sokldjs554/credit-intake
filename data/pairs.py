@@ -17,7 +17,23 @@ def make_pairs(pages):
     ValueError를 발생시킨다. 첫 쪽 앞에는 쌍을 만들지 않는다.
     힌트: sorted, enumerate, zip을 활용해 보세요.
     """
-    raise NotImplementedError("make_pairs")
+    if any(type(page["pos"]) is not int for page in pages):
+        raise ValueError("pos는 정수여야 합니다.")
+    ordered = sorted(pages, key=lambda page: page["pos"])
+    for position, page in enumerate(ordered, start=1):
+        if page["pos"] != position:
+            raise ValueError("pos는 1부터 빠짐없이 연속해야 합니다.")
+
+    pairs = []
+    for left, right in zip(ordered, ordered[1:]):
+        if left["doc"] == right["doc"]:
+            boundary, pair_type = 0, "continue"
+        elif left["kind"] == right["kind"]:
+            boundary, pair_type = 1, "same_type"
+        else:
+            boundary, pair_type = 1, "cross_type"
+        pairs.append((left["key"], right["key"], boundary, pair_type))
+    return pairs
 
 
 def count_pairs(pairs):
@@ -25,11 +41,13 @@ def count_pairs(pairs):
     같은 내용이 다시 등장해도 누적한다. 앞뒤가 바뀌면 다른 쌍이다.
     예: [('a','b',0,'continue'), ('a','b',0,'continue')] → {('a','b'): 2}
     """
-    raise NotImplementedError("count_pairs")
+    return Counter((pair[0], pair[1]) for pair in pairs)
 
 
 def check_split(train_ids, validation_ids):
     """두 원본 문서 ID 목록이 겹치면 ValueError, 겹치지 않으면 None을 반환한다.
     한쪽 안에서 같은 ID가 반복될 수 있다. 힌트: set의 교집합을 이용해 보세요.
     """
-    raise NotImplementedError("check_split")
+    if set(train_ids) & set(validation_ids):
+        raise ValueError("학습과 검증에 같은 원본 문서 ID가 있습니다.")
+    return None
