@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+*.zip
+.venv/
+stage01/
+pairs_stage01.py
+.DS_Store
