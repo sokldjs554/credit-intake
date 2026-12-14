@@ -1,0 +1,54 @@
+{
+  "python": "3.12.14",
+  "torch": "2.11.0+cpu",
+  "hashes": {
+    "pairs.py": "8782b321b29806c6431668c78b93296b510f5f1aa1b552e66d6049a477f93cc7",
+    "sampling.py": "89bbfdda02e2a6697b9eaa39e6f5d5d5cfe88cb911bd9736b8f1f0622fd58179",
+    "page_dataset.py": "7c4bbb80426816e91155533faddce9ae41b936c7262ba902f98442eea1938d8b"
+  },
+  "synthetic": true,
+  "images": 32,
+  "submission_batch_sizes": [
+    3,
+    3,
+    2
+  ],
+  "full_batch_sizes": [
+    43,
+    43,
+    43,
+    1
+  ],
+  "checked_pairs": 130,
+  "mode_size_checks": 20,
+  "tests": [
+    "가로 RGB · 흰 여백과 채널 값",
+    "세로 흑백 · RGB와 중앙 정렬",
+    "Dataset 상속 및 길이",
+    "빈 목록",
+    "양쪽 이미지 순서와 스칼라 정답",
+    "이미지 누락 거부",
+    "정답 정보 변경 시 입력 불변",
+    "3·3·2 배치 순서와 마지막 배치",
+    "한 쌍일 때 차원 유지",
+    "원본 보존"
+  ],
+  "shapes": [
+    [
+      8,
+      3,
+      224,
+      224
+    ],
+    [
+      8,
+      3,
+      224,
+      224
+    ],
+    [
+      8
+    ]
+  ],
+  "asset_sha256": "747d7b035582f328e700555c8478e0e67850a1c55e476ac8f35527e221c9961e"
+}
