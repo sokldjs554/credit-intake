@@ -25,3 +25,18 @@ Codex가 고정된 공개 CSV 4개를 SHA-256으로 확인한 후 제출 코드�
 ## 2단계 학습 쌍 선택
 
 notebooks/02-sampling.ipynb에는 제출한 1단계 코드가 들어 있다. 두 번째 코드 셀의 두 함수를 직접 작성한다. 가상 12묶음에서 중복 제거와 동일 시드의 한 배치 구성을 검사한다. 검증·평가에는 적용하지 않는다. 비율의 효과는 학습과 독립 평가 전까지 미확인이다. 노트북 재생성은 `python -m tools.build_sampling`으로 한다.
+
+### 2단계 검증 기록
+
+data/sampling.py는 제출본 89bbfdda다. records/02/submission.json에는 제출자의 가상 자료 검사, records/02/recheck.json에는 Codex의 로컬 재검사와 DocSplit 학습 목록 집계가 있다.
+
+- `python -m tools.recheck_sampling --local`로 제출 코드 두 개의 해시와 가상 사례 11건을 대조한다.
+- `python -m tools.recheck_sampling`은 고정된 학습 목록 두 개를 내려받아 기록을 갱신한다. 기존 파일은 `--cache DIR`로 mono.csv와 poly.csv를 지정할 수 있다. 검증·최종 목록은 사용하지 않는다.
+
+100개 시드의 배치에서 3,200회 추출한 고유 쌍은 2,382개였다. 연속 쌍은 1,600회 추출 중 고유 843개였다. 동일 쌍의 최대 등장 횟수는 7회다. 배치마다 같은 시드를 재사용하면 순서도 동일해진다. 2대1대1은 학습 분포 실험 조건이며 모델 개선 여부는 평가 전이다.
+
+## 3단계 이미지 입력
+
+notebooks/03-page-dataset.ipynb에는 앞선 제출본 두 개와 5종의 가상 서식 32쪽을 포함했다. CPU에서 두 이미지를 읽고 정답을 따로 반환하는 PyTorch Dataset과 DataLoader를 구현한다. 텐서로부터 두 쪽을 복원해 순서와 패딩을 확인한다. 가상 서식은 입력 경로 검사 전용이며 실제 모델 성능이나 6단계 업무 흐름을 검증하지 않는다.
+
+노트북 실행에는 PyTorch, NumPy, Pillow 및 IPython이 필요하다. 생성에는 별도로 nbformat 5 및 Noto Sans CJK가 필요하다. Linux에서 `python -m tools.build_dataset`으로 생성한다. templates/page_dataset.py는 직접 작성할 뼈대다.
