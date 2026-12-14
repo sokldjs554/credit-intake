@@ -40,3 +40,16 @@ data/sampling.py는 제출본 89bbfdda다. records/02/submission.json에는 제�
 notebooks/03-page-dataset.ipynb에는 앞선 제출본 두 개와 5종의 가상 서식 32쪽을 포함했다. CPU에서 두 이미지를 읽고 정답을 따로 반환하는 PyTorch Dataset과 DataLoader를 구현한다. 텐서로부터 두 쪽을 복원해 순서와 패딩을 확인한다. 가상 서식은 입력 경로 검사 전용이며 실제 모델 성능이나 6단계 업무 흐름을 검증하지 않는다.
 
 노트북 실행에는 PyTorch, NumPy, Pillow 및 IPython이 필요하다. 생성에는 별도로 nbformat 5 및 Noto Sans CJK가 필요하다. Linux에서 `python -m tools.build_dataset`으로 생성한다. templates/page_dataset.py는 직접 작성할 뼈대다.
+
+### 3단계 검증 기록
+
+data/page_dataset.py는 제출본 7c4bbb80이다. records/03/submission.json은 제출 기록이며 records/03/recheck.json은 Codex가 같은 PyTorch 2.11.0 CPU 환경에서 독립적으로 재검사한 기록이다. Python 버전은 각각 3.13.18과 3.12.14다.
+
+- `python -m tools.recheck_dataset`은 03 노트북에 포함된 가상 이미지 32쪽을 읽어 10개 검사와 추가 검사를 실행하고 재검사 기록을 갱신한다.
+- 전체 130쌍에서 키에 대응하는 좌우 텐서와 정답을 대조했다. 배치 크기 43에서 43, 43, 43, 1개가 유지됐다. 5개 이미지 모드와 4개 크기 조합에 대해 출력 모양, 수치 범위, 자료형을 검사했다. 실제 서류 분할 실험은 별도다.
+
+## 4단계 경계 모델
+
+notebooks/04-boundary.ipynb는 1~3단계 제출 코드와 동일한 가상 서식을 담는다. templates/boundary.py의 네 부분을 직접 작성해 현재 쪽만 사용하는 모드와 공유 CNN으로 두 쪽을 처리하는 모드를 구현한다. PyTorch, 호환되는 torchvision, NumPy, Pillow, IPython을 사용한다. 개발 환경에서 nbformat 5를 추가로 설치하고 `python -m tools.build_boundary`로 재생성할 수 있다.
+
+ResNet-18은 외부 가중치를 받지 않고 초기화한다. 작은 배치, 공유 가중치, 특징 결합, 이진 분류 손실 및 역전파 검사까지 수행한다. 가중치 갱신, 사전학습 모델의 입력 정규화, 학습·평가 자료 분리 실험과 성능 비교는 다음 작업이다.
