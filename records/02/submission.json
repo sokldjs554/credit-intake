@@ -1,0 +1,37 @@
+{
+  "stage": "sampling-v1",
+  "python": "3.13.18",
+  "source_sha256": "89bbfdda02e2a6697b9eaa39e6f5d5d5cfe88cb911bd9736b8f1f0622fd58179",
+  "pairs_sha256": "8782b321b29806c6431668c78b93296b510f5f1aa1b552e66d6049a477f93cc7",
+  "tests": [
+    "빈 목록",
+    "순서와 방향",
+    "경계 충돌",
+    "유형 충돌",
+    "가상 묶음 중복 제거",
+    "잘못된 배치 크기",
+    "표본 부족",
+    "중복 없는 2대1대1",
+    "같은 시드 재현",
+    "다른 시드와 섞기",
+    "입력 및 전역 난수 보존"
+  ],
+  "synthetic": {
+    "raw": {
+      "continue": 88,
+      "cross_type": 38,
+      "same_type": 4
+    },
+    "unique": {
+      "continue": 18,
+      "cross_type": 22,
+      "same_type": 4
+    },
+    "batch": {
+      "cross_type": 2,
+      "continue": 4,
+      "same_type": 2
+    }
+  },
+  "seed": 14
+}
