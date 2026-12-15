@@ -8,6 +8,14 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 검증본 27–28 · 실제 수표 손글씨와 등록 전 외부 조회
+
+[결과·실패 사례](docs/finance-evidence.md) · [공식 출처·이용 조건·신청 비교표](docs/finance-access.md) · [번들 복원과 실행](docs/finance-replay.md) · [프로젝트 범위](README.md) · [테스트](records/28/pytest.txt)
+
+- **27단계**. 실제 해외 수표 6,710칸에서 합성 숫자열로 학습한 CRNN의 완전 일치가 증강 전후 47→416칸, CER은 87.10→70.12%였다. 증강 후에도 6,294칸을 틀렸다. 26단계 기존 판독기는 정답 47·오기입 33·보류 6,630칸이다. 회전 보정은 전체 CER을 개선하지 못했다. 별도 영수증 100장 중 합계·현금·거스름돈 정답이 모두 있는 50장에서 세 값 완전 일치 4건이다. [전체 집계](records/27/results.json)
+- **28단계**. [공식 API 요청 기록](records/28/live.json)은 GLEIF 법인 등록정보 4회, 영국 NatWest 대출 상품 1회, Open Bank Project 시험망 상품 3회다. 200 응답 7회와 의도한 미존재 404 1회를 확인했다. 외부 등록은 0건이다.
+- Codex가 후속 연구 브랜치에서 구현하고 검증했다. 한국 대출신청서 필기 일반화, 국세청 인증 호출, 국내 금융기관 시험망·운영 등록은 미검증이다. 원본 데모와 전산 정책을 유지했다.
+
 ## 검증본 26 · 기울어진 신청서와 등록 응답 유실
 
 [실험 조건·한계·재현](docs/rehearsal.md) · [금액 셀 원시 결과](records/26/ocr.json) · [회전 전후](records/26/rotation.json) · [로컬 HTTP 측정](records/26/http.json) · [검수 화면](records/134/credit-review-1360.jpg)

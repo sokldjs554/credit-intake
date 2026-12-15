@@ -67,3 +67,19 @@ def test_catalogue_must_match_one_detail():
     assert sandbox_product(data,dict(product,name='B')) == 'unverified'
     data['products'].append(product)
     assert sandbox_product(data,product) == 'unverified'
+
+
+def test_nts_offline_only(monkeypatch):
+    from tools.nts_public_status import PUBLIC, probe, statuses
+    rows = [dict(b_no=v,b_stt_cd=c) for v,c in zip(PUBLIC.values(),['01','03'])]
+    reply = dict(status_code='OK', data=rows[::-1], request_cnt=2)
+    assert statuses(reply) == {'bank_notice':'active_review_only','issuer_notice':'closed'}
+    with pytest.raises(ValueError):
+        statuses(dict(reply, data=rows[:1]*2))
+    assert probe('') == {'error':'missing_key'}
+
+    def unavailable(self, req, **kwargs):
+        assert req.get_method()=='POST'
+        raise TimeoutError(req.full_url)
+    monkeypatch.setattr('urllib.request.OpenerDirector.open', unavailable)
+    assert probe('fictional-test-key') == {'error':'unverified'}

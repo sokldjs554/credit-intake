@@ -1,0 +1,16 @@
+ipython==9.19.1
+nbformat==5.11.1
+numpy==2.5.5
+onnx==1.23.2
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+psutil==7.2.2
+pyarrow==26.0.1
+pymupdf==2.2
+pypdf==7.4.0
+pypdfium2==5.15.2
+pytesseract==0.3.13
+pytest==9.2.0
+RapidFuzz==3.14.7
+reportlab==5.1.3
