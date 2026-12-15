@@ -1,6 +1,6 @@
 # 기업 여신 서류 접수 · 병합 문서 경계 탐지
 
-**진행 현황** 1~12단계 제출본 검증을 마쳤다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [13단계 제목 검증 실습](notebooks/13-title.ipynb)을 확인할 수 있다. 현재 개발 대상은 문서 분할과 서류 분류이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
+**진행 현황** 1~13단계 제출본을 검증했다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
 
 ## 1단계 페이지 쌍 구성
 
@@ -293,11 +293,11 @@ python -m tools.build_document
 
 [제목 원문과 판정](records/12/evidence.html)을 내려받아 확인할 수 있다. 사업자등록증은 1순위가 맞아도 69.15%로 보류됐고, 별도 미지원 3건 중 시설 점검표는 납세증명서 84.70%로 잘못 통과했다. 최대 확률 하한 하나로 둘을 동시에 해결할 수 없다. 수치는 모델의 softmax 출력이다. 문서가 정확할 확률로 보정하지 않았다.
 
-### 13단계 제목 OCR과 분류기 대조 · 직접 구현 대기
+## 13단계 제목 OCR과 분류기 대조
 
 [노트북](notebooks/13-title.ipynb)에서 [정규화, 두 판독의 일치 확인, 분류 결과와 대조](templates/title_review.py)를 작성한다. 같은 자료를 중복 없이 7+3건으로 평가한다. [OCR 근거](records/13/titles.json)는 336×470 이미지의 첫 쪽 고정 영역 (10,51)~(327,101)을 2배와 3배로 확대한 뒤 Tesseract 5.5.0 kor, PSM 7로 읽은 원문, 단어 위치, OCR 점수다. 좌표는 원본 픽셀 기준이며 오른쪽과 아래 끝은 제외한다. 로컬의 한국어 모델 파일을 재사용했고 해시는 기록에 포함했다. 노트북은 이 저장본과 12단계 확률을 사용한다.
 
-[Codex의 임시 구현 시험](records/13/codex_smoke.json)에서 제목 단독과 두 방식의 대조는 모두 지원 7건 정답, 미지원 3건 보류였다. 제목 단서만 제거하면 두 방법 모두 지원 7건까지 보류했다. 이 자료에서는 대조 방식의 추가 이익을 입증할 수 없다. 같은 제목을 두 배율에서 읽으면 같은 오류가 반복될 수 있다. 다음 독립 평가는 사용자 코드를 고정한 뒤 새 양식과 제목 손상·충돌 문서를 분리해 진행해야 한다. 임시 구현은 사용자 작업에 포함하지 않았다.
+[Codex의 임시 구현 시험](records/13/codex_smoke.json)에서 제목 단독과 두 방식의 대조는 모두 지원 7건 정답, 미지원 3건 보류였다. 제목 단서만 제거하면 두 방법 모두 지원 7건까지 보류했다. 이 자료에서는 대조 방식의 추가 이익을 입증할 수 없다. 같은 제목을 두 배율에서 읽으면 같은 오류가 반복될 수 있다. 이후 독립 시험은 아래와 같이 별도 자료로 수행했다. 임시 구현은 사용자 작업에 포함하지 않았다.
 
 저장소 최상위에서 실행한다. 첫 두 명령은 저장된 자료를 사용한다. OCR 재생성과 실습 파일 생성에는 기존 개발 환경에 Noto Sans CJK, Pillow, nbformat이 필요하다. OCR 재생성만 별도 Tesseract 실행 파일과 kor.traineddata가 필요하다. 마지막 명령은 저장된 OCR을 그대로 쓸 수도 있다.
 
@@ -307,4 +307,43 @@ python -m unittest discover -s tests -v
 # 선택 사항 · 아래 경로를 kor.traineddata가 있는 폴더로 지정
 python -m tools.prepare_titles /path/to/tessdata
 python -m tools.build_titles
+```
+
+### 13단계 제출본과 독립 합성 시험
+
+사용자가 [공백 처리·제목 일치·교차 검증](models/title_review.py)을 작성했다. Codex가 [제출 기록](records/13/submission.json)을 [재검증](records/13/recheck.json)했다. 구현 검사 23건, 두 조건의 문서별 판정과 집계가 일치했다. 제출 노트북은 저장한 확률과 OCR을 사용했다. 로컬에서 OCR 20개도 다시 실행해 단어와 좌표까지 대조했다. 개발용 지원 원본 7건과 미지원 3건은 제목 방식과 교차 검증이 모두 맞혔다.
+
+독립 시험은 Codex가 수행했다. 추론 전 로컬 커밋 `03e8129`에 [계획](docs/title-holdout.md), [코드 및 학습 입력 해시](records/13/holdout/lock.json), [정답과 이미지 해시](records/13/holdout/manifest.json)를 고정했다. 3개 새 서식군, 6개 가상 기업의 원본 48건(지원 30, 미지원 18)이다. 기본·흐림·위치 이동·본문 충돌은 같은 원본에서 만든 네 조건이다. 192개 판정 입력에 대해 두 번씩 CNN과 한국어 OCR을 실행했다. 두 실행의 결과 파일 SHA-256은 `4aae7ff919233dba066bdf7c9b4bdc2c82356209500ef4b7508e17f58666a1f2`로 일치했다. 결과를 확인한 뒤 분류기, 판독 영역, 임계값, 정책을 수정하지 않았다.
+
+| 기본 조건 | 지원 정답 | 오분류 | 보류 | 미지원 오통과 |
+|---|---:|---:|---:|---:|
+| 분류기 | 2 | 4 | 24 | 3/18 |
+| 제목 단독 | 30 | 0 | 0 | 0/18 |
+| 교차 검증 | 8 | 0 | 22 | 0/18 |
+
+교차 검증은 분류기보다 정답 6건이 늘고 보류 2건이 줄었다. 제목과 CNN 1순위의 불일치로 지원 22건을 보류했다. 사전 기준에서 분류기 대비 개선, 제목 단독 대비 개선 실패다. 제목 흐림에서 교차 검증은 6/30건 정답, 24건 보류였다. 이동 시 고정 영역에서 제목을 읽지 못해 지원 문서 전부를 보류했다.
+
+- 제목·본문 충돌은 48건 모두 보류가 정답이다. 분류기 4건, 제목 단독 48건, 교차 검증 4건이 통과했다. 교차 검증의 네 건은 모두 신청서 제목을 붙인 거래내역서다. 문서 H01-05는 모델의 신청서 점수가 59.43%였는데 제목과 1순위가 일치해 통과했다. 이미지 분류기 역시 제목이 포함된 페이지를 보므로 독립된 본문 검사가 필요하다. 분류기의 오통과 4건과 교차 검증의 오통과 4건은 동일한 원본이 아니다.
+- [조건·서식별 집계](records/13/holdout/summary.csv) · [문서별 확률·두 OCR 판독·단어 상자·사유](records/13/holdout/results.json). 비교 화면은 이 기록과 재생성한 첫 쪽으로 동작한다. 390px와 1280px에서 조건별 192개 조합의 이미지 로딩과 판정 전환을 검사했다.
+- 정답 구간으로 분류를 분리해 검사했다. 실제 고객 문서, 범용 PDF, 자동 등록 성능을 검증하지 않았다. 12단계 소규모 학습 자료를 유지했고 개발 자료와 일부 글꼴 및 용지 크기를 공유한다.
+
+### 14단계 신청금액 KIE · 사용자 구현 대기
+
+[노트북](notebooks/14-amount.ipynb)에서 [금액과 단위 해석, 구간 내 행 선택, 금액 상태](templates/application_amount.py)를 구현한다. [별도 개발 자료](records/14/ocr.json)는 합성 12묶음이고 각각 다른 신청서가 다음 쪽에 있다. 고정된 셀 좌표에서 한국어 OCR을 실행해 둔 자료다. 노트북은 신청서 구간과 셀 판독을 제공한다. 본문에서 신청금액을 확인하고 원문 좌표를 연결하는 한 필드가 범위다. 13단계 판정을 변경하거나 자동 등록에 연결하지 않았다.
+
+Codex가 [임시 구현](records/14/codex_smoke.json)으로 24건의 검사와 노트북 실행을 확인했다. 읽을 수 있는 6건과 보류 대상 6건을 분리했고 구간 검사 누락 결함과 미작성 상태를 시험했다. 사용자 성능으로 집계하지 않는다.
+
+### 로컬 재현
+
+저장소 최상위에서 실행한다. Python 3.12.14, PyTorch 2.11.0 CPU, torchvision 0.26.0 CPU, Pillow 13.0.0, Tesseract 5.5.0, Noto Sans/Serif CJK, NumPy, nbformat, ONNX와 ONNX Runtime이 필요하다. 모델 파일은 ZIP에서 제외했다. [tessdata_fast 한국어 가중치](https://github.com/tesseract-ocr/tessdata_fast/blob/main/kor.traineddata)와 최초 실행 시 받는 ResNet-18의 해시를 검사한다. 환경이 달라 픽셀 해시가 바뀌면 평가를 중단한다.
+
+```sh
+work=$(mktemp -d)
+curl -fLsS https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/kor.traineddata -o "$work/kor.traineddata"
+python -m tools.recheck_titles "$work"
+python -m tools.evaluate_titles "$work" "$work" "$work/results"
+cmp records/13/holdout/results.json "$work/results/results.json"
+python -m tools.title_report "$work/title-review-13.html"
+python -m unittest discover -s tests
+python -m tools.build_amount
 ```

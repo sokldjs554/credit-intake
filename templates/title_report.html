@@ -1,0 +1,62 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제목과 본문이 다를 때 | 여신 서류 분류 검증</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1050px;padding:28px 4vw;background:#fffbf2;color:#211837;font:16px/1.55 system-ui,sans-serif;word-break:keep-all}
+header,small{color:#584184;font-weight:650}h1,h2{letter-spacing:-.04em;line-height:1.25;text-wrap:balance}h1{font-size:clamp(26px,4vw,38px);margin:14px 0 6px}
+p{margin:8px 0 18px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 14px}button,select{border:1px solid #d0bfdd;border-radius:9px;color:#332450;padding:9px 13px;font:inherit;background:white;cursor:pointer}
+[aria-pressed=true]{background:#4222a1;border-color:#4222a1;color:white}
+main{display:grid;grid-template-columns:minmax(290px,365px) 1fr;gap:30px;align-items:start}
+figure{margin:0;padding:12px;background:#efe8fd;border-radius:15px;text-align:center}
+img{display:block;width:100%;max-width:336px;margin:auto}figcaption{font-size:14px;padding:6px 0 0}
+article{min-width:0}article h2{margin:10px 0 5px;font-size:25px}
+section{border-top:1px solid #dccce2;padding:12px 0}
+h3{font-size:15px;margin:0 0 5px;color:#58379e}#note{font-weight:650;padding:14px 16px;color:#9f3616;background:#ffebdb;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 4px;border-bottom:1px solid #e6d9ca}td:first-child,th:first-child{text-align:left}
+table tr:last-child{font-weight:bold}footer{margin-top:20px;font-size:14px;color:#5b487a}
+@media(max-width:710px){main{grid-template-columns:1fr;gap:12px}body{padding:20px 15px}header{font-size:13px}nav{justify-content:space-between}select{width:100%}button{flex:auto;padding:8px 4px!important}figure img{max-width:246px}button,select{padding:8px;font-size:14px}table{font-size:13px}h2{font-size:21px}nav{gap:5px}article h2{font-size:21px}}
+</style></head><body>
+<header>기업 여신 서류 접수　/　13단계　·　저장된 합성 시험</header>
+<h1>거래내역서가 신청서로 통과한 이유</h1>
+<p>문서 48건의 첫 쪽 제목을 바꿔 가며 세 방식의 판정을 비교합니다. 같은 문서에서 조건을 전환해 보세요.</p>
+<nav id="controls"><select id="doc" aria-label="원본 문서"></select>
+<button data-c="clean">기본</button><button data-c="blur">흐림</button><button data-c="moved">위치 이동</button><button data-c="conflict">본문과 충돌</button></nav>
+<main><figure><img id="image" alt="선택한 합성 문서 첫 쪽"><figcaption id="caption"></figcaption></figure>
+<article aria-live="polite"><small id="truth"></small><h2 id="out"></h2><p id="note"></p>
+<section><h3>이미지 분류기</h3><div id="model"></div></section>
+<section><h3>제목 OCR 원문</h3><div id="ocr"></div></section>
+<section><h3>교차 검증이 적용한 규칙</h3><div id="rule"></div></section>
+</article></main>
+<h2 id="group"></h2>
+<table><thead id="labels"></thead><tbody id="scores"></tbody></table>
+<footer id="legend"></footer>
+<footer>6개 가상 기업 · 새 서식군 3종 · 원본 48건의 네 조건입니다. 정답 구간에서 모델이 모든 쪽을 보고 분류했습니다. OCR은 첫 쪽의 고정 영역만 사용했습니다. 실제 금융 서류 성능과 분할 성능은 이 시험에서 측정하지 않았습니다.</footer>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const kinds=['기업 여신 신청서','사업자등록증','재무제표','납세증명서','거래내역서','재직증명서','사업자등록 신청서','거래명세표'];
+const names={clean:'기본',blur:'흐림',moved:'위치 이동',conflict:'본문과 충돌'};
+const rule={confirmed:'두 배율의 제목과 모델 1순위가 같고 점수가 80% 이상입니다.',recovered:'모델 점수가 80% 미만이지만 두 배율의 제목과 모델 1순위가 같아서 통과했습니다.',disagree:'읽은 제목과 모델 1순위가 달라 보류했습니다.',unsupported:'판독한 문자열이 등록된 다섯 제목에 없어 보류했습니다.',missing:'판독문이 비어 있어 보류했습니다.',conflict:'두 배율의 판독문이 달라 보류했습니다.',tie:'모델의 최대 점수가 동점입니다.'};
+const nameOf=i=>i<0?'보류':kinds[i];
+for(const r of data.rows.filter(r=>r.condition==='clean'))el('doc').add(new Option(r.doc+' · '+kinds[r.kind],r.doc));
+el('doc').value='H01-05';
+let mode='conflict';
+function show(){
+const r=data.rows.find(v=>v.doc===el('doc').value&&v.condition===mode), conflict=mode==='conflict';
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===mode));
+el('image').src='data:image/png;base64,'+r.img;
+el('caption').textContent=r.doc+' · '+kinds[r.kind]+' · '+names[mode];
+el('truth').textContent='기대 판정　'+nameOf(r.target);
+el('out').textContent='교차 검증　'+nameOf(r.joint);
+el('note').textContent=r.joint===r.target?(r.target<0?'검수 대상으로 남겼습니다.':'정답과 일치합니다.'):r.joint<0?'지원 문서를 보류했습니다.':conflict?'본문과 다른 제목을 그대로 받아들였습니다.':r.target<0?'미지원 서류가 통과했습니다.':'종류를 잘못 분류했습니다.';
+const p=Math.max(...r.probability);
+el('model').textContent='1순위 '+nameOf(r.probability.indexOf(p))+' '+(p*100).toFixed(2)+'% · 단독 판정 '+nameOf(r.model);
+el('ocr').textContent=r.views.map(t=>t.scale+'배 ‘'+(t.text||'빈 값')+'’').join(' / ')+' · 단독 판정 '+nameOf(r.title);
+el('rule').textContent=rule[r.reason];
+el('group').textContent=names[mode]+' · 48건 전체';
+el('labels').innerHTML=conflict?'<tr><th>방식</th><th>충돌 오통과</th><th>보류</th></tr>':'<tr><th>방식</th><th>정답</th><th>오분류</th><th>보류</th><th>미지원 오통과</th></tr>';
+el('scores').innerHTML=['model','title','joint'].map((k,i)=>{const s=data.summary[mode][k];const vs=conflict?[s.false_accept,s.rejected]:[s.correct,s.wrong,s.held,s.false_accept];return '<tr><td>'+['분류기','제목 OCR','교차 검증'][i]+'</td>'+vs.map(v=>'<td>'+v+'</td>').join('')+'</tr>'}).join('');
+el('legend').textContent=conflict?'이 조건에서는 48건 모두 보류해야 합니다.':'정답·오분류·보류는 지원 30건 기준입니다. 미지원 오통과는 나머지 18건 기준입니다.';
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{mode=b.dataset.c;show()});el('doc').onchange=show;show();
+</script></body></html>
