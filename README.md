@@ -1,6 +1,6 @@
 # 기업 여신 서류 접수 · 병합 문서 경계 탐지
 
-**진행 현황** 1~14단계 제출본을 검증했다. [14단계 신청금액 시험](records/14/holdout/results.json)에서 흐린 칸의 오기입이 1건 남았다. [15단계 재검사 실습](notebooks/15-amount-review.ipynb)에서 전달과 보류 비용을 비교한다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
+**진행 현황** 1~15단계 제출본을 검증했다. [15단계 새 금액 칸 시험](records/15/holdout/results.json)은 위험 전달을 줄이지 못했다. [16단계 서류 대조](notebooks/16-company.ipynb)에서는 기업번호·상호·대표자를 확인한다. [14단계 신청금액 시험](records/14/holdout/results.json)에서 흐린 칸의 오기입이 1건 남았다. [15단계 재검사 실습](notebooks/15-amount-review.ipynb)에서 전달과 보류 비용을 비교한다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
 
 ## 1단계 페이지 쌍 구성
 
@@ -368,11 +368,11 @@ Codex가 [사전 계획](docs/amount-holdout.md), [문서·정답·이미지 및
 - K01의 71,750,000원은 흐림에서 `71,.750,.000 원`으로 변했다. K05의 두 근거 중 하나가 `71.000 원`으로 변했다. 두 경우 모두 보류했다.
 - 별도 회귀 시험에서 13단계가 신청서로 잘못 통과시킨 거래내역서 4건은 본문에 신청금액 행이 없어 4건 모두 막혔다. 같은 단계가 신청서로 분류한 기본 조건의 진짜 신청서 4건 중 2건만 3천만 원을 추출했다. 다른 2건은 쉼표가 마침표로 판독돼 보류했다. 이미 본 선별 자료이므로 위 독립 점수에 포함하지 않았다.
 
-### 15단계 금액 원본 대조 · 직접 구현 대기
+## 15단계 금액 원본 대조
 
 [노트북](notebooks/15-amount-review.ipynb)에서 [잉크 열 구간 탐색, 아래쪽 작은 획 세기, 전달 여부 판정](templates/amount_review.py)을 작성한다. 14단계의 제출 함수를 내장했다. [준비된 자료](records/15/cells.json)는 실제 합성 금액 칸과 2배 확대 OCR 및 원본 크기 선명화 OCR이다. 노트북에서 픽셀 분석과 판정만 실행한다. OCR은 로컬에서 만들어 저장했다. 두 OCR은 같은 엔진을 사용하므로 함께 틀릴 수 있다. 금액을 보정하지 않고 다음 검사로 전달할지 결정한다.
 
-[Codex 임시 구현](records/15/codex_smoke.json)은 실습 사전 점검이다. 14단계에서 이미 본 흐림 원본 24건 중 양수 정답 10건의 정상 전달은 기존 8건, 재판독 7건, 획 대조 5건이었다. 위험 전달은 각각 1·1·0건이다. K11의 두 판독은 모두 쉼표를 놓쳤다. 작은 획을 세는 검사가 이 사례를 보류했으나 양수 보류가 2건에서 5건으로 늘었다. 새 개발 원본 12건의 흐림 조건에서도 정상 전달이 6건에서 3건으로 줄었다. 결과를 본 뒤 설계한 대책이므로 독립 성능이 아니다. 운영 채택과 사용자의 15단계 구현은 아직 확인 전이다.
+[Codex 임시 구현](records/15/codex_smoke.json)은 실습 사전 점검이다. 14단계에서 이미 본 흐림 원본 24건 중 양수 정답 10건의 정상 전달은 기존 8건, 재판독 7건, 획 대조 5건이었다. 위험 전달은 각각 1·1·0건이다. K11의 두 판독은 모두 쉼표를 놓쳤다. 작은 획을 세는 검사가 이 사례를 보류했으나 양수 보류가 2건에서 5건으로 늘었다. 새 개발 원본 12건의 흐림 조건에서도 정상 전달이 6건에서 3건으로 줄었다. 결과를 본 뒤 설계한 대책이므로 독립 성능이 아니다. 이 임시 시험과 사용자 제출 결과는 구분한다.
 
 ### 재현
 
@@ -387,4 +387,38 @@ cmp records/14/holdout/results.json "$work/results.json"
 python -m tools.amount_report "$work/amount-review-14.html"
 python -m unittest discover -s tests
 python -m tools.build_amount_review
+```
+
+### 15단계 제출본 재현과 새 합성 금액 칸 시험
+
+사용자는 [열 구간 추출·작은 획 계산·금액 검토](extract/amount_review.py)를 구현했다. [제출 원본](records/15/submission.json)에서 실행한 것은 저장된 두 OCR 결과와 회색조 칸을 이용한 판정이다. Codex는 [재실행](records/15/recheck.json)에서 19개 검사를 통과하고 80개 금액 칸의 원문 판독과 입력 이미지, 36개 원본의 조건별 판정과 근거를 대조했다. 흐린 K11은 두 OCR이 모두 7,111원을 제시했으나 작은 획이 1개 남아 보류했다. 기존 흐림 회귀 입력 24건에서 정상 양수 전달은 8건에서 5건으로, 위험 전달은 1건에서 0건으로 바뀌었다.
+
+Codex가 [계획](docs/amount-review-holdout.md), [입력과 코드 해시](records/15/holdout/manifest.json), [채점 코드](tools/review_trial.py)를 로컬 커밋 `900bc41`에 고정하고 새 금액 칸을 평가했다. 두 인쇄 조건에 각 20개 원본을 사용했다. 전체 원본 40개 중 24개는 양수이며 나머지 16개는 비정상 표기 또는 0원이다. 기본과 흐림은 같은 원본의 변형이다. 두 번 실행한 [원시 결과](records/15/holdout/results.json)의 SHA-256은 981a9476510b2e5b608390ef9e561dfc02f6d14b5aa3dae846b36e148326d861로 일치했다.
+
+| 화질 | 방법 | 정상 전달 | 위험 전달 | 양수 보류 | 나머지 보류 |
+|---|---|---:|---:|---:|---:|
+| 기본 | 기존 | 23 | 0 | 1 | 16 |
+| 기본 | 재판독 | 21 | 0 | 3 | 16 |
+| 기본 | 재판독과 획 검사 | 21 | 0 | 3 | 16 |
+| 흐림 | 기존 | 14 | 1 | 10 | 15 |
+| 흐림 | 재판독 | 14 | 1 | 10 | 15 |
+| 흐림 | 재판독과 획 검사 | 12 | 1 | 12 | 15 |
+
+흐림 L18의 원문은 `43 962 원`이다. 이번 문법은 숫자 안 공백을 금지한다. 두 판독 모두 공백을 없앴고 작은 획은 0개여서 43,962원이 통과했다. L05와 L08에서는 쉼표가 있어도 작은 획을 세지 못해 올바른 값까지 보류했다. 등록한 개선 기준에 미달해 이 검사를 자동 전달 경로에 적용하지 않았다. 이 시험은 금액 칸에 한정된다. 문서 종류와 행 선택, 실제 금융 문서 성능은 측정 범위 밖이다. 비교 HTML은 저장된 판정과 픽셀을 표시한다. 모바일 390px와 PC 1280px에서 각각 82개 조합을 검사했다.
+
+## 16단계 신청서와 등록증 대조 · 사용자 구현 대기
+
+[실습 노트북](notebooks/16-company.ipynb)에서 [값 정리, 버전·구간별 근거 선택, 문서 대조](templates/company_pair.py)를 작성한다. [합성 접수 12건](records/16/pairs.json)은 24쪽의 고정 셀에서 Tesseract로 읽은 OCR과 좌표를 담는다. 이전 버전 행은 의도적으로 삽입한 검사 입력이다. 기업번호 6자리는 모의 식별자다. 1쪽과 2쪽의 구간과 종류를 제공한다. 분할·분류·OCR을 다시 실행하지 않으며 금액 검수와 실제 등록은 별도다. Codex가 [임시 구현](records/16/codex_smoke.json)으로 노트북과 23개 검사를 실행했다. 이전 버전을 제외하지 않는 결함과 미작성 상태를 점검했다. 사용자 구현 결과로 집계하지 않는다.
+
+13~14단계와 같은 환경에서 저장소 최상위에서 재현할 수 있다. 아래 첫 명령부터 실행한다. 노트북만 실행할 때는 CPU와 Python 표준 라이브러리, IPython으로 충분하다.
+
+```sh
+work=$(mktemp -d)
+curl -fLsS https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/kor.traineddata -o "$work/kor.traineddata"
+python -m tools.recheck_amount_review "$work"
+python -m tools.review_trial "$work" "$work/results.json"
+cmp records/15/holdout/results.json "$work/results.json"
+python -m tools.review_report "$work/ink-check-15.html"
+python -m unittest discover -s tests
+python -m tools.build_company_pair
 ```

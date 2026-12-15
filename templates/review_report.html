@@ -1,0 +1,45 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금액 재검사 · 15단계</title><style>
+*{box-sizing:border-box}body{margin:auto;padding:26px 4vw 54px;max-width:1070px;background:#fff9ef;color:#241836;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}small{font-weight:700;color:#663794}h1{font-size:clamp(25px,4vw,38px);line-height:1.25;letter-spacing:-.045em;margin:.4em 0;text-wrap:balance}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}select,button{padding:9px 14px;border:1px solid #d4c3e4;border-radius:8px;background:white;font:inherit;color:#331f56;cursor:pointer}button[aria-pressed=true]{background:#4523a3;color:white}
+article{border:1px solid #e1d4c4;background:white;border-radius:16px;padding:22px}p{margin:6px 0 12px}figure{margin:15px auto;max-width:460px;position:relative}img{display:block;width:100%}i{position:absolute;border:1px dashed #7434b9}.mark{background:#ff5a1933;border:2px solid #de3906}label{cursor:pointer}input{accent-color:#5223ac}section{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}section div{background:#f4efff;padding:12px;border-radius:9px}
+strong{display:block;font-size:21px}table{border-collapse:collapse;width:100%;text-align:left}td,th{border-bottom:1px solid #f0e6d7;padding:9px 3px}td:last-child{text-align:right;font-weight:bold}h2{font-size:20px;margin:20px 0 6px}.risk{color:#bd2905}#caption{font-weight:bold;color:#5223ac}footer{margin:15px 0;color:#584575;font-size:14px}
+@media(max-width:620px){body{padding:14px;font-size:14px}article{padding:12px}button,select{padding:7px 10px}strong{font-size:17px}th,td{font-size:13px}section div{padding:8px}}
+</style></head><body>
+<small>기업 여신 서류　/　15단계 · 저장된 합성 시험</small>
+<h1>같은 판독이 두 번 나와도 금액이 틀릴 수 있습니다</h1>
+<nav><select id="pick" aria-label="금액 칸"></select>
+<button data-k="K11">쉼표 누락</button><button data-k="L18">공백 누락</button><button data-k="L08">정상 금액 보류</button></nav>
+<nav><button data-m="clean">기본</button><button data-m="blur">흐림</button><label><input type="checkbox" id="overlay" checked> 획 표시</label></nav>
+<article aria-live="polite"><div id="caption"></div><figure><img alt="원본 금액 칸" id="cell"></figure>
+<p id="marks"></p><section><div>첫 판독<strong id="one"></strong></div><div>재판독<strong id="two"></strong></div></section>
+<table><thead><tr><th>검사 단계</th><th>전달값</th><th style="text-align:right">판정</th></tr></thead><tbody id="detail"></tbody></table></article>
+<h2 id="head"></h2><table><thead><tr><th>방식</th><th>정상 전달</th><th>위험 전달</th><th style="text-align:right">양수 보류</th></tr></thead><tbody id="summary"></tbody></table>
+<footer>새 합성 원본 40건 중 양수 정답 24건, 나머지 16건은 전달 금지입니다. K11은 기존 회귀 예시로 이 표에서 제외했습니다. ‘전달’은 후속 검사를 위한 후보를 남기는 단계이며 실제 외부 전송은 없습니다. 작은 획은 글자의 일부일 수도 있습니다.</footer>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id), cash=a=>a===null?'보류':a.toLocaleString('ko-KR')+'원';
+let mode='blur';const why={blocked:'최초 보류',ocr:'재판독 불일치',ink:'획 수 불일치',ready:'정상 전달'};
+for (const k of Object.keys(data)) el('pick').add(new Option(k,k));
+function show(){
+const k=el('pick').value,x=data[k][mode],r=x.row,e=r.evidence[0];
+document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k||b.dataset.m===mode));
+el('caption').textContent=(k==='K11'?'회귀':'독립 시험')+' '+k+'　원문 '+x.text+'　기대 '+(r.target>0?cash(r.target):'보류');
+document.querySelector('figure').style.maxWidth=Math.min(460,x.w*3)+'px';el('cell').src='data:image/png;base64,'+x.img;
+document.querySelectorAll('figure i').forEach(i=>i.remove());
+if(el('overlay').checked) for (const [l,t,a,b,mark] of x.box){
+const i=document.createElement('i');if(mark)i.className='mark';
+i.style.cssText='left:'+100*l/x.w+'%;top:'+100*t/x.h+'%;width:'+100*(a-l)/x.w+'%;height:'+100*(b-t)/x.h+'%';document.querySelector('figure').append(i)}
+el('marks').textContent='첫 판독 쉼표 '+(e.value.split(',').length-1)+'개　·　작은 획 '+(e.marks??0)+'개　·　주황색은 작은 획 후보';
+el('one').textContent=e.value||'비어 있음';el('two').textContent=e.second||'비어 있음';
+el('detail').replaceChildren();el('summary').replaceChildren();
+el('head').textContent='독립 시험 40건 · '+(mode==='blur'?'흐림':'기본');
+for(const [name,desc] of [['base','기존'],['ocr','재판독'],['ink','재판독 + 획']]){
+const [v,reason]=r.methods[name],risk=v!==null&&v!==r.target;
+let tr=el('detail').insertRow();if(risk)tr.className='risk';for(const text of [desc,cash(v),risk?'위험 전달':why[reason]])tr.insertCell().textContent=text;
+let correct=0,unsafe=0,held=0;
+for(const key of Object.keys(data).filter(a=>a!=='K11')){const z=data[key][mode].row,y=z.methods[name][0];if(y!==null){if(y===z.target)correct++;else unsafe++}else if(z.target>0)held++}
+tr=el('summary').insertRow();for(const text of [desc,correct,unsafe,held])tr.insertCell().textContent=text;
+}}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.k)el('pick').value=b.dataset.k;if(b.dataset.m)mode=b.dataset.m;show()});
+el('pick').onchange=el('overlay').onchange=show;show()
+</script></body></html>

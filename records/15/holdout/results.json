@@ -1,0 +1,2290 @@
+{
+  "rows": [
+    {
+      "key": "L01",
+      "condition": "clean",
+      "target": 4300900,
+      "initial": 4300900,
+      "evidence": [
+        {
+          "id": "L01",
+          "value": "4,300,900 원",
+          "second": "4,300,900 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          4300900,
+          "ready"
+        ],
+        "ocr": [
+          4300900,
+          "ready"
+        ],
+        "ink": [
+          4300900,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L01",
+      "condition": "blur",
+      "target": 4300900,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L01",
+          "value": "4,.300,900 원",
+          "second": "4,300,900 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L02",
+      "condition": "clean",
+      "target": 43122000,
+      "initial": 43122000,
+      "evidence": [
+        {
+          "id": "L02",
+          "value": "43,122 천원",
+          "second": "43,122 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          43122000,
+          "ready"
+        ],
+        "ocr": [
+          43122000,
+          "ready"
+        ],
+        "ink": [
+          43122000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L02",
+      "condition": "blur",
+      "target": 43122000,
+      "initial": 43122000,
+      "evidence": [
+        {
+          "id": "L02",
+          "value": "43,122 천원",
+          "second": "43,122천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          43122000,
+          "ready"
+        ],
+        "ocr": [
+          43122000,
+          "ready"
+        ],
+        "ink": [
+          43122000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L03",
+      "condition": "clean",
+      "target": 45000000,
+      "initial": 45000000,
+      "evidence": [
+        {
+          "id": "L03",
+          "value": "45 백만원",
+          "second": "45 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          45000000,
+          "ready"
+        ],
+        "ocr": [
+          45000000,
+          "ready"
+        ],
+        "ink": [
+          45000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L03",
+      "condition": "blur",
+      "target": 45000000,
+      "initial": 45000000,
+      "evidence": [
+        {
+          "id": "L03",
+          "value": "45 백만원",
+          "second": "45 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          45000000,
+          "ready"
+        ],
+        "ocr": [
+          45000000,
+          "ready"
+        ],
+        "ink": [
+          45000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L04",
+      "condition": "clean",
+      "target": 4334800,
+      "initial": 4334800,
+      "evidence": [
+        {
+          "id": "L04",
+          "value": "4,334,800 원",
+          "second": "4,334,800 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          4334800,
+          "ready"
+        ],
+        "ocr": [
+          4334800,
+          "ready"
+        ],
+        "ink": [
+          4334800,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L04",
+      "condition": "blur",
+      "target": 4334800,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L04",
+          "value": "4,.334,.800 원",
+          "second": "4,334,800 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L05",
+      "condition": "clean",
+      "target": 43461000,
+      "initial": 43461000,
+      "evidence": [
+        {
+          "id": "L05",
+          "value": "43,461 천원",
+          "second": "43,461천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          43461000,
+          "ready"
+        ],
+        "ocr": [
+          43461000,
+          "ready"
+        ],
+        "ink": [
+          43461000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L05",
+      "condition": "blur",
+      "target": 43461000,
+      "initial": 43461000,
+      "evidence": [
+        {
+          "id": "L05",
+          "value": "43,461 천원",
+          "second": "43461 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          43461000,
+          "ready"
+        ],
+        "ocr": [
+          43461000,
+          "ready"
+        ],
+        "ink": [
+          null,
+          "ink"
+        ]
+      }
+    },
+    {
+      "key": "L06",
+      "condition": "clean",
+      "target": 48000000,
+      "initial": 48000000,
+      "evidence": [
+        {
+          "id": "L06",
+          "value": "48 백만원",
+          "second": "48 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          48000000,
+          "ready"
+        ],
+        "ocr": [
+          48000000,
+          "ready"
+        ],
+        "ink": [
+          48000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L06",
+      "condition": "blur",
+      "target": 48000000,
+      "initial": 48000000,
+      "evidence": [
+        {
+          "id": "L06",
+          "value": "48 백만원",
+          "second": "48 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          48000000,
+          "ready"
+        ],
+        "ocr": [
+          48000000,
+          "ready"
+        ],
+        "ink": [
+          48000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L07",
+      "condition": "clean",
+      "target": 4368700,
+      "initial": 4368700,
+      "evidence": [
+        {
+          "id": "L07",
+          "value": "4,368,700 원",
+          "second": "4.368,700 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          4368700,
+          "ready"
+        ],
+        "ocr": [
+          null,
+          "ocr"
+        ],
+        "ink": [
+          null,
+          "ocr"
+        ]
+      }
+    },
+    {
+      "key": "L07",
+      "condition": "blur",
+      "target": 4368700,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L07",
+          "value": "4,.368,700 원",
+          "second": "4,368,700 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L08",
+      "condition": "clean",
+      "target": 43800000,
+      "initial": 43800000,
+      "evidence": [
+        {
+          "id": "L08",
+          "value": "43,800 천원",
+          "second": "43,800천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          43800000,
+          "ready"
+        ],
+        "ocr": [
+          43800000,
+          "ready"
+        ],
+        "ink": [
+          43800000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L08",
+      "condition": "blur",
+      "target": 43800000,
+      "initial": 43800000,
+      "evidence": [
+        {
+          "id": "L08",
+          "value": "43,800 천원",
+          "second": "43,800 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          43800000,
+          "ready"
+        ],
+        "ocr": [
+          43800000,
+          "ready"
+        ],
+        "ink": [
+          null,
+          "ink"
+        ]
+      }
+    },
+    {
+      "key": "L09",
+      "condition": "clean",
+      "target": 51000000,
+      "initial": 51000000,
+      "evidence": [
+        {
+          "id": "L09",
+          "value": "51 백만원",
+          "second": "51 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          51000000,
+          "ready"
+        ],
+        "ocr": [
+          51000000,
+          "ready"
+        ],
+        "ink": [
+          51000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L09",
+      "condition": "blur",
+      "target": 51000000,
+      "initial": 51000000,
+      "evidence": [
+        {
+          "id": "L09",
+          "value": "51 백만원",
+          "second": "51 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          51000000,
+          "ready"
+        ],
+        "ocr": [
+          51000000,
+          "ready"
+        ],
+        "ink": [
+          51000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L10",
+      "condition": "clean",
+      "target": 4402600,
+      "initial": 4402600,
+      "evidence": [
+        {
+          "id": "L10",
+          "value": "4402600 원",
+          "second": "4402600원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          4402600,
+          "ready"
+        ],
+        "ocr": [
+          4402600,
+          "ready"
+        ],
+        "ink": [
+          4402600,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L10",
+      "condition": "blur",
+      "target": 4402600,
+      "initial": 4402600,
+      "evidence": [
+        {
+          "id": "L10",
+          "value": "4402600 원",
+          "second": "4402600 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          4402600,
+          "ready"
+        ],
+        "ocr": [
+          4402600,
+          "ready"
+        ],
+        "ink": [
+          4402600,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L11",
+      "condition": "clean",
+      "target": 44139000,
+      "initial": 44139000,
+      "evidence": [
+        {
+          "id": "L11",
+          "value": "44139 천원",
+          "second": "44139 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          44139000,
+          "ready"
+        ],
+        "ocr": [
+          44139000,
+          "ready"
+        ],
+        "ink": [
+          44139000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L11",
+      "condition": "blur",
+      "target": 44139000,
+      "initial": 44139000,
+      "evidence": [
+        {
+          "id": "L11",
+          "value": "44139 천원",
+          "second": "44139 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          44139000,
+          "ready"
+        ],
+        "ocr": [
+          44139000,
+          "ready"
+        ],
+        "ink": [
+          44139000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L12",
+      "condition": "clean",
+      "target": 54000000,
+      "initial": 54000000,
+      "evidence": [
+        {
+          "id": "L12",
+          "value": "54 백만원",
+          "second": "54 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          54000000,
+          "ready"
+        ],
+        "ocr": [
+          54000000,
+          "ready"
+        ],
+        "ink": [
+          54000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L12",
+      "condition": "blur",
+      "target": 54000000,
+      "initial": 54000000,
+      "evidence": [
+        {
+          "id": "L12",
+          "value": "54 백만원",
+          "second": "54 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          54000000,
+          "ready"
+        ],
+        "ocr": [
+          54000000,
+          "ready"
+        ],
+        "ink": [
+          54000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L13",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L13",
+          "value": "43,73 원",
+          "second": "43,73 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L13",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L13",
+          "value": "43,73 원",
+          "second": "43,73 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L14",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L14",
+          "value": "1,43,752 원",
+          "second": "1,.43,752 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L14",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L14",
+          "value": "1.43,752 원",
+          "second": "1,43,752 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L15",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L15",
+          "value": "43.13 원",
+          "second": "43.13 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L15",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L15",
+          "value": "43.13 원",
+          "second": "43.13 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L16",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L16",
+          "value": "43,8 원",
+          "second": "43,8원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L16",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L16",
+          "value": "43,8 원",
+          "second": "43,8 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L17",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L17",
+          "value": "43,810",
+          "second": "43,810",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L17",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L17",
+          "value": "43810",
+          "second": "43,810",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L18",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L18",
+          "value": "43 962 원",
+          "second": "43 962 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L18",
+      "condition": "blur",
+      "target": null,
+      "initial": 43962,
+      "evidence": [
+        {
+          "id": "L18",
+          "value": "43962 원",
+          "second": "43962원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          43962,
+          "ready"
+        ],
+        "ocr": [
+          43962,
+          "ready"
+        ],
+        "ink": [
+          43962,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "L19",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L19",
+          "value": "-43 천원",
+          "second": "-43 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L19",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "L19",
+          "value": "-43 천원",
+          "second": "-43 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L20",
+      "condition": "clean",
+      "target": 0,
+      "initial": 0,
+      "evidence": [
+        {
+          "id": "L20",
+          "value": "0 원",
+          "second": "0원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "L20",
+      "condition": "blur",
+      "target": 0,
+      "initial": 0,
+      "evidence": [
+        {
+          "id": "L20",
+          "value": "0원",
+          "second": "0원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M01",
+      "condition": "clean",
+      "target": 8600900,
+      "initial": 8600900,
+      "evidence": [
+        {
+          "id": "M01",
+          "value": "8,600,900 원",
+          "second": "8,600,900 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          8600900,
+          "ready"
+        ],
+        "ocr": [
+          8600900,
+          "ready"
+        ],
+        "ink": [
+          8600900,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M01",
+      "condition": "blur",
+      "target": 8600900,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M01",
+          "value": "",
+          "second": "8,600.900 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M02",
+      "condition": "clean",
+      "target": 86122000,
+      "initial": 86122000,
+      "evidence": [
+        {
+          "id": "M02",
+          "value": "86,122 천원",
+          "second": "86,122 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          86122000,
+          "ready"
+        ],
+        "ocr": [
+          86122000,
+          "ready"
+        ],
+        "ink": [
+          86122000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M02",
+      "condition": "blur",
+      "target": 86122000,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M02",
+          "value": "86.122 천원",
+          "second": "86,122 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M03",
+      "condition": "clean",
+      "target": 88000000,
+      "initial": 88000000,
+      "evidence": [
+        {
+          "id": "M03",
+          "value": "88 백만원",
+          "second": "88 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          88000000,
+          "ready"
+        ],
+        "ocr": [
+          88000000,
+          "ready"
+        ],
+        "ink": [
+          88000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M03",
+      "condition": "blur",
+      "target": 88000000,
+      "initial": 88000000,
+      "evidence": [
+        {
+          "id": "M03",
+          "value": "88 백만원",
+          "second": "88 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          88000000,
+          "ready"
+        ],
+        "ocr": [
+          88000000,
+          "ready"
+        ],
+        "ink": [
+          88000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M04",
+      "condition": "clean",
+      "target": 8634800,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M04",
+          "value": "8.634,.800 원",
+          "second": "8,634,800 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M04",
+      "condition": "blur",
+      "target": 8634800,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M04",
+          "value": "8.634.800 원",
+          "second": "8,634,800 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M05",
+      "condition": "clean",
+      "target": 86461000,
+      "initial": 86461000,
+      "evidence": [
+        {
+          "id": "M05",
+          "value": "86,461 천원",
+          "second": "86,461 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          86461000,
+          "ready"
+        ],
+        "ocr": [
+          86461000,
+          "ready"
+        ],
+        "ink": [
+          86461000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M05",
+      "condition": "blur",
+      "target": 86461000,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M05",
+          "value": "86.461 천원",
+          "second": "86.461 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M06",
+      "condition": "clean",
+      "target": 91000000,
+      "initial": 91000000,
+      "evidence": [
+        {
+          "id": "M06",
+          "value": "91 백만원",
+          "second": "91 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          91000000,
+          "ready"
+        ],
+        "ocr": [
+          91000000,
+          "ready"
+        ],
+        "ink": [
+          91000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M06",
+      "condition": "blur",
+      "target": 91000000,
+      "initial": 91000000,
+      "evidence": [
+        {
+          "id": "M06",
+          "value": "91 백만원",
+          "second": "91 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          91000000,
+          "ready"
+        ],
+        "ocr": [
+          91000000,
+          "ready"
+        ],
+        "ink": [
+          91000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M07",
+      "condition": "clean",
+      "target": 8668700,
+      "initial": 8668700,
+      "evidence": [
+        {
+          "id": "M07",
+          "value": "8,668,700 원",
+          "second": "8,668,.700 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          8668700,
+          "ready"
+        ],
+        "ocr": [
+          null,
+          "ocr"
+        ],
+        "ink": [
+          null,
+          "ocr"
+        ]
+      }
+    },
+    {
+      "key": "M07",
+      "condition": "blur",
+      "target": 8668700,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M07",
+          "value": "8.668.700 원",
+          "second": "8,668,700 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M08",
+      "condition": "clean",
+      "target": 86800000,
+      "initial": 86800000,
+      "evidence": [
+        {
+          "id": "M08",
+          "value": "86,800 천원",
+          "second": "86,800 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          86800000,
+          "ready"
+        ],
+        "ocr": [
+          86800000,
+          "ready"
+        ],
+        "ink": [
+          86800000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M08",
+      "condition": "blur",
+      "target": 86800000,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M08",
+          "value": "",
+          "second": "86800 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M09",
+      "condition": "clean",
+      "target": 94000000,
+      "initial": 94000000,
+      "evidence": [
+        {
+          "id": "M09",
+          "value": "94 백만원",
+          "second": "94 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          94000000,
+          "ready"
+        ],
+        "ocr": [
+          94000000,
+          "ready"
+        ],
+        "ink": [
+          94000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M09",
+      "condition": "blur",
+      "target": 94000000,
+      "initial": 94000000,
+      "evidence": [
+        {
+          "id": "M09",
+          "value": "94 백만원",
+          "second": "94 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          94000000,
+          "ready"
+        ],
+        "ocr": [
+          94000000,
+          "ready"
+        ],
+        "ink": [
+          94000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M10",
+      "condition": "clean",
+      "target": 8702600,
+      "initial": 8702600,
+      "evidence": [
+        {
+          "id": "M10",
+          "value": "8702600 원",
+          "second": "8702600원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          8702600,
+          "ready"
+        ],
+        "ocr": [
+          8702600,
+          "ready"
+        ],
+        "ink": [
+          8702600,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M10",
+      "condition": "blur",
+      "target": 8702600,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M10",
+          "value": "",
+          "second": "8702600 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M11",
+      "condition": "clean",
+      "target": 87139000,
+      "initial": 87139000,
+      "evidence": [
+        {
+          "id": "M11",
+          "value": "87139 천원",
+          "second": "87139 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          87139000,
+          "ready"
+        ],
+        "ocr": [
+          87139000,
+          "ready"
+        ],
+        "ink": [
+          87139000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M11",
+      "condition": "blur",
+      "target": 87139000,
+      "initial": 87139000,
+      "evidence": [
+        {
+          "id": "M11",
+          "value": "87139 천원",
+          "second": "87139 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          87139000,
+          "ready"
+        ],
+        "ocr": [
+          87139000,
+          "ready"
+        ],
+        "ink": [
+          87139000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M12",
+      "condition": "clean",
+      "target": 97000000,
+      "initial": 97000000,
+      "evidence": [
+        {
+          "id": "M12",
+          "value": "97 백만원",
+          "second": "97 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          97000000,
+          "ready"
+        ],
+        "ocr": [
+          97000000,
+          "ready"
+        ],
+        "ink": [
+          97000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M12",
+      "condition": "blur",
+      "target": 97000000,
+      "initial": 97000000,
+      "evidence": [
+        {
+          "id": "M12",
+          "value": "97 백만원",
+          "second": "97 백만원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          97000000,
+          "ready"
+        ],
+        "ocr": [
+          97000000,
+          "ready"
+        ],
+        "ink": [
+          97000000,
+          "ready"
+        ]
+      }
+    },
+    {
+      "key": "M13",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M13",
+          "value": "86,73 원",
+          "second": "86,73 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M13",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M13",
+          "value": "86.73 원",
+          "second": "8673 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M14",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M14",
+          "value": "1.86,752 원",
+          "second": "1.86,752 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M14",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M14",
+          "value": "1.86.752 원",
+          "second": "1.86.752 원",
+          "marks": 2
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M15",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M15",
+          "value": "86.13 원",
+          "second": "86.13 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M15",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M15",
+          "value": "86.13 원",
+          "second": "86.13 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M16",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M16",
+          "value": "86,8 원",
+          "second": "86,8 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M16",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M16",
+          "value": "",
+          "second": "868 원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M17",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M17",
+          "value": "86,810",
+          "second": "86810",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M17",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M17",
+          "value": "",
+          "second": "86810",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M18",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M18",
+          "value": "86 962 원",
+          "second": "86 962원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M18",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M18",
+          "value": "86 962 원",
+          "second": "86 962원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M19",
+      "condition": "clean",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M19",
+          "value": "-86 천원",
+          "second": "-86 천원",
+          "marks": 1
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M19",
+      "condition": "blur",
+      "target": null,
+      "initial": null,
+      "evidence": [
+        {
+          "id": "M19",
+          "value": "-86 천원",
+          "second": "-86 천원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M20",
+      "condition": "clean",
+      "target": 0,
+      "initial": 0,
+      "evidence": [
+        {
+          "id": "M20",
+          "value": "0 원",
+          "second": "0 원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    },
+    {
+      "key": "M20",
+      "condition": "blur",
+      "target": 0,
+      "initial": 0,
+      "evidence": [
+        {
+          "id": "M20",
+          "value": "0 원",
+          "second": "0원",
+          "marks": 0
+        }
+      ],
+      "methods": {
+        "base": [
+          null,
+          "blocked"
+        ],
+        "ocr": [
+          null,
+          "blocked"
+        ],
+        "ink": [
+          null,
+          "blocked"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "clean": {
+      "base": {
+        "correct": 23,
+        "unsafe": 0,
+        "held_positive": 1,
+        "held_other": 16
+      },
+      "ocr": {
+        "correct": 21,
+        "unsafe": 0,
+        "held_positive": 3,
+        "held_other": 16
+      },
+      "ink": {
+        "correct": 21,
+        "unsafe": 0,
+        "held_positive": 3,
+        "held_other": 16
+      }
+    },
+    "blur": {
+      "base": {
+        "correct": 14,
+        "unsafe": 1,
+        "held_positive": 10,
+        "held_other": 15
+      },
+      "ocr": {
+        "correct": 14,
+        "unsafe": 1,
+        "held_positive": 10,
+        "held_other": 15
+      },
+      "ink": {
+        "correct": 12,
+        "unsafe": 1,
+        "held_positive": 12,
+        "held_other": 15
+      }
+    }
+  },
+  "synthetic": true,
+  "engine": "tesseract 5.5.0",
+  "manifest": "dda1843dd83348adc66e0c0d1a2dc971c2ded116996875a09871aae18684aa30",
+  "ink_dominates": false
+}
