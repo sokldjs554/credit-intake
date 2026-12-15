@@ -1,0 +1,103 @@
+{
+  "utc": "2026-12-15T16:10:59.702302+00:00",
+  "eligible_for_registration": false,
+  "writes": 0,
+  "requests": [
+    {
+      "key": "kakao",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "591a437843c41e72e80609a5bbe7e6ac1300a4f79e58adf0722c589d802eef08",
+      "ms": 988.27,
+      "asof": "2026-12-15T08:00:00Z",
+      "authority": "RA000657",
+      "registration": "ISSUED",
+      "entity": "ACTIVE"
+    },
+    {
+      "key": "samsung",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "7a71441d7ac03ecc639739f008d4b8543d920086f7658600222111fa1cb46bf2",
+      "ms": 1430.19,
+      "asof": "2026-12-15T08:00:00Z",
+      "authority": "RA000657",
+      "registration": "ISSUED",
+      "entity": "ACTIVE"
+    },
+    {
+      "key": "woori",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "bf6169f5c113a74003ac09233a331a193618e0a5495c4c61e3cae6ec5eea61f6",
+      "ms": 1425.46,
+      "asof": "2026-12-15T08:00:00Z",
+      "authority": "RA000419",
+      "registration": "ISSUED",
+      "entity": "ACTIVE"
+    },
+    {
+      "key": "kodit",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "8d11eedc54c4efc50994a3c9bab963d81cd782491f195bde4bc8f18cbbc5520a",
+      "ms": 1058.54,
+      "asof": "2026-12-15T08:00:00Z",
+      "authority": "RA000657",
+      "registration": "LAPSED",
+      "entity": "ACTIVE"
+    },
+    {
+      "key": "sme",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "021ec158f481553aaf4a925099e6926e1772af3441c9ca7712d3370dd3803ce1",
+      "ms": 841.49,
+      "asof": "2026-12-15T04:59:36.261Z"
+    },
+    {
+      "key": "products",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "d4c1dc28aa0823007a8839ca667c3721561ac61df61b01e83cd8cb6781f31d0f",
+      "ms": 1256.02
+    },
+    {
+      "key": "mortgage",
+      "method": "GET",
+      "http": 200,
+      "error": null,
+      "sha256": "4af46a0a70f864a703f188a29ff20eb7ac706a3fbabddaf04c79ea32c071b857",
+      "ms": 443.8
+    },
+    {
+      "key": "missing",
+      "method": "GET",
+      "http": 404,
+      "error": "OBP-30011",
+      "ms": 668.71
+    }
+  ],
+  "companies": {
+    "bank_notice": "match_review_only",
+    "issuer_notice": "match_review_only",
+    "swapped_number": "number_conflict",
+    "swapped_name": "name_conflict",
+    "old_demo_id": "missing_or_invalid",
+    "other_register": "wrong_authority",
+    "renewal_check": "status_review"
+  },
+  "cases": {
+    "listed": "tier_review_only",
+    "gap": "no_unique_tier",
+    "currency": "currency_review",
+    "missing": "missing_or_invalid"
+  },
+  "sandbox_catalogue": "consistent_review_only"
+}
