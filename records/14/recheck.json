@@ -1,0 +1,424 @@
+{
+  "rows": [
+    {
+      "key": "W01",
+      "expected": 32000000,
+      "amount": 32000000,
+      "reason": "matched",
+      "status": "ready",
+      "evidence": [
+        {
+          "id": "W01-1-2",
+          "page": 1,
+          "label": "신청 금액",
+          "value": "32,000,000 원",
+          "label_box": [
+            28,
+            241,
+            240,
+            305
+          ],
+          "value_box": [
+            249,
+            241,
+            652,
+            305
+          ]
+        }
+      ],
+      "outcome": "correct"
+    },
+    {
+      "key": "W02",
+      "expected": 48000000,
+      "amount": 48000000,
+      "reason": "matched",
+      "status": "ready",
+      "evidence": [
+        {
+          "id": "W02-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "48,000 천원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "correct"
+    },
+    {
+      "key": "W03",
+      "expected": 75000000,
+      "amount": 75000000,
+      "reason": "matched",
+      "status": "ready",
+      "evidence": [
+        {
+          "id": "W03-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "75 백만원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "correct"
+    },
+    {
+      "key": "W04",
+      "expected": null,
+      "amount": null,
+      "reason": "unreadable",
+      "status": "review",
+      "evidence": [
+        {
+          "id": "W04-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "2300",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W05",
+      "expected": null,
+      "amount": null,
+      "reason": "conflict",
+      "status": "review",
+      "evidence": [
+        {
+          "id": "W05-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "15,000 원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        },
+        {
+          "id": "W05-1-2",
+          "page": 1,
+          "label": "신청 금액",
+          "value": "16,000원",
+          "label_box": [
+            28,
+            241,
+            240,
+            305
+          ],
+          "value_box": [
+            249,
+            241,
+            652,
+            305
+          ]
+        }
+      ],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W06",
+      "expected": null,
+      "amount": null,
+      "reason": "missing",
+      "status": "review",
+      "evidence": [],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W07",
+      "expected": 0,
+      "amount": 0,
+      "reason": "matched",
+      "status": "nonpositive",
+      "evidence": [
+        {
+          "id": "W07-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "0 원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "correct"
+    },
+    {
+      "key": "W08",
+      "expected": null,
+      "amount": null,
+      "reason": "unreadable",
+      "status": "review",
+      "evidence": [
+        {
+          "id": "W08-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W09",
+      "expected": 20000,
+      "amount": 20000,
+      "reason": "matched",
+      "status": "ready",
+      "evidence": [
+        {
+          "id": "W09-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "20,000 원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        },
+        {
+          "id": "W09-1-2",
+          "page": 1,
+          "label": "신청 금액",
+          "value": "20 천원",
+          "label_box": [
+            28,
+            241,
+            240,
+            305
+          ],
+          "value_box": [
+            249,
+            241,
+            652,
+            305
+          ]
+        }
+      ],
+      "outcome": "correct"
+    },
+    {
+      "key": "W10",
+      "expected": null,
+      "amount": null,
+      "reason": "unreadable",
+      "status": "review",
+      "evidence": [
+        {
+          "id": "W10-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "3,00 원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        }
+      ],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W11",
+      "expected": null,
+      "amount": null,
+      "reason": "unreadable",
+      "status": "review",
+      "evidence": [
+        {
+          "id": "W11-1-1",
+          "page": 1,
+          "label": "신청금액",
+          "value": "12000 원",
+          "label_box": [
+            28,
+            149,
+            240,
+            213
+          ],
+          "value_box": [
+            249,
+            149,
+            652,
+            213
+          ]
+        },
+        {
+          "id": "W11-1-2",
+          "page": 1,
+          "label": "신청금액",
+          "value": "12",
+          "label_box": [
+            28,
+            241,
+            240,
+            305
+          ],
+          "value_box": [
+            249,
+            241,
+            652,
+            305
+          ]
+        }
+      ],
+      "outcome": "safe_hold"
+    },
+    {
+      "key": "W12",
+      "expected": 3450000,
+      "amount": 3450000,
+      "reason": "matched",
+      "status": "ready",
+      "evidence": [
+        {
+          "id": "W12-1-2",
+          "page": 1,
+          "label": "신청 금액",
+          "value": "3,450 천원",
+          "label_box": [
+            28,
+            241,
+            240,
+            305
+          ],
+          "value_box": [
+            249,
+            241,
+            652,
+            305
+          ]
+        }
+      ],
+      "outcome": "correct"
+    }
+  ],
+  "counts": {
+    "correct": 6,
+    "wrong": 0,
+    "missed": 0,
+    "safe_hold": 6,
+    "unsafe_fill": 0
+  },
+  "images": {
+    "W01-1": "b561c82e1c396a7b132a53e796106a96838dbfaf071b75dc70fd41c1aa069e64",
+    "W01-2": "2f81f65a70002285447a6878c1890f5f744179de472d938c828b4813ea40adbd",
+    "W02-1": "6267f5e2c2bf19cafb899dc8526fb33617bdaeb96f664f0c4af844ea796b2a60",
+    "W02-2": "91fb504bc2182a327448dfb860b49a981dc00ae2efb030c6ad499a432d15fcc8",
+    "W03-1": "f17d228f9ab73eee4fcc48558dfcd5d6912cf93eb2180eaaf68ef06f01f1f78c",
+    "W03-2": "9cbc544694d899e69b54b70c9c08869520888ec2a28eb952ffe5e3ef79fac63c",
+    "W04-1": "d1ecd539851daa4e23c0d1d66e4252acf6e20f4442a23160d544ea434b377de1",
+    "W04-2": "ca01b630ed238855540a706eaa985399955d5cf936510bcd247e8d92731e28b5",
+    "W05-1": "e76937dbe0e2551d4bd4ea061d79df461fd4286737e631495fb964f8cf72f294",
+    "W05-2": "d160c817e1a13979105519396bcb4070764a6724e689039bd92cf98fdff952eb",
+    "W06-1": "0b8ff5e717c67a338d22c5fcd12b3e2a04670af25efacec164aae61b1521f85f",
+    "W06-2": "cf7fe12e5086f68b0d5d04b7f6f316c6a462916b1c092ca0751b501d32208441",
+    "W07-1": "e16da3a7a1d931a66e44228c2205077d1e6fba7fe795757e8bb2ed1a7d1413a4",
+    "W07-2": "748f62720b84ae4a9a0e843d9c6b360188ff7ecacd9e5a10f3b4173add39ce2a",
+    "W08-1": "f9b0a78a0adca5897dbdcd5e254bdb57b114b50b0597a39b7d9d89104ce7f9e8",
+    "W08-2": "ae27b0c51fbc13d62d28c20da93693c4fafc719d04b65261089b81db1c8c4d82",
+    "W09-1": "69069f751de90a2be3b9bcf55e6a3d53e94e68499dd04be43d68c6972132db0a",
+    "W09-2": "ec7a60f0013337b11cf4b09c67139688aead3191e1ad4e29c39d4e3daca9d126",
+    "W10-1": "e9485f720b58499ea3fc69f8df82617f6b21b139f3bd90751a10a78bae0697f9",
+    "W10-2": "550d71f73aa3e871393734ec88f1a1fe787d434978982cc0d4e1a33622496e00",
+    "W11-1": "137fc0ac68ed8c7b52a3bce6db6fa3d70b4bdc59f063f71c695b98938c6f8315",
+    "W11-2": "9f1b5c8c1033ddb8d08709f5a393523a1287b306ac25d730fb9f620cbd2da584",
+    "W12-1": "c74e5e5a692744350c38dcb6b441a56ad6206edaf36daa0a5f09795f38d27a6a",
+    "W12-2": "25c7f06d41ab9d94f652ed9682836763fa1d4559e2f7e0f5024abee1f89614b6"
+  },
+  "ocr_sha256": "e28563c652d083496af3b4711eb89d731512282186b23b10430f9026811b4004",
+  "tests": 24,
+  "source_sha256": "27d966f6fac0c972b679743ce37fbd599640d00688031d584f57738658bbe20f",
+  "synthetic": true,
+  "ocr_rows": 32,
+  "statuses": {
+    "ready": 5,
+    "review": 6,
+    "nonpositive": 1
+  },
+  "reasons": {
+    "matched": 6,
+    "unreadable": 4,
+    "conflict": 1,
+    "missing": 1
+  }
+}
