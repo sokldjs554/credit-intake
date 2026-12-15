@@ -8,13 +8,19 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 검증본 24 · Kaggle Tesla T4에서 분할 경계 검증
+
+지원자가 Kaggle에서 실행한 TensorRT FP32는 합성 접수 묶음 3건의 경계 후보 38곳에서 ONNX Runtime FP32와 같은 결정을 내렸다. 30회 추론 중앙값은 **10.08ms**다. 전처리·호스트 전송·엔진 빌드를 제외했다. 별도 CPU INT8 HTTP 측정과의 속도 배수는 계산하지 않았다.
+
+[사용자 실행 원본](records/24/credit-t4-bexclte8-result.json) · [재계산과 CPU 재실행](records/24/verified.json) · [검증 명령](docs/serving-23.md#t4) · [테스트](records/24/pytest.txt)
+
 ## 검증본 23 · 공개 재무자료까지 확장
 
 [검수 화면](records/134/credit-review-1360.jpg) · [국내 문서 결과와 재현](docs/field-results-23.md) · [Triton·vLLM·TensorRT](docs/serving-23.md) · [프로젝트 범위](README.md)
 
 - 우리금융그룹 연결손익계산서의 지정된 표 10개에서 항목과 금액 정답은 **10 → 23/30칸**, 오기입은 **2 → 2칸**, 보류는 **18 → 5칸**이다. 개선은 KIE 추가 학습에서 나왔다. 레이아웃 목표 칸 검출은 29개로 동일했다.
 - 국내 실적 자료 18개를 재구성한 6묶음에서 기존 경계 모델은 12곳 모두 놓쳤다. 최근접 표지 비교는 12곳을 찾고 18곳을 더 잘랐다. 실제 고객 여신 접수의 일반화는 미검증이다.
-- CPU Triton은 로컬보다 느렸고, CPU vLLM은 합성 번호 3개를 두 번씩 맞혔다. TensorRT는 GPU가 필요하다. 모두 별도 실험이며 아래 웹과 모의 등록 경로는 유지했다. 새 실험은 Codex가 수행했다.
+- CPU Triton은 로컬보다 느렸고, CPU vLLM은 합성 번호 3개를 두 번씩 맞혔다. 모두 별도 실험이며 아래 웹과 모의 등록 경로는 유지했다. 23단계 실험은 Codex가 수행했다.
 
 ## 전달본 22 · 기존 접수 화면
 

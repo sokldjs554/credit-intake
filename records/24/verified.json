@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "case": "H07",
+      "pages": 13,
+      "positions": 12,
+      "median_ms": 10.040233499978513,
+      "last_delta": 4.76837158203125e-07,
+      "last_flips": 0,
+      "cuts": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "tp": 4,
+      "tn": 8,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "case": "H02",
+      "pages": 15,
+      "positions": 14,
+      "median_ms": 12.35015599999656,
+      "last_delta": 7.152557373046875e-07,
+      "last_flips": 0,
+      "cuts": [
+        3,
+        5,
+        6,
+        10,
+        11
+      ],
+      "tp": 5,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "case": "H06",
+      "pages": 13,
+      "positions": 12,
+      "median_ms": 9.9075074999746,
+      "last_delta": 5.960464477539062e-07,
+      "last_flips": 0,
+      "cuts": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "tp": 4,
+      "tn": 8,
+      "fp": 0,
+      "fn": 0
+    }
+  ],
+  "observations": 30,
+  "median_ms": 10.077393999978312,
+  "max_recorded_delta": 7.152557373046875e-07,
+  "totals": {
+    "positions": 38,
+    "last_flips": 0,
+    "tp": 13,
+    "tn": 25,
+    "fp": 0,
+    "fn": 0
+  },
+  "raw_sha256": "95674273caa2d02952c4ff7076830a3b1b98626b21afb426ff45b619238998c6",
+  "cpu_check": {
+    "ort": "1.23.2",
+    "provider": "CPUExecutionProvider",
+    "input_hashes": {
+      "H02.npz": "6924e276b62580121f6fae10d1c541ead4497f03f1766b663f65a5a19f9f5b2d",
+      "H06.npz": "58f6bc9903e39ea283747ea9a742dbc642b4c31ea27cee545f1d30017debb818",
+      "H07.npz": "429666745c4bad31cb86db5f4596a802b60cdb4046d10bca4c1db7e9ea1dcdb1",
+      "packet11-fp32.onnx": "2814308790b77434f2fac0c347506314be95696e8d2897863c8249999a5c51a6",
+      "trt_boundary.py": "a98c76e06b9a796082271925754f04ceef8ed7d468cfdb1c404caa42c37775ba"
+    },
+    "replay_vs_packaged_ref": {
+      "H07": {
+        "max_delta": 0.0,
+        "flips": 0
+      },
+      "H02": {
+        "max_delta": 0.0,
+        "flips": 0
+      },
+      "H06": {
+        "max_delta": 0.0,
+        "flips": 0
+      }
+    }
+  }
+}
