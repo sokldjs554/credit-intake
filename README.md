@@ -8,6 +8,14 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 검증본 26 · 기울어진 신청서와 등록 응답 유실
+
+[실험 조건·한계·재현](docs/rehearsal.md) · [금액 셀 원시 결과](records/26/ocr.json) · [회전 전후](records/26/rotation.json) · [로컬 HTTP 측정](records/26/http.json) · [검수 화면](records/134/credit-review-1360.jpg)
+
+- 같은 공개 보증 신청서에 가상 값 12건을 채우고 4개 각도에서 반복했다. 가로선을 기준으로 기울기를 보정하자 기입칸 정답이 91 → 120/120칸, 보류는 29 → 0칸이었다. 전후 모두 공란 24칸에 잘못 채운 값은 없었다.
+- 별도 은행 작성 예시 5칸 중 2칸은 두 배율의 OCR이 서로 달라 보류했다. 모의 전산은 별도 가상 접수만 사용했다. 동시 작업자 6개, 회당 24건, 3회 반복에서 응답 유실과 재시작 후에도 중복 등록이 없었다.
+- Codex가 공개 자료와 로컬 모의 전산으로 검증했다. 실제 고객 서류, 기관 시험망과 운영 실적은 포함하지 않는다. 기존 데모는 변경하지 않았다.
+
 ## 검증본 25 · 국내 금융 PDF에 적용했을 때
 
 [검수 화면](records/134/credit-review-1360.jpg) · [평가 설계](docs/domestic-protocol.md) · [결과와 재현 명령](docs/domestic-results.md) · [문서별 기록](records/25/eval.json) · [순서 재검사](records/25/order.json) · [테스트](records/25/pytest.txt)
