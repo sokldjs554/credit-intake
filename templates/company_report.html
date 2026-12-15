@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두 원문을 대조해도 남는 오류 | 기업 여신 접수 실험 16</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1110px;padding:22px 4%;font:16px/1.55 system-ui,sans-serif;background:#faf7ef;color:#28163e;word-break:keep-all}
+header,.tools,.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:2px solid;padding-bottom:10px;font-size:14px}
+h1{font:700 clamp(26px,4vw,42px)/1.22 serif;margin:24px 0 10px;letter-spacing:-.04em}
+p{margin:9px 0 16px}button,select{font:inherit;background:white;border:1px solid #b8a8ce;color:inherit;border-radius:7px;padding:7px 12px;cursor:pointer}button[aria-pressed=true],select{color:white;background:#4a2484}
+#note{padding:14px 16px;background:#ffead7;color:#7c2a0d;font-weight:650}
+#sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:15px 0}
+article{border:1px solid #d8c9e5;background:white;min-width:0;padding:10px}figure{position:relative;margin:0}
+img{width:100%;display:block}i{position:absolute;outline:2px solid #d44811;background:#ff801318;pointer-events:none}
+.line{justify-content:space-between;gap:5px;padding:5px 8px;font-size:14px;overflow-wrap:anywhere}
+.diff{background:#fff0da;color:#80290c;font-weight:650}small{display:block;padding:6px;color:#654589}
+#decision{font-weight:700;margin:14px 0 0}footer{margin:20px 0;font-size:14px;border-top:1px solid;padding-top:12px}
+@media(max-width:650px){#sheets{grid-template-columns:1fr}body{font-size:15px}.tools{gap:5px}button,select{padding:7px 8px}}
+</style>
+<header><b>기업 여신 접수 연구　/　16</b><span>합성 24건 · 저장된 OCR</span></header>
+<h1>두 문서가 일치하면 값도 맞을까?</h1>
+<p>기본 화질에서 보류 대상 12건 중 잘못 통과한 건은 8건에서 0건으로 줄었습니다. 정상 12건 중 6건도 보류됐습니다.</p>
+<div class="tools"><select id="pick" aria-label="접수 선택"></select>
+<button data-k="Z01">공통 오독</button><button data-k="Z13">라벨 누락</button><button data-k="Z08">상호 불일치</button>
+<button data-m="clean">기본</button><button data-m="blur">등록증 흐림</button></div>
+<div id="decision" aria-live="polite"></div><p id="note"></p>
+<div class="tools" id="fields"></div>
+<div id="sheets"></div>
+<footer>주황색 테두리는 합성 원문에서 해당 항목이 인쇄된 위치입니다. OCR이 항목을 놓쳐도 표시합니다. 각 문서 아래에서 실제 선택한 행 번호와 판독을 확인하세요. 원문 좌표와 문서 종류를 제공한 실험이며, 6자리 번호는 가상입니다. 대조 통과는 금융 승인이나 전산 등록을 뜻하지 않습니다.</footer>
+<script>
+const data=/*DATA*/,el=id=>document.getElementById(id),names=['기업번호','상호','대표자'];
+const item=(tag,t,cls='')=>{let n=document.createElement(tag);n.textContent=t;n.className=cls;return n};
+let mode='clean',field=1;
+for(const k in data)el('pick').add(new Option(k,k));
+const state={match:'일치',mismatch:'불일치',review:'보류'}, why={ok:'판독',invalid:'형식 오류',missing:'항목 없음',conflict:'근거 충돌'};
+function draw(){
+const k=el('pick').value,x=data[k],d=x.doc,r=x[mode].row,res=b=>b?'통과':'보류';
+document.querySelectorAll('[data-m],[data-k]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode||b.dataset.k===k));
+el('decision').textContent=k+'　원문 기준 '+res(r.expected)+'　/　번호만 '+res(r.number)+'　/　세 항목 '+res(r.three);
+el('note').textContent=r.wrong_values_in_valid_match?'원문 두 곳 모두 ‘솔빛’이지만 OCR은 두 곳 모두 ‘솔빚’으로 읽었습니다. 상호가 일치해도 한 글자가 틀렸습니다.':r.expected&&!r.three?(mode==='clean'?'등록증의 ‘상호’를 ‘상이’로 읽어 값이 있어도 근거 행을 찾지 못했습니다.':'같은 접수의 등록증을 흐리게 하자 정상 서류가 보류됐습니다.'):r.expected?'세 항목이 원문과 일치했습니다.':r.number?'번호만 보면 통과합니다. 세 항목을 함께 확인해 보류했습니다.':'번호만 확인해도 보류된 접수입니다. 나머지 항목도 확인할 수 있습니다.';
+el('fields').replaceChildren();el('sheets').replaceChildren();
+names.forEach((name,j)=>{let b=item('button',name+' · '+state[r.checks[name]]);b.onclick=()=>{field=j;draw()};b.setAttribute('aria-pressed',j===field);el('fields').append(b)});
+['application','registration'].forEach((side,j)=>{
+const a=item('article',''),pg=j?3-d.app_page:d.app_page,fig=item('figure',''),im=new Image();
+im.alt=(j?'등록증':'신청서')+' '+pg+'쪽';im.src=j?x[mode].reg:x.app;
+fig.append(im);a.append(fig);
+const [v,ids,reason]=r.evidence[j][field];
+a.append(item('small',pg+'쪽 · '+why[reason]+' · 근거 '+(ids.join(', ')||'없음')+' · '+(v??'값 없음')));
+d[side].forEach(([label,value],idx)=>{
+const row=r.rows.find(q=>q.id===pg+'-'+(idx+1));
+if(label!==names[field]&&!ids.includes(row.id))return;
+const [l,t]=row.label_box,[,,u,b]=row.value_box,box=item('i','');
+box.style.cssText='left:'+l/6.3+'%;top:'+t/4.42+'%;width:'+(u-l)/6.3+'%;height:'+(b-t)/4.42+'%';fig.append(box);
+const diff=label!==row.label||value!==row.value;
+for(const [title,text] of [['원문 '+row.id,label+'　'+value],['OCR '+row.id,(row.label||'∅')+'　'+(row.value||'∅')]]){
+let line=item('div',title,'line'+(diff&&title.startsWith('OCR')?' diff':''));line.append(item('span',text));a.append(line)}
+});el('sheets').append(a)});
+}
+function choose(){const r=data[el('pick').value][mode].row;field=r.wrong_values_in_valid_match?1:names.findIndex(n=>r.checks[n]!=='match');if(field<0)field=1;draw()}
+el('pick').onchange=choose;
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{el('pick').value=b.dataset.k;mode='clean';choose()});
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;choose()});choose();
+</script></html>

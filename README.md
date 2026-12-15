@@ -1,6 +1,8 @@
 # 기업 여신 서류 접수 · 병합 문서 경계 탐지
 
-**진행 현황** 1~15단계 제출본을 검증했다. [15단계 새 금액 칸 시험](records/15/holdout/results.json)은 위험 전달을 줄이지 못했다. [16단계 서류 대조](notebooks/16-company.ipynb)에서는 기업번호·상호·대표자를 확인한다. [14단계 신청금액 시험](records/14/holdout/results.json)에서 흐린 칸의 오기입이 1건 남았다. [15단계 재검사 실습](notebooks/15-amount-review.ipynb)에서 전달과 보류 비용을 비교한다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
+**진행 현황** 1~16단계 제출본을 검증했다. [16단계 합성 평가](records/16/holdout/results.json)에서 번호·상호·대표자를 모두 확인하면 보류 대상 12건 중 잘못 통과한 건이 8건에서 0건으로 줄었다. 정상 12건 중 6건도 보류했다. 같은 상호를 두 번 똑같이 잘못 읽은 사례가 있어 자동 등록은 보류했다. 다음 실습은 [17단계 접수일 검증](notebooks/17-dates.ipynb)이다. 실금융 문서 처리와 외부 전산 등록은 검증하지 않았다.
+
+[INT8 실측](records/11/submission.json) · [합성 PDF 분할](records/11/split.json) · [문서 분류](records/12/evidence.html) · [제목 OCR](records/13/holdout/summary.csv) · [금액 추출](records/14/holdout/results.json) · [금액 재검사](records/15/holdout/results.json) · [기업 대조 코드](extract/company_pair.py)
 
 ## 1단계 페이지 쌍 구성
 
@@ -406,11 +408,11 @@ Codex가 [계획](docs/amount-review-holdout.md), [입력과 코드 해시](reco
 
 흐림 L18의 원문은 `43 962 원`이다. 이번 문법은 숫자 안 공백을 금지한다. 두 판독 모두 공백을 없앴고 작은 획은 0개여서 43,962원이 통과했다. L05와 L08에서는 쉼표가 있어도 작은 획을 세지 못해 올바른 값까지 보류했다. 등록한 개선 기준에 미달해 이 검사를 자동 전달 경로에 적용하지 않았다. 이 시험은 금액 칸에 한정된다. 문서 종류와 행 선택, 실제 금융 문서 성능은 측정 범위 밖이다. 비교 HTML은 저장된 판정과 픽셀을 표시한다. 모바일 390px와 PC 1280px에서 각각 82개 조합을 검사했다.
 
-## 16단계 신청서와 등록증 대조 · 사용자 구현 대기
+## 16단계 신청서와 등록증 대조
 
 [실습 노트북](notebooks/16-company.ipynb)에서 [값 정리, 버전·구간별 근거 선택, 문서 대조](templates/company_pair.py)를 작성한다. [합성 접수 12건](records/16/pairs.json)은 24쪽의 고정 셀에서 Tesseract로 읽은 OCR과 좌표를 담는다. 이전 버전 행은 의도적으로 삽입한 검사 입력이다. 기업번호 6자리는 모의 식별자다. 1쪽과 2쪽의 구간과 종류를 제공한다. 분할·분류·OCR을 다시 실행하지 않으며 금액 검수와 실제 등록은 별도다. Codex가 [임시 구현](records/16/codex_smoke.json)으로 노트북과 23개 검사를 실행했다. 이전 버전을 제외하지 않는 결함과 미작성 상태를 점검했다. 사용자 구현 결과로 집계하지 않는다.
 
-13~14단계와 같은 환경에서 저장소 최상위에서 재현할 수 있다. 아래 첫 명령부터 실행한다. 노트북만 실행할 때는 CPU와 Python 표준 라이브러리, IPython으로 충분하다.
+아래는 15단계 시험을 재현하고 16단계 실습을 생성하는 명령이다. 노트북만 실행할 때는 CPU와 Python 표준 라이브러리, IPython으로 충분하다.
 
 ```sh
 work=$(mktemp -d)
@@ -422,3 +424,38 @@ python -m tools.review_report "$work/ink-check-15.html"
 python -m unittest discover -s tests
 python -m tools.build_company_pair
 ```
+
+### 제출본 재현과 새 합성 양식 평가
+
+사용자가 작성한 [세 함수](extract/company_pair.py)와 [제출 결과](records/16/submission.json)를 그대로 보존했다. Codex는 [재검증](records/16/recheck.json)에서 소스와 입력 해시를 확인했다. 23개 검사를 다시 실행하고 합성 12건의 24쪽을 다시 판독해 근거 73개와 판정을 대조했다. 정상 일치 4건, 필요 보류 8건이었다.
+
+Codex가 새 두 양식 N·O에 대해 [평가 계획](docs/company-holdout.md)과 [입력·규칙 해시](records/16/holdout/manifest.json)를 로컬 커밋 `8630a79`에서 고정했다. 합성 접수 24건은 정상 12건과 보류 대상 12건으로 구성했다. 기본 48쪽에 등록증의 흐린 사본 24쪽을 추가했다. 화질별로 같은 접수를 비교했다. 문서 구간·종류·셀 좌표를 제공했다. Tesseract 5.5.0과 kor fast로 194개의 고유 셀을 판독하고 동일 픽셀의 결과를 재사용했다. 두 번 실행한 [개별 판정과 집계](records/16/holdout/results.json)가 바이트 단위로 일치했다.
+
+| 입력 | 대조 | 잘못 통과 | 정상 통과 | 불필요 보류 | 필요 보류 |
+|---|---|---:|---:|---:|---:|
+| 원문 문자열 | 번호 | 8 | 12 | 0 | 4 |
+| 원문 문자열 | 세 항목 | 0 | 12 | 0 | 12 |
+| 기본 OCR | 번호 | 8 | 12 | 0 | 4 |
+| 기본 OCR | 세 항목 | 0 | 6 | 6 | 12 |
+| 등록증 흐림 OCR | 번호 | 1 | 1 | 11 | 11 |
+| 등록증 흐림 OCR | 세 항목 | 0 | 0 | 12 | 12 |
+
+기본 화질에서 정상 통과가 감소해 사전 개선 기준을 충족하지 못했다. 정상 통과는 두 문서가 실제로 같은 기업이라는 판정만 센다. Z01의 상호 ‘모의 솔빛상사’는 양쪽에서 ‘모의 솔빚상사’로 읽혔다. 세 항목이 원문과 모두 맞은 정상 통과는 5건이다. Z13~Z18은 등록증의 ‘상호’를 ‘상이’로 읽어 모두 보류했다. 흐림에서는 24건 전부가 보류됐다. 자료를 보고 규칙을 수정하지 않았다. 실문서 성능이나 무인 연동의 안전성을 입증하지 않는다.
+
+검수 HTML은 저장된 결과를 원문과 대조한다. Chromium 390px와 1280px에서 접수 24건 × 화질 2종 × 필드 3개의 강조 위치에 대응하는 상자 수, 이미지 디코딩, 선택 상태와 가로 넘침을 검사했다. 직접 실행할 때는 기존 OCR 환경에 Noto Sans/Serif CJK, Pillow 13.0.0을 사용한다. 전체 단위 검사는 앞 단계의 의존성도 필요하다.
+
+```sh
+work=$(mktemp -d)
+curl -fLsS https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/kor.traineddata -o "$work/kor.traineddata"
+python -m tools.recheck_company "$work"
+python -m tools.company_trial "$work" "$work/results.json"
+cmp records/16/holdout/results.json "$work/results.json"
+python -m tools.company_report "$work/company-check-16.html"
+python -m unittest discover -s tests
+```
+
+## 17단계 최초 접수일과 다섯 서류의 검증 · 사용자 구현 대기
+
+[노트북](notebooks/17-dates.ipynb)은 CPU에서 인터넷 없이 실행한다. 1번을 실행하고 2번의 [세 함수](templates/intake_dates.py)를 작성해 실행한 뒤 3번을 실행한다. 최초 접수 시각을 서울 날짜로 고정하고 신청일·결산일·납세증명서 유효기간·거래기간을 검사한다. 등록증은 16단계 기업 대조에 쓰인다. 14·16단계 사용자 코드는 해시를 검증해 포함했다. P01과 P04의 합성 OCR 기업 정보에 통제된 날짜·금액·나머지 서류 필드를 조합한 규칙 검사다. 별도 평가 데이터와 새 OCR 추론은 포함하지 않는다.
+
+Codex는 [임시 구현으로 검사 35개와 시나리오 11개](records/17/codex_smoke.json)를 실행했다. 서울 날짜 변환을 누락한 구현은 검사에서 실패했고 미작성 상태는 ZIP을 만들지 않았다. 정답 코드는 포함하지 않았다. 노트북은 nbformat 설치 후 `python -m tools.build_intake_dates`로 다시 만든다.
