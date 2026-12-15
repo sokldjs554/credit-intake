@@ -1,0 +1,262 @@
+{
+  "groups": [
+    [
+      "b1",
+      "b2",
+      "b3"
+    ],
+    [
+      "e1",
+      "e2",
+      "e3"
+    ],
+    [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    [
+      "b4",
+      "e4",
+      "f4"
+    ],
+    [
+      "b5",
+      "e5",
+      "f5"
+    ],
+    [
+      "b6",
+      "e6",
+      "f6"
+    ],
+    [
+      "b7",
+      "e7",
+      "f7"
+    ],
+    [
+      "b8",
+      "e8",
+      "f8"
+    ],
+    [
+      "b9",
+      "e9",
+      "f9"
+    ],
+    [
+      "f13614ck",
+      "p1ko"
+    ],
+    [
+      "f1040",
+      "f1040s1",
+      "f941"
+    ],
+    [
+      "fw9",
+      "f1120",
+      "f1065"
+    ]
+  ],
+  "docs": {
+    "b1": {
+      "kind": "budget",
+      "digest": "014f17df06b321cbc4abe03ab54b5ff3cda84c197f3be0ff14a2a65fd15e4648",
+      "n": 5
+    },
+    "b2": {
+      "kind": "budget",
+      "digest": "0f18b2e5ef9f91eb648fdb7ebd39d9f0fa2bc3a56b077ad1c85e8d20409319f4",
+      "n": 2
+    },
+    "b3": {
+      "kind": "budget",
+      "digest": "248bfe74cfdb462dec4fc947034a314496a8e21fc16a5ee1b8c1ad6cbf3b5a80",
+      "n": 2
+    },
+    "b4": {
+      "kind": "budget",
+      "digest": "258cf3f00970bc5f91ca0f527b6b62498ba616564345b7c294871f23fc845e3c",
+      "n": 2
+    },
+    "b5": {
+      "kind": "budget",
+      "digest": "57058a123f3142ce7dd94c9154de56810edbf2140c90b960b2bfd615bc6ef091",
+      "n": 2
+    },
+    "b6": {
+      "kind": "budget",
+      "digest": "5806fb2845847ed0392db0c370368d57f5533e33a4ea89bbc472898b7dd3bd10",
+      "n": 3
+    },
+    "b7": {
+      "kind": "budget",
+      "digest": "58b0c962ae33cc6d596a3351657d0859fb3161d1199ce57781fe22274938e59f",
+      "n": 4
+    },
+    "b8": {
+      "kind": "budget",
+      "digest": "5a8f7cd9e8d610978439a2a29f7221ef95118c430d57db6f1bf8336bcca35da4",
+      "n": 2
+    },
+    "b9": {
+      "kind": "budget",
+      "digest": "5c067c02491a373c1e54ca4a05d3dc220215583f99064e545798f699f776394d",
+      "n": 2
+    },
+    "e1": {
+      "kind": "email",
+      "digest": "18fa435f8a99c78889ce8fe4e52b72bc29376fa2785dc7f9a653f7f683debad7",
+      "n": 5
+    },
+    "e2": {
+      "kind": "email",
+      "digest": "211ac9facb3c1e74216e2413fed05ff77177057f5744901bf31e31a470e16435",
+      "n": 2
+    },
+    "e3": {
+      "kind": "email",
+      "digest": "278b74c9d937fa456a6611aa79900012030b360e246bb3377604e449fa26280a",
+      "n": 2
+    },
+    "e4": {
+      "kind": "email",
+      "digest": "3123d705c24c93bc346a8875cf46884c8b9b3b6f8b2e0342960cbe5843fa51fe",
+      "n": 3
+    },
+    "e5": {
+      "kind": "email",
+      "digest": "3c965b952d452c8507ac6ac431f9e9f39acde478da41f33cd557eac772ebfba6",
+      "n": 2
+    },
+    "e6": {
+      "kind": "email",
+      "digest": "50a251c7f1abd60b8cb0f39c23eb208a3052a1ee16e0a1d146c6905cc7064596",
+      "n": 4
+    },
+    "e7": {
+      "kind": "email",
+      "digest": "519dc544057e22baf8847e35dabbb5606be24d1020420e4944585f07a00b1066",
+      "n": 3
+    },
+    "e8": {
+      "kind": "email",
+      "digest": "5b78040fa78dac2f03ec0da5f42e1989abc2beab9a5d1fe2f330d57a5b173c6c",
+      "n": 2
+    },
+    "e9": {
+      "kind": "email",
+      "digest": "79e6ca896e990ce0df187c7448b896cf8a73db397cd73fa78f933d8f2fe617ac",
+      "n": 3
+    },
+    "f1": {
+      "kind": "form",
+      "digest": "021bc38eec054678863f5e1ef025252d559014cde869a4745a0b9357b2cc860b",
+      "n": 2
+    },
+    "f2": {
+      "kind": "form",
+      "digest": "07e8a729ebfd2f557b8f38212b67a705786ae94b45c187a49a2ae179e64efee8",
+      "n": 2
+    },
+    "f3": {
+      "kind": "form",
+      "digest": "0ff47762467acc23927c3c3007170a711ded857291ac89b78eb6fa5912dda5ec",
+      "n": 6
+    },
+    "f4": {
+      "kind": "form",
+      "digest": "101237f860aad1b893d08c4928ecc333c1c38c06e5d9576d17c54a5e8e6326d5",
+      "n": 2
+    },
+    "f5": {
+      "kind": "form",
+      "digest": "1e51d95d81a603d3e17397ecbabfcbdb2ec11cfcc71fa96656aa7d6997422de6",
+      "n": 2
+    },
+    "f6": {
+      "kind": "form",
+      "digest": "3386fcc6b7250901ee5625cfed4dbcd537748d65ba5b265351bbe1a85a059be7",
+      "n": 2
+    },
+    "f7": {
+      "kind": "form",
+      "digest": "4d424bd91779ecb401e90a535ce512f53089c7059eb7840985d4795d3d6823fe",
+      "n": 2
+    },
+    "f8": {
+      "kind": "form",
+      "digest": "b08387a034a7704c0e9d076dab11263784aff6bc2207c0495689166fb7027b42",
+      "n": 3
+    },
+    "f9": {
+      "kind": "form",
+      "digest": "b67b387d1cc03ba934f362a46732ab34d6b43af0d7773dff49a113c8ea35d9c5",
+      "n": 3
+    },
+    "f13614ck": {
+      "kind": "irs",
+      "digest": "c12cd8af12dc25cf653c9e45fed10e9fba4d583fd072430269db7b70ef246b63",
+      "n": 6
+    },
+    "p1ko": {
+      "kind": "irs",
+      "digest": "530901a68b0216d69362048b458532d9278720d05922558a03bc0148d825c5f6",
+      "n": 2
+    },
+    "f1040": {
+      "kind": "irs",
+      "digest": "b9c7d6f6027374fdd5dc4688bd9c8b1098084fabe719910aa2607c8e897ee2ef",
+      "n": 2
+    },
+    "f1040s1": {
+      "kind": "irs",
+      "digest": "975a0829bf951d2fd8e9120a7e24b795eed4d7651b0fd5969cca2c7188cb62c7",
+      "n": 2
+    },
+    "f941": {
+      "kind": "irs",
+      "digest": "38a3d8cf7a455101d52543c8c48e66202bc25c189ead878627e35c797c88e2ad",
+      "n": 3
+    },
+    "fw9": {
+      "kind": "irs",
+      "digest": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+      "n": 6
+    },
+    "f1120": {
+      "kind": "irs",
+      "digest": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e",
+      "n": 6
+    },
+    "f1065": {
+      "kind": "irs",
+      "digest": "8cdecda303779fcb1fba87596b8d91bef3d875661f114e8d3ce41babecac59e6",
+      "n": 6
+    }
+  },
+  "clip": {
+    "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+    "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+    "tokenizer_config.json": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+    "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+    "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+    "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+    "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+    "pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+  },
+  "types": [
+    "budget",
+    "email",
+    "form"
+  ],
+  "prompts": [
+    "a financial budget document with tables of costs and expenses",
+    "an email message with a sender, recipient and subject line",
+    "a form with blank fields to fill out and checkboxes"
+  ],
+  "script": "cd963183a3167aed8e9e6adfb687e86a9a3bcac2ef9f98396602d5348353a944",
+  "protocol": "7f7ab88934ca66c447b9b051f952021f3842b7b306850e4550a5c725766b852c"
+}
