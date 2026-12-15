@@ -13,7 +13,7 @@ ZIP을 풀고 README가 있는 폴더에서 명령을 실행한다. 확인 환�
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r docs/intake-requirements.txt
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
 export OMP_THREAD_LIMIT=1
 work=$(mktemp -d)
 echo "$work"

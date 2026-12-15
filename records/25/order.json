@@ -1,0 +1,986 @@
+[
+  {
+    "keys": [
+      "f185",
+      "f348",
+      "f350",
+      "f158"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f348",
+      "f350",
+      "f158",
+      "f185"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f350",
+      "f158",
+      "f185",
+      "f348"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f158",
+      "f185",
+      "f348",
+      "f350"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 3,
+        "held": 1,
+        "joint": 3
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f194",
+      "f352",
+      "f361",
+      "f230"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f352",
+      "f361",
+      "f230",
+      "f194"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f361",
+      "f230",
+      "f194",
+      "f352"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f230",
+      "f194",
+      "f352",
+      "f361"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f231",
+      "f363",
+      "f355",
+      "f237"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f363",
+      "f355",
+      "f237",
+      "f231"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f355",
+      "f237",
+      "f231",
+      "f363"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f237",
+      "f231",
+      "f363",
+      "f355"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f260",
+      "f357",
+      "f349",
+      "f219"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 2,
+        "held": 1,
+        "joint": 1
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 3,
+        "held": 1,
+        "joint": 3
+      },
+      "fused": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      }
+    }
+  },
+  {
+    "keys": [
+      "f357",
+      "f349",
+      "f219",
+      "f260"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 2,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "fused": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      }
+    }
+  },
+  {
+    "keys": [
+      "f349",
+      "f219",
+      "f260",
+      "f357"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 2,
+        "held": 1,
+        "joint": 1
+      },
+      "native": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "fused": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      }
+    }
+  },
+  {
+    "keys": [
+      "f219",
+      "f260",
+      "f357",
+      "f349"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 2,
+        "held": 1,
+        "joint": 1
+      },
+      "native": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 3,
+        "held": 1,
+        "joint": 3
+      }
+    }
+  },
+  {
+    "keys": [
+      "f159",
+      "f353",
+      "f370",
+      "f155"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f353",
+      "f370",
+      "f155",
+      "f159"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f370",
+      "f155",
+      "f159",
+      "f353"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f155",
+      "f159",
+      "f353",
+      "f370"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 3,
+        "held": 1,
+        "joint": 3
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f160",
+      "f368",
+      "f356",
+      "f200"
+    ],
+    "offset": 0,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f368",
+      "f356",
+      "f200",
+      "f160"
+    ],
+    "offset": 1,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f356",
+      "f200",
+      "f160",
+      "f368"
+    ],
+    "offset": 2,
+    "scores": {
+      "ocr": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact": 0,
+        "spans": 2,
+        "kind": 3,
+        "held": 1,
+        "joint": 2
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  },
+  {
+    "keys": [
+      "f200",
+      "f160",
+      "f368",
+      "f356"
+    ],
+    "offset": 3,
+    "scores": {
+      "ocr": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 3,
+        "held": 1,
+        "joint": 3
+      },
+      "native": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      },
+      "fused": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "spans": 4,
+        "kind": 4,
+        "held": 0,
+        "joint": 4
+      }
+    }
+  }
+]
