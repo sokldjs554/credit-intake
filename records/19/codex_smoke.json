@@ -1,0 +1,227 @@
+{
+  "stage": "registration-v1",
+  "synthetic": true,
+  "source_sha256": "70463f10c80ad4e891092113404b797741fe72c2397939b74236c972a6c58b8c",
+  "inputs_sha256": "2e863731f99082de960f9d54f6e5d50c932f058bad3f5809ad44348ed4abcd06",
+  "tests": 47,
+  "rows": [
+    {
+      "fault": "normal",
+      "action": "registered",
+      "writes": 1,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "created",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "lost",
+      "action": "registered",
+      "writes": 1,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "timeout",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 1,
+          "event": "found",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "temporary",
+      "action": "registered",
+      "writes": 1,
+      "requests": 2,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 1,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 1
+        },
+        {
+          "attempt": 2,
+          "event": "created",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "replay",
+      "action": "registered",
+      "writes": 1,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "reused",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "different",
+      "action": "needs_reconciliation",
+      "writes": 1,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "conflict",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "lookup_error",
+      "action": "needs_reconciliation",
+      "writes": 0,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 1,
+          "event": "lookup_error",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "mismatch",
+      "action": "needs_reconciliation",
+      "writes": 1,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "timeout",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 1,
+          "event": "found",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "outage",
+      "action": "exhausted",
+      "writes": 0,
+      "requests": 4,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 1,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 1
+        },
+        {
+          "attempt": 2,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 2,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 5
+        },
+        {
+          "attempt": 3,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 3,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 25
+        },
+        {
+          "attempt": 4,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "attempt": 4,
+          "event": "not_found",
+          "action": "exhausted",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "invalid",
+      "action": "rejected",
+      "writes": 0,
+      "requests": 1,
+      "trace": [
+        {
+          "attempt": 1,
+          "event": "rejected",
+          "action": "rejected",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "fault": "blocked",
+      "action": "blocked",
+      "writes": 0,
+      "requests": 0,
+      "trace": [],
+      "cause": "tax"
+    },
+    {
+      "fault": "blocked",
+      "action": "blocked",
+      "writes": 0,
+      "requests": 0,
+      "trace": [],
+      "cause": "revision"
+    }
+  ],
+  "actor": "Codex temporary reference, not a user submission",
+  "immediate_retry_rejected": true,
+  "blank_zip_created": false,
+  "notebook_sha256": "725cfc5f18eaee65a39f8b295d5259f51f356d55deea3e5f6e01563628e2fa68"
+}

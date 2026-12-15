@@ -1,0 +1,61 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>다른 기업 신청서가 섞인 접수 | 기업 여신 서류 18</title>
+<style>
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:24px 4%;font:16px/1.55 system-ui,sans-serif;background:#fffaf0;color:#291842;word-break:keep-all}
+header,nav,.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header{border-bottom:2px solid;padding:0 0 12px;font-size:14px}
+h1{font:700 clamp(27px,4vw,42px)/1.2 serif;letter-spacing:-.04em;margin:24px 0 10px}
+p{margin:8px 0 18px}nav{justify-content:flex-start}
+button,select{font:inherit;border:1px solid #b39ccf;color:#3b1e69;background:white;padding:9px 13px;cursor:pointer;border-radius:7px}
+select{max-width:100%;background:#48248b;color:white}button:disabled{opacity:.45;cursor:default}
+article{background:#f0e7ff;border-top:3px solid #522090;margin:15px 0;padding:16px 20px}
+article.hold{background:#ffead9;color:#782507;border-color:#c94412}
+h2{font-size:20px;margin:0}#why{margin-top:6px}#pages{display:grid;grid-template-columns:repeat(15,1fr);gap:5px;margin:12px 0}
+#pages span{background:white;border:1px solid #d6c1ed;aspect-ratio:.8;display:grid;place-items:center;border-radius:3px;font-weight:600}
+#pages span.other,.attention{background:#ffddc4;color:#841a0b;border-color:#ca4211}
+#pages span.out{background:repeating-linear-gradient(125deg,#ece0ff,#ece0ff 5px,#f8f0ff 5px,#f8f0ff 10px);border:1px dashed #653aa0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+section{padding:14px 18px;border:1px solid #e3d3ed;background:white}
+section h2{margin-bottom:8px}.row{padding:7px 0;border-top:1px solid #eadcf2;font-size:15px}
+footer{font-size:14px;border-top:1px solid;margin:18px 0;padding-top:13px}
+@media(max-width:670px){body{font-size:15px;padding:15px 4%}.grid{grid-template-columns:1fr;gap:12px}header{font-size:13px;gap:4px}select{width:100%}#pages{grid-template-columns:repeat(8,1fr)}#pages span{aspect-ratio:1}nav{gap:6px}button{padding:8px 10px}article{padding:12px}section{padding:12px 14px}}
+</style>
+<header><b>기업 여신 서류 접수　/　18</b><span>합성 서류 · 저장된 SQLite 실행 기록</span></header>
+<h1>다른 회사 신청서 두 쪽을 빼면 바로 통과할까?</h1>
+<p>15쪽 중 4~5쪽이 다른 기업의 신청서입니다. 격리 후 이전 검사 결과가 도착하면 어떻게 되는지 순서대로 확인하세요.</p>
+<nav><select id="pick" aria-label="검수 이력"></select><button id="prev">이전</button><button id="next">다음 단계 →</button><button id="late">이전 결과 도착</button></nav>
+<article id="status" aria-live="polite"><h2 id="title"></h2><div id="why"></div></article>
+<div id="pages" aria-label="원본 쪽 번호"></div><div id="legend"></div>
+<div class="grid"><section><h2>문서 구간</h2><div id="docs"></div></section>
+<section><h2>필드 검사</h2><div id="values"></div></section></div>
+<footer>17단계의 모의 날짜 조건 두 개와 정해 둔 구간을 사용했습니다. 페이지 번호는 구간을 설명하는 도식입니다. 현재 버전의 판정이 준비되면 검수 단계만 통과합니다. 실제 문서 OCR, 대출 승인 및 외부 전송은 실행하지 않습니다.</footer>
+<script>
+const data=/*TRACE*/,el=id=>document.getElementById(id);
+const names={application:'신청서',business_registration:'사업자등록증',financial_statement:'재무제표',tax_certificate:'납세증명서',account_statement:'거래내역서'};
+const why={'duplicate:application':'신청서가 두 부입니다. 다른 기업의 신청서 4~5쪽을 격리해야 합니다.',stale:'현재 버전의 검사 결과가 없습니다. 이전 버전의 판정은 사용할 수 없습니다.','field:tax':'납세증명서가 최초 접수일 전날 만료됐습니다. 유효한 증명서가 필요합니다.'};
+const node=(t,text,c='')=>{let n=document.createElement(t);n.textContent=text;n.className=c;return n};
+function line(id,key,val,c){let a=node('div',key,'row '+(c||''));a.append(node('b',val));el(id).append(a)}
+data.history.forEach((r,i)=>el('pick').add(new Option((i+1)+' / 8　'+r.label,i)));
+function draw(i){
+let r=data.history[i],b=r.body,hold=r.state!=='ready';el('pick').selectedIndex=i;
+el('prev').disabled=i===0;el('next').disabled=i===data.history.length-1;
+el('status').className=hold?'hold':'';
+el('title').textContent='접수 '+r.packet_id+' · 버전 '+r.revision+'　'+(hold?'검수 보류':'검수 통과')+(r.blocked?'　/　이전 요청 차단':'');
+el('why').textContent=hold?why[r.issues[0]]:'현재 버전의 서류 다섯 종류와 필드 검사가 모두 정상이므로 등록을 준비할 수 있습니다.';
+for(const k of ['docs','pages','values'])el(k).replaceChildren();
+b.documents.forEach((d,j)=>{
+let a=d.range.first,z=d.range.last,off=d.disposition==='quarantined';
+for(let n=a;n<=z;n++)el('pages').append(node('span',n,off?'out':j===1?'other':''));
+line('docs',(a===z?a:a+'~'+z)+'쪽',names[d.kind]+(off?' · 격리':j===1?' · 타사':''),j===1&&!off?'attention':'')});
+el('legend').textContent=b.documents[1].disposition==='included'?'주황색 4~5쪽 · 중복 신청서 포함 6부':'빗금 4~5쪽 · 타사 신청서 격리, 원본 15쪽 유지';
+line('values','최초 접수일','2026-12-15');
+line('values','납세증명서 만료일',data.dates[b.fixture],b.fixture?'attention':'');
+line('values','현재 검사 결과',r.checked?'버전 '+r.checked.revision:'재검사 대기');
+line('values','요청 처리',r.blocked?'버전 충돌로 거부':'반영');
+line('values','판정 코드',r.issues[0]||'ready');
+}
+el('pick').onchange=()=>draw(el('pick').selectedIndex);
+el('next').onclick=()=>draw(el('pick').selectedIndex+1);
+el('prev').onclick=()=>draw(el('pick').selectedIndex-1);
+el('late').onclick=()=>draw(2);draw(0);
+</script></html>

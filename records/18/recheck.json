@@ -1,0 +1,1566 @@
+{
+  "synthetic": true,
+  "tests": 44,
+  "scenarios": 14,
+  "ready": 3,
+  "extra": {
+    "cases": [
+      {
+        "case": "격리 완료",
+        "check": "현재",
+        "expected": [],
+        "issues": [],
+        "expected_state": "ready",
+        "state": "ready"
+      },
+      {
+        "case": "격리 완료",
+        "check": "이전",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "미래",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "타 접수",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "미실행",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "잘못된 자료형",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "빈 코드",
+        "expected": [
+          "invalid_checks"
+        ],
+        "issues": [
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 완료",
+        "check": "중복 코드",
+        "expected": [
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "현재",
+        "expected": [
+          "duplicate:application"
+        ],
+        "issues": [
+          "duplicate:application"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "이전",
+        "expected": [
+          "duplicate:application",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:application",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "미래",
+        "expected": [
+          "duplicate:application",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:application",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "타 접수",
+        "expected": [
+          "duplicate:application",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:application",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "미실행",
+        "expected": [
+          "duplicate:application",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:application",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "잘못된 자료형",
+        "expected": [
+          "duplicate:application",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:application",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "빈 코드",
+        "expected": [
+          "duplicate:application",
+          "invalid_checks"
+        ],
+        "issues": [
+          "duplicate:application",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "신청서 중복",
+        "check": "중복 코드",
+        "expected": [
+          "duplicate:application",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "duplicate:application",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "현재",
+        "expected": [
+          "coverage"
+        ],
+        "issues": [
+          "coverage"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "이전",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "미래",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "타 접수",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "미실행",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "잘못된 자료형",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "빈 코드",
+        "expected": [
+          "coverage",
+          "invalid_checks"
+        ],
+        "issues": [
+          "coverage",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 누락",
+        "check": "중복 코드",
+        "expected": [
+          "coverage",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "coverage",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "현재",
+        "expected": [
+          "coverage"
+        ],
+        "issues": [
+          "coverage"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "이전",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "미래",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "타 접수",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "미실행",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "잘못된 자료형",
+        "expected": [
+          "coverage",
+          "stale"
+        ],
+        "issues": [
+          "coverage",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "빈 코드",
+        "expected": [
+          "coverage",
+          "invalid_checks"
+        ],
+        "issues": [
+          "coverage",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "쪽 중복",
+        "check": "중복 코드",
+        "expected": [
+          "coverage",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "coverage",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "현재",
+        "expected": [
+          "reason"
+        ],
+        "issues": [
+          "reason"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "이전",
+        "expected": [
+          "reason",
+          "stale"
+        ],
+        "issues": [
+          "reason",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "미래",
+        "expected": [
+          "reason",
+          "stale"
+        ],
+        "issues": [
+          "reason",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "타 접수",
+        "expected": [
+          "reason",
+          "stale"
+        ],
+        "issues": [
+          "reason",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "미실행",
+        "expected": [
+          "reason",
+          "stale"
+        ],
+        "issues": [
+          "reason",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "잘못된 자료형",
+        "expected": [
+          "reason",
+          "stale"
+        ],
+        "issues": [
+          "reason",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "빈 코드",
+        "expected": [
+          "reason",
+          "invalid_checks"
+        ],
+        "issues": [
+          "reason",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "사유 공백",
+        "check": "중복 코드",
+        "expected": [
+          "reason",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "reason",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "현재",
+        "expected": [
+          "unknown",
+          "missing:financial_statement"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "이전",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "미래",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "타 접수",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "미실행",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "잘못된 자료형",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "빈 코드",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "invalid_checks"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "미지원 서류",
+        "check": "중복 코드",
+        "expected": [
+          "unknown",
+          "missing:financial_statement",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "unknown",
+          "missing:financial_statement",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "현재",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "이전",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "미래",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "타 접수",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "미실행",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "잘못된 자료형",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "빈 코드",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "invalid_checks"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "납세증명서 중복",
+        "check": "중복 코드",
+        "expected": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "duplicate:tax_certificate",
+          "missing:account_statement",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "현재",
+        "expected": [
+          "disposition"
+        ],
+        "issues": [
+          "disposition"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "이전",
+        "expected": [
+          "disposition",
+          "stale"
+        ],
+        "issues": [
+          "disposition",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "미래",
+        "expected": [
+          "disposition",
+          "stale"
+        ],
+        "issues": [
+          "disposition",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "타 접수",
+        "expected": [
+          "disposition",
+          "stale"
+        ],
+        "issues": [
+          "disposition",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "미실행",
+        "expected": [
+          "disposition",
+          "stale"
+        ],
+        "issues": [
+          "disposition",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "잘못된 자료형",
+        "expected": [
+          "disposition",
+          "stale"
+        ],
+        "issues": [
+          "disposition",
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "빈 코드",
+        "expected": [
+          "disposition",
+          "invalid_checks"
+        ],
+        "issues": [
+          "disposition",
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "격리 해제 오류",
+        "check": "중복 코드",
+        "expected": [
+          "disposition",
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "disposition",
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "현재",
+        "expected": [],
+        "issues": [],
+        "expected_state": "ready",
+        "state": "ready"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "이전",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "미래",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "타 접수",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "미실행",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "잘못된 자료형",
+        "expected": [
+          "stale"
+        ],
+        "issues": [
+          "stale"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "빈 코드",
+        "expected": [
+          "invalid_checks"
+        ],
+        "issues": [
+          "invalid_checks"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      },
+      {
+        "case": "정상 순서 변경",
+        "check": "중복 코드",
+        "expected": [
+          "field:tax",
+          "field:account"
+        ],
+        "issues": [
+          "field:tax",
+          "field:account"
+        ],
+        "expected_state": "needs_review",
+        "state": "needs_review"
+      }
+    ],
+    "false_pass": 0,
+    "false_hold": 0,
+    "exact": 72
+  },
+  "history": [
+    {
+      "label": "두 기업의 신청서가 섞임",
+      "blocked": false,
+      "packet_id": "M",
+      "revision": 1,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 4,
+              "last": 5
+            }
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 0
+      },
+      "checked": {
+        "packet_id": "M",
+        "revision": 1,
+        "issues": []
+      },
+      "state": "needs_review",
+      "issues": [
+        "duplicate:application"
+      ]
+    },
+    {
+      "label": "4~5쪽 격리 후 재검사 대기",
+      "blocked": false,
+      "packet_id": "M",
+      "revision": 2,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 0
+      },
+      "checked": null,
+      "state": "needs_review",
+      "issues": [
+        "stale"
+      ]
+    },
+    {
+      "label": "이전 버전 검사 결과 도착",
+      "blocked": true,
+      "packet_id": "M",
+      "revision": 2,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 0
+      },
+      "checked": null,
+      "state": "needs_review",
+      "issues": [
+        "stale"
+      ]
+    },
+    {
+      "label": "격리 후 현재 버전 검사 완료",
+      "blocked": false,
+      "packet_id": "M",
+      "revision": 2,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 0
+      },
+      "checked": {
+        "packet_id": "M",
+        "revision": 2,
+        "issues": []
+      },
+      "state": "ready",
+      "issues": []
+    },
+    {
+      "label": "증명서 만료일 변경",
+      "blocked": false,
+      "packet_id": "M",
+      "revision": 3,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 1
+      },
+      "checked": null,
+      "state": "needs_review",
+      "issues": [
+        "stale"
+      ]
+    },
+    {
+      "label": "이전 화면에서 수정 시도",
+      "blocked": true,
+      "packet_id": "M",
+      "revision": 3,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 1
+      },
+      "checked": null,
+      "state": "needs_review",
+      "issues": [
+        "stale"
+      ]
+    },
+    {
+      "label": "변경한 날짜로 재검사",
+      "blocked": false,
+      "packet_id": "M",
+      "revision": 3,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 1
+      },
+      "checked": {
+        "packet_id": "M",
+        "revision": 3,
+        "issues": [
+          "tax"
+        ]
+      },
+      "state": "needs_review",
+      "issues": [
+        "field:tax"
+      ]
+    },
+    {
+      "label": "이전 정상 결과로 덮어쓰기 시도",
+      "blocked": true,
+      "packet_id": "M",
+      "revision": 3,
+      "body": {
+        "pages": 15,
+        "documents": [
+          {
+            "kind": "application",
+            "disposition": "included",
+            "range": {
+              "first": 1,
+              "last": 3
+            }
+          },
+          {
+            "kind": "application",
+            "disposition": "quarantined",
+            "range": {
+              "first": 4,
+              "last": 5
+            },
+            "reason": "다른 기업 신청서"
+          },
+          {
+            "kind": "business_registration",
+            "disposition": "included",
+            "range": {
+              "first": 6,
+              "last": 6
+            }
+          },
+          {
+            "kind": "financial_statement",
+            "disposition": "included",
+            "range": {
+              "first": 7,
+              "last": 10
+            }
+          },
+          {
+            "kind": "tax_certificate",
+            "disposition": "included",
+            "range": {
+              "first": 11,
+              "last": 11
+            }
+          },
+          {
+            "kind": "account_statement",
+            "disposition": "included",
+            "range": {
+              "first": 12,
+              "last": 15
+            }
+          }
+        ],
+        "fixture": 1
+      },
+      "checked": {
+        "packet_id": "M",
+        "revision": 3,
+        "issues": [
+          "tax"
+        ]
+      },
+      "state": "needs_review",
+      "issues": [
+        "field:tax"
+      ]
+    }
+  ],
+  "rejected": 3,
+  "reopen_verified": true
+}
