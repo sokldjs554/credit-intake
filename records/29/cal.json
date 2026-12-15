@@ -1,0 +1,1602 @@
+[
+  {
+    "source": "a",
+    "index": 5,
+    "digits": 5,
+    "score": 0.8796235918998718,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 7,
+    "digits": 6,
+    "score": 0.2639598846435547,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 23,
+    "digits": 3,
+    "score": 0.5497401356697083,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 45,
+    "digits": 4,
+    "score": 0.9246709942817688,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 46,
+    "digits": 4,
+    "score": 0.4371609091758728,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 84,
+    "digits": 4,
+    "score": 0.7274699807167053,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 125,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 126,
+    "digits": 5,
+    "score": 0.7891707420349121,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 127,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 170,
+    "digits": 4,
+    "score": 0.6888899803161621,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 187,
+    "digits": 6,
+    "score": 0.6061002612113953,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 194,
+    "digits": 5,
+    "score": 0.7358613610267639,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 210,
+    "digits": 5,
+    "score": 0.036370377987623215,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 213,
+    "digits": 5,
+    "score": 0.8980125784873962,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 219,
+    "digits": 4,
+    "score": 0.8510032892227173,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 244,
+    "digits": 5,
+    "score": 0.8835358023643494,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 246,
+    "digits": 4,
+    "score": 0.8674842119216919,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 278,
+    "digits": 5,
+    "score": 0.34246376156806946,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 309,
+    "digits": 5,
+    "score": 0.839897632598877,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 330,
+    "digits": 5,
+    "score": 0.5897698402404785,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 353,
+    "digits": 5,
+    "score": 0.679513692855835,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 367,
+    "digits": 4,
+    "score": 0.8233426809310913,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 372,
+    "digits": 5,
+    "score": 0.4960190951824188,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 402,
+    "digits": 6,
+    "score": 0.7454053163528442,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 406,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 424,
+    "digits": 5,
+    "score": 0.530333399772644,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 450,
+    "digits": 4,
+    "score": 0.8385219573974609,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 534,
+    "digits": 4,
+    "score": 0.7727094292640686,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 538,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 664,
+    "digits": 5,
+    "score": 0.7363025546073914,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 689,
+    "digits": 3,
+    "score": 0.890190601348877,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 703,
+    "digits": 4,
+    "score": 0.745966911315918,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 717,
+    "digits": 3,
+    "score": 0.8303756713867188,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 725,
+    "digits": 3,
+    "score": 0.3560384213924408,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 769,
+    "digits": 5,
+    "score": 0.7620060443878174,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 790,
+    "digits": 5,
+    "score": 0.7410658001899719,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 799,
+    "digits": 5,
+    "score": 0.9109559655189514,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 879,
+    "digits": 5,
+    "score": 0.7010166049003601,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 917,
+    "digits": 4,
+    "score": 0.6869224905967712,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 961,
+    "digits": 4,
+    "score": 0.7958531975746155,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 989,
+    "digits": 4,
+    "score": 0.4554518759250641,
+    "same": true,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 1009,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1019,
+    "digits": 3,
+    "score": 0.867690920829773,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1029,
+    "digits": 5,
+    "score": 0.63548743724823,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1041,
+    "digits": 4,
+    "score": 0.6168884038925171,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1053,
+    "digits": 5,
+    "score": 0.8162249326705933,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1077,
+    "digits": 4,
+    "score": 0.6749987602233887,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1094,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 1122,
+    "digits": 5,
+    "score": 0.32820257544517517,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1123,
+    "digits": 4,
+    "score": 0.7299063801765442,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1158,
+    "digits": 4,
+    "score": 0.81166672706604,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1245,
+    "digits": 5,
+    "score": 0.6257306337356567,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1251,
+    "digits": 4,
+    "score": 0.6345840692520142,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1302,
+    "digits": 4,
+    "score": 0.877822995185852,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1325,
+    "digits": 5,
+    "score": 0.4483968913555145,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1343,
+    "digits": 4,
+    "score": 0.5714688897132874,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1345,
+    "digits": 5,
+    "score": 0.1891735941171646,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1356,
+    "digits": 4,
+    "score": 0.22769929468631744,
+    "same": true,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 1372,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1391,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1407,
+    "digits": 3,
+    "score": 0.9264887571334839,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1432,
+    "digits": 4,
+    "score": 0.7380906343460083,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1475,
+    "digits": 4,
+    "score": 0.6183195114135742,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1479,
+    "digits": 4,
+    "score": 0.6800276637077332,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1483,
+    "digits": 5,
+    "score": 0.7407050728797913,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1488,
+    "digits": 4,
+    "score": 0.9080121517181396,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1489,
+    "digits": 3,
+    "score": 0.8931685090065002,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1494,
+    "digits": 4,
+    "score": 0.684150218963623,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1504,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1511,
+    "digits": 5,
+    "score": 0.24271026253700256,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1512,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 1528,
+    "digits": 4,
+    "score": 0.881964385509491,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1545,
+    "digits": 3,
+    "score": 0.8505314588546753,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1548,
+    "digits": 3,
+    "score": 0.8534484505653381,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1574,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1576,
+    "digits": 4,
+    "score": 0.6351467370986938,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1579,
+    "digits": 4,
+    "score": 0.3286817967891693,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1581,
+    "digits": 4,
+    "score": 0.8702757358551025,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1591,
+    "digits": 4,
+    "score": 0.37571895122528076,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1605,
+    "digits": 4,
+    "score": 0.2778545022010803,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1629,
+    "digits": 7,
+    "score": 0.269284725189209,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1656,
+    "digits": 5,
+    "score": 0.6807325482368469,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1670,
+    "digits": 4,
+    "score": 0.5062857866287231,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1682,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "a",
+    "index": 1704,
+    "digits": 5,
+    "score": 0.46912550926208496,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1723,
+    "digits": 4,
+    "score": 0.8589857816696167,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1729,
+    "digits": 4,
+    "score": 0.4680992364883423,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1743,
+    "digits": 4,
+    "score": 0.5258087515830994,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1744,
+    "digits": 4,
+    "score": 0.5449745059013367,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1746,
+    "digits": 4,
+    "score": 0.574619710445404,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1775,
+    "digits": 4,
+    "score": 0.86039799451828,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1824,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1825,
+    "digits": 4,
+    "score": 0.35401245951652527,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1827,
+    "digits": 5,
+    "score": 0.33208897709846497,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1830,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1912,
+    "digits": 5,
+    "score": 0.6343775987625122,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1931,
+    "digits": 7,
+    "score": 0.32481759786605835,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1972,
+    "digits": 6,
+    "score": 0.82969731092453,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1986,
+    "digits": 5,
+    "score": 0.36106324195861816,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "a",
+    "index": 1996,
+    "digits": 6,
+    "score": 0.7364411354064941,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 4,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 8,
+    "digits": 6,
+    "score": 0.430471807718277,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 41,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 58,
+    "digits": 6,
+    "score": 0.8495309352874756,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 73,
+    "digits": 6,
+    "score": 0.7594556212425232,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 106,
+    "digits": 6,
+    "score": 0.8697912693023682,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 115,
+    "digits": 6,
+    "score": 0.6907599568367004,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 165,
+    "digits": 6,
+    "score": 0.7594470977783203,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 166,
+    "digits": 4,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 189,
+    "digits": 6,
+    "score": 0.6356516480445862,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 199,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 203,
+    "digits": 5,
+    "score": 0.5172569155693054,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 281,
+    "digits": 4,
+    "score": 0.7884725332260132,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 344,
+    "digits": 4,
+    "score": 0.8769859671592712,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 417,
+    "digits": 4,
+    "score": 0.7830009460449219,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 418,
+    "digits": 6,
+    "score": 0.7709277272224426,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 420,
+    "digits": 5,
+    "score": 0.6460832357406616,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 430,
+    "digits": 6,
+    "score": 0.5438340306282043,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 492,
+    "digits": 6,
+    "score": 0.843466579914093,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 522,
+    "digits": 5,
+    "score": 0.7692445516586304,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 529,
+    "digits": 5,
+    "score": 0.697380542755127,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 536,
+    "digits": 5,
+    "score": 0.7679480910301208,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 559,
+    "digits": 5,
+    "score": 0.3747359812259674,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 586,
+    "digits": 6,
+    "score": 0.4335522949695587,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 659,
+    "digits": 6,
+    "score": 0.7685337066650391,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 687,
+    "digits": 6,
+    "score": 0.6969110369682312,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 693,
+    "digits": 6,
+    "score": 0.5268572568893433,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 736,
+    "digits": 6,
+    "score": 0.7394999861717224,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 760,
+    "digits": 6,
+    "score": 0.8008288741111755,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 826,
+    "digits": 6,
+    "score": 0.6786862015724182,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 896,
+    "digits": 4,
+    "score": 0.8541367650032043,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 988,
+    "digits": 6,
+    "score": 0.26220905780792236,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1003,
+    "digits": 4,
+    "score": 0.7587963938713074,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1048,
+    "digits": 6,
+    "score": 0.6868276596069336,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1159,
+    "digits": 5,
+    "score": 0.3793480098247528,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1205,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1219,
+    "digits": 6,
+    "score": 0.7947022914886475,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1265,
+    "digits": 6,
+    "score": 0.8658192157745361,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1277,
+    "digits": 6,
+    "score": 0.6760507225990295,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1313,
+    "digits": 5,
+    "score": 0.7596253156661987,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1325,
+    "digits": 5,
+    "score": 0.8979031443595886,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1424,
+    "digits": 6,
+    "score": 0.8688950538635254,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1522,
+    "digits": 6,
+    "score": 0.6727935075759888,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1556,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1563,
+    "digits": 6,
+    "score": 0.8408218026161194,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1567,
+    "digits": 6,
+    "score": 0.8579415678977966,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1573,
+    "digits": 5,
+    "score": 0.8157007098197937,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1586,
+    "digits": 6,
+    "score": 0.8602245450019836,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1597,
+    "digits": 6,
+    "score": 0.3565593957901001,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1617,
+    "digits": 6,
+    "score": 0.7998278141021729,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1655,
+    "digits": 5,
+    "score": 0.8392543196678162,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1661,
+    "digits": 5,
+    "score": 0.4766170382499695,
+    "same": true,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 1676,
+    "digits": 7,
+    "score": 0.7099664211273193,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1801,
+    "digits": 6,
+    "score": 0.7156982421875,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1815,
+    "digits": 6,
+    "score": 0.40539872646331787,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1840,
+    "digits": 6,
+    "score": 0.8719097971916199,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1886,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 1915,
+    "digits": 6,
+    "score": 0.7322878837585449,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1929,
+    "digits": 6,
+    "score": 0.7865155339241028,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1930,
+    "digits": 5,
+    "score": 0.8083898425102234,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1947,
+    "digits": 5,
+    "score": 0.8690104484558105,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 1996,
+    "digits": 6,
+    "score": 0.7753244638442993,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2183,
+    "digits": 6,
+    "score": 0.8841158151626587,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2207,
+    "digits": 4,
+    "score": 0.9224836826324463,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2216,
+    "digits": 4,
+    "score": 0.9088279604911804,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2235,
+    "digits": 6,
+    "score": 0.7980487942695618,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2238,
+    "digits": 6,
+    "score": 0.5280238389968872,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2240,
+    "digits": 5,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 2259,
+    "digits": 5,
+    "score": 0.906133770942688,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2280,
+    "digits": 4,
+    "score": 0.8686600923538208,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2332,
+    "digits": 6,
+    "score": 0.8742488026618958,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2337,
+    "digits": 6,
+    "score": 0.4137111306190491,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2409,
+    "digits": 5,
+    "score": 0.8560705780982971,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2425,
+    "digits": 7,
+    "score": 0.85502028465271,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2431,
+    "digits": 6,
+    "score": 0.7743057608604431,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2435,
+    "digits": 6,
+    "score": 0.7320756912231445,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2436,
+    "digits": 6,
+    "score": 0.3344273567199707,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2446,
+    "digits": 6,
+    "score": 0.8554143309593201,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2518,
+    "digits": 6,
+    "score": 0.8421579003334045,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2534,
+    "digits": 6,
+    "score": 0.7492051720619202,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2607,
+    "digits": 6,
+    "score": 0.7651827931404114,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2637,
+    "digits": 6,
+    "score": 0.7811263203620911,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2675,
+    "digits": 6,
+    "score": 0.8008109331130981,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2679,
+    "digits": 6,
+    "score": 0.7226986885070801,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2681,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2734,
+    "digits": 7,
+    "score": 0.781036376953125,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2736,
+    "digits": 6,
+    "score": 0.8523892164230347,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2810,
+    "digits": 5,
+    "score": 0.8302868604660034,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2811,
+    "digits": 6,
+    "score": 0.5836346745491028,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2819,
+    "digits": 6,
+    "score": 0.3715188503265381,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2834,
+    "digits": 6,
+    "score": 0.8398303985595703,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2839,
+    "digits": 6,
+    "score": 0.6781263947486877,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2873,
+    "digits": 6,
+    "score": 0.8069941401481628,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2877,
+    "digits": 7,
+    "score": -1.0,
+    "same": false,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 2883,
+    "digits": 6,
+    "score": 0.8691450357437134,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2889,
+    "digits": 6,
+    "score": -1.0,
+    "same": false,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2911,
+    "digits": 6,
+    "score": 0.45408931374549866,
+    "same": true,
+    "exact": false
+  },
+  {
+    "source": "b",
+    "index": 2925,
+    "digits": 6,
+    "score": 0.7451339960098267,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2984,
+    "digits": 5,
+    "score": 0.7296587824821472,
+    "same": true,
+    "exact": true
+  },
+  {
+    "source": "b",
+    "index": 2998,
+    "digits": 5,
+    "score": 0.6321189403533936,
+    "same": true,
+    "exact": true
+  }
+]

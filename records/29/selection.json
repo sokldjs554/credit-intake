@@ -1,0 +1,71 @@
+{
+  "pair": [
+    "res",
+    "rawaug"
+  ],
+  "decoder": "beam",
+  "threshold": 0.4766170382499695,
+  "strict": true,
+  "temperature": 1.6,
+  "cal": 200,
+  "retained": 142,
+  "wrong": 0,
+  "models": {
+    "clean": {
+      "arch": "base",
+      "mode": "original",
+      "sha256": "0d11a7c33793b9c2a66634f1457df97d88ab03ca6eadf1723ccccda189e5af49",
+      "bytes": 500141,
+      "params": 122459
+    },
+    "noise": {
+      "arch": "base",
+      "mode": "original",
+      "sha256": "02d207d89b6512fd243f01fa58192734aa6209e120d8b0e97db70e236c65d0d6",
+      "bytes": 500141,
+      "params": 122459
+    },
+    "raw": {
+      "arch": "base",
+      "mode": "original",
+      "sha256": "98573407e07e405b331b54930f11fe77c7e504a2035a3e1401e5af331e9f20a1",
+      "bytes": 500061,
+      "params": 122459
+    },
+    "paper": {
+      "arch": "base",
+      "mode": "paper",
+      "sha256": "cbb85c34100790a44d674aad3aa7f0244a2c49fe93b45024075de9c0d6a3c9da",
+      "bytes": 500141,
+      "params": 122459
+    },
+    "rawaug": {
+      "arch": "base",
+      "mode": "original",
+      "sha256": "3535baa30851ff8a2b0e9257c6e5209ea25312d5c89d96c54dc968ada3a722a3",
+      "bytes": 500181,
+      "params": 122459
+    },
+    "aug": {
+      "arch": "base",
+      "mode": "paper",
+      "sha256": "d70b773ff3a8e93e66e3bc87a36ad5ba97853804d9073e45a13bbc2289fdb885",
+      "bytes": 500061,
+      "params": 122459
+    },
+    "scratch": {
+      "arch": "base",
+      "mode": "paper",
+      "sha256": "f1696110c3fae5a2c2fed70c764d522dee274f71e91a7d686923d1bf1342d089",
+      "bytes": 501565,
+      "params": 122459
+    },
+    "res": {
+      "arch": "res",
+      "mode": "paper",
+      "sha256": "e8f36cf71c582bcbdd484412f99b80f41c280069727d3da0cd75adbd9ccdcd0f",
+      "bytes": 1274081,
+      "params": 313051
+    }
+  }
+}

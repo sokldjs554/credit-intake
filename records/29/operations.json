@@ -1,0 +1,42 @@
+{
+  "clean": {
+    "replace": 1728,
+    "insert": 230,
+    "delete": 434
+  },
+  "noise": {
+    "replace": 1146,
+    "insert": 703,
+    "delete": 94
+  },
+  "raw": {
+    "replace": 52,
+    "delete": 18,
+    "insert": 15
+  },
+  "paper": {
+    "replace": 44,
+    "insert": 9,
+    "delete": 14
+  },
+  "rawaug": {
+    "replace": 46,
+    "delete": 16,
+    "insert": 12
+  },
+  "aug": {
+    "replace": 36,
+    "delete": 13,
+    "insert": 10
+  },
+  "scratch": {
+    "replace": 41,
+    "delete": 17,
+    "insert": 20
+  },
+  "res": {
+    "replace": 33,
+    "insert": 5,
+    "delete": 7
+  }
+}

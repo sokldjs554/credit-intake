@@ -167,12 +167,20 @@ def evaluate(root, cache, out, split):
         row["review"] = result(
             y, review, runs[a][3] + runs[b][3] + 1000 * (perf_counter() - start)
         )
+        # Fixed controls to separate the new model, decoder and rejection policy.
+        greedy = nets[a].read(im) if policy["decoder"] == "beam" else runs[a]
+        row["greedy"] = result(y, greedy[0], greedy[3])
+        start = perf_counter()
+        same_rule = candidate(greedy, runs[b])
+        row["path95"] = result(
+            y, same_rule, greedy[3] + runs[b][3] + 1000 * (perf_counter() - start)
+        )
         row["agree"] = score >= 0
         row["legacy_agree"] = (
             bool(runs["noise"][0]) and runs["noise"][0] == runs["clean"][0]
         )
         rows.append(row)
-    keys = [*runs, "old", "review"]
+    keys = [*runs, "old", "review", "greedy", "path95"]
     report(out, split, rows, keys)
     dump(
         out,
