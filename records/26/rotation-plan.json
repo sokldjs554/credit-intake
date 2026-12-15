@@ -1,0 +1,19 @@
+{
+  "fixture":"f363",
+  "cases":[
+    [40600000,9150000,4],
+    [35400000,6300000,3],
+    [48300000,14900000,5],
+    [39200000,7100000,3],
+    [24500000,3900000,5],
+    [51000000,14200000,4],
+    [41500000,11200000,5],
+    [32700000,8800000,3],
+    [50000000,null,5],
+    [null,10300000,4],
+    [35100000,6800000,null],
+    [null,null,null]
+  ],
+  "angles":[0,-2.4,1.3,2.7],
+  "description":"Repeat 12 synthetic entries per rotation, same form, compressed. Both readers use two-scale agreement. Angles are never passed to the estimator."
+}

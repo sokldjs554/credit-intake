@@ -1,0 +1,913 @@
+{
+  "customer_documents": 0,
+  "eligible_for_registration": false,
+  "public_example": {
+    "monthly_income": {
+      "expected": 5000000,
+      "single": 5000000,
+      "second": 9000000,
+      "agreed": null,
+      "reason": "disagree"
+    },
+    "living_cost": {
+      "expected": 3000000,
+      "single": 3000000,
+      "second": 3000000,
+      "agreed": 3000000,
+      "reason": "agree_review_only"
+    },
+    "finance_cost": {
+      "expected": 1500000,
+      "single": 1500000,
+      "second": 1500000,
+      "agreed": 1500000,
+      "reason": "agree_review_only"
+    },
+    "principal_before": {
+      "expected": 5000000,
+      "single": 5000000,
+      "second": 90000000,
+      "agreed": null,
+      "reason": "disagree"
+    },
+    "principal_after": {
+      "expected": 4000000,
+      "single": 4000000,
+      "second": 4000000,
+      "agreed": 4000000,
+      "reason": "agree_review_only"
+    }
+  },
+  "fictional": {
+    "printed": {
+      "rows": [
+        {
+          "case": 1,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 32000000,
+              "second": 32000000,
+              "agreed": 32000000,
+              "reason": "agree_review_only",
+              "expected": 32000000
+            },
+            "requested_krw": {
+              "single": 8500000,
+              "second": 8500000,
+              "agreed": 8500000,
+              "reason": "agree_review_only",
+              "expected": 8500000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 2,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 45120000,
+              "second": 45120000,
+              "agreed": 45120000,
+              "reason": "agree_review_only",
+              "expected": 45120000
+            },
+            "requested_krw": {
+              "single": 12500000,
+              "second": 12500000,
+              "agreed": 12500000,
+              "reason": "agree_review_only",
+              "expected": 12500000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 3,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 29100000,
+              "second": 29100000,
+              "agreed": 29100000,
+              "reason": "agree_review_only",
+              "expected": 29100000
+            },
+            "requested_krw": {
+              "single": 4300000,
+              "second": 4300000,
+              "agreed": 4300000,
+              "reason": "agree_review_only",
+              "expected": 4300000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 4,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 37900000,
+              "second": 37900000,
+              "agreed": 37900000,
+              "reason": "agree_review_only",
+              "expected": 37900000
+            },
+            "requested_krw": {
+              "single": 10000000,
+              "second": 10000000,
+              "agreed": 10000000,
+              "reason": "agree_review_only",
+              "expected": 10000000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 5,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 61500000,
+              "second": 61500000,
+              "agreed": 61500000,
+              "reason": "agree_review_only",
+              "expected": 61500000
+            },
+            "requested_krw": {
+              "single": 7250000,
+              "second": 7250000,
+              "agreed": 7250000,
+              "reason": "agree_review_only",
+              "expected": 7250000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 6,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 28800000,
+              "second": 28800000,
+              "agreed": 28800000,
+              "reason": "agree_review_only",
+              "expected": 28800000
+            },
+            "requested_krw": {
+              "single": 16400000,
+              "second": 16400000,
+              "agreed": 16400000,
+              "reason": "agree_review_only",
+              "expected": 16400000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 7,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 33000000,
+              "second": 33000000,
+              "agreed": 33000000,
+              "reason": "agree_review_only",
+              "expected": 33000000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 8,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": 5040000,
+              "second": 5040000,
+              "agreed": 5040000,
+              "reason": "agree_review_only",
+              "expected": 5040000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 9,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 42200000,
+              "second": 42200000,
+              "agreed": 42200000,
+              "reason": "agree_review_only",
+              "expected": 42200000
+            },
+            "requested_krw": {
+              "single": 9000000,
+              "second": 9000000,
+              "agreed": 9000000,
+              "reason": "agree_review_only",
+              "expected": 9000000
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        },
+        {
+          "case": 10,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        }
+      ],
+      "single": {
+        "correct": 24,
+        "wrong": 0,
+        "missed": 0,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 10
+      },
+      "agreed": {
+        "correct": 24,
+        "wrong": 0,
+        "missed": 0,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 10
+      }
+    },
+    "scan": {
+      "rows": [
+        {
+          "case": 1,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 32000000,
+              "second": 32000000,
+              "agreed": 32000000,
+              "reason": "agree_review_only",
+              "expected": 32000000
+            },
+            "requested_krw": {
+              "single": 8500000,
+              "second": 8500000,
+              "agreed": 8500000,
+              "reason": "agree_review_only",
+              "expected": 8500000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 2,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 45120000,
+              "second": 45120000,
+              "agreed": 45120000,
+              "reason": "agree_review_only",
+              "expected": 45120000
+            },
+            "requested_krw": {
+              "single": 12500000,
+              "second": 12500000,
+              "agreed": 12500000,
+              "reason": "agree_review_only",
+              "expected": 12500000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 3,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 29100000,
+              "second": 29100000,
+              "agreed": 29100000,
+              "reason": "agree_review_only",
+              "expected": 29100000
+            },
+            "requested_krw": {
+              "single": 4300000,
+              "second": 4300000,
+              "agreed": 4300000,
+              "reason": "agree_review_only",
+              "expected": 4300000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 4,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 37900000,
+              "second": 37900000,
+              "agreed": 37900000,
+              "reason": "agree_review_only",
+              "expected": 37900000
+            },
+            "requested_krw": {
+              "single": 10000000,
+              "second": 10000000,
+              "agreed": 10000000,
+              "reason": "agree_review_only",
+              "expected": 10000000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 5,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 61500000,
+              "second": 61500000,
+              "agreed": 61500000,
+              "reason": "agree_review_only",
+              "expected": 61500000
+            },
+            "requested_krw": {
+              "single": 7250000,
+              "second": 7250000,
+              "agreed": 7250000,
+              "reason": "agree_review_only",
+              "expected": 7250000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 6,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 28800000,
+              "second": 28800000,
+              "agreed": 28800000,
+              "reason": "agree_review_only",
+              "expected": 28800000
+            },
+            "requested_krw": {
+              "single": 16400000,
+              "second": 16400000,
+              "agreed": 16400000,
+              "reason": "agree_review_only",
+              "expected": 16400000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 7,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 33000000,
+              "second": 33000000,
+              "agreed": 33000000,
+              "reason": "agree_review_only",
+              "expected": 33000000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 8,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": 5040000,
+              "second": 5040000,
+              "agreed": 5040000,
+              "reason": "agree_review_only",
+              "expected": 5040000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 9,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 42200000,
+              "second": 42200000,
+              "agreed": 42200000,
+              "reason": "agree_review_only",
+              "expected": 42200000
+            },
+            "requested_krw": {
+              "single": 9000000,
+              "second": 9000000,
+              "agreed": 9000000,
+              "reason": "agree_review_only",
+              "expected": 9000000
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        },
+        {
+          "case": 10,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        }
+      ],
+      "single": {
+        "correct": 24,
+        "wrong": 0,
+        "missed": 0,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 10
+      },
+      "agreed": {
+        "correct": 24,
+        "wrong": 0,
+        "missed": 0,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 10
+      }
+    },
+    "tilted": {
+      "rows": [
+        {
+          "case": 1,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 32000000,
+              "second": 32000000,
+              "agreed": 32000000,
+              "reason": "agree_review_only",
+              "expected": 32000000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 8500000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 2,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 45120000,
+              "second": 45120000,
+              "agreed": 45120000,
+              "reason": "agree_review_only",
+              "expected": 45120000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 12500000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 3,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 29100000,
+              "second": 29100000,
+              "agreed": 29100000,
+              "reason": "agree_review_only",
+              "expected": 29100000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 4300000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 4,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 37900000,
+              "second": 37900000,
+              "agreed": 37900000,
+              "reason": "agree_review_only",
+              "expected": 37900000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 10000000
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 5,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 61500000,
+              "second": 61500000,
+              "agreed": 61500000,
+              "reason": "agree_review_only",
+              "expected": 61500000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 7250000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 6,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 28800000,
+              "second": 28800000,
+              "agreed": 28800000,
+              "reason": "agree_review_only",
+              "expected": 28800000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 16400000
+            },
+            "term_years": {
+              "single": 4,
+              "second": 4,
+              "agreed": 4,
+              "reason": "agree_review_only",
+              "expected": 4
+            }
+          }
+        },
+        {
+          "case": 7,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 33000000,
+              "second": 33000000,
+              "agreed": 33000000,
+              "reason": "agree_review_only",
+              "expected": 33000000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": 3,
+              "second": 3,
+              "agreed": 3,
+              "reason": "agree_review_only",
+              "expected": 3
+            }
+          }
+        },
+        {
+          "case": 8,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 5040000
+            },
+            "term_years": {
+              "single": 5,
+              "second": 5,
+              "agreed": 5,
+              "reason": "agree_review_only",
+              "expected": 5
+            }
+          }
+        },
+        {
+          "case": 9,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": 42200000,
+              "second": 42200000,
+              "agreed": 42200000,
+              "reason": "agree_review_only",
+              "expected": 42200000
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": 9000000
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        },
+        {
+          "case": 10,
+          "eligible_for_registration": false,
+          "fields": {
+            "annual_income": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "requested_krw": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            },
+            "term_years": {
+              "single": null,
+              "second": null,
+              "agreed": null,
+              "reason": "unclear",
+              "expected": null
+            }
+          }
+        }
+      ],
+      "single": {
+        "correct": 16,
+        "wrong": 0,
+        "missed": 8,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 2
+      },
+      "agreed": {
+        "correct": 16,
+        "wrong": 0,
+        "missed": 8,
+        "blank_preserved": 6,
+        "blank_filled": 0,
+        "exact": 2
+      }
+    }
+  }
+}
