@@ -1,0 +1,363 @@
+[
+  {
+    "key": "w15",
+    "period": "2024Q3",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003125&saveFileNm=202502040632217510.pdf&fileSeq=0",
+    "sha256": "771924db7f03ac573e7055996c571ff9946987f8bbf23f0bf1adb49df8f8bbbb",
+    "page": 7,
+    "x": 222,
+    "y": [
+      131,
+      154,
+      177
+    ],
+    "values": [
+      7993,
+      6615,
+      1378
+    ]
+  },
+  {
+    "key": "w13",
+    "period": "2024Q4",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003131&saveFileNm=202502070244403470.pdf&fileSeq=0",
+    "sha256": "096baa3958f2458e8aff257251f1a918ceeab8c303076fa9f48fbec586d89e94",
+    "page": 7,
+    "x": 222,
+    "y": [
+      131,
+      154,
+      177
+    ],
+    "values": [
+      10440,
+      8886,
+      1554
+    ]
+  },
+  {
+    "key": "w11",
+    "period": "2025Q1",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003303&saveFileNm=202504280742430320.pdf&fileSeq=0",
+    "sha256": "1bc8191ef8b76f2d994ae804c628dc56133eb67d6416d6c3125cccf543c68422",
+    "page": 8,
+    "x": 246,
+    "y": [
+      147,
+      174,
+      200
+    ],
+    "values": [
+      2610,
+      2252,
+      358
+    ]
+  },
+  {
+    "key": "w9",
+    "period": "2025Q2",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003698&saveFileNm=202507250250124350.pdf&fileSeq=0",
+    "sha256": "289108eb8243bc8d4c15e440a0807bf085ecd9a888cc4c744d3178dc860f87c3",
+    "page": 7,
+    "x": 236,
+    "y": [
+      147,
+      173,
+      199
+    ],
+    "values": [
+      5400,
+      4514,
+      886
+    ]
+  },
+  {
+    "key": "w7",
+    "period": "2025Q3",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003804&saveFileNm=202510290226130830.pdf&fileSeq=0",
+    "sha256": "76c43fd433441e1cc61bd15532e4040d9e7d2dd6995bbeb574d9fa08991b9632",
+    "page": 7,
+    "x": 236,
+    "y": [
+      140,
+      166,
+      194
+    ],
+    "values": [
+      8173,
+      6732,
+      1442
+    ]
+  },
+  {
+    "key": "w5",
+    "period": "2025Q4",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004110&saveFileNm=202605191015415460.pdf&fileSeq=0",
+    "sha256": "aa57da2d3cc3473a11b12b0555c1337d68cd419fde531732152d68b8ef56427d",
+    "page": 8,
+    "x": 236,
+    "y": [
+      141,
+      168,
+      196
+    ],
+    "values": [
+      10957,
+      9031,
+      1927
+    ]
+  },
+  {
+    "key": "w3",
+    "period": "2026Q1",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004111&saveFileNm=202605191016105790.pdf&fileSeq=0",
+    "sha256": "ce403277e1bf099bfed5ccbf65447a76dead99eda446d2277d4eb9d2f94fbdfe",
+    "page": 7,
+    "x": 257,
+    "y": [
+      130,
+      157,
+      184
+    ],
+    "values": [
+      2758,
+      2303,
+      455
+    ]
+  },
+  {
+    "key": "w1",
+    "period": "2026Q2",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004517&saveFileNm=202607240610277770.pdf&fileSeq=0",
+    "sha256": "09588cca649d979a85709b189e3e34e87d30b9fceb40dfb0f4709c2ea5dbb0eb",
+    "page": 7,
+    "x": 230,
+    "y": [
+      130,
+      157,
+      184
+    ],
+    "values": [
+      5723,
+      4660,
+      1063
+    ]
+  },
+  {
+    "key": "w0",
+    "period": "2026Q3",
+    "split": "dev",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004616&saveFileNm=202610230241213650.pdf&fileSeq=0",
+    "sha256": "6d31e24a4a9b9fb8e11fbf2faff1fe29985acb6c873337c1719d3ac62ce7df9b",
+    "page": 7,
+    "x": 230,
+    "y": [
+      137,
+      164,
+      191
+    ],
+    "values": [
+      8680,
+      7036,
+      1644
+    ]
+  },
+  {
+    "key": "b0",
+    "period": "2024Q2",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003124&saveFileNm=202502040631437820.pdf&fileSeq=0",
+    "sha256": "0007f7cf9712b1d018bfcd03d70ff28727e6c3f89b354635f04b96e520b2b986",
+    "page": 7,
+    "x": 222,
+    "y": [
+      131,
+      154,
+      177
+    ],
+    "values": [
+      5281,
+      4395,
+      885
+    ]
+  },
+  {
+    "key": "b1",
+    "period": "2024Q1",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003123&saveFileNm=202502040630599290.pdf&fileSeq=0",
+    "sha256": "41180a1ab851403c707c02f63ad57d624fe63bb61d3184b728d21eb4b868dc05",
+    "page": 7,
+    "x": 248,
+    "y": [
+      129,
+      151,
+      174
+    ],
+    "values": [
+      2549,
+      2198,
+      351
+    ]
+  },
+  {
+    "key": "b2",
+    "period": "2023Q4",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003122&saveFileNm=202502040629116170.pdf&fileSeq=0",
+    "sha256": "e077b8c4186061ebd1d8838b41c27e97bc329836229c839687c63e1d18e0283d",
+    "page": 8,
+    "x": 222,
+    "y": [
+      130,
+      153,
+      176
+    ],
+    "values": [
+      9837,
+      8743,
+      1095
+    ]
+  },
+  {
+    "key": "b3",
+    "period": "2023Q3",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003121&saveFileNm=202502040626531750.pdf&fileSeq=0",
+    "sha256": "5f84b0dec187cd60dcb4ec572687d68b4f4a52fa65fb6773b7200b2b3456a83e",
+    "page": 7,
+    "x": 222,
+    "y": [
+      131,
+      154,
+      177
+    ],
+    "values": [
+      7498,
+      6600,
+      898
+    ]
+  },
+  {
+    "key": "b4",
+    "period": "2023Q2",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003120&saveFileNm=202502040625558590.pdf&fileSeq=0",
+    "sha256": "e0c45a92b2f3cbf45ee37433976bd9c8b4109d357165a7812e6441ac8f160e3e",
+    "page": 8,
+    "x": 222,
+    "y": [
+      131,
+      154,
+      177
+    ],
+    "values": [
+      5024,
+      4413,
+      611
+    ]
+  },
+  {
+    "key": "b5",
+    "period": "2023Q1",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003119&saveFileNm=202502040625041260.pdf&fileSeq=0",
+    "sha256": "1d75277e4f1fdb681ddcd8e9abbdcb15f34bd2da79a2995e4beb373043bcf24e",
+    "page": 7,
+    "x": 247,
+    "y": [
+      129,
+      151,
+      174
+    ],
+    "values": [
+      2551,
+      2219,
+      332
+    ]
+  },
+  {
+    "key": "b6",
+    "period": "2022Q4",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003118&saveFileNm=202502040623128580.pdf&fileSeq=0",
+    "sha256": "a063055824c8d8964ee6d734b8a2a5763daacb7adf98b649ec62f5c4ebcb930f",
+    "page": 7,
+    "x": 242,
+    "y": [
+      116,
+      139,
+      162
+    ],
+    "values": [
+      9846,
+      8697,
+      1149
+    ]
+  },
+  {
+    "key": "b7",
+    "period": "2022Q3",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003117&saveFileNm=202502040622185670.pdf&fileSeq=0",
+    "sha256": "6bc617381c00391802b8d2654dc02fad735933daf0beecbb72f993570631e6f9",
+    "page": 7,
+    "x": 242,
+    "y": [
+      116,
+      139,
+      162
+    ],
+    "values": [
+      7263,
+      6348,
+      915
+    ]
+  },
+  {
+    "key": "b8",
+    "period": "2022Q2",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003116&saveFileNm=202502040620574720.pdf&fileSeq=0",
+    "sha256": "f1faa1421407bc76190b16ee0d4ed2ca009a9bb662f5f75f0d662901bf8e142f",
+    "page": 7,
+    "x": 242,
+    "y": [
+      116,
+      139,
+      162
+    ],
+    "values": [
+      4886,
+      4103,
+      783
+    ]
+  },
+  {
+    "key": "b9",
+    "period": "2022Q1",
+    "split": "evaluation",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003115&saveFileNm=202502040618165600.pdf&fileSeq=0",
+    "sha256": "cf1c64d9ec758752b9bbca2aaf6cf392e2cfe0c87fcb71d64eb434564dc82ebc",
+    "page": 7,
+    "x": 265,
+    "y": [
+      116,
+      139,
+      162
+    ],
+    "values": [
+      2371,
+      1988,
+      383
+    ]
+  }
+]
