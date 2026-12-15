@@ -7,9 +7,7 @@ import torch
 from tools.recheck_packet import ROOT, frozen, network, normalized
 from tools.sample_forms import render,font
 
-def main(cache):
-    torch.set_num_threads(2)
-    enc,_=network(cache,frozen()[0])
+def unsupported_pages():
     pages=[]
     titles=['물품 견적서','회의 참석 확인서','시설 점검표']
     for title in titles:
@@ -22,6 +20,12 @@ def main(cache):
             d.line((18,153+32*n,318,153+32*n),'#c5cede')
             d.text((22,157+32*n),f'항목 {n+1}     {title} 연습 자료',font=font(12),fill='#16213c')
         pages.append(im)
+    return titles,pages
+
+def main(cache):
+    torch.set_num_threads(2)
+    enc,_=network(cache,frozen()[0])
+    titles,pages=unsupported_pages()
     with torch.no_grad():
         arr=enc(normalized(pages,range(len(pages)))).numpy().astype('<f4')
     data=arr.tobytes()
