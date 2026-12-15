@@ -6,11 +6,13 @@ import json
 import os
 from pathlib import Path
 import re
+import subprocess
 from time import perf_counter
 
 from PIL import Image
 from rapidfuzz.distance import Levenshtein
-from serving.application_cells import read_cell
+from serving.application_cells import re
+import subprocessad_cell
 
 
 def cases(root):
@@ -50,17 +52,35 @@ def baseline(item):
     with Image.open(path) as im:
         page = im.convert('L')
     start = perf_counter()
-    result = read_cell(page, (0, 0, *page.size), 1)
+    try:
+        result = read_cell(page, (0, 0, *page.size), 1)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+        reason = 'timeout' if isinstance(exc, subprocess.TimeoutExpired) else f'engine_{exc.returncode}'
+        return dict(bank=bank, row=i, digits=len(truth), duplicate=dup,
+                    cell26=score(None, truth, start), reason=reason, first_edits=None)
     metrics = score(result['agreed'], truth, start)
     return dict(bank=bank, row=i, digits=len(truth), duplicate=dup, cell26=metrics,
                 reason=result['reason'], first_edits=Levenshtein.distance(
                     truth, str(result['single']) if result['single'] is not None else ''))
 
 
+def remaining(root, dest):
+    items = iter(cases(root))
+    if dest.exists():
+        with dest.open() as f:
+            for line in f:
+                row = json.loads(line)
+                bank, i, _, truth, dup = next(items)
+                if (row['bank'], row['row'], row['digits'], row['duplicate']) != (bank, i, len(truth), dup):
+                    raise ValueError('invalid resume position')
+    return items
+
+
 def run_baseline(root, dest, workers):
     os.environ['OMP_THREAD_LIMIT'] = '1'
-    with dest.open('x') as f, ProcessPoolExecutor(workers) as pool:
-        for result in pool.map(baseline, cases(root), chunksize=8):
+    pending = remaining(root, dest)
+    with dest.open('a') as f, ProcessPoolExecutor(workers) as pool:
+        for result in pool.map(baseline, pending, chunksize=8):
             print(json.dumps(result, separators=(',', ':')), file=f, flush=True)
 
 
