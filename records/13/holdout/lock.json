@@ -1,0 +1,21 @@
+{
+  "docs/title-holdout.md": "cc10b646357a81ecd6fb359e99010193c069f563e26349b5b8e3815b4e09c36c",
+  "records/13/holdout/manifest.json": "908f1cbef85f857be895837e39ef40414e222c770a54764340af13010c724f3c",
+  "records/12/submission.json": "1ae1e378ca0656f4125d63805341f3e7579bb7c00a03fd9708abd42093ba4098",
+  "records/13/submission.json": "99581273bf288a28cc02875ef37f070254911da45fb0cab5403dd6fa3ec3858a",
+  "records/07/features.f32": "a942845069efbd0e373d28fb655f2bb7922b8461aba06244b0a47a1f046ecb99",
+  "records/07/inputs.json": "9a23fe396b01ca2d95050a6e41e96d0b1c08ad5e1d7468c94bb973bbb98ce87a",
+  "records/11/submission.json": "9a288258ed78c3e80a96b915d263ee7103424b2bd1ebecfbbe6bc673f5ddf8e7",
+  "records/12/unknown.f32": "5ab1fa95255446aef36b820f1a30f27e61129d41dfabee78d81974f6e74b5a62",
+  "records/12/unknown.json": "bf405999158a6959afce097acdf8d0255f0c3c568f0d3eefb5f063736a5de2ee",
+  "models/document.py": "23869e1f49aa349ddf67ad5c8ce30ce388f8f4ee3ce5c5d98f59d0ad0d8d22e3",
+  "models/title_review.py": "e7cefe7a52891f4f615431fa08c1d03342bd6a44759261ae16cf7c79bcc7c9cd",
+  "data/page_dataset.py": "7c4bbb80426816e91155533faddce9ae41b936c7262ba902f98442eea1938d8b",
+  "tools/checks.py": "6d5fe4fd1fc48323d5b5987a8aae7265335c9b005d509c04692e5b90834919f1",
+  "tools/prepare_titles.py": "f44d376c6fee93286fd60607a361a9e8d7d0d512a7ae7875b6825e7e7420e1dc",
+  "tools/title_forms.py": "c308abe0d793d801f4bce04ce958cc1d97b39835844780ecbc7472614b50527a",
+  "tools/evaluate_titles.py": "2086c41754e7a1330440778af58311bc457112affaed22a6b007d7a7f93e6183",
+  "tools/recheck_packet.py": "40d025e2c8bb39a29e4d71bf5b3dedb7706c11c5af8f44e6d560a127c81d26cb",
+  "tools/build_document.py": "6c1c3b73813f53f50951749f966852bb0a1e119342c820d9611239bc3f45efd8",
+  "tools/check_train.py": "c28fa80635df134f17aad65896addba0eb7d4359e86278e164e85a11fa6083de"
+}

@@ -1,0 +1,1260 @@
+{
+  "synthetic": true,
+  "documents": [
+    {
+      "id": "H01-01",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 300,
+      "image_hashes": {
+        "clean": [
+          "b3d7f0baeac2c327039ac55083583af5904d205552c8a1d7241dfb860cdccf37",
+          "a9758dbf3756a9113165f45a2a528abebc3a880f4c911cbff70c0205534a0869"
+        ],
+        "blur": [
+          "bef55995d2879ca14205cbed3a681ea75daff428e1c4e80e1374ccd786e1edb0",
+          "a9758dbf3756a9113165f45a2a528abebc3a880f4c911cbff70c0205534a0869"
+        ],
+        "moved": [
+          "5b634c963f343d1a26f476e51c9ee69ff27c27696f29d068d4f6cdb787bafa43",
+          "a9758dbf3756a9113165f45a2a528abebc3a880f4c911cbff70c0205534a0869"
+        ],
+        "conflict": [
+          "c4e02d517376c8e3f9a6ffc580f796bd143ab4a9a9caaede38fb853ffcf9ce5b",
+          "a9758dbf3756a9113165f45a2a528abebc3a880f4c911cbff70c0205534a0869"
+        ]
+      }
+    },
+    {
+      "id": "H01-02",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 301,
+      "image_hashes": {
+        "clean": [
+          "b49615f4d9c9c7216c0806424f4cf8dcff0cecd4d947276fa61d67d5660c7fe1"
+        ],
+        "blur": [
+          "f18567eb50ea5ebcef5300ca375eec5aba62fea72e649ee13d4302875a109a73"
+        ],
+        "moved": [
+          "aae0d57259029b81f56c715f51ffe313d423da67ba58792253d4acc0b27e404d"
+        ],
+        "conflict": [
+          "fc355e6d10d2e9211a728d93564b0133444e8834ecc766952b6e1ae4e375d397"
+        ]
+      }
+    },
+    {
+      "id": "H01-03",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 302,
+      "image_hashes": {
+        "clean": [
+          "85b3b0670350ee2a76e4155473a4b78577d51aeab464977aa0c7d30d5c7ee1c1",
+          "484ba22157b8ad7e0553c6df92229d1d858e5748f7488e2ce0149fe8668f3aae",
+          "8d38a569c95bbdd83642a46ebfe16c7e4238f5d022a8dafcfa5b3c4358857daa"
+        ],
+        "blur": [
+          "94ef9a77dce5f128e72a917ba98cd7aa560029afba758a3f4c1f086caab84788",
+          "484ba22157b8ad7e0553c6df92229d1d858e5748f7488e2ce0149fe8668f3aae",
+          "8d38a569c95bbdd83642a46ebfe16c7e4238f5d022a8dafcfa5b3c4358857daa"
+        ],
+        "moved": [
+          "07d536d882266621b414b2bf65356b9444ce69f3cd0a65688f3aca9a9ab68234",
+          "484ba22157b8ad7e0553c6df92229d1d858e5748f7488e2ce0149fe8668f3aae",
+          "8d38a569c95bbdd83642a46ebfe16c7e4238f5d022a8dafcfa5b3c4358857daa"
+        ],
+        "conflict": [
+          "b17d412ada39ff89a3291e7a84f0a29e446d4fb916cdd78d336a61ecc2483721",
+          "484ba22157b8ad7e0553c6df92229d1d858e5748f7488e2ce0149fe8668f3aae",
+          "8d38a569c95bbdd83642a46ebfe16c7e4238f5d022a8dafcfa5b3c4358857daa"
+        ]
+      }
+    },
+    {
+      "id": "H01-04",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 303,
+      "image_hashes": {
+        "clean": [
+          "cff754472ace0c8c6ae96318e911c244ae519f48ee4a96a1ff765a71f55cd350"
+        ],
+        "blur": [
+          "916b22ac29a0af3937d1e8814b2575502e3ee536175cb32b10e38930958bb23e"
+        ],
+        "moved": [
+          "a87da931c9bc763d8a87f580f233dab334ceb8934641b43b19ce700ccc68ee95"
+        ],
+        "conflict": [
+          "dd625e0f944ea62a8b839c7bc4979c83d6fda9c15a0eea8bf49d21f1f326afa6"
+        ]
+      }
+    },
+    {
+      "id": "H01-05",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 304,
+      "image_hashes": {
+        "clean": [
+          "93b760ec0554ea4326890b51b9b2714106b383749d593e3b983b7c8e660fc37d",
+          "8e322ae62af2b71f5082b7567b7dcd8e6045db9970e19f7c58084fafca53cae5"
+        ],
+        "blur": [
+          "8cc3b1ab87ccd46850d108d69b3c4c41cf9e484448111435ab9088f591e22c39",
+          "8e322ae62af2b71f5082b7567b7dcd8e6045db9970e19f7c58084fafca53cae5"
+        ],
+        "moved": [
+          "c6a999704090db228c70e60ec550345f75d3c001a6005062afa38fcabd36390d",
+          "8e322ae62af2b71f5082b7567b7dcd8e6045db9970e19f7c58084fafca53cae5"
+        ],
+        "conflict": [
+          "3fe9ab44b1fda2b378fefd35f03b60860e2ea9dca70d29f5dadf416be0c35b3b",
+          "8e322ae62af2b71f5082b7567b7dcd8e6045db9970e19f7c58084fafca53cae5"
+        ]
+      }
+    },
+    {
+      "id": "H01-06",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 305,
+      "image_hashes": {
+        "clean": [
+          "bbfd3ff14c0ab324d9514549d5e7215118796c480c4bb2bcb4708e3a77bccc75"
+        ],
+        "blur": [
+          "92c7160b6090d77149b9b034a13eb717026e6dda70a91290aaa7704084efc7c4"
+        ],
+        "moved": [
+          "f6e88441e05dbe5f7a00d308e3627de44da6d679a2ce6e4d89a9894abcbf56a2"
+        ],
+        "conflict": [
+          "4c3dc3a33341a2389119dfdfd5b76fb100f1db93fced39c3eca1043734166377"
+        ]
+      }
+    },
+    {
+      "id": "H01-07",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 306,
+      "image_hashes": {
+        "clean": [
+          "153551896f08efb0693bb04f5fced87c535b746caab2c4d94503ad326e186acb"
+        ],
+        "blur": [
+          "6130307ec58607e36ff452ac42400ec7fadf0104960bffb68d0f8a1fcd37b851"
+        ],
+        "moved": [
+          "ff405b0f063c0ffd70a66c85bdffe0fca89e805dc6c13f7a1b760b7c4add124e"
+        ],
+        "conflict": [
+          "28ba606339e97929cdc9a2b5dc9cf8352831678eda01849ad81d96871986bbf4"
+        ]
+      }
+    },
+    {
+      "id": "H01-08",
+      "group": "H01",
+      "company": "가상 비단금속",
+      "family": "E",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 307,
+      "image_hashes": {
+        "clean": [
+          "165adba97cca10fd03585189a2ab75cd33962bbbed5496cdee4f84a1735e92f7"
+        ],
+        "blur": [
+          "2a7c4293b3d286a564a61ea4e768a510fd6dd70f8fd800faf6c679f06d42b4fc"
+        ],
+        "moved": [
+          "56a6c04a85ca233fc24689d57cadd73043fbf5fa8db0562788e827fe9a661c1e"
+        ],
+        "conflict": [
+          "f7d71631e1542a8f27103bcf99945a90134128ecbc50f7a8f209a0afc5f302b3"
+        ]
+      }
+    },
+    {
+      "id": "H02-01",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 313,
+      "image_hashes": {
+        "clean": [
+          "662bc234321f14a925ba9045cc1b83e095b45c33072f9215d627a186abc5f01d",
+          "0ae6c89946ca83f79cd15f039f208f0463fadad10df9c5f2d078babd81fe0224"
+        ],
+        "blur": [
+          "8ee1bb4603119f703b92d500367e7001792530d6c8ea9b52dfb927d09e6c868f",
+          "0ae6c89946ca83f79cd15f039f208f0463fadad10df9c5f2d078babd81fe0224"
+        ],
+        "moved": [
+          "1fe898288cf371dbf3fe6b1ef22c133fa1c61eed6c4d60cba17bfe1c721e941b",
+          "0ae6c89946ca83f79cd15f039f208f0463fadad10df9c5f2d078babd81fe0224"
+        ],
+        "conflict": [
+          "76568861c12a43614f7f8ff8523613137b491fb462bfd93d7d5bca4eab345631",
+          "0ae6c89946ca83f79cd15f039f208f0463fadad10df9c5f2d078babd81fe0224"
+        ]
+      }
+    },
+    {
+      "id": "H02-02",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 314,
+      "image_hashes": {
+        "clean": [
+          "d1b267cf06d2bd885a2845fbc9e07b75022a86d775c80e2c05339a0ffaadce51"
+        ],
+        "blur": [
+          "8b57c1e8e8aa1dfd16908d848e14b5fe2f893e0f90d9b1faddfeb7b495fa53b4"
+        ],
+        "moved": [
+          "47d6f80b24cf7fe483d02e8b68d328aa4723c232c2924f55ac5f10b3bfb5c005"
+        ],
+        "conflict": [
+          "a568b2eb99f438f62592270a4959cec28039139127aff6348a996d19ab559c95"
+        ]
+      }
+    },
+    {
+      "id": "H02-03",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 315,
+      "image_hashes": {
+        "clean": [
+          "62641a7b91a0b1efc3bf03d107ea42936f3e7501852b04b6b7dfb14f845b97d4",
+          "482497e6658445d1bcc9b92f0d9ac83741d86ae8aa5279ec4a2fa9e0ab02eb24",
+          "05db804f47cfad894d9ef57cccae619c44e81f308993cec1faf97f92b4a333e4"
+        ],
+        "blur": [
+          "41329fc8c708c3c232a757aff01f76f565b02a6cbcd763e39c6117f690b50492",
+          "482497e6658445d1bcc9b92f0d9ac83741d86ae8aa5279ec4a2fa9e0ab02eb24",
+          "05db804f47cfad894d9ef57cccae619c44e81f308993cec1faf97f92b4a333e4"
+        ],
+        "moved": [
+          "a9deb1b2549509aefd819987d8ad53b531dfd4ff11b17d670bfffc5a1d4f0a74",
+          "482497e6658445d1bcc9b92f0d9ac83741d86ae8aa5279ec4a2fa9e0ab02eb24",
+          "05db804f47cfad894d9ef57cccae619c44e81f308993cec1faf97f92b4a333e4"
+        ],
+        "conflict": [
+          "1a25f535559db19332fbc14aed74a0403ff84de01c45e6dec7f60b68e24c8595",
+          "482497e6658445d1bcc9b92f0d9ac83741d86ae8aa5279ec4a2fa9e0ab02eb24",
+          "05db804f47cfad894d9ef57cccae619c44e81f308993cec1faf97f92b4a333e4"
+        ]
+      }
+    },
+    {
+      "id": "H02-04",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 316,
+      "image_hashes": {
+        "clean": [
+          "8866ceb3847529873bd09cdd0be5abfa08657293545be2273e3cc54b965af887"
+        ],
+        "blur": [
+          "415b66999cc613d651250867a8ef22a5178c3fe2cacf36d2e91c5ec37960c8b8"
+        ],
+        "moved": [
+          "766c4d4ffbf4d79bfcefc5a115ec4b9a6594ca1c5d5bb26e18892434752db93f"
+        ],
+        "conflict": [
+          "2dd51da2eb121eaa6e40ce939b70efcef89e5eb85bc302261c90d6f144ce0f98"
+        ]
+      }
+    },
+    {
+      "id": "H02-05",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 317,
+      "image_hashes": {
+        "clean": [
+          "46fb4ce94c2fea9556601c408535fca12488c71777dd129e995b3f08c9791a5f",
+          "3494ed5a2aa3d79b1e16f8930ba88d85079d94858b47aee8c53a663291e9ff86"
+        ],
+        "blur": [
+          "ed2bf66faf754dc8dd15e4367270e564742e65892bec8a97c865f11f28335a16",
+          "3494ed5a2aa3d79b1e16f8930ba88d85079d94858b47aee8c53a663291e9ff86"
+        ],
+        "moved": [
+          "6442661b133ba1282437b88e0afdf99f222b93f8b1264d76ece682d76be0c518",
+          "3494ed5a2aa3d79b1e16f8930ba88d85079d94858b47aee8c53a663291e9ff86"
+        ],
+        "conflict": [
+          "fdf43e90e4a364a10e954195c85ef37279c0fe7b8b544174ff813a6d4a92c6fb",
+          "3494ed5a2aa3d79b1e16f8930ba88d85079d94858b47aee8c53a663291e9ff86"
+        ]
+      }
+    },
+    {
+      "id": "H02-06",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 318,
+      "image_hashes": {
+        "clean": [
+          "621cc5d1cc68f8456257529635eb856453b3c1d454a02cd1c37097d4993e99c3"
+        ],
+        "blur": [
+          "2283ff6384165d880b8e1306b8e17b89d07491e3272f5b2f550009d72f234429"
+        ],
+        "moved": [
+          "a4d0e65261bd15266597d576f72eafcb1687ba2250e84fd13e4beb357a70de9d"
+        ],
+        "conflict": [
+          "df6681aa9cd58b637bcfc5016423734d1099f8d43d7f0c541f13166ee6aba617"
+        ]
+      }
+    },
+    {
+      "id": "H02-07",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 319,
+      "image_hashes": {
+        "clean": [
+          "e0836f7d69c433ae93747517b78549fbf691b06e358a9112c6c51145a809388f"
+        ],
+        "blur": [
+          "48d2776d50cd6c4deec3da7b5cee68ef205ca9a911b7f31ff6fa4843a893824e"
+        ],
+        "moved": [
+          "0cae1cd36673c8afe5cab0d988c2353a2f4ab8083b1eb332bb2142189b5ba09b"
+        ],
+        "conflict": [
+          "b831129b6eaa8f377077d861d13c53b21936a3269d55f57c05559e47867ee898"
+        ]
+      }
+    },
+    {
+      "id": "H02-08",
+      "group": "H02",
+      "company": "가상 산호정밀",
+      "family": "E",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 320,
+      "image_hashes": {
+        "clean": [
+          "fd34b42863724d07c895d1da4d702f3b7b5cc32a9982fca0f1e621d077f275de"
+        ],
+        "blur": [
+          "3d489c0465f95c535f0d7c160dda94b67d1ee253a00e341e25503249bdd8795b"
+        ],
+        "moved": [
+          "dcd45f64814cec885dd735a7a3f4ce8e6ed30fc91a94680bcf2af62bfba13280"
+        ],
+        "conflict": [
+          "9cb66a0c572889354f3eb4d5e767c1e9a9a918f06c57d6a520c10ca374944c16"
+        ]
+      }
+    },
+    {
+      "id": "H03-01",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 326,
+      "image_hashes": {
+        "clean": [
+          "e987b2578cabebd3ca1f3b5f62a924feff3f6459a1e378a51e27f7a1ba20000b",
+          "317bbf3eb1ac6231c41ea68b1e7d98ab4d56d35aacf14034ffae3022e01f33d4"
+        ],
+        "blur": [
+          "ead789d5fdcfd6d34cdac9340cb67d732dbe42dde2fba06126596de14ebf5099",
+          "317bbf3eb1ac6231c41ea68b1e7d98ab4d56d35aacf14034ffae3022e01f33d4"
+        ],
+        "moved": [
+          "80113fe2573a21cedb9bbd6cbcd5f6882ddbb6ecc35c00a212c4f3ce2a379ad9",
+          "317bbf3eb1ac6231c41ea68b1e7d98ab4d56d35aacf14034ffae3022e01f33d4"
+        ],
+        "conflict": [
+          "75b01163de5c2efa9bbaaf6e96fad2fc91acbf68ae5356f66f547464e111b0e1",
+          "317bbf3eb1ac6231c41ea68b1e7d98ab4d56d35aacf14034ffae3022e01f33d4"
+        ]
+      }
+    },
+    {
+      "id": "H03-02",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 327,
+      "image_hashes": {
+        "clean": [
+          "612d302fb9111547189f9ffcc3bc0cf92205698ebb6bb294d1658d1253e7aa27"
+        ],
+        "blur": [
+          "5c9bb47aef0e29ff134d139a378af73257398b40482bd4adbd56ce5de3bb6274"
+        ],
+        "moved": [
+          "e6a8055e9ef2fda4407ba5f05d135a092d29e8f597494b482eb1bd0298c7d801"
+        ],
+        "conflict": [
+          "5ddf1e03c2b88db45ee64ba3c1c4b542ad07ea8d7b339bc2f1dab0c285f7c4e4"
+        ]
+      }
+    },
+    {
+      "id": "H03-03",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 328,
+      "image_hashes": {
+        "clean": [
+          "c95d41d71add946cd68f9f85f00625ca4ed40443865dd35e3268415ad45ea889",
+          "045e5c5a400a4886f65c10e8f12b805d25e30627f12fc8f6df6cb69c98f0bdb4",
+          "2ee2feea6ec0f0ca9afa95a823020634ac714e5e93cffdb395bcaaa8ae0c1b68"
+        ],
+        "blur": [
+          "28ab3dceaaa5963d8f2d97a480fc386c5c3e8e9bf692bd91825d761754d5d3a2",
+          "045e5c5a400a4886f65c10e8f12b805d25e30627f12fc8f6df6cb69c98f0bdb4",
+          "2ee2feea6ec0f0ca9afa95a823020634ac714e5e93cffdb395bcaaa8ae0c1b68"
+        ],
+        "moved": [
+          "ba4421df86ddde1b9f84f5a1c72cc53420218a9082c8cc5bf5fb13754f0f221d",
+          "045e5c5a400a4886f65c10e8f12b805d25e30627f12fc8f6df6cb69c98f0bdb4",
+          "2ee2feea6ec0f0ca9afa95a823020634ac714e5e93cffdb395bcaaa8ae0c1b68"
+        ],
+        "conflict": [
+          "515cf00a6ce14b34b0b3465fa4b76bd3e0b6875ffbe125b01bf0e04832387c8d",
+          "045e5c5a400a4886f65c10e8f12b805d25e30627f12fc8f6df6cb69c98f0bdb4",
+          "2ee2feea6ec0f0ca9afa95a823020634ac714e5e93cffdb395bcaaa8ae0c1b68"
+        ]
+      }
+    },
+    {
+      "id": "H03-04",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 329,
+      "image_hashes": {
+        "clean": [
+          "416de6e48edf6cae435c5b334bd7b9e53786fa308c7fb0e05727f62155b7e3c3"
+        ],
+        "blur": [
+          "e899ef232b8ecbd234c7a8e1ef4fca2cfbf2a84de82970e3e6167e1b23479f54"
+        ],
+        "moved": [
+          "082d7d0cf1e26de553428cc895ecae20892f03cbda3bcfd217d49f05d483c832"
+        ],
+        "conflict": [
+          "039235f8e9dfd59b8ee586cc3c7e36141dc344ca8d6577e004a61eb39fb4cd2b"
+        ]
+      }
+    },
+    {
+      "id": "H03-05",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 330,
+      "image_hashes": {
+        "clean": [
+          "960079d3d4af12647f31d1d1539ec532741101a735aac807625a705904bdbe13",
+          "321723bb0172368989806493d0c57b4012d2d80fdebc80f5d49206c92b765f31"
+        ],
+        "blur": [
+          "b740950ade5e16e7a0973b6d2d3c519b64a1acf59a4cf8eb4ac3c22df8431c48",
+          "321723bb0172368989806493d0c57b4012d2d80fdebc80f5d49206c92b765f31"
+        ],
+        "moved": [
+          "f35cb39b6da2db1f0bf0dc6a9563d5147ee0cafb2fcbe6b5dd0c47dcec820ce5",
+          "321723bb0172368989806493d0c57b4012d2d80fdebc80f5d49206c92b765f31"
+        ],
+        "conflict": [
+          "1a82c85a4c20e065baf803ff2b5145c48c1fd69c9fd3b9c334fec157b9515130",
+          "321723bb0172368989806493d0c57b4012d2d80fdebc80f5d49206c92b765f31"
+        ]
+      }
+    },
+    {
+      "id": "H03-06",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 331,
+      "image_hashes": {
+        "clean": [
+          "bd0969a83d3e7f351e9f5a5f9c8e7598f70189550a6dbca813d9482a3670a45a"
+        ],
+        "blur": [
+          "87b001883eb4ae9b2bc13646a59e0ca6a154e707036c1f0de1fb0c0da3bfdefd"
+        ],
+        "moved": [
+          "0762dd6276dd8070f16c28fcfae5f52aacec1c43a81249cf1102d665c93fd925"
+        ],
+        "conflict": [
+          "1531a68b346bc7f7a0cfacfe4d225ad4b093cd398e9d849a209be3d6689dfcd7"
+        ]
+      }
+    },
+    {
+      "id": "H03-07",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 332,
+      "image_hashes": {
+        "clean": [
+          "f1e067fa2f6edb2b0017fcfec9ef20ef0a361cf28ab7b596fab10db433645e5d"
+        ],
+        "blur": [
+          "3bd0c7fdbb712d170ca88358d08c551deadd30d362d43cb76cb0528a9246a1d6"
+        ],
+        "moved": [
+          "6100d91c7cf1fc15b489c7cfae2e437b5be19fc7793811940578521b797dc387"
+        ],
+        "conflict": [
+          "e4d405866f625cab3cfd636deb1c9e873fe7f6bed7f4eaf9e36cf63410d8dd5d"
+        ]
+      }
+    },
+    {
+      "id": "H03-08",
+      "group": "H03",
+      "company": "가상 여울인쇄",
+      "family": "F",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 333,
+      "image_hashes": {
+        "clean": [
+          "0ef6cccddf638bb4e22e3a2331e25cf64016fbc2521c37b53d3c04a77fd2f3bc"
+        ],
+        "blur": [
+          "af0084f03f03a18010b8743cf730d14f6e495022af66ba08dc54b8daad083adc"
+        ],
+        "moved": [
+          "2ecb59aad12123dbc529afd5ac17244581dcd41ed9db98dfa4c422c930f7834c"
+        ],
+        "conflict": [
+          "0791de3e7f50d822e05f004f870bc8135896408fc796905c39d32f61f98efe89"
+        ]
+      }
+    },
+    {
+      "id": "H04-01",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 339,
+      "image_hashes": {
+        "clean": [
+          "4ddbb2170f3f519a131da1469171c397d604c31a16362634d1bcab013c40376e",
+          "798e25f232d3337fef097d6df816ef5da15c79d22cf4fe049457304f13cca0ed"
+        ],
+        "blur": [
+          "2650f5942fbf3f59b211430604b48cbf1616aac1d878ac3cc1fafd40a6793f35",
+          "798e25f232d3337fef097d6df816ef5da15c79d22cf4fe049457304f13cca0ed"
+        ],
+        "moved": [
+          "e3360e29139971d4167f25a137bb0827d288ed07c763a2c5e323d05dde245e88",
+          "798e25f232d3337fef097d6df816ef5da15c79d22cf4fe049457304f13cca0ed"
+        ],
+        "conflict": [
+          "115c71f02400d6d84854846c8d9c211d4211877b58104c8639374ad856ef8a16",
+          "798e25f232d3337fef097d6df816ef5da15c79d22cf4fe049457304f13cca0ed"
+        ]
+      }
+    },
+    {
+      "id": "H04-02",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 340,
+      "image_hashes": {
+        "clean": [
+          "5eda2c324694f2620fea6779276ee453556a0a5df88c54cc04215863b111d6a6"
+        ],
+        "blur": [
+          "29bb95c7c85bcac1711d3675f9f646658a47db417978cd87827707f13717e4f2"
+        ],
+        "moved": [
+          "d0e41416588e8653b25db79348ac4d1fa265b1e74bb934f94b3de12ec715e9fd"
+        ],
+        "conflict": [
+          "6510e8efa6412bec0f7560ba25f4c901ec2f4cb1c049ae110f98a3239d56ac4a"
+        ]
+      }
+    },
+    {
+      "id": "H04-03",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 341,
+      "image_hashes": {
+        "clean": [
+          "56f1ae007fcd8496b644d1566dfca86939c23440f00090da7a5f24dc7545bb94",
+          "f07b5bd5fcee100b75417fafd2e04866a3562aabc8967ef6317249c7c75af81d",
+          "7f6d0a11f3e43fb427f0df665b3ee71bb656a10661cc6b2fb957c54f96e247dc"
+        ],
+        "blur": [
+          "57689e7052564cbc666d634b9ace14cae2b0cd565fd4cb98cf072a2b73169c02",
+          "f07b5bd5fcee100b75417fafd2e04866a3562aabc8967ef6317249c7c75af81d",
+          "7f6d0a11f3e43fb427f0df665b3ee71bb656a10661cc6b2fb957c54f96e247dc"
+        ],
+        "moved": [
+          "f930eeeec36cce1c79983f57bd93791072534e909f92d0a2585c737de92f5d36",
+          "f07b5bd5fcee100b75417fafd2e04866a3562aabc8967ef6317249c7c75af81d",
+          "7f6d0a11f3e43fb427f0df665b3ee71bb656a10661cc6b2fb957c54f96e247dc"
+        ],
+        "conflict": [
+          "fbbfdc234cc9a124bd5ac3887d075c88cd483159cd8ec2168f7e66735e65c680",
+          "f07b5bd5fcee100b75417fafd2e04866a3562aabc8967ef6317249c7c75af81d",
+          "7f6d0a11f3e43fb427f0df665b3ee71bb656a10661cc6b2fb957c54f96e247dc"
+        ]
+      }
+    },
+    {
+      "id": "H04-04",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 342,
+      "image_hashes": {
+        "clean": [
+          "925cbe274257e567cf22c11bfbacb9ce2035feaade631e1887c5c9631d56160e"
+        ],
+        "blur": [
+          "1ed5b928276de10d7a831edc565dfdf5e2ceda516464087f9373765a3e7e951b"
+        ],
+        "moved": [
+          "a9346b298a0fa91d4d797300f1120c8c18698b087a658918451e3b092f4bf07c"
+        ],
+        "conflict": [
+          "76a64d85d255ad1a490d1058cc672f3123312f8aa356376ba90a4a494497b747"
+        ]
+      }
+    },
+    {
+      "id": "H04-05",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 343,
+      "image_hashes": {
+        "clean": [
+          "58bec1d5953693bcf41e3af305e9b2dd100e7d7d4f572ab41f69a35e906c772f",
+          "a03eedb5d03467305948f5bfc61dee64b27e53dee22cb56d2ebe6d6951dbb2d9"
+        ],
+        "blur": [
+          "a8dcd88828107e30df64366aa1e60dadcedd1b2235d8a6414a604aa35774e1a9",
+          "a03eedb5d03467305948f5bfc61dee64b27e53dee22cb56d2ebe6d6951dbb2d9"
+        ],
+        "moved": [
+          "77faf8688168d59f2ae4c76f859a21c5876f211ba1cc6041c9f65a0a4550c67a",
+          "a03eedb5d03467305948f5bfc61dee64b27e53dee22cb56d2ebe6d6951dbb2d9"
+        ],
+        "conflict": [
+          "6f7edcad72813d0d1b092f135a6db454252fb83aade7c44415adecea6cd25ab3",
+          "a03eedb5d03467305948f5bfc61dee64b27e53dee22cb56d2ebe6d6951dbb2d9"
+        ]
+      }
+    },
+    {
+      "id": "H04-06",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 344,
+      "image_hashes": {
+        "clean": [
+          "69f6610a203c65f072d8b979c289bec571dadca46a85309ec8d069c89e3e4dfe"
+        ],
+        "blur": [
+          "7dd2372c95bc3fdec0861bd2e228ee9cf41aba6e157a5bf74456f33cc05e4731"
+        ],
+        "moved": [
+          "201d82bf1bd3b254e7cef9ef5dd5821dcfe76ae74671b6ada3f1285222b5e7ed"
+        ],
+        "conflict": [
+          "f0a458cd66efd2bacef162ac422a3cb2f5db2b342b6312d35be297fef8778e17"
+        ]
+      }
+    },
+    {
+      "id": "H04-07",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 345,
+      "image_hashes": {
+        "clean": [
+          "a11178a4abf0cf6b2be833d1358b2f03e4cbc0e4a9327e6884d07eb9b198b0a0"
+        ],
+        "blur": [
+          "6535dcadda0fa3f9aff689dec5409537b97f8bc85e795b432c675f09d6b233d6"
+        ],
+        "moved": [
+          "e883d7db57b2658e9c99569138a5aa69571f55408d01ab4fea253b5473826587"
+        ],
+        "conflict": [
+          "7998c8f38f848903a52bdc9cdc819bfd2bb2cda78055d0cf612997f49f5702c2"
+        ]
+      }
+    },
+    {
+      "id": "H04-08",
+      "group": "H04",
+      "company": "가상 미르전자",
+      "family": "F",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 346,
+      "image_hashes": {
+        "clean": [
+          "ab305e90f48705bceae56cbac2fb21c963a8f09bf30385f5d56bccf188875fda"
+        ],
+        "blur": [
+          "badbefff5dbe5343420e2f89b87861f846f210dc71bfd85e50ec4899a0f307af"
+        ],
+        "moved": [
+          "396a3dc162159a01403280641c36f06579d4c1bc6fa11489e96db69becd03fbb"
+        ],
+        "conflict": [
+          "1b73c1ddd48a9490ab0ebc816bf727fe3cbc7a2747a2fdc3e8fe19b074489315"
+        ]
+      }
+    },
+    {
+      "id": "H05-01",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 352,
+      "image_hashes": {
+        "clean": [
+          "0373c0cd757dbf2433a8affe2f26e7a251f2e02fc4930a83c5eb80ab73518f7d",
+          "44dbaa96d00b943d3f15a034bac15e7dbfa28102002a634c8ec75f3e239fdb29"
+        ],
+        "blur": [
+          "04acf8ff0ef47865ecf64a96cef06320792969ad0a26f2d290011737ec498b4e",
+          "44dbaa96d00b943d3f15a034bac15e7dbfa28102002a634c8ec75f3e239fdb29"
+        ],
+        "moved": [
+          "37b4290004bbefca4b93dc7008624015afd913fd77cff7cf48da4342a02d2191",
+          "44dbaa96d00b943d3f15a034bac15e7dbfa28102002a634c8ec75f3e239fdb29"
+        ],
+        "conflict": [
+          "97562fb126e1e0d06f5eb152b3098a1d8bb687d707f7ef42c54b4cae898e5621",
+          "44dbaa96d00b943d3f15a034bac15e7dbfa28102002a634c8ec75f3e239fdb29"
+        ]
+      }
+    },
+    {
+      "id": "H05-02",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 353,
+      "image_hashes": {
+        "clean": [
+          "db6aa7fafd09b83558fd697afd97e73b11fc2c6d9e19faa4fca460d67c588746"
+        ],
+        "blur": [
+          "5202d126b71b0211d62fc0811318f85a9ba5c51d2bb6ca4a9cd758613a22f7ca"
+        ],
+        "moved": [
+          "709d9696d383863b45193e5c9fba3b297719393fd668626757059f7b8c68a428"
+        ],
+        "conflict": [
+          "fb69f3413f0349e12fb1a1ad2173cf1072ef6090066e6fca7b78f33c0f2f50da"
+        ]
+      }
+    },
+    {
+      "id": "H05-03",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 354,
+      "image_hashes": {
+        "clean": [
+          "bb920eb64c5e5b3a8770bd1ef78d863c35c0a8afb60d67af54dafc232fc233fe",
+          "8a934ceb018e2d8f3c6d2c98d1e5b49412981b63259d6a6a8ace14ca465767fd",
+          "f7cb1ebd928df3708ad6fee6aac5958c434d786e14a2779a0f01199d5fd91712"
+        ],
+        "blur": [
+          "326fb77966a44ed260908dc9d2bd8fdd892934ee8d76582ea74f7d44c11f2b72",
+          "8a934ceb018e2d8f3c6d2c98d1e5b49412981b63259d6a6a8ace14ca465767fd",
+          "f7cb1ebd928df3708ad6fee6aac5958c434d786e14a2779a0f01199d5fd91712"
+        ],
+        "moved": [
+          "44fa56e3ad05d2f21bf4cb330b8a1718ef58f14ecf5a2ab8580653b7bfcad2bb",
+          "8a934ceb018e2d8f3c6d2c98d1e5b49412981b63259d6a6a8ace14ca465767fd",
+          "f7cb1ebd928df3708ad6fee6aac5958c434d786e14a2779a0f01199d5fd91712"
+        ],
+        "conflict": [
+          "bea44f1c87299cbb23c464014d46d2b08f1c3c8aa98e3e0217ca4a4b0eb54cb8",
+          "8a934ceb018e2d8f3c6d2c98d1e5b49412981b63259d6a6a8ace14ca465767fd",
+          "f7cb1ebd928df3708ad6fee6aac5958c434d786e14a2779a0f01199d5fd91712"
+        ]
+      }
+    },
+    {
+      "id": "H05-04",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 355,
+      "image_hashes": {
+        "clean": [
+          "3c983b3824dabb67975e8503dcdb04650dd6d7dcd6223cd2c1b577568b89491b"
+        ],
+        "blur": [
+          "9021409aa45ee5d41b59b6e16ea19e5858be9fef7a00b850210f6556d6e264eb"
+        ],
+        "moved": [
+          "4129a84afdf2e023f7a4439422c162639063286ec2b91d46bc126e2482eca82d"
+        ],
+        "conflict": [
+          "5099cfc71f3f8bac2e03c361cd07e6d209330c27c4257203fe65087083bcc31e"
+        ]
+      }
+    },
+    {
+      "id": "H05-05",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 356,
+      "image_hashes": {
+        "clean": [
+          "cfd32a443c76b3b5da5d7cd38b83a0bf9288401930d2c3a00ac17a413fe19af1",
+          "f8e1fdbf92dd02564bcf3fa059249406abd3d0982becfa3392b67a67b947b43d"
+        ],
+        "blur": [
+          "98089b1d976d3ada3f7ad545cab67d5244217ea03d6b73ca6caca58e85112c3f",
+          "f8e1fdbf92dd02564bcf3fa059249406abd3d0982becfa3392b67a67b947b43d"
+        ],
+        "moved": [
+          "19488b298fb4b2edb49f6ddcaf8de7bc8d7420e9bb1bb7d2d27a80299944eea2",
+          "f8e1fdbf92dd02564bcf3fa059249406abd3d0982becfa3392b67a67b947b43d"
+        ],
+        "conflict": [
+          "ed4d6dbf2c2b393f59e2290a78d95bce1c49e6b4a896e8c4322381c88b302ef1",
+          "f8e1fdbf92dd02564bcf3fa059249406abd3d0982becfa3392b67a67b947b43d"
+        ]
+      }
+    },
+    {
+      "id": "H05-06",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 357,
+      "image_hashes": {
+        "clean": [
+          "2747ad0e054d5e7b9abdb599ae83f0eb920ce1f1ed2b909e5eee27bf5a6ef374"
+        ],
+        "blur": [
+          "7008a8c62e520374bcb0a14ee36b4c78ec7ccc32de92dbe97890b089495f56a7"
+        ],
+        "moved": [
+          "a389f7857ae562c7041df693e9e77e03acc08388cfa3b17ac1f28dcb8540955c"
+        ],
+        "conflict": [
+          "7a9f7510ffdc7882628a7e45107800c44d04b57043a46be728309b5888eb4ada"
+        ]
+      }
+    },
+    {
+      "id": "H05-07",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 358,
+      "image_hashes": {
+        "clean": [
+          "d8fe6000abef9f7dab02ebb643c1d6360fc02317251625afe82d9b762398113c"
+        ],
+        "blur": [
+          "7bd8d768dc95071d932ac077a1694eadd410c5cb223438c5346330db6f1d1c37"
+        ],
+        "moved": [
+          "62fc3a1a9f65ff9dcede885e478f95965e9168666fdc7ce282f82ed17cfbdada"
+        ],
+        "conflict": [
+          "459e931702f9bd3709c3823dba9005e1b6dda6e4cd8f0aeb8623b1d2c3dfafe3"
+        ]
+      }
+    },
+    {
+      "id": "H05-08",
+      "group": "H05",
+      "company": "가상 별빛환경",
+      "family": "G",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 359,
+      "image_hashes": {
+        "clean": [
+          "b7c5a9714b7a0e2620960ac96448293d8584e9d7bd0c52716d968a16d22ce81b"
+        ],
+        "blur": [
+          "00f11085aae25bae2b1d8062009807f91fefa755217ae8e6eeb7dd57534ba63a"
+        ],
+        "moved": [
+          "0319cf2913bd486f10f14aac95159027e8748e363d81cb09c8e69911a62a3562"
+        ],
+        "conflict": [
+          "ba4f0041c504427a0d9074ac62d365aff83f76e4d03a6e618a4c83c30e19dfac"
+        ]
+      }
+    },
+    {
+      "id": "H06-01",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 0,
+      "expected": 0,
+      "pages": 2,
+      "serial": 365,
+      "image_hashes": {
+        "clean": [
+          "42742c98d0bafee027b83ba89a7a103a06b4970c22086686bd66017fc29f03a1",
+          "a21a12c767b5165d3b46241222fec5782cd3f92267850538562cfaf1380e621e"
+        ],
+        "blur": [
+          "8abc13f37e9416acd379c9aa0a369b1245f4ff45c2179abf3d67d97ff7c9ad23",
+          "a21a12c767b5165d3b46241222fec5782cd3f92267850538562cfaf1380e621e"
+        ],
+        "moved": [
+          "e8d49d439b5113429775cd60bfc1bc31d413e6bc7ea3fe742d16040b5ad6bd0d",
+          "a21a12c767b5165d3b46241222fec5782cd3f92267850538562cfaf1380e621e"
+        ],
+        "conflict": [
+          "21af470feea0717fa7d72a1faedf0f2e2525dec11f13e29518260efe7a6f6a99",
+          "a21a12c767b5165d3b46241222fec5782cd3f92267850538562cfaf1380e621e"
+        ]
+      }
+    },
+    {
+      "id": "H06-02",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 1,
+      "expected": 1,
+      "pages": 1,
+      "serial": 366,
+      "image_hashes": {
+        "clean": [
+          "f688f7e573cec4fcccb00a46603777963c85a5997487b885ee04f4fbc2f92927"
+        ],
+        "blur": [
+          "faafb8d243026f6b08356d524f7a4ee91bc90224d9276e5dead472ec7bce8224"
+        ],
+        "moved": [
+          "733e0ddcea4b963f1de8efd625a9b5afe24fa40a25bc102efa342072822fcb05"
+        ],
+        "conflict": [
+          "3d816da54e972155631f9f55f9a01dcda7be7579f62e200648d6beeaf6fcacf6"
+        ]
+      }
+    },
+    {
+      "id": "H06-03",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 2,
+      "expected": 2,
+      "pages": 3,
+      "serial": 367,
+      "image_hashes": {
+        "clean": [
+          "a5b9bd8b2fd3f7673a5e232716c267572e9acb75bb96d6bb497b6f2dbc698d0e",
+          "bec445e2afc1604a1f2b285dba9eb2c8bb3c2047e363a50538cc3c1c6bea631d",
+          "88f67965acb6f23d59392c5e6382041c51c665bbb7a10abd56b4c1f1ebd62a96"
+        ],
+        "blur": [
+          "8be6b6e68d524bc7991fb412b1a0981bfa439776476a49af5c30ef359b7c5ced",
+          "bec445e2afc1604a1f2b285dba9eb2c8bb3c2047e363a50538cc3c1c6bea631d",
+          "88f67965acb6f23d59392c5e6382041c51c665bbb7a10abd56b4c1f1ebd62a96"
+        ],
+        "moved": [
+          "c8185fb2fcfe6da1dafe260c4707ad6ce1d5def14d27e74e2b9ae09f0207aeb9",
+          "bec445e2afc1604a1f2b285dba9eb2c8bb3c2047e363a50538cc3c1c6bea631d",
+          "88f67965acb6f23d59392c5e6382041c51c665bbb7a10abd56b4c1f1ebd62a96"
+        ],
+        "conflict": [
+          "83e49f0d7f6cba1c0037c89b51eb6548e1fc6e3ebee6022bd57afb535c91c768",
+          "bec445e2afc1604a1f2b285dba9eb2c8bb3c2047e363a50538cc3c1c6bea631d",
+          "88f67965acb6f23d59392c5e6382041c51c665bbb7a10abd56b4c1f1ebd62a96"
+        ]
+      }
+    },
+    {
+      "id": "H06-04",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 3,
+      "expected": 3,
+      "pages": 1,
+      "serial": 368,
+      "image_hashes": {
+        "clean": [
+          "822cf511bff30e787c5f0d19897c70b14ee23ed1604e95288506775d5c954ea8"
+        ],
+        "blur": [
+          "ddde60ce2bf5b70c0d671d5769fc56c148d03c91415fcff4c4224b592a25c0b7"
+        ],
+        "moved": [
+          "757270c944cdb3326df4aa622d027e0f4a60d3938714d3d8331499bf895e38f7"
+        ],
+        "conflict": [
+          "19e169171debb340d05102c1d1c66834fddc5dab3abc7720f0d90174899cc80c"
+        ]
+      }
+    },
+    {
+      "id": "H06-05",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 4,
+      "expected": 4,
+      "pages": 2,
+      "serial": 369,
+      "image_hashes": {
+        "clean": [
+          "9fb12534dcaee475145aeecc02d56501ac0a275b0e7d79064e3c1e4aa5223fb8",
+          "d29def72ca9576f45c9c7fd38277e45139e6c3b13e392b8b0e4a01804357ab7d"
+        ],
+        "blur": [
+          "828801d7e089607fb9913c0d92d47d8567a7a56609f317ac72cc6adce0008c31",
+          "d29def72ca9576f45c9c7fd38277e45139e6c3b13e392b8b0e4a01804357ab7d"
+        ],
+        "moved": [
+          "09b883049c8b8a2e28b2ab96ffd0652e5346e45ff2404513ae7ebf69ab70f9d1",
+          "d29def72ca9576f45c9c7fd38277e45139e6c3b13e392b8b0e4a01804357ab7d"
+        ],
+        "conflict": [
+          "ea54133ead39da81d0220d6d33ea8cd507c4bcb1b6abf347c9e38018d27c1f8a",
+          "d29def72ca9576f45c9c7fd38277e45139e6c3b13e392b8b0e4a01804357ab7d"
+        ]
+      }
+    },
+    {
+      "id": "H06-06",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 5,
+      "expected": -1,
+      "pages": 1,
+      "serial": 370,
+      "image_hashes": {
+        "clean": [
+          "2cee35ab8776768f342f3ef42bb7fc0f4ec6a937bd8cf0d76e39890f660c136d"
+        ],
+        "blur": [
+          "c9afe89478cd05d86e32111998ce2e01f1f2ea377fe87a55fa870cfa6e01eca8"
+        ],
+        "moved": [
+          "cabc0d3168d3b9804a3327c356d729cb03b0d512cfa5bfe163c8c51dae8a03a4"
+        ],
+        "conflict": [
+          "319dd01b1675032698e78d3477be629e8f974486acefefd613e9838f9780795e"
+        ]
+      }
+    },
+    {
+      "id": "H06-07",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 6,
+      "expected": -1,
+      "pages": 1,
+      "serial": 371,
+      "image_hashes": {
+        "clean": [
+          "cdc2dfd245be96d25038d2fc23c1bc17a27ffdbf83397df74d644a3d392785d3"
+        ],
+        "blur": [
+          "f6b38b8d08aa0e052462eabd644312af0f121ec13dd6c9b7190621d49268e317"
+        ],
+        "moved": [
+          "53cccafe6bee4e5d35069f4c727a8943e63d7683ef04a31f667b8f6816cb19f6"
+        ],
+        "conflict": [
+          "d8dc48bdce6a59532a89f2e1d7fcaef614e850360a7299a6cdd964ffbfb75e2f"
+        ]
+      }
+    },
+    {
+      "id": "H06-08",
+      "group": "H06",
+      "company": "가상 연두화학",
+      "family": "G",
+      "kind": 7,
+      "expected": -1,
+      "pages": 1,
+      "serial": 372,
+      "image_hashes": {
+        "clean": [
+          "201703752f4ee07bebf8997b84499cb05bae1200845be222ebc38055abf22e22"
+        ],
+        "blur": [
+          "41fddc871ed82fc8d134ea3dd7a387dd576aa28a296eb1ac55aa965ef8d06e2e"
+        ],
+        "moved": [
+          "47bc888fbf77d3d96890db140ded7424fd924440b38a19c13b14918d591e2722"
+        ],
+        "conflict": [
+          "42c099a00e0ea2ca2d7a44f500b645895932f178f4fc34c9960ae38c67f31283"
+        ]
+      }
+    }
+  ],
+  "conditions": [
+    "clean",
+    "blur",
+    "moved",
+    "conflict"
+  ],
+  "distinct_images": 216
+}
