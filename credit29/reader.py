@@ -74,7 +74,9 @@ def metadata(name, cache, reports):
 class Reader:
     def __init__(self, name, cache, reports, expected=None):
         path, self.info = metadata(name, cache, reports)
-        if expected and self.info["sha256"] != expected["sha256"]:
+        if expected and any(
+            expected[k] != self.info[k] for k in ("sha256", "mode", "arch")
+        ):
             raise ValueError("changed after selection")
         self.net = model(self.info["arch"]).eval()
         self.net.load_state_dict(
@@ -105,6 +107,13 @@ def agreement(first, second):
 def frozen(cache, reports, names=None):
     setup()
     policy = json.loads((reports / "freeze.json").read_text())
+    if (
+        policy["temperature"] != 1.6
+        or policy["strict"] is not True
+        or policy["decoder"] not in ("greedy", "beam")
+        or not 0 <= policy["threshold"] <= 1
+    ):
+        raise ValueError("unsupported policy")
     names = names or ["noise", *policy["pair"]]
     nets = {n: Reader(n, cache, reports, policy["models"][n]) for n in names}
     return policy, nets

@@ -130,6 +130,15 @@ def private_eval(folder, source, reader):
             if im.width * im.height > 32_000_000 or im.n_frames != 1:
                 raise ValueError("unsupported page")
             page = im.convert("L")
+        if (
+            source == "71301"
+            and "identifier" in label["Images"]
+            and (
+                unicodedata.normalize("NFC", label["Images"]["identifier"]).casefold()
+                != key
+            )
+        ):
+            raise ValueError("unexpected image identifier")
         digest = fingerprint(np.asarray(page))
         if digest in seen:
             raise ValueError("duplicate page")
@@ -177,11 +186,19 @@ def private_eval(folder, source, reader):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("source", choices=["print", "632", "71301"])
-    for arg in ("folder", "cache", "reports"):
-        p.add_argument(arg, type=Path)
+    p.add_argument("folder", type=Path)
+    p.add_argument("cache", type=Path, nargs="?")
+    p.add_argument("reports", type=Path, nargs="?")
+    p.add_argument("--check-only", action="store_true")
     p.add_argument("--out", type=Path)
     args = p.parse_args()
-    policy, nets = frozen(args.cache, args.reports)
+    if args.check_only:
+        if args.source == "print":
+            p.error("--check-only is for AI Hub folders")
+    elif args.cache is None or args.reports is None:
+        p.error("provide private model and report folders or --check-only")
+    else:
+        policy, nets = frozen(args.cache, args.reports)
     if args.source == "print":
         if args.out is None:
             p.error("--out required for public print benchmark")
@@ -196,7 +213,9 @@ if __name__ == "__main__":
                     private_eval(
                         args.folder,
                         args.source,
-                        lambda im, y: compare(im, y, nets, policy),
+                        lambda im, y: (
+                            {} if args.check_only else compare(im, y, nets, policy)
+                        ),
                     ),
                     indent=2,
                 )
