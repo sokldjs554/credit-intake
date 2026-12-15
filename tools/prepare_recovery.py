@@ -16,7 +16,9 @@ DEST=ROOT/'records/09'
 def ink_boxes(image):
     w,h=image.size
     top=round(.88*h)
-    mask=np.asarray(image.convert('L'))[top:]<185
+    gray=np.asarray(image.convert('L'),dtype=np.float32)[top:]
+    # Keep faint strokes relative to the local paper level, but reject blank margins.
+    mask=gray < np.minimum(231, np.percentile(gray,90,axis=0,keepdims=True)-22)
     mask[mask.mean(axis=1)>.65]=False
     cols=np.flatnonzero(mask.any(axis=0))
     if not len(cols):return []
