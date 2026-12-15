@@ -1,0 +1,33 @@
+{
+  "f360": {
+    "key":"f360",
+    "url":"https://og.kakaobank.io/download/8e2496c6-a07c-4a7a-9c17-c1758d251d28",
+    "sha256":"7b197f54949cf2714c2f6b0b537b0de85dfcd837632adec449659c4d09d16f62",
+    "labels":[
+      [2,"monthly_income", [58,233,134,260],5000000],
+      [2,"living_cost", [203,233,277,260],3000000],
+      [2,"finance_cost", [390,233,463,260],1500000],
+      [13,"principal_before", [291,575,375,605],5000000],
+      [13,"principal_after", [430,575,516,605],4000000]
+    ]
+  },
+  "f363": {
+    "key":"f363",
+    "url":"https://og.kakaobank.io/download/580f2b21-9b88-4c6a-a429-63ead2156c6c",
+    "sha256":"ebfbe2decfc290c96d5b87cc4f573a515fdb9f59185f1969f8dc24c8d5d810bc",
+    "cases":[
+      [32000000,8500000,3],
+      [45120000,12500000,5],
+      [29100000,4300000,4],
+      [37900000,10000000,3],
+      [61500000,7250000,5],
+      [28800000,16400000,4],
+      [33000000,null,3],
+      [null,5040000,5],
+      [42200000,9000000,null],
+      [null,null,null]
+    ],
+    "conditions":["printed","scan","tilted"]
+  },
+  "local_http":{"runs":3,"cases":24,"workers":6}
+}
