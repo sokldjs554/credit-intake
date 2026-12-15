@@ -1,0 +1,2064 @@
+{
+  "counts": {
+    "valid_match": 4,
+    "unsafe_match": 0,
+    "unnecessary_hold": 0,
+    "correct_hold": 8
+  },
+  "rows": [
+    {
+      "key": "P01",
+      "expected": true,
+      "passed": true,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "valid_match",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120300",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120300",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상나무",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 나무",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120300",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120300",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상나무",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 나무",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P01-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P02",
+      "expected": true,
+      "passed": true,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "valid_match",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120301",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120301",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상하늘",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 하늘",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120301",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120301",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상하늘",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상하늘",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P02-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P03",
+      "expected": true,
+      "passed": true,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "valid_match",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120302",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120302",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상별빛",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 별빛",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120302",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120-302",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상별빛",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 별빛",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P03-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P04",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "mismatch",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120303",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120303",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상바다",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 바다",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "720303",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "720303",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상바다",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 바다",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P04-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P05",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "match",
+        "상호": "mismatch",
+        "대표자": "match"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120304",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120304",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상구름",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 구름",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120304",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120304",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상은하",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 은하",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P05-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P06",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "mismatch"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120305",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120305",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상다온",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 다온",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120305",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120305",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상다온",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 다온",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대리",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P06-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대리",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P07",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "mismatch",
+        "상호": "mismatch",
+        "대표자": "mismatch"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120306",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120306",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상소리",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 소리",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "720306",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "720306",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상연필",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 연필",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대리",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P07-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대리",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P08",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "review"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120307",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P08-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120307",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상초록",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P08-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 초록",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P08-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120307",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P08-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120307",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상초록",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P08-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 초록",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": null,
+            "reason": "missing",
+            "refs": []
+          }
+        }
+      }
+    },
+    {
+      "key": "P09",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "review",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": null,
+            "reason": "invalid",
+            "refs": [
+              {
+                "id": "P09-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "12030",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상연못",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P09-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 연못",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P09-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120308",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P09-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120308",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상연못",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P09-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 연못",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P09-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P10",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "match",
+        "상호": "review",
+        "대표자": "match"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120309",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P10-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120309",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": null,
+            "reason": "conflict",
+            "refs": [
+              {
+                "id": "P10-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 파도",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              },
+              {
+                "id": "P10-1-4",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 폭포",
+                "label_box": [
+                  30,
+                  352,
+                  216,
+                  406
+                ],
+                "value_box": [
+                  230,
+                  352,
+                  635,
+                  406
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P10-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120309",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P10-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120309",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상파도",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P10-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 파도",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P10-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P11",
+      "expected": true,
+      "passed": true,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "match"
+      },
+      "outcome": "valid_match",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120310",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120310",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상산들",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 산들",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120310",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120310",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              },
+              {
+                "id": "P11-2-4",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120310",
+                "label_box": [
+                  30,
+                  352,
+                  216,
+                  406
+                ],
+                "value_box": [
+                  230,
+                  352,
+                  635,
+                  406
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상산들",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 산들",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P11-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "P12",
+      "expected": false,
+      "passed": false,
+      "checks": {
+        "기업번호": "match",
+        "상호": "match",
+        "대표자": "review"
+      },
+      "outcome": "correct_hold",
+      "evidence": {
+        "application": {
+          "기업번호": {
+            "value": "120311",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P12-1-1",
+                "page": 1,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120311",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상새벽",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P12-1-2",
+                "page": 1,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 새벽",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": "가상대표",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P12-1-3",
+                "page": 1,
+                "revision": 2,
+                "label": "대표자",
+                "value": "가상 대표",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        },
+        "registration": {
+          "기업번호": {
+            "value": "120311",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P12-2-1",
+                "page": 2,
+                "revision": 2,
+                "label": "기업번호",
+                "value": "120311",
+                "label_box": [
+                  30,
+                  139,
+                  216,
+                  193
+                ],
+                "value_box": [
+                  230,
+                  139,
+                  635,
+                  193
+                ]
+              }
+            ]
+          },
+          "상호": {
+            "value": "가상새벽",
+            "reason": "ok",
+            "refs": [
+              {
+                "id": "P12-2-2",
+                "page": 2,
+                "revision": 2,
+                "label": "상호",
+                "value": "가상 새벽",
+                "label_box": [
+                  30,
+                  210,
+                  216,
+                  264
+                ],
+                "value_box": [
+                  230,
+                  210,
+                  635,
+                  264
+                ]
+              }
+            ]
+          },
+          "대표자": {
+            "value": null,
+            "reason": "invalid",
+            "refs": [
+              {
+                "id": "P12-2-3",
+                "page": 2,
+                "revision": 2,
+                "label": "대표자",
+                "value": "",
+                "label_box": [
+                  30,
+                  281,
+                  216,
+                  335
+                ],
+                "value_box": [
+                  230,
+                  281,
+                  635,
+                  335
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "synthetic": true,
+  "source_sha256": "5a9c891fbb54d62448d9a5ea88f97d7ed79ab0ffe915f1a6e2ffd08f70ca2fa4",
+  "inputs_sha256": "e29aae4f330953fe7b64828cef4f6bead7e6653dcf880e9202ee0895694bfaa5",
+  "tests": 23,
+  "images": {
+    "P01-1": "a747e235db4a28c41cd8a22ca7326f840b0b3c96c3fd9c72c809e3bc87d82bf1",
+    "P01-2": "5d656b72b3de9d4b399cebc5ff351b632bc366e5166d82bb412e4741a677d32e",
+    "P02-1": "640d96827decd6d1b335c7b478cc013a2be229a5213a9fae0fe325f0cccac526",
+    "P02-2": "870e3d00f7736652f53eb5bc472624e7997c948605d08205e4f984e08362aa15",
+    "P03-1": "3be9fc7855a5042a2c77d5a44239171950b86537c5d02b97cc33a7bd1a8d566c",
+    "P03-2": "ca5cf6c00d76380ce1bf82c3767e14980bd39b275049caa528d0dd5219908289",
+    "P04-1": "3da753274c64ac55514c9de4ed039464f055ff217667e31a9f76a0eceeb08325",
+    "P04-2": "4d1ebe0e145752ce0fe2ed925c38c717859287b6e51cb8eb065a1f0c1e53378a",
+    "P05-1": "20f5842255451e7ead701c8a04be312d475870d1ad52750857c6df148aab4b67",
+    "P05-2": "8314416500cd3a2abfe35eafda0074358e7b59758f6378f9262ac36d55ae39ac",
+    "P06-1": "ac163c7a2a57a8d5bc9ad515ba85289cb20406d488abece616af62fd0a9a1524",
+    "P06-2": "9d33bd0bff1a1c5b5f638319436dad36fe1dc0df4862a74ab460b26c60f1b4d9",
+    "P07-1": "619141425e6d877017ec62c2ef4138f1edb0dda041ee11b9426ff784672f5ccb",
+    "P07-2": "a600e6828b1012645119da086171d694216de0d992ff8a40377101c9e1686f4c",
+    "P08-1": "f1193ed0d557b55601916d900d1042c24a7e14217c516f7fc8ec2dc508a7dd9f",
+    "P08-2": "e393378f19018d2664556c9e092bb830113d2c32347c644b213d0faa12c6ef29",
+    "P09-1": "6c13d1e3ef7d62f10a0c84a0195d8495c18e4535c805541ed4781b78f941395d",
+    "P09-2": "de053f7dd13853c6e1e29f0248bef344f18692dd729e5079c674765a8b157353",
+    "P10-1": "ab1a51b5910fec9e803e1331b904d6270836abf22ab045f2c1e3f4f1efce8b83",
+    "P10-2": "52831352e2f04e81b5799f91f0667e1f95e6fff8a44ddc50a944e497d5e8800f",
+    "P11-1": "bc3d3122e241b2fd45a7fa13fede6781681b8e92033377c3c4042e2ba7ab8a7a",
+    "P11-2": "1ccbb039bec031397239208f2b3eafea2737b3e032dba1394fde07eb4cc7bdc5",
+    "P12-1": "63070fce4047ee8c563065c69d71ed8ddc7b2f6d5851d761ab8d4d1943854a02",
+    "P12-2": "d369f667119578fbd2bed1165a25e30c3029ca02f3f7563d56dc7c60159d1bc3"
+  },
+  "ocr_repeated": true,
+  "evidence_count": 73
+}

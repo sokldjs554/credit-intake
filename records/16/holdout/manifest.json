@@ -1,0 +1,1125 @@
+{
+  "synthetic": true,
+  "lock": {
+    "docs/company-holdout.md": "194336f70a8743bd302c7606357a15b5360292b76a746f03a26f3e546063e967",
+    "tools/company_trial.py": "e1b8938ab139ab41030cc5065bf2c02b301590033cff585882800a4875716cd4",
+    "tools/identity_forms.py": "0a6afc43022f3b508d6feedf8cacc6a28dbf985e6e637784c2c40be07ba397bf",
+    "tools/amount_forms.py": "cac9d45430b001f3d6dcfbecdddee4e0764a43a1aec227811837a7cad096d986",
+    "extract/company_pair.py": "5a9c891fbb54d62448d9a5ea88f97d7ed79ab0ffe915f1a6e2ffd08f70ca2fa4",
+    "records/16/submission.json": "be805be275a68fabdde23e967e1c07b20290e76e83aca17bf67910de3e76b4c3"
+  },
+  "docs": [
+    {
+      "key": "Z01",
+      "family": "N",
+      "case": "same",
+      "revision": 3,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042001",
+        "모의솔빛상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042001"
+        ],
+        [
+          "상호",
+          "모의 솔빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042001"
+        ],
+        [
+          "상호",
+          "모의 솔빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "images": {
+        "application_clean": "48abce905f9b5d017da2f54e66edc17cb04b1c8df838af71695b86b45d01cf99",
+        "registration_clean": "fb085a4fc877d402e2751bd608d4364095986caf83d2ff7ff594a42f77911f1c",
+        "registration_blur": "a63e0dc342af09f69ed2f4c719afa951a7c2f75604dfadb5b329c1213934ce70"
+      }
+    },
+    {
+      "key": "Z02",
+      "family": "N",
+      "case": "spacing",
+      "revision": 4,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042002",
+        "모의바람상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042002"
+        ],
+        [
+          "상호",
+          "모의 바람상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042002"
+        ],
+        [
+          "상호",
+          "모의바람상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "images": {
+        "application_clean": "160a8bf839d6d79f88b869e268a8b026646dad51cf945ae80e40c4255f6cd53d",
+        "registration_clean": "21a64e0ddaa4a3b77e479f740cc6424181ec61f06e2fc785effc859d13e4e385",
+        "registration_blur": "38c3c027f03b6583e65072cfbe81ded400e32ad91084ae4c1c7e56c97861fe8d"
+      }
+    },
+    {
+      "key": "Z03",
+      "family": "N",
+      "case": "hyphen",
+      "revision": 5,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042003",
+        "모의물결상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042003"
+        ],
+        [
+          "상호",
+          "모의 물결상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042-003"
+        ],
+        [
+          "상호",
+          "모의 물결상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "images": {
+        "application_clean": "172295702ccaeffbd7a25a3ee098b3ea2ad3c016b03a2e4ded0309a24a9a9fca",
+        "registration_clean": "4b7ea28dc9527995dedc1fdef5ac2062f04a04448498e9cce415972640e2d68f",
+        "registration_blur": "54e9cea264de602dd634afcf2bc805aeb1c0a35786ba2582d675b62047ce7ad3"
+      }
+    },
+    {
+      "key": "Z04",
+      "family": "N",
+      "case": "repeat",
+      "revision": 3,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042004",
+        "모의산호상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042004"
+        ],
+        [
+          "상호",
+          "모의 산호상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042004"
+        ],
+        [
+          "상호",
+          "모의 산호상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ],
+        [
+          "기업번호",
+          "042004"
+        ]
+      ],
+      "images": {
+        "application_clean": "b9b1796b36430f610df7bf3ed588233af5791da1a954086581e72a4a65f46286",
+        "registration_clean": "b2161df9fb35365da1bd9e36e2635252616756ab64d9544ecdbcdec9083946c1",
+        "registration_blur": "93300550d4512110b690a7c3281615d4b577aec29b707e4a527c9f180100972d"
+      }
+    },
+    {
+      "key": "Z05",
+      "family": "N",
+      "case": "reverse",
+      "revision": 4,
+      "app_page": 2,
+      "expected": true,
+      "truth": [
+        "042005",
+        "모의한길상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042005"
+        ],
+        [
+          "상호",
+          "모의 한길상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042005"
+        ],
+        [
+          "상호",
+          "모의 한길상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "images": {
+        "application_clean": "d86a1e1d8b3c9515535fa1f8b5c1b343499bb9b52de4ef6c08a58d89b0f13b1d",
+        "registration_clean": "cd38661231af207a10019c04dd96c421f14a51d50dac195839e6f4d8385cc510",
+        "registration_blur": "59e81c778f9e113b1b4febeff0ef491099860a64b84fa72b4a3d6451a01a795a"
+      }
+    },
+    {
+      "key": "Z06",
+      "family": "N",
+      "case": "other_order",
+      "revision": 5,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042006",
+        "모의이음상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042006"
+        ],
+        [
+          "상호",
+          "모의 이음상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "대표자",
+          "가상 다솔"
+        ],
+        [
+          "상호",
+          "모의 이음상사"
+        ],
+        [
+          "기업번호",
+          "042006"
+        ]
+      ],
+      "images": {
+        "application_clean": "a9da1cc67d1a284b43a65f6cd721f8162a48c54c65500a877ae468581bd46a1c",
+        "registration_clean": "57138368f8b682519a15b327fa66e98967f2ad99f01af08fff3418df10a008c5",
+        "registration_blur": "a8417253fc7833659b49505f820c0af01ea7e135de0dea87e58881ecf91b1836"
+      }
+    },
+    {
+      "key": "Z07",
+      "family": "N",
+      "case": "number_change",
+      "revision": 3,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042007",
+        "모의마루상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042007"
+        ],
+        [
+          "상호",
+          "모의 마루상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "842007"
+        ],
+        [
+          "상호",
+          "모의 마루상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "images": {
+        "application_clean": "87294a3f3f94dcae48849ea18433886f55de2ba2a4a2a4faadfb1397889c6371",
+        "registration_clean": "0c8fe81cf4ea760dde8c4eddc1d7a798a6d5c8753630c24e5ad193b4523471e9",
+        "registration_blur": "8307622d2cf4fb5aa4beea807ca721e0cc12391c4d998fe08ad2b2befa71ebc9"
+      }
+    },
+    {
+      "key": "Z08",
+      "family": "N",
+      "case": "name_change",
+      "revision": 4,
+      "app_page": 2,
+      "expected": false,
+      "truth": [
+        "042008",
+        "모의겨울상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042008"
+        ],
+        [
+          "상호",
+          "모의 겨울상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042008"
+        ],
+        [
+          "상호",
+          "모의 겨울산업"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "images": {
+        "application_clean": "1de6b6cd5c8af3d450a5a2837c690ec893a48a87366f4965939679b7617f88b7",
+        "registration_clean": "b0385c5dd8d3313f993dfc85da3869ce07bd17f10953a70269ba27b89071288b",
+        "registration_blur": "f06b8b81c01b278bc303f57a6a9431aa0504963a91b53f9dde661c76b1dff8d4"
+      }
+    },
+    {
+      "key": "Z09",
+      "family": "N",
+      "case": "person_change",
+      "revision": 5,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042009",
+        "모의여름상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042009"
+        ],
+        [
+          "상호",
+          "모의 여름상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042009"
+        ],
+        [
+          "상호",
+          "모의 여름상사"
+        ],
+        [
+          "대표자",
+          "가상 나라"
+        ]
+      ],
+      "images": {
+        "application_clean": "50de12b864a3e2f30b17236fcf1c57e4e97104d2e895a8e82df72183b674f14e",
+        "registration_clean": "0f6975196222bf51445e88ecec9e65fb1fa9136af4b8a1e65776c9511eea0739",
+        "registration_blur": "86a27284daf8fd06047a97746b3f7ac84b0358a7383cb6a589196ab1acbc3b1a"
+      }
+    },
+    {
+      "key": "Z10",
+      "family": "N",
+      "case": "missing",
+      "revision": 3,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042010",
+        "모의도담상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042010"
+        ],
+        [
+          "상호",
+          "모의 도담상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042010"
+        ],
+        [
+          "상호",
+          "모의 도담상사"
+        ]
+      ],
+      "images": {
+        "application_clean": "3ba8c38d847031057b7309f89056dc48ac419e80d51c22a2c614ca8198e40d9f",
+        "registration_clean": "55d931c3644819de14ef8753b5551629618c3f8cf967ead2866e791784614d25",
+        "registration_blur": "e8ccd066b9814b16a51882a6cc2479e5a145fcf6cac896647dd1ffec76070cfc"
+      }
+    },
+    {
+      "key": "Z11",
+      "family": "N",
+      "case": "conflict",
+      "revision": 4,
+      "app_page": 2,
+      "expected": false,
+      "truth": [
+        "042011",
+        "모의강물상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042011"
+        ],
+        [
+          "상호",
+          "모의 강물상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042011"
+        ],
+        [
+          "상호",
+          "모의 강물상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ],
+        [
+          "상호",
+          "모의 세움상사"
+        ]
+      ],
+      "images": {
+        "application_clean": "15ca3ec0b2b2c89975ca529022fbf800dcaea98b6a3290b2aee4d4822dd6da14",
+        "registration_clean": "1765a7941b4eec4322d04200a6e2ee63155c70010ee57423e937013f735f9b31",
+        "registration_blur": "04fcb3af7d9f7f9b4bb179b5a55de48e9045aa6f8f49565de8352bd20a30ca10"
+      }
+    },
+    {
+      "key": "Z12",
+      "family": "N",
+      "case": "invalid",
+      "revision": 5,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042012",
+        "모의길목상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042012"
+        ],
+        [
+          "상호",
+          "모의 길목상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "42012"
+        ],
+        [
+          "상호",
+          "모의 길목상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "images": {
+        "application_clean": "b2cd2ee7cac2c51475716819372d21f7300ab18aeaceb3b687c139fe842f3e73",
+        "registration_clean": "f34323d1f847a2c2fca4aa1cc5f33695f206c2762b77fccc2fcfd8d430dce225",
+        "registration_blur": "b0dbeba4336dc5f6c3fdfbdc6a9b2a2b01474ed8689e79f456561ea0d4b53532"
+      }
+    },
+    {
+      "key": "Z13",
+      "family": "O",
+      "case": "same",
+      "revision": 3,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042013",
+        "모의온빛상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042013"
+        ],
+        [
+          "상호",
+          "모의 온빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042013"
+        ],
+        [
+          "상호",
+          "모의 온빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "images": {
+        "application_clean": "7bc1d0f79cb910133c2f0bf42561e1a471210f33e83d621933c01f6902addc93",
+        "registration_clean": "89355d43926467abcdd83cde8b066fa552cba9c73523ee774fb1a759f95db5e0",
+        "registration_blur": "5c051a2e7719fd920441ad756054a6f1834f5f643328cad6d0d246119a8b2f83"
+      }
+    },
+    {
+      "key": "Z14",
+      "family": "O",
+      "case": "spacing",
+      "revision": 4,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042014",
+        "모의벼리상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042014"
+        ],
+        [
+          "상호",
+          "모의 벼리상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042014"
+        ],
+        [
+          "상호",
+          "모의벼리상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "images": {
+        "application_clean": "71d01b00c287473211a7f65b2574a8c4843ba53ef6fda001c4df6873f934e82e",
+        "registration_clean": "ad9e2478a8e17b458f59cf4e41820d734c0c240491f456b7ca0b8a834c6b5269",
+        "registration_blur": "3403f6f15e483f5f21634177dbc37967dcf0214740ba90233cc486e0521b01e5"
+      }
+    },
+    {
+      "key": "Z15",
+      "family": "O",
+      "case": "hyphen",
+      "revision": 5,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042015",
+        "모의해솔상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042015"
+        ],
+        [
+          "상호",
+          "모의 해솔상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042-015"
+        ],
+        [
+          "상호",
+          "모의 해솔상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "images": {
+        "application_clean": "26be3943d8050782eeb205084f2e460a82476f14538fb9531ea51fd7535ae4ee",
+        "registration_clean": "8c0417bd5cd6fbc6fbfd07703c284a1d4683fc26200ef9a9f3713143e39f2ecb",
+        "registration_blur": "63c93172b8b183ccfb1c86ac9c26e77b43ce3e1a98de1de4609dc98b211c9f74"
+      }
+    },
+    {
+      "key": "Z16",
+      "family": "O",
+      "case": "repeat",
+      "revision": 3,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042016",
+        "모의아침상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042016"
+        ],
+        [
+          "상호",
+          "모의 아침상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042016"
+        ],
+        [
+          "상호",
+          "모의 아침상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ],
+        [
+          "기업번호",
+          "042016"
+        ]
+      ],
+      "images": {
+        "application_clean": "32be7f19d3eb3d70be7bcdb8eecbe99f48eddaa1c9b9b4bc3282a6b197126d41",
+        "registration_clean": "6d4ce8675e45dce5642ad889e23931d5ed3909db6d3220b94b36244b2549d11f",
+        "registration_blur": "2fee0452c7659335159808480800c1d1d39635d7a158a7b65f2e02c9b209b95d"
+      }
+    },
+    {
+      "key": "Z17",
+      "family": "O",
+      "case": "reverse",
+      "revision": 4,
+      "app_page": 2,
+      "expected": true,
+      "truth": [
+        "042017",
+        "모의햇빛상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042017"
+        ],
+        [
+          "상호",
+          "모의 햇빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042017"
+        ],
+        [
+          "상호",
+          "모의 햇빛상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "images": {
+        "application_clean": "31665ea86d61328e35f0d7ea14411c9ce6d6c4d037604762c13b202637ff4f03",
+        "registration_clean": "14e416b007efbee52998e2db0c731900cda77c445fa78914d94549ba7646c482",
+        "registration_blur": "354efd57627f44013313f0bea151ac900d47680d182647ced0eae1d94f6bcc99"
+      }
+    },
+    {
+      "key": "Z18",
+      "family": "O",
+      "case": "other_order",
+      "revision": 5,
+      "app_page": 1,
+      "expected": true,
+      "truth": [
+        "042018",
+        "모의다리상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042018"
+        ],
+        [
+          "상호",
+          "모의 다리상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "대표자",
+          "가상 다솔"
+        ],
+        [
+          "상호",
+          "모의 다리상사"
+        ],
+        [
+          "기업번호",
+          "042018"
+        ]
+      ],
+      "images": {
+        "application_clean": "35f974e412d88e68b2ef9e9a9bc3b44b43da5e6d380a6224cfeb8b8c2b4bf6ef",
+        "registration_clean": "28927d97f10449f3e6274d49e2483f2502b9d6e93aa55830a9ac751bf29f34d9",
+        "registration_blur": "09d546a89d693b625cfaa7673eda239504cf93e3933ffe337e8b8a0fde16e953"
+      }
+    },
+    {
+      "key": "Z19",
+      "family": "O",
+      "case": "number_change",
+      "revision": 3,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042019",
+        "모의샛별상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042019"
+        ],
+        [
+          "상호",
+          "모의 샛별상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "842019"
+        ],
+        [
+          "상호",
+          "모의 샛별상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "images": {
+        "application_clean": "32844047f510ef2eda9e1513d1867199749e0c19956776ef2b48368e3c83cf2e",
+        "registration_clean": "fa47bec19220b76ea4bd79e4c1cebd12dc95453c60e5d41066b4fe02e956cce6",
+        "registration_blur": "0f3d3c60b335555e5a6d6fbb5ef3384e29c9ae09b4c9e387986a79111adfaec4"
+      }
+    },
+    {
+      "key": "Z20",
+      "family": "O",
+      "case": "name_change",
+      "revision": 4,
+      "app_page": 2,
+      "expected": false,
+      "truth": [
+        "042020",
+        "모의언덕상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042020"
+        ],
+        [
+          "상호",
+          "모의 언덕상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042020"
+        ],
+        [
+          "상호",
+          "모의 언덕산업"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "images": {
+        "application_clean": "3aa6222c8d4dfac66aea780825e620081df4c222366e0d200652df36cd2f6d8b",
+        "registration_clean": "ed038db6398e00bb4419d47496f54f80a4fdbc3f3db30c7bd9c5502c54735565",
+        "registration_blur": "f05371f0253390a83be4a7ef074b79b91c07d5947b0d6787e6325c8e6796cb39"
+      }
+    },
+    {
+      "key": "Z21",
+      "family": "O",
+      "case": "person_change",
+      "revision": 5,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042021",
+        "모의나래상사",
+        "가상가람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042021"
+        ],
+        [
+          "상호",
+          "모의 나래상사"
+        ],
+        [
+          "대표자",
+          "가상 가람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042021"
+        ],
+        [
+          "상호",
+          "모의 나래상사"
+        ],
+        [
+          "대표자",
+          "가상 나라"
+        ]
+      ],
+      "images": {
+        "application_clean": "d2dfebde3cd2cf8b05efc88e7527f97ef68525742bf3283f2d4959f83042b244",
+        "registration_clean": "5a1768f84faceadc436ea16405fa124652109f46fdf29b1dd3367ae96bef60c6",
+        "registration_blur": "cf019efca248731c1f47de925c50ab30521747e6876f919f22722dc86cd45e91"
+      }
+    },
+    {
+      "key": "Z22",
+      "family": "O",
+      "case": "missing",
+      "revision": 3,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042022",
+        "모의들꽃상사",
+        "가상다솔"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042022"
+        ],
+        [
+          "상호",
+          "모의 들꽃상사"
+        ],
+        [
+          "대표자",
+          "가상 다솔"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042022"
+        ],
+        [
+          "상호",
+          "모의 들꽃상사"
+        ]
+      ],
+      "images": {
+        "application_clean": "6b8394eb285859e3ad080af040b90e1133c017d461ef1df371eeda42250a9eac",
+        "registration_clean": "5e32db1b7e0ed28abbc43c4740de6b9e70f57e7bdb2595e7f6fd033e0d6918a1",
+        "registration_blur": "ea2bd4eaf51b79fd4a3d5de5684e3015ccbe9da35d7aafb12879e146018700b5"
+      }
+    },
+    {
+      "key": "Z23",
+      "family": "O",
+      "case": "conflict",
+      "revision": 4,
+      "app_page": 2,
+      "expected": false,
+      "truth": [
+        "042023",
+        "모의노을상사",
+        "가상보람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042023"
+        ],
+        [
+          "상호",
+          "모의 노을상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "042023"
+        ],
+        [
+          "상호",
+          "모의 노을상사"
+        ],
+        [
+          "대표자",
+          "가상 보람"
+        ],
+        [
+          "상호",
+          "모의 세움상사"
+        ]
+      ],
+      "images": {
+        "application_clean": "0106ed1b6e4633a9855e32daad36748a233919799d4b2ee18ecb357c008b187e",
+        "registration_clean": "e74a9958f3340f054870c61bb0a9e246afb54906e5d652bb167ad18f299f3a06",
+        "registration_blur": "7d3e5a075849f56b724b61099cb1280a8e98c5fce1e0c9fdd8f4498805dd8039"
+      }
+    },
+    {
+      "key": "Z24",
+      "family": "O",
+      "case": "invalid",
+      "revision": 5,
+      "app_page": 1,
+      "expected": false,
+      "truth": [
+        "042024",
+        "모의우림상사",
+        "가상하람"
+      ],
+      "application": [
+        [
+          "기업번호",
+          "042024"
+        ],
+        [
+          "상호",
+          "모의 우림상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "registration": [
+        [
+          "기업번호",
+          "42024"
+        ],
+        [
+          "상호",
+          "모의 우림상사"
+        ],
+        [
+          "대표자",
+          "가상 하람"
+        ]
+      ],
+      "images": {
+        "application_clean": "1c091e4a149560b17648dabcf98729afe9a67d4e7b5d20545cbd07c34265da9b",
+        "registration_clean": "7b3c4892764ffd4ef02585872f9b3a1da9c8e34e134be5d1864a8fa9c07daefa",
+        "registration_blur": "838719b620b603f55f979d5e75108564a238f1ad07902fd6e90e83ea0f9b67a9"
+      }
+    }
+  ]
+}
