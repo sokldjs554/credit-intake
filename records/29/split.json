@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "lock": 757,
+    "dev": 491,
+    "train": 3559,
+    "cal": 200,
+    "near_test": 1,
+    "exact": 1
+  },
+  "by_source": {
+    "lock_a": 282,
+    "dev_a": 149,
+    "train_a": 1478,
+    "cal_a": 100,
+    "train_b": 2081,
+    "cal_b": 100,
+    "dev_b": 342,
+    "lock_b": 475
+  },
+  "fingerprint": "8eeb8c819c8bffc5c681a7e123553e98f301a1609cc19a798a6412bc4fa5d0f6",
+  "threshold": 0.97,
+  "official_test": 6710
+}

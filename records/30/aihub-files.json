@@ -1,0 +1,72 @@
+[
+  {
+    "dataSetSn": "632",
+    "fileSn": 575011,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/1. Training/라벨링데이터/TL1;.zip",
+    "fileSize": 1360187898,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "632",
+    "fileSn": 575012,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/1. Training/라벨링데이터/TL2;.zip",
+    "fileSize": 1158652890,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "632",
+    "fileSn": 575013,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/1. Training/원천데이터/TS1.zip",
+    "fileSize": 66200851671,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "632",
+    "fileSn": 575014,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/1. Training/원천데이터/TS2.zip",
+    "fileSize": 60688761945,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "632",
+    "fileSn": 575015,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/2. Validation/라벨링데이터/VL1;.zip",
+    "fileSize": 631918816,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "632",
+    "fileSn": 575016,
+    "fileStreCours": "055.금융업 특화 문서 OCR 데이터/01.데이터/2. Validation/원천데이터/VS1.zip",
+    "fileSize": 31489716025,
+    "frstRegistPnttm": "2026-10-20 09:36:05"
+  },
+  {
+    "dataSetSn": "71301",
+    "fileSn": 397174,
+    "fileStreCours": "025.OCR 데이터(금융 및 물류)/01-1.정식개방데이터/Training/01.원천데이터/TS_금융_1.은행_1-2.신청서.zip",
+    "fileSize": 3116155617,
+    "frstRegistPnttm": "2023-10-13 15:36:58"
+  },
+  {
+    "dataSetSn": "71301",
+    "fileSn": 397208,
+    "fileStreCours": "025.OCR 데이터(금융 및 물류)/01-1.정식개방데이터/Training/02.라벨링데이터/TL_금융_1.은행_1-2.신청서.zip",
+    "fileSize": 10643623,
+    "frstRegistPnttm": "2023-10-13 15:37:06"
+  },
+  {
+    "dataSetSn": "71301",
+    "fileSn": 397242,
+    "fileStreCours": "025.OCR 데이터(금융 및 물류)/01-1.정식개방데이터/Validation/01.원천데이터/VS_금융_1.은행_1-2.신청서.zip",
+    "fileSize": 399118668,
+    "frstRegistPnttm": "2023-10-13 15:37:21"
+  },
+  {
+    "dataSetSn": "71301",
+    "fileSn": 575247,
+    "fileStreCours": "025.OCR 데이터(금융 및 물류)/01-1.정식개방데이터/Validation/02.라벨링데이터/VL_금융_1.은행_1-2.신청서;.Zip",
+    "fileSize": 1376122,
+    "frstRegistPnttm": "2026-11-16 12:48:01"
+  }
+]
