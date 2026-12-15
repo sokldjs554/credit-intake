@@ -1,0 +1,188 @@
+{
+  "refs": [
+    "w3",
+    "s2026_1Q",
+    "n1Q26",
+    "w1",
+    "s2026_2Q",
+    "n2Q26"
+  ],
+  "groups": [
+    [
+      "w11",
+      "s2025_1Q",
+      "n1Q25"
+    ],
+    [
+      "s2025_2Q",
+      "n2Q25",
+      "w9"
+    ],
+    [
+      "n3Q25",
+      "w7",
+      "s2025_3Q"
+    ],
+    [
+      "b0",
+      "w15",
+      "w13"
+    ],
+    [
+      "s2024_2Q",
+      "s2024_3Q",
+      "s2024_4Q"
+    ],
+    [
+      "n2Q24",
+      "n3Q24",
+      "n4Q24"
+    ]
+  ],
+  "files": [
+    {
+      "key": "w3",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004111&saveFileNm=202605191016105790.pdf&fileSeq=0",
+      "sha256": "ce403277e1bf099bfed5ccbf65447a76dead99eda446d2277d4eb9d2f94fbdfe",
+      "pages": 5
+    },
+    {
+      "key": "s2026_1Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2026/2026_1Q_conference_kor.pdf",
+      "sha256": "629eb49c47b483be1d73ce5f1560f9570e347492e341d1713a5827cd50f46d59",
+      "pages": 5
+    },
+    {
+      "key": "n1Q26",
+      "url": "https://www.navercorp.com/api/article/read/0ce4e7c3-c1ab-4628-9848-baecc3cfcf86/1Q26_Naver_Earnings_KOR_vF.pdf",
+      "sha256": "3f97d56eb7e9f6f27c3dbdf117684d84b3edef0920373375f51eeabf3a0feeef",
+      "pages": 5
+    },
+    {
+      "key": "w1",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000004517&saveFileNm=202607240610277770.pdf&fileSeq=0",
+      "sha256": "09588cca649d979a85709b189e3e34e87d30b9fceb40dfb0f4709c2ea5dbb0eb",
+      "pages": 5
+    },
+    {
+      "key": "s2026_2Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2026/2026_2Q_conference_kor.pdf",
+      "sha256": "481ff0158bbd94c8ad8f82c6a1db58c850159bbc8f2dfbb34afa78cde3111f3b",
+      "pages": 5
+    },
+    {
+      "key": "n2Q26",
+      "url": "https://www.navercorp.com/api/article/read/a769655e-43a9-4be8-8e78-d091981b1803/2Q26_Naver_Earnings_KOR_vF.pdf",
+      "sha256": "0a536654d0e63556d7426749b3c77c61da865ceadb8da5fc60ddb55759d90e46",
+      "pages": 5
+    },
+    {
+      "key": "w11",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003303&saveFileNm=202504280742430320.pdf&fileSeq=0",
+      "sha256": "1bc8191ef8b76f2d994ae804c628dc56133eb67d6416d6c3125cccf543c68422",
+      "pages": 5
+    },
+    {
+      "key": "s2025_1Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2025/2025_1Q_conference_kor.pdf",
+      "sha256": "640f16bcbfacfb519c10c37cdbd7f415739d049423517965474755f6942e4b82",
+      "pages": 3
+    },
+    {
+      "key": "n1Q25",
+      "url": "https://www.navercorp.com/api/article/read/773a38a8-a7e1-418a-88bf-51af663a3c6a/1Q25_Naver_Earnings_Kor_vF.pdf",
+      "sha256": "91cf67318cc49ffe0f0439255a38fba1c6ff1007e53eb07591acadb2cd983477",
+      "pages": 4
+    },
+    {
+      "key": "s2025_2Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2025/2025_2Q_conference_kor.pdf",
+      "sha256": "418b375ae3d54132d9f215937e95195ea4734c321ac410c2bb40e753e04ba488",
+      "pages": 3
+    },
+    {
+      "key": "n2Q25",
+      "url": "https://www.navercorp.com/api/article/read/c9e603c1-3774-40dd-a6fe-46c2f9994879/2Q25_Naver_Earnings_Kor_vF.pdf",
+      "sha256": "023a83b63cb6dcb54b5a2c804a02a692322eec3711dbd88efa4f55bca1c65960",
+      "pages": 4
+    },
+    {
+      "key": "w9",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003698&saveFileNm=202507250250124350.pdf&fileSeq=0",
+      "sha256": "289108eb8243bc8d4c15e440a0807bf085ecd9a888cc4c744d3178dc860f87c3",
+      "pages": 5
+    },
+    {
+      "key": "n3Q25",
+      "url": "https://www.navercorp.com/api/article/read/8f146078-3fcc-42a3-9112-d3bc7ee161ba/3Q25_Naver_Earnings_KOR.pdf",
+      "sha256": "2103dbe93567e94c3fc6a85f9f7da7cc0af48eaa9dccf1283995ac16fe358ded",
+      "pages": 4
+    },
+    {
+      "key": "w7",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003804&saveFileNm=202510290226130830.pdf&fileSeq=0",
+      "sha256": "76c43fd433441e1cc61bd15532e4040d9e7d2dd6995bbeb574d9fa08991b9632",
+      "pages": 5
+    },
+    {
+      "key": "s2025_3Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2025/2025_3Q_conference_kor.pdf",
+      "sha256": "4171272e07dabbfa104fe2d1af2a6abc71edefc682fc7d8b103571192f37cca0",
+      "pages": 3
+    },
+    {
+      "key": "b0",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003124&saveFileNm=202502040631437820.pdf&fileSeq=0",
+      "sha256": "0007f7cf9712b1d018bfcd03d70ff28727e6c3f89b354635f04b96e520b2b986",
+      "pages": 5
+    },
+    {
+      "key": "w15",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003125&saveFileNm=202502040632217510.pdf&fileSeq=0",
+      "sha256": "771924db7f03ac573e7055996c571ff9946987f8bbf23f0bf1adb49df8f8bbbb",
+      "pages": 3
+    },
+    {
+      "key": "w13",
+      "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003131&saveFileNm=202502070244403470.pdf&fileSeq=0",
+      "sha256": "096baa3958f2458e8aff257251f1a918ceeab8c303076fa9f48fbec586d89e94",
+      "pages": 4
+    },
+    {
+      "key": "s2024_2Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2024/2024_2Q_conference_kor.pdf",
+      "sha256": "07eda5c5913e409d29f82be775ebf1f45aa24e1d759710b130414cf4ea7d2c89",
+      "pages": 3
+    },
+    {
+      "key": "s2024_3Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2024/2024_3Q_conference_kor.pdf",
+      "sha256": "1bcd023cf6e184f4e813286031f9c585cb7a33f994c4bc51f6f1cb81452516a3",
+      "pages": 4
+    },
+    {
+      "key": "s2024_4Q",
+      "url": "https://images.samsung.com/kdp/ir/events/2024/2024_4Q_conference_kor.pdf",
+      "sha256": "dfcbb562d8ca2d0c475a18e1ac6390deb8a71ed5cdfff5efea2de6bca4f9d5da",
+      "pages": 5
+    },
+    {
+      "key": "n2Q24",
+      "url": "https://www.navercorp.com/api/article/read/f847b389-758b-41c1-818f-dac3a999f7f0/2Q24_Naver_Earnings_Kor_vF.pdf",
+      "sha256": "db437fb079227fd0cfecdeb109751458c3951bca1cec6f128507637c75a8ce1e",
+      "pages": 4
+    },
+    {
+      "key": "n3Q24",
+      "url": "https://www.navercorp.com/api/article/read/1da99ebf-f235-4a99-95ad-b04dec686751/3Q24_Naver_Earnings_Kor_vF.pdf",
+      "sha256": "a224d809b8747cff8443fef5593c38bc57de61d9ff38159179293cf8e85cb1b9",
+      "pages": 5
+    },
+    {
+      "key": "n4Q24",
+      "url": "https://www.navercorp.com/api/article/read/f06ed790-683a-4463-aa75-7ea2127c4c04/4Q24_Naver_Earnings_KOR_vF.pdf",
+      "sha256": "a196db1524c785561b3b267ff367af80650f8988c9baa14d5468a4c115cb5bfe",
+      "pages": 3
+    }
+  ]
+}
