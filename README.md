@@ -1,6 +1,10 @@
-# 기업 여신 서류 접수 · 병합 문서 경계 탐지
+# 기업 여신 서류 접수 · PDF 분할에서 모의 전산 등록까지
 
-**진행 현황** 1~19단계 제출본을 검증했다. [등록 정책](rules/registration.py)과 [로컬 HTTP 실험](records/19/http.json)에서 합성 접수 F01 저장 직후 응답을 끊고 수신 서버를 재시작했다. 등록 요청 1회와 조회 1회로 복구했다. 동시 요청 8회에도 등록번호 1개와 DB 1행만 생성됐다. 다음 실습은 [20단계 회귀 테스트 작성](notebooks/20-policy-tests.ipynb)이다.
+**네 문서의 번호가 모두 일치했지만 기업을 잘못 등록했다.** 합성 H07의 기업번호 831207이 네 번 모두 331207로 인식됐다. 문서 간 일치만으로 오독을 찾지 못해 숫자 전용 판독을 추가했다. 새 합성 PDF 8건에서 정상 통과는 1건에서 4건으로 늘고 잘못 통과한 건은 2건에서 0건으로 줄었다. 같은 표 구조를 사용한 소규모 결과다. 실제 고객 자료와 금융기관 전산 연동은 검증하지 않았다.
+
+[통합 실험·재현 명령](docs/intake-results.md) · [첫 실패 기록](records/21/results.json) · [후속 8건](records/21/number/results.json) · [20단계 사용자 pytest](tests/test_registration_policy.py)
+
+**진행 현황** 1~20단계 제출본을 검증했다. [등록 정책](rules/registration.py)과 [로컬 HTTP 실험](records/19/http.json)에서 합성 접수 F01 저장 직후 응답을 끊고 수신 서버를 재시작했다. 등록 요청 1회와 조회 1회로 복구했다. 동시 요청 8회에도 등록번호 1개와 DB 1행만 생성됐다.
 
 [18단계 검수](rules/packet_review.py)는 중복 신청서와 이전 검사 결과를 차단하고 [17단계 날짜 규칙](rules/intake_dates.py)은 서울 최초 접수일을 사용한다. [16단계 합성 평가](records/16/holdout/results.json)에서는 세 항목 대조로 보류 대상 12건 중 잘못 통과한 건이 8건에서 0건으로 줄었다. 정상 12건 중 6건도 보류했고 두 문서가 같은 글자를 오독한 사례가 남아 있다. 무인 등록을 채택하지 않았다. 실금융 문서의 전체 처리나 외부 기관 전산 연동은 검증하지 않았다.
 
@@ -559,8 +563,21 @@ python -m tools.registration_report registration-check-19.html
 python -m unittest discover -s tests -p 'test_registration_http.py'
 ```
 
-## 20단계 등록 정책 회귀 테스트 · 사용자 구현 대기
+## 20단계 등록 정책 회귀 테스트
 
 [오프라인 CPU 노트북](notebooks/20-policy-tests.ipynb)에서 [테스트 세 개](templates/registration_policy_tests.py)를 직접 작성한다. [합성 입력](tools/registration_examples.py)과 사용자 등록 코드를 포함했다. 메모리 SQLite를 사용하며 별도 서버는 필요 없다. pytest가 없으면 Python으로 세 함수를 호출하고 검사 방식도 기록한다.
 
 Codex가 [임시 테스트](records/20/codex_smoke.json)로 원본 통과와 응답 유실 직후 재전송, 다른 버전 영수증 수용, 검수 버전 무시의 세 결함 검출을 확인했다. DB 행 수와 최종 상태만 검사하는 약한 테스트는 첫 결함을 놓쳐 제출 검사에서 거부됐다. 검증한 임시 코드는 사용자 작성분에 포함하지 않는다. 노트북 생성은 nbformat 설치 후 `python -m tools.build_policy_tests`로 재현할 수 있다.
+
+### 20단계 사용자 제출본 검증
+
+사용자가 작성한 [세 테스트](tests/test_registration_policy.py)와 [제출 원본](records/20/submission.json)을 그대로 보존했다. Codex가 소스 4개 해시를 대조하고 새 커널에서 pytest로 실행했다. 원본 세 테스트는 통과했다. 조회 없이 재전송한 복사본은 응답 유실·영수증 불일치 검사에서 실패했다. 다른 버전 영수증을 허용한 복사본은 영수증 불일치 검사, 검수 버전을 무시한 복사본은 전송 차단 검사에서 실패했다. 검사 결과 전체가 제출본과 일치했다. 원본 DB 행 수 외에 등록 요청 횟수와 처리 순서를 확인해 최종 행 수만으로 알 수 없는 오류를 잡았다.
+
+```sh
+python -m pytest tests/test_registration_policy.py -q
+python -m tools.recheck_policy_tests
+```
+
+## 21단계 PDF 통합 개발 시험 · Codex 실행
+
+[분할·분류·추출·검수](serving/intake.py) → [기업번호 재판독](serving/numeric_review.py) → [모의 등록 및 복구](serving/dispatch.py)를 연결했다. [1차 사전 계획](docs/intake-protocol.md)과 [후속 판독 계획](docs/number-protocol.md), [평가 결과와 실행 환경](docs/intake-results.md)을 구분했다. 제공한 ZIP의 intake-21.html에서 최초 오답과 사후 재현을 비교할 수 있다. 실제 재실행은 문서의 tools.run_intake 명령을 사용한다.
