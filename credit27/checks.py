@@ -11,8 +11,7 @@ from time import perf_counter
 
 from PIL import Image
 from rapidfuzz.distance import Levenshtein
-from serving.application_cells import re
-import subprocessad_cell
+from serving.application_cells import read_cell
 
 
 def cases(root):
