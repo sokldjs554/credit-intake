@@ -1,0 +1,852 @@
+{
+  "split": "dev",
+  "forms": {
+    "totals": {
+      "native": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "exact": 3,
+        "spans": 12,
+        "kind": 12,
+        "held": 0,
+        "joint": 12,
+        "f1": 1.0
+      },
+      "ocr": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 1,
+        "exact": 2,
+        "spans": 10,
+        "kind": 10,
+        "held": 2,
+        "joint": 9,
+        "f1": 0.9412
+      },
+      "fused": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "exact": 3,
+        "spans": 12,
+        "kind": 12,
+        "held": 0,
+        "joint": 12,
+        "f1": 1.0
+      },
+      "int8": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9,
+        "exact": 0,
+        "spans": 0,
+        "f1": 0.0
+      },
+      "every": {
+        "tp": 9,
+        "fp": 19,
+        "fn": 0,
+        "exact": 0,
+        "spans": 7,
+        "f1": 0.4865
+      }
+    },
+    "packets": [
+      {
+        "keys": [
+          "f150",
+          "f151",
+          "f175",
+          "f156"
+        ],
+        "truth": [
+          [
+            1,
+            8,
+            "consent"
+          ],
+          [
+            9,
+            17,
+            "consent"
+          ],
+          [
+            18,
+            18,
+            "consent"
+          ],
+          [
+            19,
+            19,
+            "other"
+          ]
+        ],
+        "predictions": {
+          "eligible_for_registration": false,
+          "native": [
+            "consent",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            "other"
+          ],
+          "ocr": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            "other"
+          ],
+          "fused": [
+            "consent",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "consent",
+            "other"
+          ],
+          "reasons": [
+            "native",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "native_and_ocr",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "no_title",
+            "native_and_ocr",
+            "native_and_ocr"
+          ]
+        },
+        "logits": [
+          -0.4874825179576874,
+          -0.42540591955184937,
+          -0.4242790937423706,
+          -0.466350793838501,
+          -0.5079031586647034,
+          -0.5052759051322937,
+          -0.43111422657966614,
+          -0.38950446248054504,
+          -0.47640421986579895,
+          -0.44452789425849915,
+          -0.45120325684547424,
+          -0.5006105303764343,
+          -0.47125834226608276,
+          -0.5121689438819885,
+          -0.5115019083023071,
+          -0.3887670338153839,
+          -0.3998272716999054,
+          -0.42817965149879456
+        ],
+        "gate": "review",
+        "scores": {
+          "native": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "ocr": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 3,
+            "held": 1,
+            "joint": 3
+          },
+          "fused": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "int8": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "exact": 0,
+            "spans": 0
+          },
+          "every": {
+            "tp": 3,
+            "fp": 15,
+            "fn": 0,
+            "exact": 0,
+            "spans": 2
+          }
+        }
+      },
+      {
+        "keys": [
+          "f246",
+          "f310",
+          "f324",
+          "f335"
+        ],
+        "truth": [
+          [
+            1,
+            2,
+            "other"
+          ],
+          [
+            3,
+            3,
+            "other"
+          ],
+          [
+            4,
+            4,
+            "other"
+          ],
+          [
+            5,
+            6,
+            "other"
+          ]
+        ],
+        "predictions": {
+          "eligible_for_registration": false,
+          "native": [
+            "other",
+            null,
+            "other",
+            "other",
+            "other",
+            null
+          ],
+          "ocr": [
+            "other",
+            null,
+            "other",
+            null,
+            "other",
+            null
+          ],
+          "fused": [
+            "other",
+            null,
+            "other",
+            "other",
+            "other",
+            null
+          ],
+          "reasons": [
+            "native_and_ocr",
+            "no_title",
+            "native_and_ocr",
+            "native",
+            "native_and_ocr",
+            "no_title"
+          ]
+        },
+        "logits": [
+          -0.4522998631000519,
+          -0.4749701917171478,
+          -0.5067467093467712,
+          -0.45166850090026855,
+          -0.41941139101982117
+        ],
+        "gate": "review",
+        "scores": {
+          "native": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "ocr": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 1,
+            "exact": 0,
+            "spans": 2,
+            "kind": 3,
+            "held": 1,
+            "joint": 2
+          },
+          "fused": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "int8": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "exact": 0,
+            "spans": 0
+          },
+          "every": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 0,
+            "exact": 0,
+            "spans": 2
+          }
+        }
+      },
+      {
+        "keys": [
+          "f344",
+          "f346",
+          "f347",
+          "f354"
+        ],
+        "truth": [
+          [
+            1,
+            1,
+            "application"
+          ],
+          [
+            2,
+            2,
+            "application"
+          ],
+          [
+            3,
+            5,
+            "application"
+          ],
+          [
+            6,
+            6,
+            "application"
+          ]
+        ],
+        "predictions": {
+          "eligible_for_registration": false,
+          "native": [
+            "application",
+            "application",
+            "application",
+            null,
+            null,
+            "application"
+          ],
+          "ocr": [
+            "application",
+            "application",
+            "application",
+            null,
+            null,
+            "application"
+          ],
+          "fused": [
+            "application",
+            "application",
+            "application",
+            null,
+            null,
+            "application"
+          ],
+          "reasons": [
+            "native_and_ocr",
+            "native_and_ocr",
+            "native_and_ocr",
+            "no_title",
+            "no_title",
+            "native_and_ocr"
+          ]
+        },
+        "logits": [
+          -0.4264676570892334,
+          -0.4557071030139923,
+          -0.4608004093170166,
+          -0.512933075428009,
+          -0.5458157062530518
+        ],
+        "gate": "review",
+        "scores": {
+          "native": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "ocr": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "fused": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "exact": 1,
+            "spans": 4,
+            "kind": 4,
+            "held": 0,
+            "joint": 4
+          },
+          "int8": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "exact": 0,
+            "spans": 0
+          },
+          "every": {
+            "tp": 3,
+            "fp": 2,
+            "fn": 0,
+            "exact": 0,
+            "spans": 3
+          }
+        }
+      }
+    ]
+  },
+  "statements": {
+    "totals": {
+      "bank": {
+        "native": {
+          "correct": 6,
+          "wrong": 0,
+          "hold": 0,
+          "complete": 2
+        },
+        "ocr": {
+          "correct": 5,
+          "wrong": 0,
+          "hold": 1,
+          "complete": 1
+        },
+        "confirmed": {
+          "correct": 5,
+          "wrong": 0,
+          "hold": 1,
+          "complete": 1
+        }
+      },
+      "group": {
+        "native": {
+          "correct": 6,
+          "wrong": 0,
+          "hold": 0,
+          "complete": 2
+        },
+        "ocr": {
+          "correct": 6,
+          "wrong": 0,
+          "hold": 0,
+          "complete": 2
+        },
+        "confirmed": {
+          "correct": 6,
+          "wrong": 0,
+          "hold": 0,
+          "complete": 2
+        },
+        "tuned": {
+          "correct": 4,
+          "wrong": 2,
+          "hold": 0,
+          "complete": 0
+        }
+      }
+    },
+    "documents": [
+      {
+        "key": "GS8",
+        "prediction": {
+          "eligible_for_registration": false,
+          "fields": {
+            "영업수익": {
+              "box": [
+                251.13720703125,
+                108.1407699584961,
+                275.9535217285156,
+                135.21205139160156
+              ],
+              "native": "656.6",
+              "reason": "agreement_review_only",
+              "ocr": "656.6",
+              "confirmed": "656.6"
+            },
+            "이자수익": {
+              "box": [
+                251.6209716796875,
+                126.8360824584961,
+                275.5917663574219,
+                153.90736389160156
+              ],
+              "native": "535.9",
+              "reason": "unreadable_ocr",
+              "ocr": null,
+              "confirmed": null
+            },
+            "영업비용": {
+              "box": [
+                252.09730529785156,
+                201.6222686767578,
+                275.1338195800781,
+                228.6935577392578
+              ],
+              "native": "455.1",
+              "reason": "agreement_review_only",
+              "ocr": "455.1",
+              "confirmed": "455.1"
+            }
+          }
+        },
+        "tuned": null,
+        "scores": {
+          "native": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "ocr": [
+            "correct",
+            "hold",
+            "correct"
+          ],
+          "confirmed": [
+            "correct",
+            "hold",
+            "correct"
+          ]
+        }
+      },
+      {
+        "key": "GS9",
+        "prediction": {
+          "eligible_for_registration": false,
+          "fields": {
+            "영업수익": {
+              "box": [
+                250.65969848632812,
+                108.1407699584961,
+                275.9153137207031,
+                135.21205139160156
+              ],
+              "native": "613.3",
+              "reason": "agreement_review_only",
+              "ocr": "613.3",
+              "confirmed": "613.3"
+            },
+            "이자수익": {
+              "box": [
+                250.17677307128906,
+                126.8360824584961,
+                276.5448913574219,
+                153.90736389160156
+              ],
+              "native": "494.6",
+              "reason": "agreement_review_only",
+              "ocr": "494.6",
+              "confirmed": "494.6"
+            },
+            "영업비용": {
+              "box": [
+                249.8173065185547,
+                201.6222686767578,
+                276.78302001953125,
+                228.6935577392578
+              ],
+              "native": "442.9",
+              "reason": "agreement_review_only",
+              "ocr": "442.9",
+              "confirmed": "442.9"
+            }
+          }
+        },
+        "tuned": null,
+        "scores": {
+          "native": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "ocr": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "confirmed": [
+            "correct",
+            "correct",
+            "correct"
+          ]
+        }
+      },
+      {
+        "key": "b1",
+        "prediction": {
+          "eligible_for_registration": false,
+          "fields": {
+            "순영업수익": {
+              "box": [
+                171.9600067138672,
+                147.49000549316406,
+                196.8360137939453,
+                156.85000610351562
+              ],
+              "native": "2549",
+              "reason": "agreement_review_only",
+              "ocr": "2549",
+              "confirmed": "2549"
+            },
+            "이자이익": {
+              "box": [
+                171.9600067138672,
+                163.9393768310547,
+                196.83920288085938,
+                173.32432556152344
+              ],
+              "native": "2198",
+              "reason": "agreement_review_only",
+              "ocr": "2198",
+              "confirmed": "2198"
+            },
+            "비이자이익": {
+              "box": [
+                180.0,
+                180.4399871826172,
+                196.86000061035156,
+                189.79998779296875
+              ],
+              "native": "351",
+              "reason": "agreement_review_only",
+              "ocr": "351",
+              "confirmed": "351"
+            }
+          }
+        },
+        "tuned": {
+          "순영업수익": {
+            "value": 2949,
+            "box": [
+              172.5,
+              146.07142857142858,
+              196.42857142857144,
+              160.0
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2198,
+            "box": [
+              172.5,
+              162.14285714285717,
+              196.42857142857144,
+              176.07142857142858
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 351,
+            "box": [
+              180.35714285714286,
+              178.57142857142858,
+              196.07142857142858,
+              192.5
+            ],
+            "reason": "review_only"
+          }
+        },
+        "scores": {
+          "native": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "ocr": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "confirmed": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "tuned": [
+            "wrong",
+            "correct",
+            "correct"
+          ]
+        }
+      },
+      {
+        "key": "b5",
+        "prediction": {
+          "eligible_for_registration": false,
+          "fields": {
+            "순영업수익": {
+              "box": [
+                169.27000427246094,
+                147.49000549316406,
+                194.14601135253906,
+                156.85000610351562
+              ],
+              "native": "2551",
+              "reason": "agreement_review_only",
+              "ocr": "2551",
+              "confirmed": "2551"
+            },
+            "이자이익": {
+              "box": [
+                169.27000427246094,
+                163.9393768310547,
+                194.14920043945312,
+                173.32432556152344
+              ],
+              "native": "2219",
+              "reason": "agreement_review_only",
+              "ocr": "2219",
+              "confirmed": "2219"
+            },
+            "비이자이익": {
+              "box": [
+                177.30999755859375,
+                180.4399871826172,
+                194.1699981689453,
+                189.79998779296875
+              ],
+              "native": "332",
+              "reason": "agreement_review_only",
+              "ocr": "332",
+              "confirmed": "332"
+            }
+          }
+        },
+        "tuned": {
+          "순영업수익": {
+            "value": 2001,
+            "box": [
+              169.64285714285717,
+              146.07142857142858,
+              193.57142857142858,
+              160.0
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2219,
+            "box": [
+              169.64285714285717,
+              162.14285714285717,
+              193.92857142857144,
+              176.07142857142858
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 332,
+            "box": [
+              177.85714285714286,
+              178.57142857142858,
+              193.57142857142858,
+              192.5
+            ],
+            "reason": "review_only"
+          }
+        },
+        "scores": {
+          "native": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "ocr": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "confirmed": [
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "tuned": [
+            "wrong",
+            "correct",
+            "correct"
+          ]
+        }
+      }
+    ]
+  }
+}
