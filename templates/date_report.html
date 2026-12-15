@@ -1,0 +1,67 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>만료일 검수 | 기업 여신 서류 접수 17</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1040px;padding:2rem 4%;background:#fffbf3;color:#251846;font:16px/1.55 system-ui,sans-serif;word-break:keep-all}
+header,nav,.split,.entry{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:2px solid;padding-bottom:12px;font-size:14px}h1{font:700 clamp(26px,4vw,44px)/1.22 serif;letter-spacing:-.04em;margin:26px 0 10px}
+p{margin:10px 0 20px}button,select{font:inherit;border:1px solid #b1a0ce;color:#3a1a6a;background:white;border-radius:7px;padding:10px;cursor:pointer;max-width:100%}
+nav{justify-content:flex-start}button[aria-pressed=true]{background:#492483;color:white;border-color:#492483}
+#clock{padding:15px 0;font-weight:650}article{flex:1;padding:18px 20px;background:#f0eaff;border-top:3px solid #7033bd}
+article.bad{background:#ffe9d7;color:#842c00;border-color:#d8590a}article b{display:block;font-size:24px;margin:4px 0}article div{font-size:14px}
+h2{margin:20px 0 8px;font-size:21px}#source,.block{background:white;border:1px solid #e6dafa;padding:6px 16px}
+.entry{border-bottom:1px solid #ede5f6;padding:8px 0}.entry:last-child{border:0}.entry b{font-size:15px}.hot{color:#a43700}
+#explain{color:#502189;font-weight:600;margin:13px 0}footer{font-size:14px;border-top:1px solid;padding-top:14px;margin-top:24px}
+#packet{width:100%;margin:6px 0 12px}#result{padding:12px 0;font-weight:650}
+.split{align-items:stretch}small{font-size:14px}select{background:#fff}section{margin-bottom:30px}
+@media(max-width:650px){body{font-size:14px;padding:16px 4%}nav{gap:5px}button,select{padding:9px 7px}article{padding:10px;min-width:0}article b{font-size:20px}article div{font-size:13px}#source,.block{padding:4px 10px}.entry{gap:3px}h2{font-size:19px}#group{width:100%}header{gap:3px}}
+</style>
+<header><b>기업 여신 서류 접수　/　17</b><span>합성 데이터 · 저장된 Python 판정</span></header>
+<h1>접수가 1초 늦어지면 어떤 서류가 만료될까?</h1>
+<p>같은 서류를 서울 자정 직전과 직후에 각각 처음 접수했다고 가정합니다. 이미 접수된 건은 다시 열어도 최초 접수일을 유지합니다.</p>
+<section>
+<nav><select aria-label="날짜 경계와 조건" id="group"></select>
+<button data-p="before">자정 1초 전</button><button data-p="at">자정 정각</button><button data-p="later">오전 9시</button></nav>
+<div id="clock"></div>
+<div class="split" id="cards" aria-live="polite"></div>
+<div id="explain"></div>
+<div id="source"></div>
+<p><small>날짜 경계 4개 × 조건 8개 × 접수 시각 3개로 만든 96개 입력입니다. UTC 날짜를 쓴 경우 잘못 통과 4회, 불필요 보류 20회였습니다. 서울 날짜를 쓴 경우 두 오류 모두 0회였습니다.</small></p>
+</section>
+<section>
+<h2>다섯 서류를 함께 검수하면</h2>
+<p>14·16·17단계 코드를 연결한 모의 접수 11건입니다. 서울 최초 접수일은 모두 2026년 12월 15일입니다.</p>
+<select aria-label="다섯 서류 접수 시나리오" id="packet"></select>
+<div class="block"><div id="result" aria-live="polite"></div><div id="values"></div></div>
+</section>
+<footer>실제 금융기관의 심사 규정과 무관한 프로젝트 예시입니다. 신청서와 등록증 기업 정보는 합성 OCR 기록을 사용하고 나머지 값은 직접 구성했습니다. 이 파일은 OCR, 실시간 추론, 등록 요청을 실행하지 않습니다.</footer>
+<script>
+const data=/*RECORDS*/,el=id=>document.getElementById(id),labels={application:'신청일',financial:'결산일',tax:'증명서 유효기간',account:'거래기간',request:'신청금액',company:'기업 정보',sales:'매출 단위',financial_id:'재무제표 기업번호',holder:'예금주',account_id:'거래내역 기업번호'};
+const node=(tag,s,c='')=>{let a=document.createElement(tag);a.textContent=s;a.className=c;return a};
+function line(target,key,text,hot){let a=node('div',key,'entry'+(hot?' hot':''));a.append(node('b',text));el(target).append(a)}
+const explain=arr=>arr.map(k=>labels[k]).join(' · ')||'위반 사항 없음';
+const pretty=v=>v??'누락';
+function dates(id,f,issues){
+for(const [k,t] of [['application',f.applied],['financial',f.closed],['tax',f.issued+' ~ '+pretty(f.expires)],['account',f.start+' ~ '+f.end]])line(id,labels[k],pretty(t),issues.includes(k))}
+for(const r of data.rows.filter(r=>r.phase==='at'))el('group').add(new Option(r.seoul_day+' · '+r.case,r.group));
+let phase='at';
+function update(){
+const r=data.rows.find(x=>x.group===el('group').value&&x.phase===phase);
+document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===phase));
+el('clock').replaceChildren(node('div','최초 접수 UTC　'+r.received_at.slice(0,19).replace('T',' ')),node('div','서울 접수 시각　'+r.seoul_day+' '+({before:'23:59:59',at:'00:00:00',later:'09:00:00'})[phase]));
+el('cards').replaceChildren();
+for(const [k,t,d] of [['utc','UTC 날짜 적용',r.received_at.slice(0,10)],['seoul','서울 날짜 적용',r.seoul_day]]){
+let wrong=JSON.stringify(r[k])!==JSON.stringify(r.expected);
+let a=node('article',t,wrong?'bad':'');
+a.append(node('div',d),node('b',r[k].length?'보류':'규칙 충족'),node('div',explain(r[k])));el('cards').append(a)}
+el('explain').textContent='예상 판정　'+(r.expected.length?'보류 · '+explain(r.expected):'규칙 충족')+(r.utc.length!==r.seoul.length?'　/　기준 날짜에 따라 판정이 달라집니다.':'');
+el('source').replaceChildren();dates('source',r.fields,[...r.utc,...r.seoul])}
+el('group').onchange=update;document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{phase=b.dataset.p;update()});update();
+data.samples.forEach((r,i)=>el('packet').add(new Option((i+1)+'　'+r.case,i)));
+function packet(){
+const r=data.samples[el('packet').value],f=r.inputs,ref=data.reference[r.pair];
+el('result').textContent=r.issues.length?'보류　'+explain(r.issues):'규칙 충족';
+el('values').replaceChildren();
+for(const [k,n,v] of [['company','신청서와 등록증',ref.application['기업번호']+' ↔ '+ref.registration['기업번호']],['request','신청금액',f.request],['sales','매출액',f.sales],['financial_id','재무제표 기업번호',f.fin_id],['account_id','거래내역 기업번호',f.bank_id],['holder','신청 상호와 예금주',ref.application['상호']+' ↔ '+pretty(f.holder)]])line('values',n,pretty(v),r.issues.includes(k));
+dates('values',f,r.issues)}
+el('packet').onchange=packet;packet();
+</script></html>

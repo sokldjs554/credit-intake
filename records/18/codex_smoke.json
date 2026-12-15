@@ -1,0 +1,107 @@
+{
+  "stage": "packet-review-v1",
+  "synthetic": true,
+  "source_sha256": "b2c666d61913a8b164acb50387a70315b323881ec9dfb45bc5150d6dfe3ff78f",
+  "stage17_sha256": "1f02e55fef4046c87e5763190bb0de99b8da2bcd4a4a745eb28d23af07ed78bb",
+  "tests": 44,
+  "rows": [
+    {
+      "case": "만료 당일",
+      "state": "ready",
+      "issues": []
+    },
+    {
+      "case": "만료 전날까지 유효",
+      "state": "needs_review",
+      "issues": [
+        "field:tax"
+      ]
+    },
+    {
+      "case": "결산일 오류",
+      "state": "needs_review",
+      "issues": [
+        "field:financial"
+      ]
+    },
+    {
+      "case": "신청일 미래와 거래기간 역전",
+      "state": "needs_review",
+      "issues": [
+        "field:application",
+        "field:account"
+      ]
+    },
+    {
+      "case": "등록증 기업번호 불일치",
+      "state": "needs_review",
+      "issues": [
+        "field:company"
+      ]
+    },
+    {
+      "case": "매출 단위 누락",
+      "state": "needs_review",
+      "issues": [
+        "field:sales"
+      ]
+    },
+    {
+      "case": "다른 기업 재무제표",
+      "state": "needs_review",
+      "issues": [
+        "field:financial_id"
+      ]
+    },
+    {
+      "case": "예금주 다름",
+      "state": "needs_review",
+      "issues": [
+        "field:holder"
+      ]
+    },
+    {
+      "case": "거래내역 기업번호 누락",
+      "state": "needs_review",
+      "issues": [
+        "field:account_id"
+      ]
+    },
+    {
+      "case": "신청금액 0원과 만료일 누락",
+      "state": "needs_review",
+      "issues": [
+        "field:request",
+        "field:tax"
+      ]
+    },
+    {
+      "case": "발급 당일과 매출 0원",
+      "state": "ready",
+      "issues": []
+    },
+    {
+      "case": "신청서 중복",
+      "state": "needs_review",
+      "issues": [
+        "duplicate:application"
+      ]
+    },
+    {
+      "case": "격리 후 이전 결과",
+      "state": "needs_review",
+      "issues": [
+        "stale"
+      ]
+    },
+    {
+      "case": "격리 후 새 검사",
+      "state": "ready",
+      "issues": []
+    }
+  ],
+  "actor": "Codex smoke test only, no user submission",
+  "stale_revision_bug_rejected": true,
+  "blank_zip_created": false,
+  "notebook_sha256": "39f04e9d6f64c48c5d5febc5dd180063fd0f34fb1d063afc019f2997e24910f8"
+}

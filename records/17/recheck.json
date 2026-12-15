@@ -1,0 +1,2202 @@
+{
+  "synthetic": true,
+  "submission_sha256": "1f02e55fef4046c87e5763190bb0de99b8da2bcd4a4a745eb28d23af07ed78bb",
+  "tests": 35,
+  "scenarios": 11,
+  "satisfied": 2,
+  "variants": 96,
+  "groups": 32,
+  "wrong_dates": 0,
+  "utc": {
+    "false_pass": 4,
+    "false_hold": 20,
+    "exact": 72
+  },
+  "seoul": {
+    "false_pass": 0,
+    "false_hold": 0,
+    "exact": 96
+  },
+  "rows": [
+    {
+      "group": "B1-1",
+      "case": "만료",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-02-28",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-1",
+      "case": "만료",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-02-28",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "tax"
+      ],
+      "utc": [],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-1",
+      "case": "만료",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-02-28",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-2",
+      "case": "발급",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-2",
+      "case": "발급",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-2",
+      "case": "발급",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-3",
+      "case": "신청",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "application"
+      ],
+      "utc": [
+        "application"
+      ],
+      "seoul": [
+        "application"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-3",
+      "case": "신청",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [
+        "application"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-3",
+      "case": "신청",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-4",
+      "case": "결산",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-02-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "financial"
+      ],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [
+        "financial"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-4",
+      "case": "결산",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-02-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-4",
+      "case": "결산",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-02-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-5",
+      "case": "거래 종료",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "account"
+      ],
+      "utc": [
+        "account"
+      ],
+      "seoul": [
+        "account"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-5",
+      "case": "거래 종료",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-5",
+      "case": "거래 종료",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-6",
+      "case": "동시 위반",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-02-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-6",
+      "case": "동시 위반",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-02-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-6",
+      "case": "동시 위반",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-02-29",
+        "closed": "2024-02-29",
+        "issued": "2024-02-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-02-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-7",
+      "case": "유효",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-7",
+      "case": "유효",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-7",
+      "case": "유효",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": "2024-01-29",
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-01-29",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-8",
+      "case": "결측과 역전",
+      "phase": "before",
+      "received_at": "2024-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": null,
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-03-05",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-28",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-02-28"
+    },
+    {
+      "group": "B1-8",
+      "case": "결측과 역전",
+      "phase": "at",
+      "received_at": "2024-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": null,
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-03-05",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B1-8",
+      "case": "결측과 역전",
+      "phase": "later",
+      "received_at": "2024-02-29T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-29",
+        "closed": null,
+        "issued": "2024-01-29",
+        "expires": "2024-03-05",
+        "start": "2024-03-05",
+        "end": "2024-01-29"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-1",
+      "case": "만료",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-02-29",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-1",
+      "case": "만료",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-02-29",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-1",
+      "case": "만료",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-02-29",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-2",
+      "case": "발급",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-2",
+      "case": "발급",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-2",
+      "case": "발급",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-3",
+      "case": "신청",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "application"
+      ],
+      "utc": [
+        "application"
+      ],
+      "seoul": [
+        "application"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-3",
+      "case": "신청",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [
+        "application"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-3",
+      "case": "신청",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-4",
+      "case": "결산",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-03-01",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "financial"
+      ],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [
+        "financial"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-4",
+      "case": "결산",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-03-01",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-4",
+      "case": "결산",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-03-01",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-5",
+      "case": "거래 종료",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "account"
+      ],
+      "utc": [
+        "account"
+      ],
+      "seoul": [
+        "account"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-5",
+      "case": "거래 종료",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-5",
+      "case": "거래 종료",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-6",
+      "case": "동시 위반",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-03-01",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-6",
+      "case": "동시 위반",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-03-01",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-6",
+      "case": "동시 위반",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-03-01",
+        "closed": "2024-03-01",
+        "issued": "2024-03-01",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-03-01"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-7",
+      "case": "유효",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-7",
+      "case": "유효",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-7",
+      "case": "유효",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": "2024-01-30",
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-01-30",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-8",
+      "case": "결측과 역전",
+      "phase": "before",
+      "received_at": "2024-02-29T14:59:59+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": null,
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-03-06",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-02-29",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-02-29"
+    },
+    {
+      "group": "B2-8",
+      "case": "결측과 역전",
+      "phase": "at",
+      "received_at": "2024-02-29T15:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": null,
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-03-06",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B2-8",
+      "case": "결측과 역전",
+      "phase": "later",
+      "received_at": "2024-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2024-01-30",
+        "closed": null,
+        "issued": "2024-01-30",
+        "expires": "2024-03-06",
+        "start": "2024-03-06",
+        "end": "2024-01-30"
+      },
+      "expected_day": "2024-03-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2024-03-01"
+    },
+    {
+      "group": "B3-1",
+      "case": "만료",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2026-12-31",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-1",
+      "case": "만료",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2026-12-31",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-1",
+      "case": "만료",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2026-12-31",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-2",
+      "case": "발급",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-2",
+      "case": "발급",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-2",
+      "case": "발급",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-3",
+      "case": "신청",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "application"
+      ],
+      "utc": [
+        "application"
+      ],
+      "seoul": [
+        "application"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-3",
+      "case": "신청",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [
+        "application"
+      ],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-3",
+      "case": "신청",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-4",
+      "case": "결산",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2027-01-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "financial"
+      ],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [
+        "financial"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-4",
+      "case": "결산",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2027-01-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-4",
+      "case": "결산",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2027-01-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-5",
+      "case": "거래 종료",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "account"
+      ],
+      "utc": [
+        "account"
+      ],
+      "seoul": [
+        "account"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-5",
+      "case": "거래 종료",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-5",
+      "case": "거래 종료",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-6",
+      "case": "동시 위반",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2027-01-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-6",
+      "case": "동시 위반",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2027-01-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-6",
+      "case": "동시 위반",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2027-01-01",
+        "closed": "2027-01-01",
+        "issued": "2027-01-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2027-01-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-7",
+      "case": "유효",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-7",
+      "case": "유효",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-7",
+      "case": "유효",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": "2026-12-01",
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-8",
+      "case": "결측과 역전",
+      "phase": "before",
+      "received_at": "2026-12-31T14:59:59+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": null,
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2027-01-06",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2026-12-31",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2026-12-31"
+    },
+    {
+      "group": "B3-8",
+      "case": "결측과 역전",
+      "phase": "at",
+      "received_at": "2026-12-31T15:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": null,
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2027-01-06",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B3-8",
+      "case": "결측과 역전",
+      "phase": "later",
+      "received_at": "2027-01-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2026-12-01",
+        "closed": null,
+        "issued": "2026-12-01",
+        "expires": "2027-01-06",
+        "start": "2027-01-06",
+        "end": "2026-12-01"
+      },
+      "expected_day": "2027-01-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2027-01-01"
+    },
+    {
+      "group": "B4-1",
+      "case": "만료",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-02-28",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-1",
+      "case": "만료",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-02-28",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-1",
+      "case": "만료",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-02-28",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-2",
+      "case": "발급",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "tax"
+      ],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [
+        "tax"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-2",
+      "case": "발급",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [
+        "tax"
+      ],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-2",
+      "case": "발급",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-3",
+      "case": "신청",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "application"
+      ],
+      "utc": [
+        "application"
+      ],
+      "seoul": [
+        "application"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-3",
+      "case": "신청",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [
+        "application"
+      ],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-3",
+      "case": "신청",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-4",
+      "case": "결산",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-03-01",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "financial"
+      ],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [
+        "financial"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-4",
+      "case": "결산",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-03-01",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [
+        "financial"
+      ],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-4",
+      "case": "결산",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-03-01",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-5",
+      "case": "거래 종료",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "account"
+      ],
+      "utc": [
+        "account"
+      ],
+      "seoul": [
+        "account"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-5",
+      "case": "거래 종료",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-5",
+      "case": "거래 종료",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-6",
+      "case": "동시 위반",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-03-01",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-6",
+      "case": "동시 위반",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-03-01",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [
+        "application",
+        "financial",
+        "tax",
+        "account"
+      ],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-6",
+      "case": "동시 위반",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-03-01",
+        "closed": "2100-03-01",
+        "issued": "2100-03-01",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-03-01"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-7",
+      "case": "유효",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-7",
+      "case": "유효",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-7",
+      "case": "유효",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": "2100-01-29",
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-01-29",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [],
+      "utc": [],
+      "seoul": [],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-8",
+      "case": "결측과 역전",
+      "phase": "before",
+      "received_at": "2100-02-28T14:59:59+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": null,
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-03-06",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-02-28",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2100-02-28"
+    },
+    {
+      "group": "B4-8",
+      "case": "결측과 역전",
+      "phase": "at",
+      "received_at": "2100-02-28T15:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": null,
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-03-06",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2100-03-01"
+    },
+    {
+      "group": "B4-8",
+      "case": "결측과 역전",
+      "phase": "later",
+      "received_at": "2100-03-01T00:00:00+00:00",
+      "fields": {
+        "applied": "2100-01-29",
+        "closed": null,
+        "issued": "2100-01-29",
+        "expires": "2100-03-06",
+        "start": "2100-03-06",
+        "end": "2100-01-29"
+      },
+      "expected_day": "2100-03-01",
+      "expected": [
+        "financial",
+        "account"
+      ],
+      "utc": [
+        "financial",
+        "account"
+      ],
+      "seoul": [
+        "financial",
+        "account"
+      ],
+      "seoul_day": "2100-03-01"
+    }
+  ]
+}
