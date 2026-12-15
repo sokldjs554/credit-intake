@@ -1,0 +1,402 @@
+[
+  {
+    "key": "w0",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003114&saveFileNm=202502040615434340.pdf&fileSeq=0",
+    "sha256": "c2640918c8c1cc704fcd7253ae275dc8e438880b56fd485347df2e0666765eff",
+    "split": "eval",
+    "scope": "group",
+    "period": "FY21",
+    "page": 7,
+    "x": 250,
+    "y": [
+      200,
+      223,
+      246
+    ],
+    "values": [
+      "8344",
+      "6986",
+      "1358"
+    ]
+  },
+  {
+    "key": "w1",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003113&saveFileNm=202502040615062960.pdf&fileSeq=0",
+    "sha256": "8c3fb9e40912f79bd3e5b9e8f9531b04e09b950f561f86bb16c680f9adaca7c1",
+    "split": "eval",
+    "scope": "group",
+    "period": "3Q21",
+    "page": 7,
+    "x": 250,
+    "y": [
+      200,
+      223,
+      246
+    ],
+    "values": [
+      "6181",
+      "5089",
+      "1092"
+    ]
+  },
+  {
+    "key": "w2",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003112&saveFileNm=202502040614194000.pdf&fileSeq=0",
+    "sha256": "205f5a7c124728f2a2f18508b43f266746c208816df1c99ca3a57dac269bf067",
+    "split": "eval",
+    "scope": "group",
+    "period": "1H21",
+    "page": 8,
+    "x": 250,
+    "y": [
+      200,
+      223,
+      246
+    ],
+    "values": [
+      "4044",
+      "3323",
+      "721"
+    ]
+  },
+  {
+    "key": "w3",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003111&saveFileNm=202502040613309310.pdf&fileSeq=0",
+    "sha256": "9aaa01fcd655f5f96ed2e301cce7fdee055c7aea05a4766c096dc15b2d74e622",
+    "split": "eval",
+    "scope": "group",
+    "period": "1Q21",
+    "page": 7,
+    "x": 278,
+    "y": [
+      200,
+      223,
+      246
+    ],
+    "values": [
+      "1987",
+      "1620",
+      "367"
+    ]
+  },
+  {
+    "key": "w4",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003110&saveFileNm=202502040612138130.pdf&fileSeq=0",
+    "sha256": "a648a8421e6c2178c55bb640db967a92b7578e8be83280081cfd28108ff1b7dd",
+    "split": "eval",
+    "scope": "group",
+    "period": "FY20",
+    "page": 8,
+    "x": 243,
+    "y": [
+      200,
+      223,
+      246
+    ],
+    "values": [
+      "6821",
+      "5999",
+      "822"
+    ]
+  },
+  {
+    "key": "w5",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003109&saveFileNm=202502040610585830.pdf&fileSeq=0",
+    "sha256": "b2787e776fdd645cc482559e86dcde383fcec54637aa5849efeefd684519d8f7",
+    "split": "eval",
+    "scope": "group",
+    "period": "3Q20",
+    "page": 7,
+    "x": 243,
+    "y": [
+      218,
+      242,
+      266
+    ],
+    "values": [
+      "5123",
+      "4428",
+      "695"
+    ]
+  },
+  {
+    "key": "w6",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003108&saveFileNm=202502040610223800.pdf&fileSeq=0",
+    "sha256": "763c0c69cb9d57f79030584c368015a36c95211f1fa0493505ff45885a8a29ab",
+    "split": "eval",
+    "scope": "group",
+    "period": "1H20",
+    "page": 7,
+    "x": 242,
+    "y": [
+      218,
+      242,
+      266
+    ],
+    "values": [
+      "3409",
+      "2941",
+      "468"
+    ]
+  },
+  {
+    "key": "w7",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003107&saveFileNm=202502040609222500.pdf&fileSeq=0",
+    "sha256": "0c0670c416a15e3d90eb2c2181830305ba47e96e9d97616112f4e204761c056d",
+    "split": "eval",
+    "scope": "group",
+    "period": "1Q20",
+    "page": 7,
+    "x": 250,
+    "y": [
+      218,
+      242,
+      266
+    ],
+    "values": [
+      "1777",
+      "1463",
+      "314"
+    ]
+  },
+  {
+    "key": "w8",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003106&saveFileNm=202502040608168910.pdf&fileSeq=0",
+    "sha256": "b68009ab6f1447ad46961249c6c5a9fd408aaac775dbcee4a7d2760e04039250",
+    "split": "eval",
+    "scope": "group",
+    "period": "FY19",
+    "page": 9,
+    "x": 408,
+    "y": [
+      184,
+      209,
+      234
+    ],
+    "values": [
+      "6942",
+      "5894",
+      "1048"
+    ]
+  },
+  {
+    "key": "w9",
+    "url": "https://www.woorifg.com/cmm/fms/FileDown.do?fileId=FILE_000000000003105&saveFileNm=202502040607244500.pdf&fileSeq=0",
+    "sha256": "af0675c3fc55782861d9404af0879157b079d2aa5dc2f5e9838035ab083ce390",
+    "split": "eval",
+    "scope": "group",
+    "period": "3Q19",
+    "page": 9,
+    "x": 408,
+    "y": [
+      184,
+      209,
+      234
+    ],
+    "values": [
+      "5270",
+      "4417",
+      "853"
+    ]
+  },
+  {
+    "key": "GS0",
+    "url": "https://og.kakaobank.io/download/b13ab60e-4f7d-4c2e-b6b7-ed907c6509aa",
+    "sha256": "7de2fb1ff25b7bac480bcf619b230d95ee62d874c49b7cc2772e8a0dd3b5753f",
+    "split": "eval",
+    "scope": "bank",
+    "period": "3Q25",
+    "page": 19,
+    "x": 384,
+    "y": [
+      172,
+      197,
+      321
+    ],
+    "values": [
+      "764.7",
+      "614.3",
+      "557.9"
+    ]
+  },
+  {
+    "key": "GS1",
+    "url": "https://og.kakaobank.io/download/601b441c-5efa-4e41-97a0-cef6d84b5365",
+    "sha256": "0e2d767f7655e4285a7e7967380870959c81d77bf494bf8aba7ee9cecfb2d603",
+    "split": "eval",
+    "scope": "bank",
+    "period": "2Q25",
+    "page": 21,
+    "x": 384,
+    "y": [
+      172,
+      197,
+      321
+    ],
+    "values": [
+      "778.0",
+      "604.1",
+      "549.8"
+    ]
+  },
+  {
+    "key": "GS2",
+    "url": "https://og.kakaobank.io/download/6acc6847-a23d-4985-853f-af86c6a69191",
+    "sha256": "7a797cbff97a05debdb11fa474ec93304c78b197ad1f13d5b7199b3a83cf9e12",
+    "split": "eval",
+    "scope": "bank",
+    "period": "1Q25",
+    "page": 19,
+    "x": 384,
+    "y": [
+      172,
+      197,
+      321
+    ],
+    "values": [
+      "784.5",
+      "602.2",
+      "540.6"
+    ]
+  },
+  {
+    "key": "GS3",
+    "url": "https://og.kakaobank.io/download/9f48097f-1dd4-4405-b72b-89d9469e7155",
+    "sha256": "5f6a93f92b25944630e622e0df945551d2d310cc9a56db40f7d5de6bb8d144ab",
+    "split": "eval",
+    "scope": "bank",
+    "period": "4Q24",
+    "page": 18,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "747.3",
+      "607.8",
+      "535.7"
+    ]
+  },
+  {
+    "key": "GS4",
+    "url": "https://og.kakaobank.io/download/ffaaa7c5-6a93-49b4-8766-2dd9e640a097",
+    "sha256": "f2c4f8d49fd62da8e2dcf9c6b2c2a0f4856b3fd9180274a1bcde6928f4224bb0",
+    "split": "eval",
+    "scope": "bank",
+    "period": "3Q24",
+    "page": 17,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "746.3",
+      "611.0",
+      "511.7"
+    ]
+  },
+  {
+    "key": "GS5",
+    "url": "https://og.kakaobank.io/download/0c6aca70-b440-4ae2-a940-e19bc29c39c8",
+    "sha256": "ad14f5ca262078f4029ea061dd2f8da1f4fd5822722325d5bea56c685f38b377",
+    "split": "eval",
+    "scope": "bank",
+    "period": "2Q24",
+    "page": 19,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "734.1",
+      "598.8",
+      "508.8"
+    ]
+  },
+  {
+    "key": "GS6",
+    "url": "https://og.kakaobank.io/download/684573c2-2f57-482b-955f-1ec16c913029",
+    "sha256": "0240188539c820ce0bd87e8dbebff9b81854c697efa52f096680825d09cf9e0e",
+    "split": "eval",
+    "scope": "bank",
+    "period": "1Q24",
+    "page": 20,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "717.9",
+      "582.3",
+      "512.0"
+    ]
+  },
+  {
+    "key": "GS7",
+    "url": "https://og.kakaobank.io/download/d58fe30c-b7fb-4508-9d6d-b28c00b0f18a",
+    "sha256": "8773e2a681e2a27c0de0d620bd428c3811f4a8cda5c3ddc94d7aa98ecda8772d",
+    "split": "eval",
+    "scope": "bank",
+    "period": "4Q23",
+    "page": 20,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "663.7",
+      "566.1",
+      "496.1"
+    ]
+  },
+  {
+    "key": "GS8",
+    "url": "https://og.kakaobank.io/download/50141fa3-bbd8-4d61-8331-0617cfc81267",
+    "sha256": "a4f6230583197b79d8c95ab3a26d941b288a5a36f02a931ab0cc1c9cff19801c",
+    "split": "dev",
+    "scope": "bank",
+    "period": "3Q23",
+    "page": 19,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "656.6",
+      "535.9",
+      "455.1"
+    ]
+  },
+  {
+    "key": "GS9",
+    "url": "https://og.kakaobank.io/download/8fba5cf6-2a7a-4ff6-afb6-9e5bd5b8e462",
+    "sha256": "50c18a063185ee0a993e917328355d9d54baae7e8365fae9f308d8a4d955c0bb",
+    "split": "dev",
+    "scope": "bank",
+    "period": "2Q23",
+    "page": 23,
+    "x": 369,
+    "y": [
+      176,
+      202,
+      307
+    ],
+    "values": [
+      "613.3",
+      "494.6",
+      "442.9"
+    ]
+  }
+]
