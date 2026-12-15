@@ -1,0 +1,341 @@
+{
+  "files": {
+    "serving/intake.py": "bd494420fb1f06781faaf55ceda6d1d2dfc70af3b36ea4913ad63f9e559a73c0",
+    "tools/intake_samples.py": "1fea740b352f292e1a74824d4e26c54709b72fae1ea04ae48b843dca9fec4404",
+    "tools/intake_trial.py": "d616238543f1ae9b9d6b57d685333f2ac10865f6af16f637d6964420f4092ef9",
+    "tools/adapt_intake.py": "6e02d987d466dbdb79c62fe22c70701eb86f613e1b4227f888fb08ed016c2dce",
+    "records/21/heads.json": "27213bdb1e74e59d4095a41815df768ec389351a30b8975bcc2c5864d1c5be76",
+    "records/21/training.json": "a237d3ff1e64ec25ef51482186642d48d45849ae4d23546311fc838801d07bab",
+    "models/document.py": "23869e1f49aa349ddf67ad5c8ce30ce388f8f4ee3ce5c5d98f59d0ad0d8d22e3",
+    "models/title_review.py": "e7cefe7a52891f4f615431fa08c1d03342bd6a44759261ae16cf7c79bcc7c9cd",
+    "serving/split_pdf.py": "4f060bbad770502c64ab0a762d741948913907e7d59e41a635cf11e9c27cddc0",
+    "rules/registration.py": "685f40a6ce8ee24856957c0cd141227ed2477d9b45a557729c5daf3c55e944db",
+    "rules/packet_review.py": "3ed5760983baa64dc4ae81e4745e8527860bb2e2412dff57ef5d615ffd42d797",
+    "rules/intake_dates.py": "48704612af878e9ed608d017f54d675a219502c7f9b99b7b8a47933ceb113889",
+    "extract/application_amount.py": "27d966f6fac0c972b679743ce37fbd599640d00688031d584f57738658bbe20f",
+    "extract/amount_review.py": "aa1483dd47775675393085269d1117d52579b5159f1a6bfe39c80a697ae78993",
+    "extract/company_pair.py": "5a9c891fbb54d62448d9a5ea88f97d7ed79ab0ffe915f1a6e2ffd08f70ca2fa4",
+    "tools/number_trial.py": "31e331b85e0813066fa4b871a87a3c1ca074f359029dadce451955542470461b",
+    "serving/numeric_review.py": "35b48a16998db460876e4118451c5e3db328d3f36836910512eb255e87381f7d",
+    "docs/number-protocol.md": "604e4dc6b47c8e4ea017f9cbab260fbe24f89571374626f2e2123454160bd2fd"
+  },
+  "cases": [
+    {
+      "key": "N01",
+      "case": "normal",
+      "sha256": "011567ac2a02fde49679f8aa36c538e854f3b315cc648566889ff1c4e6932874",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [],
+      "number": "831304",
+      "name": "가상한빛",
+      "amount": 63000000
+    },
+    {
+      "key": "N02",
+      "case": "normal",
+      "sha256": "81c35de7a0a282a0713bc7241e534b9d6c50277d4e06fd09d73e0d2141ca1975",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [],
+      "number": "218079",
+      "name": "가상나라",
+      "amount": 64000000
+    },
+    {
+      "key": "N03",
+      "case": "normal",
+      "sha256": "b0f31fe94e61a2ed77a0fcc682be3fe50fcf8743a46485e9bbc418408140b285",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [],
+      "number": "851206",
+      "name": "가상미래",
+      "amount": 65000000
+    },
+    {
+      "key": "N04",
+      "case": "normal",
+      "sha256": "85c5524457a37d3e04956b3941d82705be22d00e2798ab86aff10d3dcd9e83e3",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [],
+      "number": "431789",
+      "name": "가상두레",
+      "amount": 66000000
+    },
+    {
+      "key": "N05",
+      "case": "wrong_company",
+      "sha256": "16824e3671fabdcd24c23d8f82c01892cb9639bb8f05432ee94fea509b7ccce1",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        "field:company"
+      ],
+      "number": "782019",
+      "name": "가상다리",
+      "amount": 67000000
+    },
+    {
+      "key": "N06",
+      "case": "expired",
+      "sha256": "cd8bd3d48cd5710d56b1f31201e8fe75330a7a3542992d5ca7531af457cdf88c",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        "field:tax"
+      ],
+      "number": "891255",
+      "name": "가상희망",
+      "amount": 68000000
+    },
+    {
+      "key": "N07",
+      "case": "mixed",
+      "sha256": "de0b8840ea57ff843b47231a983d914506b9d14e4b6369d1d31d163b8d05ea49",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "types": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        "duplicate:application"
+      ],
+      "number": "324981",
+      "name": "가상누림",
+      "amount": 69000000
+    },
+    {
+      "key": "N08",
+      "case": "no_unit",
+      "sha256": "8f78524739373577fe4e6e7108a4f9143f0d815c0d8f5ffb97a7f9c1a456cc58",
+      "spans": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        "field:sales"
+      ],
+      "number": "819736",
+      "name": "가상보람",
+      "amount": 70000000
+    }
+  ]
+}
