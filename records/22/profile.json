@@ -1,0 +1,137 @@
+{
+  "initial": "loading",
+  "ready_ms": 2630,
+  "rows": [
+    {
+      "sample": "H07",
+      "decision": [],
+      "ms_analysis": 3863.3,
+      "ms_total": 3938.8,
+      "ms_split": 1421.0,
+      "rss_initial": 408.0,
+      "rss_peak": 604.9,
+      "samples": 146,
+      "receipt": "timeout"
+    },
+    {
+      "sample": "H02",
+      "decision": [
+        "duplicate:application"
+      ],
+      "ms_analysis": 5162.0,
+      "ms_total": 5162.0,
+      "ms_split": 1900.14,
+      "rss_initial": 506.1,
+      "rss_peak": 694.0,
+      "samples": 190,
+      "receipt": null
+    },
+    {
+      "sample": "H06",
+      "decision": [
+        "footer"
+      ],
+      "ms_analysis": 1758.7,
+      "ms_total": 1758.7,
+      "ms_split": 1550.89,
+      "rss_initial": 559.2,
+      "rss_peak": 593.4,
+      "samples": 66,
+      "receipt": null
+    },
+    {
+      "sample": "H07",
+      "decision": [],
+      "ms_analysis": 4364.6,
+      "ms_total": 4423.1,
+      "ms_split": 1668.9,
+      "rss_initial": 559.4,
+      "rss_peak": 689.2,
+      "samples": 163,
+      "receipt": "reused"
+    },
+    {
+      "sample": "H02",
+      "decision": [
+        "duplicate:application"
+      ],
+      "ms_analysis": 5128.6,
+      "ms_total": 5128.6,
+      "ms_split": 1938.13,
+      "rss_initial": 572.9,
+      "rss_peak": 696.4,
+      "samples": 190,
+      "receipt": null
+    },
+    {
+      "sample": "H06",
+      "decision": [
+        "footer"
+      ],
+      "ms_analysis": 1904.2,
+      "ms_total": 1904.2,
+      "ms_split": 1637.15,
+      "rss_initial": 572.9,
+      "rss_peak": 598.2,
+      "samples": 71,
+      "receipt": null
+    },
+    {
+      "sample": "H07",
+      "decision": [],
+      "ms_analysis": 4183.6,
+      "ms_total": 4239.7,
+      "ms_split": 1487.18,
+      "rss_initial": 559.5,
+      "rss_peak": 701.3,
+      "samples": 156,
+      "receipt": "reused"
+    },
+    {
+      "sample": "H02",
+      "decision": [
+        "duplicate:application"
+      ],
+      "ms_analysis": 5358.3,
+      "ms_total": 5358.3,
+      "ms_split": 1950.58,
+      "rss_initial": 577.0,
+      "rss_peak": 696.8,
+      "samples": 196,
+      "receipt": null
+    },
+    {
+      "sample": "H06",
+      "decision": [
+        "footer"
+      ],
+      "ms_analysis": 1876.2,
+      "ms_total": 1876.3,
+      "ms_split": 1650.8,
+      "rss_initial": 577.0,
+      "rss_peak": 612.8,
+      "samples": 70,
+      "receipt": null
+    }
+  ],
+  "summary": {
+    "H07": {
+      "ms_split": 1487.18,
+      "ms_analysis": 4183.6,
+      "ms_total": 4239.7,
+      "rss_peak": 689.2
+    },
+    "H02": {
+      "ms_split": 1938.13,
+      "ms_analysis": 5162.0,
+      "ms_total": 5162.0,
+      "rss_peak": 696.4
+    },
+    "H06": {
+      "ms_split": 1637.15,
+      "ms_analysis": 1876.2,
+      "ms_total": 1876.3,
+      "rss_peak": 598.2
+    }
+  }
+}

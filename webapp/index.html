@@ -1,0 +1,27 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>여신 서류 검수실 · 접수와 검증</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="bar"><div class="logo"><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true"><path d="M1 6L20 1L28 27L9 33Z" fill="#ff784d"/><path d="M10 4H33V35H10Z" fill="#5124cc"/><path d="M15 11H28M15 16H28M15 23L19 27L28 20" stroke="white" stroke-width="2.2" fill="none"/></svg>여신 서류 검수실</div>
+<nav><button id="deskTab" aria-pressed="true">접수 검수</button><button id="labTab">실험 기록</button></nav>
+<div id="engine" role="status">CPU 모델 준비 중</div></div></header>
+<main>
+<div id="desk">
+<div class="tools"><label for="case">접수 예제</label><select id="case" aria-label="접수 예제"></select>
+<button class="btn" id="analyze">예제 직접 분석</button><button class="btn primary" id="upload">↑　PDF 불러오기</button><input type="file" accept="application/pdf,.pdf" hidden id="file"></div>
+<div id="progress" role="status" hidden></div>
+<div id="content" hidden>
+<div class="lead"><div><div class="kicker" id="meta"></div><h1 id="title"></h1><p id="intro"></p></div><div id="flag"></div></div>
+<div class="spread">
+<section class="sheet"><div class="sheetbar"><b>원본 문서</b><select id="doc" aria-label="문서 선택"></select><div class="pager"><button id="prev" aria-label="이전 쪽">‹</button><span id="page"></span><button id="next" aria-label="다음 쪽">›</button></div></div>
+<div class="mount"><figure><img id="paper" alt="원본 페이지"><i id="mark"></i></figure></div><div class="sheetbar" id="source"><small id="scores"></small><button id="part" hidden>분할 PDF 저장 ↓</button></div></section>
+<section class="panel">
+<div class="pair" id="pair"></div>
+<div id="cropbox"><div class="flex"><strong>원문 근거</strong><small id="which"></small></div><canvas id="crop" role="img" aria-label="선택한 필드의 원문 확대"></canvas><div id="detail"></div></div>
+<div id="list"><div class="flex"><h2>추출한 필드</h2><small>항목을 눌러 원문 확인</small></div><div id="rows"></div></div>
+<div id="check"><div class="flex"><h2>접수 판정</h2><strong id="outcome"></strong></div><div id="reason"></div></div>
+<div id="action"></div>
+<div id="receipt" hidden></div>
+</section></div>
+<section class="methods"><h2>이 결과가 나온 과정</h2><div class="steps" id="steps"></div></section></div>
+<p class="fine" id="foot">이 컴퓨터의 임시 세션에서 처리합니다. 1~20쪽, 최대 25 MiB. 민감한 자료를 올리지 마세요. 제공된 합성 서류만 모의 등록할 수 있습니다.</p></div>
+<div id="lab" hidden><div class="kicker">실행 기록　/　CPU</div><h1>모델이 맞힌 문서와 실제로 통과한 접수</h1><div id="tables"></div></div>
+</main><script src="/app.js"></script></body></html>

@@ -4,7 +4,22 @@
 
 [통합 실험·재현 명령](docs/intake-results.md) · [첫 실패 기록](records/21/results.json) · [후속 8건](records/21/number/results.json) · [20단계 사용자 pytest](tests/test_registration_policy.py)
 
-**진행 현황** 1~20단계 제출본을 검증했다. [등록 정책](rules/registration.py)과 [로컬 HTTP 실험](records/19/http.json)에서 합성 접수 F01 저장 직후 응답을 끊고 수신 서버를 재시작했다. 등록 요청 1회와 조회 1회로 복구했다. 동시 요청 8회에도 등록번호 1개와 DB 1행만 생성됐다.
+[로컬 웹 실행과 재현](docs/review-app.md) · [프로젝트 범위](README.md) · [외부 문서 시험](docs/field-protocol.md) · [최종 CPU 측정](records/22/profile-final.json)
+
+![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
+
+## 전달본 22
+
+[검수 화면](records/134/credit-review-1360.jpg) · [검수 화면](records/134/credit-review-1360.jpg)
+
+- **바로 확인**　ZIP의 credit-review.html에서 H07 원본과 기업번호 두 값을 확인한다. 클릭 가능한 저장 기록이다.
+- **직접 분석**　[CPU 실행 안내](docs/review-app.md)를 따라 로컬 서버를 연다. H02를 분석해 다른 기업의 신청서를 격리하고 검수 v2에서 모의 등록한다. H06은 쪽 번호를 검증할 수 없어 분할부터 멈춘다.
+- **적용 한계**　공개 PDF 35개를 12묶음으로 합친 107쪽에서 기존 모델은 경계 23개를 모두 놓쳤다. [CLIP 비교](records/22/field-results.json)도 영문 9묶음에서 경계 14개를 찾고 과분할 10개를 냈다. 임의의 외부 PDF는 분할 후보 검토까지만 제공한다.
+- **검증 기록**　[회귀 테스트](records/22/pytest.txt)와 [브라우저 확인](records/22/browser.json)을 재현할 수 있다. 개인 프로젝트이며 현재 공개 배포나 실제 금융기관 연동은 없다.
+
+## 이전 단계별 개발 기록
+
+1~20단계 제출본을 검증했다. [등록 정책](rules/registration.py)과 [로컬 HTTP 실험](records/19/http.json)에서 합성 접수 F01 저장 직후 응답을 끊고 수신 서버를 재시작했다. 등록 요청 1회와 조회 1회로 복구했다. 동시 요청 8회에도 등록번호 1개와 DB 1행만 생성됐다.
 
 [18단계 검수](rules/packet_review.py)는 중복 신청서와 이전 검사 결과를 차단하고 [17단계 날짜 규칙](rules/intake_dates.py)은 서울 최초 접수일을 사용한다. [16단계 합성 평가](records/16/holdout/results.json)에서는 세 항목 대조로 보류 대상 12건 중 잘못 통과한 건이 8건에서 0건으로 줄었다. 정상 12건 중 6건도 보류했고 두 문서가 같은 글자를 오독한 사례가 남아 있다. 무인 등록을 채택하지 않았다. 실금융 문서의 전체 처리나 외부 기관 전산 연동은 검증하지 않았다.
 
