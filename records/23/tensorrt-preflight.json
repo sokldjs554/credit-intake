@@ -1,0 +1,9 @@
+{
+  "tensorrt": "10.13.3.9",
+  "graph_sha256": "2814308790b77434f2fac0c347506314be95696e8d2897863c8249999a5c51a6",
+  "validated_cases": ["H07", "H02", "H06"],
+  "cudaSetDevice_0_error": 35,
+  "nvidia_smi_available": false,
+  "engine_built": false,
+  "timings": null
+}

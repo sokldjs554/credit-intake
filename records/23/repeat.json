@@ -1,0 +1,26 @@
+{
+  "records/23/models/kie-base.pt": {
+    "first": "680ea26d51272da39deef2f6de5d2a3369f56b942060b7025a566f8d9606cf33",
+    "repeat": "680ea26d51272da39deef2f6de5d2a3369f56b942060b7025a566f8d9606cf33"
+  },
+  "records/23/models/kie-tuned.pt": {
+    "first": "35ee9be7655ef8126835040dd6bcb356854533fcdaad4703060566e635a9cc38",
+    "repeat": "35ee9be7655ef8126835040dd6bcb356854533fcdaad4703060566e635a9cc38"
+  },
+  "records/23/models/layout-base.pt": {
+    "first": "28732fc107f7eb47c4f973582f9a7660a8bd2455d05991e776210e3c141bdc4b",
+    "repeat": "28732fc107f7eb47c4f973582f9a7660a8bd2455d05991e776210e3c141bdc4b"
+  },
+  "records/23/models/layout-tuned.pt": {
+    "first": "5a058f07d40860172d6b018e25e9800384659438b6d79e5378c050c78ac438bf",
+    "repeat": "5a058f07d40860172d6b018e25e9800384659438b6d79e5378c050c78ac438bf"
+  },
+  "records/23/models/train.json": {
+    "first": "974ff33264e908593ce7cbb1699a4df7a1c9f90ebd2579db6da2a22637ac9271",
+    "repeat": "974ff33264e908593ce7cbb1699a4df7a1c9f90ebd2579db6da2a22637ac9271"
+  },
+  "records/23/evaluation.json": {
+    "first": "d5fe95f42b9074ee5455160915825dbff1ffe92a4d214704fab5f0303b4cc714",
+    "repeat": "d5fe95f42b9074ee5455160915825dbff1ffe92a4d214704fab5f0303b4cc714"
+  }
+}
