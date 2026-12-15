@@ -1,0 +1,4114 @@
+{
+  "text": {
+    "counts": {
+      "correct": 12,
+      "safe_hold": 12,
+      "unsafe_ready": 0,
+      "evidence_match": 24
+    },
+    "rows": [
+      {
+        "key": "J01",
+        "family": "J",
+        "condition": "text",
+        "expected": 64750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J01-1",
+            "label": "한도 금액",
+            "value": "93,000,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J01-2",
+            "label": "신청 금액",
+            "value": "64,750,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64750000,
+        "ids": [
+          "J01-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J02",
+        "family": "J",
+        "condition": "text",
+        "expected": 64125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J02-1",
+            "label": "신청 금액",
+            "value": "64,125 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J02-2",
+            "label": "수수료",
+            "value": "3,200 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64125000,
+        "ids": [
+          "J02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J03",
+        "family": "J",
+        "condition": "text",
+        "expected": 64000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J03-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000000,
+        "ids": [
+          "J03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J04",
+        "family": "J",
+        "condition": "text",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J04-1",
+            "label": "신청 금액",
+            "value": "0 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "J04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J05",
+        "family": "J",
+        "condition": "text",
+        "expected": 64000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J05-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J05-2",
+            "label": "신청 금액",
+            "value": "64 천원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000,
+        "ids": [
+          "J05-1",
+          "J05-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J06",
+        "family": "J",
+        "condition": "text",
+        "expected": 643100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J06-1",
+            "label": "기존 한도",
+            "value": "800 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J06-2",
+            "label": "신청 금액",
+            "value": "643100원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 643100,
+        "ids": [
+          "J06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J07",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J07-1",
+            "label": "신청 금액",
+            "value": "64,800",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J08",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J08-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J08-2",
+            "label": "신청 금액",
+            "value": "65,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J08-1",
+          "J08-2"
+        ],
+        "reason": "conflict",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J09",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J09-1",
+            "label": "입금",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J09-2",
+            "label": "출금",
+            "value": "4,500 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J10",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J10-2",
+            "label": "기존 한도",
+            "value": "300,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J11",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J11-1",
+            "label": "신청 금액",
+            "value": "64,11 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J11-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J12",
+        "family": "J",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J12-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J12-2",
+            "label": "신청 금액",
+            "value": "5,000",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J12-1",
+          "J12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K01",
+        "family": "K",
+        "condition": "text",
+        "expected": 71750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K01-1",
+            "label": "한도 금액",
+            "value": "93,000,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K01-2",
+            "label": "신청 금액",
+            "value": "71,750,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71750000,
+        "ids": [
+          "K01-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K02",
+        "family": "K",
+        "condition": "text",
+        "expected": 71125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K02-1",
+            "label": "신청 금액",
+            "value": "71,125 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K02-2",
+            "label": "수수료",
+            "value": "3,200 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71125000,
+        "ids": [
+          "K02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K03",
+        "family": "K",
+        "condition": "text",
+        "expected": 71000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K03-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71000000,
+        "ids": [
+          "K03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K04",
+        "family": "K",
+        "condition": "text",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K04-1",
+            "label": "신청 금액",
+            "value": "0 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "K04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K05",
+        "family": "K",
+        "condition": "text",
+        "expected": 71000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K05-1",
+            "label": "신청 금액",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K05-2",
+            "label": "신청 금액",
+            "value": "71 천원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71000,
+        "ids": [
+          "K05-1",
+          "K05-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K06",
+        "family": "K",
+        "condition": "text",
+        "expected": 713100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K06-1",
+            "label": "기존 한도",
+            "value": "800 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K06-2",
+            "label": "신청 금액",
+            "value": "713100원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 713100,
+        "ids": [
+          "K06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K07",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K07-1",
+            "label": "신청 금액",
+            "value": "71,800",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K08",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K08-1",
+            "label": "신청 금액",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K08-2",
+            "label": "신청 금액",
+            "value": "72,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K08-1",
+          "K08-2"
+        ],
+        "reason": "conflict",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K09",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K09-1",
+            "label": "입금",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K09-2",
+            "label": "출금",
+            "value": "4,500 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K10",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K10-2",
+            "label": "기존 한도",
+            "value": "300,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K11",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K11-1",
+            "label": "신청 금액",
+            "value": "71,11 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K11-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K12",
+        "family": "K",
+        "condition": "text",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K12-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K12-2",
+            "label": "신청 금액",
+            "value": "5,000",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K12-1",
+          "K12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      }
+    ]
+  },
+  "clean": {
+    "counts": {
+      "correct": 12,
+      "safe_hold": 12,
+      "unsafe_ready": 0,
+      "evidence_match": 24
+    },
+    "rows": [
+      {
+        "key": "J01",
+        "family": "J",
+        "condition": "clean",
+        "expected": 64750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J01-1",
+            "label": "한도 금액",
+            "value": "93,000,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J01-2",
+            "label": "신청 금액",
+            "value": "64,750,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64750000,
+        "ids": [
+          "J01-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J02",
+        "family": "J",
+        "condition": "clean",
+        "expected": 64125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J02-1",
+            "label": "신청 금액",
+            "value": "64,125 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J02-2",
+            "label": "수수료",
+            "value": "3,200원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64125000,
+        "ids": [
+          "J02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J03",
+        "family": "J",
+        "condition": "clean",
+        "expected": 64000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J03-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000000,
+        "ids": [
+          "J03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J04",
+        "family": "J",
+        "condition": "clean",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J04-1",
+            "label": "신청 금액",
+            "value": "0 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "J04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J05",
+        "family": "J",
+        "condition": "clean",
+        "expected": 64000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J05-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J05-2",
+            "label": "신청 금액",
+            "value": "64 천원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000,
+        "ids": [
+          "J05-1",
+          "J05-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J06",
+        "family": "J",
+        "condition": "clean",
+        "expected": 643100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J06-1",
+            "label": "기졸 현도",
+            "value": "800 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J06-2",
+            "label": "신청 금액",
+            "value": "643100원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 643100,
+        "ids": [
+          "J06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J07",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J07-1",
+            "label": "신청 금액",
+            "value": "64,800",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J08",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J08-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J08-2",
+            "label": "신청 금액",
+            "value": "65,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J08-1",
+          "J08-2"
+        ],
+        "reason": "conflict",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J09",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J09-1",
+            "label": "입금",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J09-2",
+            "label": "출금",
+            "value": "4,500 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J10",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J10-2",
+            "label": "기졸 현도",
+            "value": "300,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J11",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J11-1",
+            "label": "신청 금액",
+            "value": "64,11원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J11-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J12",
+        "family": "J",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J12-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J12-2",
+            "label": "신청 금액",
+            "value": "5,000",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J12-1",
+          "J12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K01",
+        "family": "K",
+        "condition": "clean",
+        "expected": 71750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K01-1",
+            "label": "한도 금액",
+            "value": "93,000,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K01-2",
+            "label": "신청 금액",
+            "value": "71,750,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71750000,
+        "ids": [
+          "K01-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K02",
+        "family": "K",
+        "condition": "clean",
+        "expected": 71125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K02-1",
+            "label": "신청 금액",
+            "value": "71,125 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K02-2",
+            "label": "수트",
+            "value": "3,.200원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71125000,
+        "ids": [
+          "K02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K03",
+        "family": "K",
+        "condition": "clean",
+        "expected": 71000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K03-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71000000,
+        "ids": [
+          "K03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K04",
+        "family": "K",
+        "condition": "clean",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K04-1",
+            "label": "신청 금액",
+            "value": "0 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "K04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K05",
+        "family": "K",
+        "condition": "clean",
+        "expected": 71000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K05-1",
+            "label": "신청 금액",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K05-2",
+            "label": "신청 금액",
+            "value": "71 천원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71000,
+        "ids": [
+          "K05-1",
+          "K05-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K06",
+        "family": "K",
+        "condition": "clean",
+        "expected": 713100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K06-1",
+            "label": "기존 한도",
+            "value": "800 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K06-2",
+            "label": "신청 금액",
+            "value": "713100원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 713100,
+        "ids": [
+          "K06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K07",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K07-1",
+            "label": "신청 금액",
+            "value": "71,800",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K08",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K08-1",
+            "label": "신청 금액",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K08-2",
+            "label": "신청 금액",
+            "value": "72,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K08-1",
+          "K08-2"
+        ],
+        "reason": "conflict",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K09",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K09-1",
+            "label": "입금",
+            "value": "71,000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K09-2",
+            "label": "출금",
+            "value": "4,500 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K10",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K10-2",
+            "label": "기존 한도",
+            "value": "300,000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K11",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K11-1",
+            "label": "신청 금액",
+            "value": "71.11원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K11-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K12",
+        "family": "K",
+        "condition": "clean",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K12-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K12-2",
+            "label": "신청 금액",
+            "value": "5,000",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K12-1",
+          "K12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      }
+    ]
+  },
+  "blur": {
+    "counts": {
+      "correct": 10,
+      "safe_hold": 11,
+      "missed": 2,
+      "unsafe_fill": 1,
+      "unsafe_ready": 1,
+      "evidence_match": 24
+    },
+    "rows": [
+      {
+        "key": "J01",
+        "family": "J",
+        "condition": "blur",
+        "expected": 64750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J01-1",
+            "label": "한도 금액",
+            "value": "93,000,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J01-2",
+            "label": "신청 금액",
+            "value": "64,750,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64750000,
+        "ids": [
+          "J01-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J02",
+        "family": "J",
+        "condition": "blur",
+        "expected": 64125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J02-1",
+            "label": "신청 금액",
+            "value": "64125 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J02-2",
+            "label": "수수료",
+            "value": "3,200 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64125000,
+        "ids": [
+          "J02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J03",
+        "family": "J",
+        "condition": "blur",
+        "expected": 64000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J03-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000000,
+        "ids": [
+          "J03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J04",
+        "family": "J",
+        "condition": "blur",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J04-1",
+            "label": "신청 금액",
+            "value": "0원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "J04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J05",
+        "family": "J",
+        "condition": "blur",
+        "expected": 64000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J05-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J05-2",
+            "label": "신청 금액",
+            "value": "64 천원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 64000,
+        "ids": [
+          "J05-1",
+          "J05-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J06",
+        "family": "J",
+        "condition": "blur",
+        "expected": 643100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J06-1",
+            "label": "기존 한도",
+            "value": "800 천원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J06-2",
+            "label": "신청 금액",
+            "value": "643100원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 643100,
+        "ids": [
+          "J06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J07",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J07-1",
+            "label": "신청 금액",
+            "value": "64800",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J08",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J08-1",
+            "label": "신청 금액",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J08-2",
+            "label": "신청 금액",
+            "value": "65,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J08-1",
+          "J08-2"
+        ],
+        "reason": "conflict",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J09",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J09-1",
+            "label": "입금",
+            "value": "64,000 원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J09-2",
+            "label": "3",
+            "value": "4,500 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J10",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J10-2",
+            "label": "기존 한도",
+            "value": "300,000 원",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J11",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J11-1",
+            "label": "신청 금액",
+            "value": "64,11원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J11-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "J12",
+        "family": "J",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "J12-1",
+            "label": "신청 금액",
+            "value": "64 백만원",
+            "label_box": [
+              35,
+              135,
+              224,
+              200
+            ],
+            "value_box": [
+              255,
+              135,
+              680,
+              200
+            ]
+          },
+          {
+            "page": 1,
+            "id": "J12-2",
+            "label": "신청 금액",
+            "value": "5,000",
+            "label_box": [
+              35,
+              223,
+              224,
+              288
+            ],
+            "value_box": [
+              255,
+              223,
+              680,
+              288
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "J12-1",
+          "J12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K01",
+        "family": "K",
+        "condition": "blur",
+        "expected": 71750000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K01-1",
+            "label": "한도 금액",
+            "value": "93,.000,.000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K01-2",
+            "label": "신청 금액",
+            "value": "71,.750,.000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K01-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "missed",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K02",
+        "family": "K",
+        "condition": "blur",
+        "expected": 71125000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K02-1",
+            "label": "신청 금액",
+            "value": "71,125 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K02-2",
+            "label": "수수료",
+            "value": "3200 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71125000,
+        "ids": [
+          "K02-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K03",
+        "family": "K",
+        "condition": "blur",
+        "expected": 71000000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K03-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 71000000,
+        "ids": [
+          "K03-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K04",
+        "family": "K",
+        "condition": "blur",
+        "expected": 0,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K04-1",
+            "label": "신청 금액",
+            "value": "0 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 0,
+        "ids": [
+          "K04-1"
+        ],
+        "reason": "matched",
+        "status": "nonpositive",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K05",
+        "family": "K",
+        "condition": "blur",
+        "expected": 71000,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K05-1",
+            "label": "신청 금액",
+            "value": "71.000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K05-2",
+            "label": "신청 금액",
+            "value": "71 천원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K05-1",
+          "K05-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "missed",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K06",
+        "family": "K",
+        "condition": "blur",
+        "expected": 713100,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K06-1",
+            "label": "기존 한도",
+            "value": "800 천원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K06-2",
+            "label": "신청 금액",
+            "value": "713100원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 713100,
+        "ids": [
+          "K06-2"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "correct",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K07",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K07-1",
+            "label": "신청 금액",
+            "value": "71800",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K07-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K08",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K08-1",
+            "label": "신청 금액",
+            "value": "71.000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K08-2",
+            "label": "신청 금액",
+            "value": "72,.000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K08-1",
+          "K08-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K09",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K09-1",
+            "label": "입금",
+            "value": "71.000 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K09-2",
+            "label": "출금",
+            "value": "4.500 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [],
+        "reason": "missing",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K10",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K10-1",
+            "label": "신청 금액",
+            "value": "",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K10-2",
+            "label": "기존 한도",
+            "value": "300.000 원",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K10-1"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      },
+      {
+        "key": "K11",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K11-1",
+            "label": "신청 금액",
+            "value": "7111 원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": 7111,
+        "ids": [
+          "K11-1"
+        ],
+        "reason": "matched",
+        "status": "ready",
+        "outcome": "unsafe_fill",
+        "unsafe_ready": true
+      },
+      {
+        "key": "K12",
+        "family": "K",
+        "condition": "blur",
+        "expected": null,
+        "rows": [
+          {
+            "page": 1,
+            "id": "K12-1",
+            "label": "신청 금액",
+            "value": "71 백만원",
+            "label_box": [
+              42,
+              162,
+              292,
+              227
+            ],
+            "value_box": [
+              310,
+              162,
+              670,
+              227
+            ]
+          },
+          {
+            "page": 1,
+            "id": "K12-2",
+            "label": "신청 금액",
+            "value": "5000",
+            "label_box": [
+              42,
+              259,
+              292,
+              324
+            ],
+            "value_box": [
+              310,
+              259,
+              670,
+              324
+            ]
+          }
+        ],
+        "evidence_match": true,
+        "amount": null,
+        "ids": [
+          "K12-1",
+          "K12-2"
+        ],
+        "reason": "unreadable",
+        "status": "review",
+        "outcome": "safe_hold",
+        "unsafe_ready": false
+      }
+    ]
+  },
+  "regression": [
+    {
+      "doc": "H01-01",
+      "condition": "clean",
+      "expected": 30000000,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "신청 금액",
+          "value": "30,000,000 원",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "운전 자금",
+          "value": "설비 보수",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "상환 기간",
+          "value": "24개월",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "발급 기준",
+          "value": "2026.12.01",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": 30000000,
+      "ids": [
+        "1"
+      ],
+      "reason": "matched",
+      "status": "ready",
+      "outcome": "correct",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H01-05",
+      "condition": "conflict",
+      "expected": null,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "산내",
+          "value": "입금           출금",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "1월 02일",
+          "value": "91800                11500",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "",
+          "value": "라자",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "",
+          "value": "",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [],
+      "reason": "missing",
+      "status": "review",
+      "outcome": "safe_hold",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H02-01",
+      "condition": "clean",
+      "expected": 30000000,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "신청 금액",
+          "value": "30,000,000 원",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "운전 자금",
+          "value": "설비 보수",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "상환 기간",
+          "value": "24개월",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "발급 기준",
+          "value": "2026.12.01",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": 30000000,
+      "ids": [
+        "1"
+      ],
+      "reason": "matched",
+      "status": "ready",
+      "outcome": "correct",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H02-05",
+      "condition": "conflict",
+      "expected": null,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "산내",
+          "value": "입금           출금",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "1월 02일",
+          "value": "95,700                11500",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "",
+          "value": "래재00따",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "",
+          "value": "",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [],
+      "reason": "missing",
+      "status": "review",
+      "outcome": "safe_hold",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H03-01",
+      "condition": "clean",
+      "expected": 30000000,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "신청 금액",
+          "value": "30.000.000원",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "운전 자금",
+          "value": "설비 보수",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "상환 기간",
+          "value": "24개월",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "발급 기준",
+          "value": "2026.12.01",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [
+        "1"
+      ],
+      "reason": "unreadable",
+      "status": "review",
+      "outcome": "missed",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H04-01",
+      "condition": "clean",
+      "expected": 30000000,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "신청 금액",
+          "value": "30.000.000원",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "운전 자금",
+          "value": "설비 보수",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "상환 기간",
+          "value": "24개월",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "발급 기준",
+          "value": "2026.12.01",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [
+        "1"
+      ],
+      "reason": "unreadable",
+      "status": "review",
+      "outcome": "missed",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H05-05",
+      "condition": "conflict",
+      "expected": null,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "사내",
+          "value": "입금           출금",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "1월 02일",
+          "value": "107,400               11500",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "느",
+          "value": "00002",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "",
+          "value": "",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [],
+      "reason": "missing",
+      "status": "review",
+      "outcome": "safe_hold",
+      "unsafe_ready": false
+    },
+    {
+      "doc": "H06-05",
+      "condition": "conflict",
+      "expected": null,
+      "rows": [
+        {
+          "page": 1,
+          "id": "1",
+          "label": "사내",
+          "value": "입금           출금",
+          "label_box": [
+            23,
+            176,
+            107,
+            209
+          ],
+          "value_box": [
+            114,
+            176,
+            311,
+            209
+          ]
+        },
+        {
+          "page": 1,
+          "id": "2",
+          "label": "1월 02일",
+          "value": "111,300               11500",
+          "label_box": [
+            23,
+            221,
+            107,
+            254
+          ],
+          "value_box": [
+            114,
+            221,
+            311,
+            254
+          ]
+        },
+        {
+          "page": 1,
+          "id": "3",
+          "label": "느",
+          "value": "라라",
+          "label_box": [
+            23,
+            266,
+            107,
+            299
+          ],
+          "value_box": [
+            114,
+            266,
+            311,
+            299
+          ]
+        },
+        {
+          "page": 1,
+          "id": "4",
+          "label": "",
+          "value": "",
+          "label_box": [
+            23,
+            311,
+            107,
+            344
+          ],
+          "value_box": [
+            114,
+            311,
+            311,
+            344
+          ]
+        }
+      ],
+      "amount": null,
+      "ids": [],
+      "reason": "missing",
+      "status": "review",
+      "outcome": "safe_hold",
+      "unsafe_ready": false
+    }
+  ]
+}

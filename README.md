@@ -1,6 +1,6 @@
 # 기업 여신 서류 접수 · 병합 문서 경계 탐지
 
-**진행 현황** 1~13단계 제출본을 검증했다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
+**진행 현황** 1~14단계 제출본을 검증했다. [14단계 신청금액 시험](records/14/holdout/results.json)에서 흐린 칸의 오기입이 1건 남았다. [15단계 재검사 실습](notebooks/15-amount-review.ipynb)에서 전달과 보류 비용을 비교한다. [독립 합성 시험](records/13/holdout/summary.csv)에서 제목·본문 충돌 오통과 4건이 남아 무인 처리 채택을 보류했다. [11단계 INT8 실측](records/11/submission.json), [합성 PDF 분할 결과](records/11/split.json), [12단계 원문 대조](records/12/evidence.html), [14단계 신청금액 추출](notebooks/14-amount.ipynb)을 확인할 수 있다. 현재 개발 대상은 분할·분류와 필드 추출이며 실제 금융기관 접수나 전산 연동은 검증하지 않았다.
 
 ## 1단계 페이지 쌍 구성
 
@@ -327,7 +327,7 @@ python -m tools.build_titles
 - [조건·서식별 집계](records/13/holdout/summary.csv) · [문서별 확률·두 OCR 판독·단어 상자·사유](records/13/holdout/results.json). 비교 화면은 이 기록과 재생성한 첫 쪽으로 동작한다. 390px와 1280px에서 조건별 192개 조합의 이미지 로딩과 판정 전환을 검사했다.
 - 정답 구간으로 분류를 분리해 검사했다. 실제 고객 문서, 범용 PDF, 자동 등록 성능을 검증하지 않았다. 12단계 소규모 학습 자료를 유지했고 개발 자료와 일부 글꼴 및 용지 크기를 공유한다.
 
-### 14단계 신청금액 KIE · 사용자 구현 대기
+## 14단계 신청금액 KIE
 
 [노트북](notebooks/14-amount.ipynb)에서 [금액과 단위 해석, 구간 내 행 선택, 금액 상태](templates/application_amount.py)를 구현한다. [별도 개발 자료](records/14/ocr.json)는 합성 12묶음이고 각각 다른 신청서가 다음 쪽에 있다. 고정된 셀 좌표에서 한국어 OCR을 실행해 둔 자료다. 노트북은 신청서 구간과 셀 판독을 제공한다. 본문에서 신청금액을 확인하고 원문 좌표를 연결하는 한 필드가 범위다. 13단계 판정을 변경하거나 자동 등록에 연결하지 않았다.
 
@@ -346,4 +346,45 @@ cmp records/13/holdout/results.json "$work/results/results.json"
 python -m tools.title_report "$work/title-review-13.html"
 python -m unittest discover -s tests
 python -m tools.build_amount
+```
+
+### 14단계 제출본 재검증
+
+사용자는 [원 단위 변환, 구간 내 신청금액 선택, 상태 판정](extract/application_amount.py)을 구현했다. [제출본](records/14/submission.json)은 저장된 OCR을 사용했다. Codex가 합성 개발 12묶음 24쪽을 다시 만들고 32개 행의 라벨·값·위치와 선택된 모든 근거를 [재검증](records/14/recheck.json)했다. 검사 24건이 통과했다. 정답 금액 6건 중 양수 5건은 ready, 명시된 0원은 nonpositive였다. 나머지 6건은 판독 불가 4건, 충돌 1건, 라벨 누락 1건으로 보류했다. 다음 쪽의 다른 신청서가 섞인 경우는 없었다. ready는 양수인 신청금액이 다음 검사를 받을 수 있다는 뜻이다. 실제 전산에는 전송하지 않았다.
+
+### 새 양식 2종에서의 합성 시험
+
+Codex가 [사전 계획](docs/amount-holdout.md), [문서·정답·이미지 및 코드 해시](records/14/holdout/manifest.json), [실행 코드](tools/amount_trial.py)를 로컬 커밋 `7593351`에 고정한 뒤 평가했다. J·K 각 12건으로 원본은 총 24건이며 기본·흐림은 쌍을 이룬다. 금액이 있는 원본 12건은 양수 10건과 0원 2건이다. 나머지 12건은 보류가 정답이다. 셀 좌표와 문서 구간은 제공했으며 글자를 읽고 단위를 처리하는 과정을 점검했다.
+
+| 입력 | 정확한 금액 | 오기입 | 누락 | 안전 보류 | 근거 부족 기입 |
+|---|---:|---:|---:|---:|---:|
+| OCR 전 정답 문자열 | 12 | 0 | 0 | 12 | 0 |
+| 기본 이미지 OCR | 12 | 0 | 0 | 12 | 0 |
+| 가우시안 흐림 1.35 | 10 | 0 | 2 | 11 | 1 |
+
+[원시 행과 좌표, 상태, 채점](records/14/holdout/results.json)을 두 번 재현했다. 두 실행의 파일 SHA-256은 77e59339c5bdc0ce291bf5803b45959e8c77bfde7b623bf2f418e66ffe03bec0으로 일치했다. 오기입 열은 정답 금액이 있는 경우만 센다. 흐림에서 실제로는 잘못된 금액 1건이 ready가 됐다. 근거 행을 24건 모두 제대로 골라도 그 안의 숫자는 잘못 읽힐 수 있다.
+
+- K11에서 원문 `71,11 원`은 쉼표 위치가 잘못돼 보류해야 한다. 기본 OCR은 `71.11원`으로 읽어 보류했고 흐림 OCR은 `7111 원`으로 읽어 7,111원을 통과시켰다. 이 조건에서 무인 전달을 허용하지 않는다.
+- K01의 71,750,000원은 흐림에서 `71,.750,.000 원`으로 변했다. K05의 두 근거 중 하나가 `71.000 원`으로 변했다. 두 경우 모두 보류했다.
+- 별도 회귀 시험에서 13단계가 신청서로 잘못 통과시킨 거래내역서 4건은 본문에 신청금액 행이 없어 4건 모두 막혔다. 같은 단계가 신청서로 분류한 기본 조건의 진짜 신청서 4건 중 2건만 3천만 원을 추출했다. 다른 2건은 쉼표가 마침표로 판독돼 보류했다. 이미 본 선별 자료이므로 위 독립 점수에 포함하지 않았다.
+
+### 15단계 금액 원본 대조 · 직접 구현 대기
+
+[노트북](notebooks/15-amount-review.ipynb)에서 [잉크 열 구간 탐색, 아래쪽 작은 획 세기, 전달 여부 판정](templates/amount_review.py)을 작성한다. 14단계의 제출 함수를 내장했다. [준비된 자료](records/15/cells.json)는 실제 합성 금액 칸과 2배 확대 OCR 및 원본 크기 선명화 OCR이다. 노트북에서 픽셀 분석과 판정만 실행한다. OCR은 로컬에서 만들어 저장했다. 두 OCR은 같은 엔진을 사용하므로 함께 틀릴 수 있다. 금액을 보정하지 않고 다음 검사로 전달할지 결정한다.
+
+[Codex 임시 구현](records/15/codex_smoke.json)은 실습 사전 점검이다. 14단계에서 이미 본 흐림 원본 24건 중 양수 정답 10건의 정상 전달은 기존 8건, 재판독 7건, 획 대조 5건이었다. 위험 전달은 각각 1·1·0건이다. K11의 두 판독은 모두 쉼표를 놓쳤다. 작은 획을 세는 검사가 이 사례를 보류했으나 양수 보류가 2건에서 5건으로 늘었다. 새 개발 원본 12건의 흐림 조건에서도 정상 전달이 6건에서 3건으로 줄었다. 결과를 본 뒤 설계한 대책이므로 독립 성능이 아니다. 운영 채택과 사용자의 15단계 구현은 아직 확인 전이다.
+
+### 재현
+
+위 13단계 환경과 같은 한글 가중치가 필요하다. 직접 작성할 15단계 노트북만 실행할 때는 CPU와 NumPy, Pillow, IPython이면 된다. 서버가 필요 없는 비교 HTML은 저장된 결과를 표시한다.
+
+```sh
+work=$(mktemp -d)
+curl -fLsS https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/kor.traineddata -o "$work/kor.traineddata"
+python -m tools.recheck_amount "$work"
+python -m tools.amount_trial "$work" "$work/results.json"
+cmp records/14/holdout/results.json "$work/results.json"
+python -m tools.amount_report "$work/amount-review-14.html"
+python -m unittest discover -s tests
+python -m tools.build_amount_review
 ```

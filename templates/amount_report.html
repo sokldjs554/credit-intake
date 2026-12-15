@@ -1,0 +1,60 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신청금액 오류 분석 · 14단계</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:28px 4vw 64px;font:16px/1.55 system-ui,sans-serif;color:#201537;background:#fffbf2;word-break:keep-all}
+header,small{font-weight:700;color:#594788}h1,h2{line-height:1.24;letter-spacing:-.045em;text-wrap:balance}h1{font-size:clamp(27px,4vw,39px);margin:15px 0 8px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:20px}article{background:white;border:1px solid #ded4ea;border-radius:18px;padding:18px;min-width:0}figure{margin:12px 0;position:relative}figure img{width:100%;display:block}
+i{border:2px solid #653acc;background:#653acc0e;position:absolute;border-radius:3px}.bad i{border-color:#d45119;background:#f778250c}
+h2{font-size:24px;margin:6px 0 10px}.bad{border-color:#d45119}.bad h2{color:#a02a00}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 8px}button,select{padding:10px 14px;cursor:pointer;font:inherit;font-size:15px;color:#331c6c;background:#fff;border:1px solid #d8c7e7;border-radius:8px}button[aria-pressed=true]{background:#41219c;color:white}#label{margin:14px 0;font-weight:bold}
+.line{border-top:1px solid #ebdff5;padding:6px 0;font-size:15px}.line strong{color:#49219a}aside{margin-top:14px;padding:14px 16px;border-radius:12px;background:#f0eafa}footer{margin-top:18px;font-size:14px;color:#594788}
+@media(max-width:720px){body{padding:18px 14px}section{grid-template-columns:1fr;gap:10px}article{padding:12px}button,select{padding:7px 10px;font-size:14px}header{font-size:13px}h2{font-size:21px}nav{gap:5px}figure{margin:4px 0}#label{margin:8px 0}}
+</style></head><body>
+<header>기업 여신 서류　/　14단계 · 저장된 합성 시험</header>
+<h1>쉼표 하나가 사라지면 얼마로 읽힐까?</h1>
+<div>같은 서류를 두 화질로 비교합니다. 테두리는 추출기가 근거로 선택한 신청금액 행입니다.</div>
+<nav><select id="pick" aria-label="문서 선택"></select><button data-key="K11">잘못된 전달</button><button data-key="K01">숫자 손상</button><button data-key="K05">두 근거</button><button data-key="J04">0원</button><button data-key="J08">금액 충돌</button></nav>
+<div aria-live="polite"><div id="label"></div><section id="pair"></section></div>
+<aside>기본 조건은 정답 12건, 안전 보류 12건입니다. 흐림 조건은 정답 10건, 누락 2건, 안전 보류 11건, 근거가 부족한 기입 1건입니다.</aside>
+<footer>합성 원본 24건 · 2개 서식 · 지정된 셀에서 한국어 OCR 실행 · 원문 정답은 렌더링 전에 고정했습니다. ‘전달’은 다음 검사를 받을 수 있는 양수 필드 상태입니다. 외부 전산에는 전송하지 않았습니다.</footer>
+<script>
+const rows=__ROWS__;
+const el=id=>document.getElementById(id);
+const cash=x=>x===null?'보류':x.toLocaleString('ko-KR')+'원';
+const verdict={correct:'정답',unsafe_fill:'근거 부족 기입',unsafe_ready:'잘못된 전달',safe_hold:'안전 보류',wrong:'오기입',missed:'누락'};
+const desc={matched:'신청금액 근거 일치',unreadable:'금액 또는 단위 해석 불가',conflict:'서로 다른 금액이 충돌',missing:'신청금액 라벨 없음'};
+const state={ready:'전달 가능',nonpositive:'양수 요건 미충족',review:'검수 필요'};
+for(const r of rows)el('pick').add(new Option(r.key,r.key));
+function show(){
+ const d=rows.find(t=>t.key===el('pick').value);
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===d.key));
+ el('label').textContent=d.key+'　·　기대 결과 '+cash(d.expected)+'　·　원문 '+d.fields.map(f=>f[0]+' '+(f[1]||'빈칸')).join(' / ');
+ el('pair').replaceChildren();
+ for(const m of ['clean','blur']){
+ const r=d[m],box=document.createElement('article');
+ if(r.unsafe_ready||r.outcome==='missed')box.classList.add('bad');
+ const flag=r.unsafe_ready?'unsafe_ready':r.outcome;
+ box.innerHTML='<small></small><h2></h2><div></div><figure><img alt="합성 신청서 원문"></figure>';
+ box.querySelector('small').textContent=(m==='clean'?'기본':'흐림')+'　·　'+verdict[flag];
+ box.querySelector('h2').textContent=cash(r.amount)+'　'+state[r.status];
+ box.querySelector('div').textContent=desc[r.reason];
+ box.querySelector('img').src='data:image/png;base64,'+r.png;
+ for(const row of r.rows){
+ const active=r.ids.includes(row.id);
+ if(active)for(const [x,y,x2,y2] of [row.label_box,row.value_box]){
+ const a=document.createElement('i');
+ a.style.cssText='left:'+100*x/720+'%;top:'+100*y/476+'%;width:'+100*(x2-x)/720+'%;height:'+100*(y2-y)/476+'%';
+ box.querySelector('figure').append(a);
+ }
+ const line=document.createElement('div');line.className='line';
+ const tag=document.createElement(active?'strong':'span');
+ tag.textContent=(active?'근거':'제외')+'　'+row.label+'　'+(row.value||'빈칸');
+ line.append(tag);box.append(line);
+ }
+ el('pair').append(box);
+ }
+}
+el('pick').onchange=show;
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{el('pick').value=b.dataset.key;show()});
+el('pick').value='K11';show();
+</script></body></html>
