@@ -1,0 +1,16 @@
+{"config": {"root": "../work/ORAND-CAR-2014", "cache": "../work/exp", "name": "paper", "source": "ab", "mode": "paper", "arch": "base", "lr": 0.0015, "augment": false, "scratch": false, "epochs": 14, "device": "cpu", "threads": 3, "seed": 2907}, "n": 3559}
+{"epoch": 1, "loss": 0.47898, "dev": {"n": 491, "correct": 340, "cer": 0.074548}, "elapsed_s": 5.54}
+{"epoch": 2, "loss": 0.15683, "dev": {"n": 491, "correct": 396, "cer": 0.044051}, "elapsed_s": 10.35}
+{"epoch": 3, "loss": 0.09271, "dev": {"n": 491, "correct": 404, "cer": 0.040286}, "elapsed_s": 15.12}
+{"epoch": 4, "loss": 0.059, "dev": {"n": 491, "correct": 406, "cer": 0.038027}, "elapsed_s": 19.88}
+{"epoch": 5, "loss": 0.04031, "dev": {"n": 491, "correct": 418, "cer": 0.031627}, "elapsed_s": 25.77}
+{"epoch": 6, "loss": 0.02425, "dev": {"n": 491, "correct": 417, "cer": 0.03125}, "elapsed_s": 31.34}
+{"epoch": 7, "loss": 0.01657, "dev": {"n": 491, "correct": 431, "cer": 0.025226}, "elapsed_s": 36.48}
+{"epoch": 8, "loss": 0.01053, "dev": {"n": 491, "correct": 417, "cer": 0.03125}, "elapsed_s": 41.33}
+{"epoch": 9, "loss": 0.00819, "dev": {"n": 491, "correct": 422, "cer": 0.028614}, "elapsed_s": 46.74}
+{"epoch": 10, "loss": 0.00592, "dev": {"n": 491, "correct": 427, "cer": 0.027108}, "elapsed_s": 52.61}
+{"epoch": 11, "loss": 0.00463, "dev": {"n": 491, "correct": 423, "cer": 0.028991}, "elapsed_s": 60.39}
+{"epoch": 12, "loss": 0.0042, "dev": {"n": 491, "correct": 426, "cer": 0.027861}, "elapsed_s": 67.52}
+{"epoch": 13, "loss": 0.0039, "dev": {"n": 491, "correct": 427, "cer": 0.027108}, "elapsed_s": 76.34}
+{"epoch": 14, "loss": 0.00382, "dev": {"n": 491, "correct": 425, "cer": 0.027861}, "elapsed_s": 82.82}
+{"best_correct": 431, "sha256": "cbb85c34100790a44d674aad3aa7f0244a2c49fe93b45024075de9c0d6a3c9da"}
