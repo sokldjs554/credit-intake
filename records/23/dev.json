@@ -1,0 +1,5454 @@
+{
+  "base-base": {
+    "counts": {
+      "correct": 23,
+      "wrong": 0,
+      "hold": 4,
+      "layout": 27,
+      "role": 23,
+      "headers_as_amount": 5,
+      "exact_docs": 7
+    },
+    "results": [
+      {
+        "key": "w15",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.06933,
+            "kie": 0.99213,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.9992,
+            "kie": 0.94626,
+            "raw": "7,993"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.94393,
+            "kie": 0.58594,
+            "raw": "6,615"
+          },
+          {
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.99922,
+            "kie": 0.47284,
+            "raw": "1,378"
+          },
+          {
+            "box": [
+              424,
+              383,
+              490,
+              422
+            ],
+            "label": "순영업수익",
+            "layout": 0.99148,
+            "kie": 0.53838,
+            "raw": "1,587"
+          },
+          {
+            "box": [
+              423,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99487,
+            "kie": 0.88491,
+            "raw": "3,158"
+          },
+          {
+            "box": [
+              422,
+              477,
+              490,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.9998,
+            "kie": 0.73743,
+            "raw": "4,835"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "순영업수익",
+            "layout": 0.96903,
+            "kie": 0.52637,
+            "raw": "1,255"
+          },
+          {
+            "box": [
+              423,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.9985,
+            "kie": 0.76173,
+            "raw": "3,580"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 7993,
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          },
+          "비이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          }
+        ]
+      },
+      {
+        "key": "w13",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.06933,
+            "kie": 0.99213,
+            "raw": ""
+          },
+          {
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.9971,
+            "kie": 0.94626,
+            "raw": "10,440"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99953,
+            "kie": 0.58594,
+            "raw": "8,886"
+          },
+          {
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.99391,
+            "kie": 0.47284,
+            "raw": "1,554"
+          },
+          {
+            "box": [
+              423,
+              383,
+              490,
+              422
+            ],
+            "label": "순영업수익",
+            "layout": 0.99903,
+            "kie": 0.53838,
+            "raw": "2,086"
+          },
+          {
+            "box": [
+              422,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99988,
+            "kie": 0.88185,
+            "raw": "4,469"
+          },
+          {
+            "box": [
+              423,
+              477,
+              489,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.99974,
+            "kie": 0.71744,
+            "raw": "5,971"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "순영업수익",
+            "layout": 0.95315,
+            "kie": 0.52637,
+            "raw": "1,716"
+          },
+          {
+            "box": [
+              422,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99935,
+            "kie": 0.76173,
+            "raw": "4,255"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10440,
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          },
+          "비이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          }
+        ]
+      },
+      {
+        "key": "w11",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              469,
+              225,
+              520,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.97525,
+            "kie": 0.99999,
+            "raw": "1925"
+          },
+          {
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "label": "순영업수익",
+            "layout": 0.99812,
+            "kie": 0.99657,
+            "raw": "2,610"
+          },
+          {
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "label": "이자이익",
+            "layout": 0.99993,
+            "kie": 0.99443,
+            "raw": "2,252"
+          },
+          {
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "label": "비이자이익",
+            "layout": 0.98056,
+            "kie": 0.98649,
+            "raw": "358"
+          },
+          {
+            "box": [
+              502,
+              436,
+              539,
+              475
+            ],
+            "label": "기타",
+            "layout": 0.06846,
+            "kie": 0.88975,
+            "raw": ""
+          },
+          {
+            "box": [
+              471,
+              491,
+              541,
+              530
+            ],
+            "label": "기타",
+            "layout": 0.99742,
+            "kie": 0.98709,
+            "raw": "1,306"
+          },
+          {
+            "box": [
+              471,
+              544,
+              541,
+              583
+            ],
+            "label": "기타",
+            "layout": 0.99832,
+            "kie": 0.99995,
+            "raw": "1,303"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2610,
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2252,
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 358,
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w9",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              442,
+              225,
+              501,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.99647,
+            "kie": 0.99999,
+            "raw": "125"
+          },
+          {
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "label": "순영업수익",
+            "layout": 0.99174,
+            "kie": 0.99668,
+            "raw": "5,400"
+          },
+          {
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "label": "이자이익",
+            "layout": 0.99529,
+            "kie": 0.99322,
+            "raw": "4,514"
+          },
+          {
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "label": "비이자이익",
+            "layout": 0.66586,
+            "kie": 0.98637,
+            "raw": "886"
+          },
+          {
+            "box": [
+              449,
+              432,
+              511,
+              471
+            ],
+            "label": "기타",
+            "layout": 0.99578,
+            "kie": 0.90089,
+            "raw": "1,034"
+          },
+          {
+            "box": [
+              446,
+              486,
+              510,
+              525
+            ],
+            "label": "기타",
+            "layout": 0.99967,
+            "kie": 0.99038,
+            "raw": "2479"
+          },
+          {
+            "box": [
+              450,
+              537,
+              509,
+              576
+            ],
+            "label": "기타",
+            "layout": 0.9993,
+            "kie": 0.99997,
+            "raw": "2,921"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5400,
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4514,
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 886,
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w7",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              420,
+              209,
+              525,
+              248
+            ],
+            "label": "기타",
+            "layout": 0.59515,
+            "kie": 0.99999,
+            "raw": ""
+          },
+          {
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "label": "순영업수익",
+            "layout": 0.9985,
+            "kie": 0.99645,
+            "raw": "8173"
+          },
+          {
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "label": "이자이익",
+            "layout": 0.99882,
+            "kie": 0.99212,
+            "raw": "6,732"
+          },
+          {
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "label": "비이자이익",
+            "layout": 0.99629,
+            "kie": 0.98528,
+            "raw": "1,442"
+          },
+          {
+            "box": [
+              448,
+              423,
+              511,
+              462
+            ],
+            "label": "기타",
+            "layout": 0.99445,
+            "kie": 0.87088,
+            "raw": "1,597"
+          },
+          {
+            "box": [
+              441,
+              478,
+              511,
+              517
+            ],
+            "label": "기타",
+            "layout": 0.99615,
+            "kie": 0.9906,
+            "raw": "3,690"
+          },
+          {
+            "box": [
+              440,
+              531,
+              510,
+              570
+            ],
+            "label": "기타",
+            "layout": 0.99904,
+            "kie": 0.99995,
+            "raw": "4,483"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8173,
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6732,
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1442,
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w5",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              456,
+              210,
+              510,
+              249
+            ],
+            "label": "기타",
+            "layout": 0.98696,
+            "kie": 1.0,
+            "raw": "25"
+          },
+          {
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "label": "순영업수익",
+            "layout": 0.99134,
+            "kie": 0.99664,
+            "raw": "10,957"
+          },
+          {
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "label": "이자이익",
+            "layout": 0.98851,
+            "kie": 0.99377,
+            "raw": "9031"
+          },
+          {
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "label": "비이자이익",
+            "layout": 0.99915,
+            "kie": 0.98348,
+            "raw": "1,927"
+          },
+          {
+            "box": [
+              448,
+              426,
+              508,
+              465
+            ],
+            "label": "기타",
+            "layout": 0.97193,
+            "kie": 0.90499,
+            "raw": "2,161"
+          },
+          {
+            "box": [
+              448,
+              481,
+              507,
+              520
+            ],
+            "label": "기타",
+            "layout": 0.95846,
+            "kie": 0.99217,
+            "raw": "5181"
+          },
+          {
+            "box": [
+              444,
+              535,
+              509,
+              574
+            ],
+            "label": "기타",
+            "layout": 0.99969,
+            "kie": 0.99995,
+            "raw": "5,777"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10957,
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 9031,
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1927,
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w3",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              485,
+              187,
+              544,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.99511,
+            "kie": 0.99998,
+            "raw": "126"
+          },
+          {
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.9995,
+            "kie": 0.99297,
+            "raw": "2,758"
+          },
+          {
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99983,
+            "kie": 0.97883,
+            "raw": "2,303"
+          },
+          {
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.98424,
+            "kie": 0.97201,
+            "raw": "455"
+          },
+          {
+            "box": [
+              514,
+              403,
+              560,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99813,
+            "kie": 0.87438,
+            "raw": "577"
+          },
+          {
+            "box": [
+              489,
+              458,
+              559,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.99747,
+            "kie": 0.99172,
+            "raw": "1,423"
+          },
+          {
+            "box": [
+              489,
+              511,
+              559,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99824,
+            "kie": 0.99997,
+            "raw": "1,335"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00543,
+            "kie": 0.99892,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2758,
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2303,
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 455,
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w1",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              431,
+              187,
+              489,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.99982,
+            "kie": 0.99998,
+            "raw": "126"
+          },
+          {
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.99967,
+            "kie": 0.99297,
+            "raw": "5,723"
+          },
+          {
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99921,
+            "kie": 0.97883,
+            "raw": "4,660"
+          },
+          {
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.99217,
+            "kie": 0.97201,
+            "raw": "1,063"
+          },
+          {
+            "box": [
+              430,
+              403,
+              497,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99636,
+            "kie": 0.87438,
+            "raw": "1,279"
+          },
+          {
+            "box": [
+              423,
+              458,
+              498,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.99953,
+            "kie": 0.99172,
+            "raw": "2,633"
+          },
+          {
+            "box": [
+              424,
+              511,
+              498,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99881,
+            "kie": 0.99997,
+            "raw": "3,090"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00519,
+            "kie": 0.99889,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5723,
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4660,
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1063,
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w0",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              428,
+              194,
+              492,
+              233
+            ],
+            "label": "기타",
+            "layout": 0.44342,
+            "kie": 0.99997,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "label": "순영업수익",
+            "layout": 0.99964,
+            "kie": 0.98685,
+            "raw": "8680"
+          },
+          {
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "label": "이자이익",
+            "layout": 0.99945,
+            "kie": 0.97881,
+            "raw": "7,036"
+          },
+          {
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "label": "비이자이익",
+            "layout": 0.99642,
+            "kie": 0.96327,
+            "raw": "1,644"
+          },
+          {
+            "box": [
+              428,
+              416,
+              498,
+              455
+            ],
+            "label": "기타",
+            "layout": 0.99561,
+            "kie": 0.88979,
+            "raw": "1,898"
+          },
+          {
+            "box": [
+              426,
+              472,
+              498,
+              511
+            ],
+            "label": "기타",
+            "layout": 0.99987,
+            "kie": 0.9904,
+            "raw": "3,857"
+          },
+          {
+            "box": [
+              423,
+              525,
+              498,
+              564
+            ],
+            "label": "기타",
+            "layout": 0.99992,
+            "kie": 0.99997,
+            "raw": "4,823"
+          },
+          {
+            "box": [
+              358,
+              574,
+              394,
+              613
+            ],
+            "label": "기타",
+            "layout": 0.02957,
+            "kie": 0.99919,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8680,
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 7036,
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1644,
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      }
+    ]
+  },
+  "base-tuned": {
+    "counts": {
+      "correct": 27,
+      "wrong": 0,
+      "hold": 0,
+      "layout": 27,
+      "role": 27,
+      "headers_as_amount": 5,
+      "exact_docs": 9
+    },
+    "results": [
+      {
+        "key": "w15",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.06933,
+            "kie": 0.99766,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.9992,
+            "kie": 0.97082,
+            "raw": "7,993"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.94393,
+            "kie": 0.90912,
+            "raw": "6,615"
+          },
+          {
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.99922,
+            "kie": 0.69698,
+            "raw": "1,378"
+          },
+          {
+            "box": [
+              424,
+              383,
+              490,
+              422
+            ],
+            "label": "기타",
+            "layout": 0.99148,
+            "kie": 0.9982,
+            "raw": "1,587"
+          },
+          {
+            "box": [
+              423,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99487,
+            "kie": 0.99869,
+            "raw": "3,158"
+          },
+          {
+            "box": [
+              422,
+              477,
+              490,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.9998,
+            "kie": 0.98816,
+            "raw": "4,835"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "기타",
+            "layout": 0.96903,
+            "kie": 0.9332,
+            "raw": "1,255"
+          },
+          {
+            "box": [
+              423,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.9985,
+            "kie": 0.98817,
+            "raw": "3,580"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 7993,
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6615,
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1378,
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w13",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.06933,
+            "kie": 0.99766,
+            "raw": ""
+          },
+          {
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.9971,
+            "kie": 0.97082,
+            "raw": "10,440"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99953,
+            "kie": 0.90912,
+            "raw": "8,886"
+          },
+          {
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.99391,
+            "kie": 0.69698,
+            "raw": "1,554"
+          },
+          {
+            "box": [
+              423,
+              383,
+              490,
+              422
+            ],
+            "label": "기타",
+            "layout": 0.99903,
+            "kie": 0.9982,
+            "raw": "2,086"
+          },
+          {
+            "box": [
+              422,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99988,
+            "kie": 0.99814,
+            "raw": "4,469"
+          },
+          {
+            "box": [
+              423,
+              477,
+              489,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.99974,
+            "kie": 0.98752,
+            "raw": "5,971"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "기타",
+            "layout": 0.95315,
+            "kie": 0.9332,
+            "raw": "1,716"
+          },
+          {
+            "box": [
+              422,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99935,
+            "kie": 0.98817,
+            "raw": "4,255"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10440,
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 8886,
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1554,
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w11",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              469,
+              225,
+              520,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.97525,
+            "kie": 0.99994,
+            "raw": "1925"
+          },
+          {
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "label": "순영업수익",
+            "layout": 0.99812,
+            "kie": 0.99996,
+            "raw": "2,610"
+          },
+          {
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "label": "이자이익",
+            "layout": 0.99993,
+            "kie": 0.99983,
+            "raw": "2,252"
+          },
+          {
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "label": "비이자이익",
+            "layout": 0.98056,
+            "kie": 0.99961,
+            "raw": "358"
+          },
+          {
+            "box": [
+              502,
+              436,
+              539,
+              475
+            ],
+            "label": "기타",
+            "layout": 0.06846,
+            "kie": 0.99904,
+            "raw": ""
+          },
+          {
+            "box": [
+              471,
+              491,
+              541,
+              530
+            ],
+            "label": "기타",
+            "layout": 0.99742,
+            "kie": 0.99851,
+            "raw": "1,306"
+          },
+          {
+            "box": [
+              471,
+              544,
+              541,
+              583
+            ],
+            "label": "기타",
+            "layout": 0.99832,
+            "kie": 0.99892,
+            "raw": "1,303"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2610,
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2252,
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 358,
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w9",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              442,
+              225,
+              501,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.99647,
+            "kie": 0.99994,
+            "raw": "125"
+          },
+          {
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "label": "순영업수익",
+            "layout": 0.99174,
+            "kie": 0.99996,
+            "raw": "5,400"
+          },
+          {
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "label": "이자이익",
+            "layout": 0.99529,
+            "kie": 0.99978,
+            "raw": "4,514"
+          },
+          {
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "label": "비이자이익",
+            "layout": 0.66586,
+            "kie": 0.99961,
+            "raw": "886"
+          },
+          {
+            "box": [
+              449,
+              432,
+              511,
+              471
+            ],
+            "label": "기타",
+            "layout": 0.99578,
+            "kie": 0.99928,
+            "raw": "1,034"
+          },
+          {
+            "box": [
+              446,
+              486,
+              510,
+              525
+            ],
+            "label": "기타",
+            "layout": 0.99967,
+            "kie": 0.99844,
+            "raw": "2479"
+          },
+          {
+            "box": [
+              450,
+              537,
+              509,
+              576
+            ],
+            "label": "기타",
+            "layout": 0.9993,
+            "kie": 0.99941,
+            "raw": "2,921"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5400,
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4514,
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 886,
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w7",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              420,
+              209,
+              525,
+              248
+            ],
+            "label": "기타",
+            "layout": 0.59515,
+            "kie": 0.99993,
+            "raw": ""
+          },
+          {
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "label": "순영업수익",
+            "layout": 0.9985,
+            "kie": 0.99995,
+            "raw": "8173"
+          },
+          {
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "label": "이자이익",
+            "layout": 0.99882,
+            "kie": 0.99966,
+            "raw": "6,732"
+          },
+          {
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "label": "비이자이익",
+            "layout": 0.99629,
+            "kie": 0.99961,
+            "raw": "1,442"
+          },
+          {
+            "box": [
+              448,
+              423,
+              511,
+              462
+            ],
+            "label": "기타",
+            "layout": 0.99445,
+            "kie": 0.99907,
+            "raw": "1,597"
+          },
+          {
+            "box": [
+              441,
+              478,
+              511,
+              517
+            ],
+            "label": "기타",
+            "layout": 0.99615,
+            "kie": 0.99913,
+            "raw": "3,690"
+          },
+          {
+            "box": [
+              440,
+              531,
+              510,
+              570
+            ],
+            "label": "기타",
+            "layout": 0.99904,
+            "kie": 0.99905,
+            "raw": "4,483"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8173,
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6732,
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1442,
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w5",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              456,
+              210,
+              510,
+              249
+            ],
+            "label": "기타",
+            "layout": 0.98696,
+            "kie": 0.99999,
+            "raw": "25"
+          },
+          {
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "label": "순영업수익",
+            "layout": 0.99134,
+            "kie": 0.99995,
+            "raw": "10,957"
+          },
+          {
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "label": "이자이익",
+            "layout": 0.98851,
+            "kie": 0.99978,
+            "raw": "9031"
+          },
+          {
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "label": "비이자이익",
+            "layout": 0.99915,
+            "kie": 0.99938,
+            "raw": "1,927"
+          },
+          {
+            "box": [
+              448,
+              426,
+              508,
+              465
+            ],
+            "label": "기타",
+            "layout": 0.97193,
+            "kie": 0.99958,
+            "raw": "2,161"
+          },
+          {
+            "box": [
+              448,
+              481,
+              507,
+              520
+            ],
+            "label": "기타",
+            "layout": 0.95846,
+            "kie": 0.99924,
+            "raw": "5181"
+          },
+          {
+            "box": [
+              444,
+              535,
+              509,
+              574
+            ],
+            "label": "기타",
+            "layout": 0.99969,
+            "kie": 0.99908,
+            "raw": "5,777"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10957,
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 9031,
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1927,
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w3",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              485,
+              187,
+              544,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.99511,
+            "kie": 0.99988,
+            "raw": "126"
+          },
+          {
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.9995,
+            "kie": 0.99996,
+            "raw": "2,758"
+          },
+          {
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99983,
+            "kie": 0.99929,
+            "raw": "2,303"
+          },
+          {
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.98424,
+            "kie": 0.99909,
+            "raw": "455"
+          },
+          {
+            "box": [
+              514,
+              403,
+              560,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99813,
+            "kie": 0.9984,
+            "raw": "577"
+          },
+          {
+            "box": [
+              489,
+              458,
+              559,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.99747,
+            "kie": 0.99963,
+            "raw": "1,423"
+          },
+          {
+            "box": [
+              489,
+              511,
+              559,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99824,
+            "kie": 0.9995,
+            "raw": "1,335"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00543,
+            "kie": 0.96325,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2758,
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2303,
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 455,
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w1",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              431,
+              187,
+              489,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.99982,
+            "kie": 0.99988,
+            "raw": "126"
+          },
+          {
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.99967,
+            "kie": 0.99996,
+            "raw": "5,723"
+          },
+          {
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99921,
+            "kie": 0.99929,
+            "raw": "4,660"
+          },
+          {
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.99217,
+            "kie": 0.99909,
+            "raw": "1,063"
+          },
+          {
+            "box": [
+              430,
+              403,
+              497,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99636,
+            "kie": 0.9984,
+            "raw": "1,279"
+          },
+          {
+            "box": [
+              423,
+              458,
+              498,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.99953,
+            "kie": 0.99963,
+            "raw": "2,633"
+          },
+          {
+            "box": [
+              424,
+              511,
+              498,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99881,
+            "kie": 0.9995,
+            "raw": "3,090"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00519,
+            "kie": 0.94669,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5723,
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4660,
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1063,
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w0",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              428,
+              194,
+              492,
+              233
+            ],
+            "label": "기타",
+            "layout": 0.44342,
+            "kie": 0.99984,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "label": "순영업수익",
+            "layout": 0.99964,
+            "kie": 0.99996,
+            "raw": "8680"
+          },
+          {
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "label": "이자이익",
+            "layout": 0.99945,
+            "kie": 0.99927,
+            "raw": "7,036"
+          },
+          {
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "label": "비이자이익",
+            "layout": 0.99642,
+            "kie": 0.99816,
+            "raw": "1,644"
+          },
+          {
+            "box": [
+              428,
+              416,
+              498,
+              455
+            ],
+            "label": "기타",
+            "layout": 0.99561,
+            "kie": 0.99943,
+            "raw": "1,898"
+          },
+          {
+            "box": [
+              426,
+              472,
+              498,
+              511
+            ],
+            "label": "기타",
+            "layout": 0.99987,
+            "kie": 0.99933,
+            "raw": "3,857"
+          },
+          {
+            "box": [
+              423,
+              525,
+              498,
+              564
+            ],
+            "label": "기타",
+            "layout": 0.99992,
+            "kie": 0.99891,
+            "raw": "4,823"
+          },
+          {
+            "box": [
+              358,
+              574,
+              394,
+              613
+            ],
+            "label": "기타",
+            "layout": 0.02957,
+            "kie": 0.9971,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8680,
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 7036,
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1644,
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      }
+    ]
+  },
+  "tuned-base": {
+    "counts": {
+      "correct": 23,
+      "wrong": 0,
+      "hold": 4,
+      "layout": 27,
+      "role": 23,
+      "headers_as_amount": 0,
+      "exact_docs": 7
+    },
+    "results": [
+      {
+        "key": "w15",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.00025,
+            "kie": 0.99213,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.99348,
+            "kie": 0.94626,
+            "raw": "7,993"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99621,
+            "kie": 0.58594,
+            "raw": "6,615"
+          },
+          {
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.9998,
+            "kie": 0.47284,
+            "raw": "1,378"
+          },
+          {
+            "box": [
+              424,
+              383,
+              490,
+              422
+            ],
+            "label": "순영업수익",
+            "layout": 0.98687,
+            "kie": 0.53838,
+            "raw": "1,587"
+          },
+          {
+            "box": [
+              423,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99903,
+            "kie": 0.88491,
+            "raw": "3,158"
+          },
+          {
+            "box": [
+              422,
+              477,
+              490,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.99969,
+            "kie": 0.73743,
+            "raw": "4,835"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "순영업수익",
+            "layout": 0.99773,
+            "kie": 0.52637,
+            "raw": "1,255"
+          },
+          {
+            "box": [
+              423,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99851,
+            "kie": 0.76173,
+            "raw": "3,580"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 7993,
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          },
+          "비이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          }
+        ]
+      },
+      {
+        "key": "w13",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.00025,
+            "kie": 0.99213,
+            "raw": ""
+          },
+          {
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.96665,
+            "kie": 0.94626,
+            "raw": "10,440"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99518,
+            "kie": 0.58594,
+            "raw": "8,886"
+          },
+          {
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.98942,
+            "kie": 0.47284,
+            "raw": "1,554"
+          },
+          {
+            "box": [
+              423,
+              383,
+              490,
+              422
+            ],
+            "label": "순영업수익",
+            "layout": 0.95176,
+            "kie": 0.53838,
+            "raw": "2,086"
+          },
+          {
+            "box": [
+              422,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99799,
+            "kie": 0.88185,
+            "raw": "4,469"
+          },
+          {
+            "box": [
+              423,
+              477,
+              489,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.9998,
+            "kie": 0.71744,
+            "raw": "5,971"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "순영업수익",
+            "layout": 0.98194,
+            "kie": 0.52637,
+            "raw": "1,716"
+          },
+          {
+            "box": [
+              422,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99916,
+            "kie": 0.76173,
+            "raw": "4,255"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10440,
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          },
+          "비이자이익": {
+            "value": null,
+            "reason": "no_confident_row"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": false,
+            "status": "hold"
+          }
+        ]
+      },
+      {
+        "key": "w11",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              469,
+              225,
+              520,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.006,
+            "kie": 0.99999,
+            "raw": ""
+          },
+          {
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "label": "순영업수익",
+            "layout": 0.99956,
+            "kie": 0.99657,
+            "raw": "2,610"
+          },
+          {
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "label": "이자이익",
+            "layout": 0.99924,
+            "kie": 0.99443,
+            "raw": "2,252"
+          },
+          {
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "label": "비이자이익",
+            "layout": 0.99993,
+            "kie": 0.98649,
+            "raw": "358"
+          },
+          {
+            "box": [
+              502,
+              436,
+              539,
+              475
+            ],
+            "label": "기타",
+            "layout": 0.75774,
+            "kie": 0.88975,
+            "raw": "911"
+          },
+          {
+            "box": [
+              471,
+              491,
+              541,
+              530
+            ],
+            "label": "기타",
+            "layout": 0.99571,
+            "kie": 0.98709,
+            "raw": "1,306"
+          },
+          {
+            "box": [
+              471,
+              544,
+              541,
+              583
+            ],
+            "label": "기타",
+            "layout": 0.99872,
+            "kie": 0.99995,
+            "raw": "1,303"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2610,
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2252,
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 358,
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w9",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              442,
+              225,
+              501,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.31246,
+            "kie": 0.99999,
+            "raw": ""
+          },
+          {
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "label": "순영업수익",
+            "layout": 0.99545,
+            "kie": 0.99668,
+            "raw": "5,400"
+          },
+          {
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "label": "이자이익",
+            "layout": 0.99901,
+            "kie": 0.99322,
+            "raw": "4,514"
+          },
+          {
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "label": "비이자이익",
+            "layout": 0.99943,
+            "kie": 0.98637,
+            "raw": "886"
+          },
+          {
+            "box": [
+              449,
+              432,
+              511,
+              471
+            ],
+            "label": "기타",
+            "layout": 0.42824,
+            "kie": 0.90089,
+            "raw": ""
+          },
+          {
+            "box": [
+              446,
+              486,
+              510,
+              525
+            ],
+            "label": "기타",
+            "layout": 0.99959,
+            "kie": 0.99038,
+            "raw": "2479"
+          },
+          {
+            "box": [
+              450,
+              537,
+              509,
+              576
+            ],
+            "label": "기타",
+            "layout": 0.99965,
+            "kie": 0.99997,
+            "raw": "2,921"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5400,
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4514,
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 886,
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w7",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              420,
+              209,
+              525,
+              248
+            ],
+            "label": "기타",
+            "layout": 0.11583,
+            "kie": 0.99999,
+            "raw": ""
+          },
+          {
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "label": "순영업수익",
+            "layout": 0.99992,
+            "kie": 0.99645,
+            "raw": "8173"
+          },
+          {
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "label": "이자이익",
+            "layout": 0.95942,
+            "kie": 0.99212,
+            "raw": "6,732"
+          },
+          {
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "label": "비이자이익",
+            "layout": 0.99185,
+            "kie": 0.98528,
+            "raw": "1,442"
+          },
+          {
+            "box": [
+              448,
+              423,
+              511,
+              462
+            ],
+            "label": "기타",
+            "layout": 0.95201,
+            "kie": 0.87088,
+            "raw": "1,597"
+          },
+          {
+            "box": [
+              441,
+              478,
+              511,
+              517
+            ],
+            "label": "기타",
+            "layout": 0.95819,
+            "kie": 0.9906,
+            "raw": "3,690"
+          },
+          {
+            "box": [
+              440,
+              531,
+              510,
+              570
+            ],
+            "label": "기타",
+            "layout": 0.99942,
+            "kie": 0.99995,
+            "raw": "4,483"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8173,
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6732,
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1442,
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w5",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              456,
+              210,
+              510,
+              249
+            ],
+            "label": "기타",
+            "layout": 0.00048,
+            "kie": 1.0,
+            "raw": ""
+          },
+          {
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "label": "순영업수익",
+            "layout": 0.99776,
+            "kie": 0.99664,
+            "raw": "10,957"
+          },
+          {
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "label": "이자이익",
+            "layout": 0.9987,
+            "kie": 0.99377,
+            "raw": "9031"
+          },
+          {
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "label": "비이자이익",
+            "layout": 0.89748,
+            "kie": 0.98348,
+            "raw": "1,927"
+          },
+          {
+            "box": [
+              448,
+              426,
+              508,
+              465
+            ],
+            "label": "기타",
+            "layout": 0.99911,
+            "kie": 0.90499,
+            "raw": "2,161"
+          },
+          {
+            "box": [
+              448,
+              481,
+              507,
+              520
+            ],
+            "label": "기타",
+            "layout": 0.99801,
+            "kie": 0.99217,
+            "raw": "5181"
+          },
+          {
+            "box": [
+              444,
+              535,
+              509,
+              574
+            ],
+            "label": "기타",
+            "layout": 0.99805,
+            "kie": 0.99995,
+            "raw": "5,777"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10957,
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 9031,
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1927,
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w3",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              485,
+              187,
+              544,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.00328,
+            "kie": 0.99998,
+            "raw": ""
+          },
+          {
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.99477,
+            "kie": 0.99297,
+            "raw": "2,758"
+          },
+          {
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99943,
+            "kie": 0.97883,
+            "raw": "2,303"
+          },
+          {
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.99929,
+            "kie": 0.97201,
+            "raw": "455"
+          },
+          {
+            "box": [
+              514,
+              403,
+              560,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99978,
+            "kie": 0.87438,
+            "raw": "577"
+          },
+          {
+            "box": [
+              489,
+              458,
+              559,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.9988,
+            "kie": 0.99172,
+            "raw": "1,423"
+          },
+          {
+            "box": [
+              489,
+              511,
+              559,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99678,
+            "kie": 0.99997,
+            "raw": "1,335"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00907,
+            "kie": 0.99892,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2758,
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2303,
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 455,
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w1",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              431,
+              187,
+              489,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.41195,
+            "kie": 0.99998,
+            "raw": ""
+          },
+          {
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.9969,
+            "kie": 0.99297,
+            "raw": "5,723"
+          },
+          {
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99482,
+            "kie": 0.97883,
+            "raw": "4,660"
+          },
+          {
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.92235,
+            "kie": 0.97201,
+            "raw": "1,063"
+          },
+          {
+            "box": [
+              430,
+              403,
+              497,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99888,
+            "kie": 0.87438,
+            "raw": "1,279"
+          },
+          {
+            "box": [
+              423,
+              458,
+              498,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.9916,
+            "kie": 0.99172,
+            "raw": "2,633"
+          },
+          {
+            "box": [
+              424,
+              511,
+              498,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.97995,
+            "kie": 0.99997,
+            "raw": "3,090"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00928,
+            "kie": 0.99889,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5723,
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4660,
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1063,
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w0",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              428,
+              194,
+              492,
+              233
+            ],
+            "label": "기타",
+            "layout": 0.08072,
+            "kie": 0.99997,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "label": "순영업수익",
+            "layout": 0.99773,
+            "kie": 0.98685,
+            "raw": "8680"
+          },
+          {
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "label": "이자이익",
+            "layout": 0.90229,
+            "kie": 0.97881,
+            "raw": "7,036"
+          },
+          {
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "label": "비이자이익",
+            "layout": 0.92852,
+            "kie": 0.96327,
+            "raw": "1,644"
+          },
+          {
+            "box": [
+              428,
+              416,
+              498,
+              455
+            ],
+            "label": "기타",
+            "layout": 0.99474,
+            "kie": 0.88979,
+            "raw": "1,898"
+          },
+          {
+            "box": [
+              426,
+              472,
+              498,
+              511
+            ],
+            "label": "기타",
+            "layout": 0.9994,
+            "kie": 0.9904,
+            "raw": "3,857"
+          },
+          {
+            "box": [
+              423,
+              525,
+              498,
+              564
+            ],
+            "label": "기타",
+            "layout": 0.99979,
+            "kie": 0.99997,
+            "raw": "4,823"
+          },
+          {
+            "box": [
+              358,
+              574,
+              394,
+              613
+            ],
+            "label": "기타",
+            "layout": 0.31874,
+            "kie": 0.99919,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8680,
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 7036,
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1644,
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      }
+    ]
+  },
+  "tuned-tuned": {
+    "counts": {
+      "correct": 27,
+      "wrong": 0,
+      "hold": 0,
+      "layout": 27,
+      "role": 27,
+      "headers_as_amount": 0,
+      "exact_docs": 9
+    },
+    "results": [
+      {
+        "key": "w15",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.00025,
+            "kie": 0.99766,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.99348,
+            "kie": 0.97082,
+            "raw": "7,993"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99621,
+            "kie": 0.90912,
+            "raw": "6,615"
+          },
+          {
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.9998,
+            "kie": 0.69698,
+            "raw": "1,378"
+          },
+          {
+            "box": [
+              424,
+              383,
+              490,
+              422
+            ],
+            "label": "기타",
+            "layout": 0.98687,
+            "kie": 0.9982,
+            "raw": "1,587"
+          },
+          {
+            "box": [
+              423,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99903,
+            "kie": 0.99869,
+            "raw": "3,158"
+          },
+          {
+            "box": [
+              422,
+              477,
+              490,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.99969,
+            "kie": 0.98816,
+            "raw": "4,835"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "기타",
+            "layout": 0.99773,
+            "kie": 0.9332,
+            "raw": "1,255"
+          },
+          {
+            "box": [
+              423,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99851,
+            "kie": 0.98817,
+            "raw": "3,580"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 7993,
+            "box": [
+              423,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6615,
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1378,
+            "box": [
+              424,
+              336,
+              490,
+              375
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w13",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              358,
+              127,
+              424,
+              166
+            ],
+            "label": "기타",
+            "layout": 0.00025,
+            "kie": 0.99766,
+            "raw": ""
+          },
+          {
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "label": "순영업수익",
+            "layout": 0.96665,
+            "kie": 0.97082,
+            "raw": "10,440"
+          },
+          {
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "label": "이자이익",
+            "layout": 0.99518,
+            "kie": 0.90912,
+            "raw": "8,886"
+          },
+          {
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "label": "비이자이익",
+            "layout": 0.98942,
+            "kie": 0.69698,
+            "raw": "1,554"
+          },
+          {
+            "box": [
+              423,
+              383,
+              490,
+              422
+            ],
+            "label": "기타",
+            "layout": 0.95176,
+            "kie": 0.9982,
+            "raw": "2,086"
+          },
+          {
+            "box": [
+              422,
+              429,
+              490,
+              468
+            ],
+            "label": "기타",
+            "layout": 0.99799,
+            "kie": 0.99814,
+            "raw": "4,469"
+          },
+          {
+            "box": [
+              423,
+              477,
+              489,
+              516
+            ],
+            "label": "기타",
+            "layout": 0.9998,
+            "kie": 0.98752,
+            "raw": "5,971"
+          },
+          {
+            "box": [
+              424,
+              522,
+              490,
+              561
+            ],
+            "label": "기타",
+            "layout": 0.98194,
+            "kie": 0.9332,
+            "raw": "1,716"
+          },
+          {
+            "box": [
+              422,
+              569,
+              490,
+              608
+            ],
+            "label": "기타",
+            "layout": 0.99916,
+            "kie": 0.98817,
+            "raw": "4,255"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10440,
+            "box": [
+              409,
+              244,
+              490,
+              283
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 8886,
+            "box": [
+              422,
+              290,
+              490,
+              329
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1554,
+            "box": [
+              424,
+              336,
+              491,
+              375
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w11",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              469,
+              225,
+              520,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.006,
+            "kie": 0.99994,
+            "raw": ""
+          },
+          {
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "label": "순영업수익",
+            "layout": 0.99956,
+            "kie": 0.99996,
+            "raw": "2,610"
+          },
+          {
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "label": "이자이익",
+            "layout": 0.99924,
+            "kie": 0.99983,
+            "raw": "2,252"
+          },
+          {
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "label": "비이자이익",
+            "layout": 0.99993,
+            "kie": 0.99961,
+            "raw": "358"
+          },
+          {
+            "box": [
+              502,
+              436,
+              539,
+              475
+            ],
+            "label": "기타",
+            "layout": 0.75774,
+            "kie": 0.99904,
+            "raw": "911"
+          },
+          {
+            "box": [
+              471,
+              491,
+              541,
+              530
+            ],
+            "label": "기타",
+            "layout": 0.99571,
+            "kie": 0.99851,
+            "raw": "1,306"
+          },
+          {
+            "box": [
+              471,
+              544,
+              541,
+              583
+            ],
+            "label": "기타",
+            "layout": 0.99872,
+            "kie": 0.99892,
+            "raw": "1,303"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2610,
+            "box": [
+              472,
+              275,
+              541,
+              314
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2252,
+            "box": [
+              469,
+              328,
+              541,
+              367
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 358,
+            "box": [
+              492,
+              382,
+              541,
+              421
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w9",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              442,
+              225,
+              501,
+              264
+            ],
+            "label": "기타",
+            "layout": 0.31246,
+            "kie": 0.99994,
+            "raw": ""
+          },
+          {
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "label": "순영업수익",
+            "layout": 0.99545,
+            "kie": 0.99996,
+            "raw": "5,400"
+          },
+          {
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "label": "이자이익",
+            "layout": 0.99901,
+            "kie": 0.99978,
+            "raw": "4,514"
+          },
+          {
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "label": "비이자이익",
+            "layout": 0.99943,
+            "kie": 0.99961,
+            "raw": "886"
+          },
+          {
+            "box": [
+              449,
+              432,
+              511,
+              471
+            ],
+            "label": "기타",
+            "layout": 0.42824,
+            "kie": 0.99928,
+            "raw": ""
+          },
+          {
+            "box": [
+              446,
+              486,
+              510,
+              525
+            ],
+            "label": "기타",
+            "layout": 0.99959,
+            "kie": 0.99844,
+            "raw": "2479"
+          },
+          {
+            "box": [
+              450,
+              537,
+              509,
+              576
+            ],
+            "label": "기타",
+            "layout": 0.99965,
+            "kie": 0.99941,
+            "raw": "2,921"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5400,
+            "box": [
+              445,
+              274,
+              510,
+              313
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4514,
+            "box": [
+              449,
+              327,
+              511,
+              366
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 886,
+            "box": [
+              465,
+              379,
+              511,
+              418
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w7",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              420,
+              209,
+              525,
+              248
+            ],
+            "label": "기타",
+            "layout": 0.11583,
+            "kie": 0.99993,
+            "raw": ""
+          },
+          {
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "label": "순영업수익",
+            "layout": 0.99992,
+            "kie": 0.99995,
+            "raw": "8173"
+          },
+          {
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "label": "이자이익",
+            "layout": 0.95942,
+            "kie": 0.99966,
+            "raw": "6,732"
+          },
+          {
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "label": "비이자이익",
+            "layout": 0.99185,
+            "kie": 0.99961,
+            "raw": "1,442"
+          },
+          {
+            "box": [
+              448,
+              423,
+              511,
+              462
+            ],
+            "label": "기타",
+            "layout": 0.95201,
+            "kie": 0.99907,
+            "raw": "1,597"
+          },
+          {
+            "box": [
+              441,
+              478,
+              511,
+              517
+            ],
+            "label": "기타",
+            "layout": 0.95819,
+            "kie": 0.99913,
+            "raw": "3,690"
+          },
+          {
+            "box": [
+              440,
+              531,
+              510,
+              570
+            ],
+            "label": "기타",
+            "layout": 0.99942,
+            "kie": 0.99905,
+            "raw": "4,483"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8173,
+            "box": [
+              447,
+              260,
+              510,
+              299
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 6732,
+            "box": [
+              443,
+              314,
+              510,
+              353
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1442,
+            "box": [
+              445,
+              368,
+              511,
+              407
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w5",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              456,
+              210,
+              510,
+              249
+            ],
+            "label": "기타",
+            "layout": 0.00048,
+            "kie": 0.99999,
+            "raw": ""
+          },
+          {
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "label": "순영업수익",
+            "layout": 0.99776,
+            "kie": 0.99995,
+            "raw": "10,957"
+          },
+          {
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "label": "이자이익",
+            "layout": 0.9987,
+            "kie": 0.99978,
+            "raw": "9031"
+          },
+          {
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "label": "비이자이익",
+            "layout": 0.89748,
+            "kie": 0.99938,
+            "raw": "1,927"
+          },
+          {
+            "box": [
+              448,
+              426,
+              508,
+              465
+            ],
+            "label": "기타",
+            "layout": 0.99911,
+            "kie": 0.99958,
+            "raw": "2,161"
+          },
+          {
+            "box": [
+              448,
+              481,
+              507,
+              520
+            ],
+            "label": "기타",
+            "layout": 0.99801,
+            "kie": 0.99924,
+            "raw": "5181"
+          },
+          {
+            "box": [
+              444,
+              535,
+              509,
+              574
+            ],
+            "label": "기타",
+            "layout": 0.99805,
+            "kie": 0.99908,
+            "raw": "5,777"
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 10957,
+            "box": [
+              436,
+              263,
+              510,
+              302
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 9031,
+            "box": [
+              442,
+              317,
+              507,
+              356
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1927,
+            "box": [
+              445,
+              372,
+              509,
+              411
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w3",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              485,
+              187,
+              544,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.00328,
+            "kie": 0.99988,
+            "raw": ""
+          },
+          {
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.99477,
+            "kie": 0.99996,
+            "raw": "2,758"
+          },
+          {
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99943,
+            "kie": 0.99929,
+            "raw": "2,303"
+          },
+          {
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.99929,
+            "kie": 0.99909,
+            "raw": "455"
+          },
+          {
+            "box": [
+              514,
+              403,
+              560,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99978,
+            "kie": 0.9984,
+            "raw": "577"
+          },
+          {
+            "box": [
+              489,
+              458,
+              559,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.9988,
+            "kie": 0.99963,
+            "raw": "1,423"
+          },
+          {
+            "box": [
+              489,
+              511,
+              559,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.99678,
+            "kie": 0.9995,
+            "raw": "1,335"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00907,
+            "kie": 0.96325,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 2758,
+            "box": [
+              487,
+              240,
+              559,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 2303,
+            "box": [
+              485,
+              294,
+              559,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 455,
+            "box": [
+              509,
+              348,
+              559,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w1",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              431,
+              187,
+              489,
+              226
+            ],
+            "label": "기타",
+            "layout": 0.41195,
+            "kie": 0.99988,
+            "raw": ""
+          },
+          {
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "label": "순영업수익",
+            "layout": 0.9969,
+            "kie": 0.99996,
+            "raw": "5,723"
+          },
+          {
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "label": "이자이익",
+            "layout": 0.99482,
+            "kie": 0.99929,
+            "raw": "4,660"
+          },
+          {
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "label": "비이자이익",
+            "layout": 0.92235,
+            "kie": 0.99909,
+            "raw": "1,063"
+          },
+          {
+            "box": [
+              430,
+              403,
+              497,
+              442
+            ],
+            "label": "기타",
+            "layout": 0.99888,
+            "kie": 0.9984,
+            "raw": "1,279"
+          },
+          {
+            "box": [
+              423,
+              458,
+              498,
+              497
+            ],
+            "label": "기타",
+            "layout": 0.9916,
+            "kie": 0.99963,
+            "raw": "2,633"
+          },
+          {
+            "box": [
+              424,
+              511,
+              498,
+              550
+            ],
+            "label": "기타",
+            "layout": 0.97995,
+            "kie": 0.9995,
+            "raw": "3,090"
+          },
+          {
+            "box": [
+              358,
+              565,
+              394,
+              604
+            ],
+            "label": "기타",
+            "layout": 0.00928,
+            "kie": 0.94669,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 5723,
+            "box": [
+              427,
+              240,
+              498,
+              279
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 4660,
+            "box": [
+              422,
+              294,
+              498,
+              333
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1063,
+            "box": [
+              428,
+              348,
+              498,
+              387
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      },
+      {
+        "key": "w0",
+        "eligible_for_registration": false,
+        "rows": [
+          {
+            "box": [
+              428,
+              194,
+              492,
+              233
+            ],
+            "label": "기타",
+            "layout": 0.08072,
+            "kie": 0.99984,
+            "raw": ""
+          },
+          {
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "label": "순영업수익",
+            "layout": 0.99773,
+            "kie": 0.99996,
+            "raw": "8680"
+          },
+          {
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "label": "이자이익",
+            "layout": 0.90229,
+            "kie": 0.99927,
+            "raw": "7,036"
+          },
+          {
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "label": "비이자이익",
+            "layout": 0.92852,
+            "kie": 0.99816,
+            "raw": "1,644"
+          },
+          {
+            "box": [
+              428,
+              416,
+              498,
+              455
+            ],
+            "label": "기타",
+            "layout": 0.99474,
+            "kie": 0.99943,
+            "raw": "1,898"
+          },
+          {
+            "box": [
+              426,
+              472,
+              498,
+              511
+            ],
+            "label": "기타",
+            "layout": 0.9994,
+            "kie": 0.99933,
+            "raw": "3,857"
+          },
+          {
+            "box": [
+              423,
+              525,
+              498,
+              564
+            ],
+            "label": "기타",
+            "layout": 0.99979,
+            "kie": 0.99891,
+            "raw": "4,823"
+          },
+          {
+            "box": [
+              358,
+              574,
+              394,
+              613
+            ],
+            "label": "기타",
+            "layout": 0.31874,
+            "kie": 0.9971,
+            "raw": ""
+          }
+        ],
+        "fields": {
+          "순영업수익": {
+            "value": 8680,
+            "box": [
+              423,
+              253,
+              498,
+              292
+            ],
+            "reason": "review_only"
+          },
+          "이자이익": {
+            "value": 7036,
+            "box": [
+              425,
+              308,
+              497,
+              347
+            ],
+            "reason": "review_only"
+          },
+          "비이자이익": {
+            "value": 1644,
+            "box": [
+              427,
+              362,
+              498,
+              401
+            ],
+            "reason": "review_only"
+          }
+        },
+        "score": [
+          {
+            "field": "순영업수익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          },
+          {
+            "field": "비이자이익",
+            "layout": true,
+            "role": true,
+            "status": "correct"
+          }
+        ]
+      }
+    ]
+  }
+}
