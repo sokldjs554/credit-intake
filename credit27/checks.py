@@ -8,11 +8,9 @@ from pathlib import Path
 import re
 from time import perf_counter
 
-import numpy as np
 from PIL import Image
 from rapidfuzz.distance import Levenshtein
 from serving.application_cells import read_cell
-from serving.form_rotation import straighten
 
 
 def cases(root):
