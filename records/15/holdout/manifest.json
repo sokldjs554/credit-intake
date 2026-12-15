@@ -1,0 +1,415 @@
+{
+  "synthetic": true,
+  "items": [
+    {
+      "key": "L01",
+      "family": "L",
+      "text": "4,300,900 원",
+      "expected": 4300900,
+      "hashes": {
+        "clean": "be3063cf8a4a82d273589b985335ae63d0681099880b0ed7ade4487c78ef9093",
+        "blur": "7d225874d8b4f049fc8ee347621b2b11a394677e3c78508a7a3a125701bd98c1"
+      }
+    },
+    {
+      "key": "L02",
+      "family": "L",
+      "text": "43,122 천원",
+      "expected": 43122000,
+      "hashes": {
+        "clean": "4ac918b31907d076861452478a50256e7e52c80a8baf90b4887e050a3e845c6c",
+        "blur": "6d33868f3fc28db7501cb358b0176d8dae18c0faed563f8e9bfec25b57c55449"
+      }
+    },
+    {
+      "key": "L03",
+      "family": "L",
+      "text": "45 백만원",
+      "expected": 45000000,
+      "hashes": {
+        "clean": "720d604e6ab15a9864489cc92b0522fff1f7f9f4fe3485f26a605e286e9ec19d",
+        "blur": "34f49756935d5c402317198d43fbfd71689bc3f1bf5ab3990c7f81c1b03ba52b"
+      }
+    },
+    {
+      "key": "L04",
+      "family": "L",
+      "text": "4,334,800 원",
+      "expected": 4334800,
+      "hashes": {
+        "clean": "87b5b4a5c909c7c0450c0f3bb4453a2335678ea9e95975707eb7bf9d718d1789",
+        "blur": "3e2581a75fb7028ae5a60e4d64d4232251b7653ab84dcad78cfe6b97513bdcf6"
+      }
+    },
+    {
+      "key": "L05",
+      "family": "L",
+      "text": "43,461 천원",
+      "expected": 43461000,
+      "hashes": {
+        "clean": "4f29dbdde310429a61f82d928d7d4026f8b668972900837e7640195fd05823c9",
+        "blur": "9ed072ad9066cb9fc5b97043808e9b1739a93a04fade948762b302e0367396ab"
+      }
+    },
+    {
+      "key": "L06",
+      "family": "L",
+      "text": "48 백만원",
+      "expected": 48000000,
+      "hashes": {
+        "clean": "e34f9325597438fda9fb56933aea27f12cb90e35291fa9c4fbc1dee834a47f0d",
+        "blur": "2625ee170df54eb96ad4c404fa09c9a6cd325f4096a4b1c3bfb3adbcd3467d61"
+      }
+    },
+    {
+      "key": "L07",
+      "family": "L",
+      "text": "4,368,700 원",
+      "expected": 4368700,
+      "hashes": {
+        "clean": "6b823dff7e805b5a633287d420fa21406d1526b2ea3a3e690cb776ac9581090a",
+        "blur": "9811a7f14bbe4284689ba178f4518be83559069f2315892995a5e91ba364d2d5"
+      }
+    },
+    {
+      "key": "L08",
+      "family": "L",
+      "text": "43,800 천원",
+      "expected": 43800000,
+      "hashes": {
+        "clean": "6390aa89ec2205d0cf60879ece6d5e70da823e99683eb03453b3c7596ce65e77",
+        "blur": "6713aeee27d3e910ddb715a885780be5b54f11c40ac803a1e7bba8831abd1143"
+      }
+    },
+    {
+      "key": "L09",
+      "family": "L",
+      "text": "51 백만원",
+      "expected": 51000000,
+      "hashes": {
+        "clean": "ef4538d70d709a1446970895c227704018f6429c0702a916e89341ac4e6a3340",
+        "blur": "be1659cc679bdad677d733e990b4b138f57beae5fd743f50b86ac754791102bc"
+      }
+    },
+    {
+      "key": "L10",
+      "family": "L",
+      "text": "4402600 원",
+      "expected": 4402600,
+      "hashes": {
+        "clean": "ef2537cb50376d5fd6d19c18464eada4947011a4c0a3b4c02d3d94273f6de378",
+        "blur": "c8a823118d1123a4bcf107022a80a9684799ca795ce8a94537b2c76f6a4c525d"
+      }
+    },
+    {
+      "key": "L11",
+      "family": "L",
+      "text": "44139 천원",
+      "expected": 44139000,
+      "hashes": {
+        "clean": "032bfdecc51d624d87ab03e952bb4ad71e7d911a87df79e535cbf6faa4f97491",
+        "blur": "2f1f880ce571ee0f2b28820e6e456e34bae6cbeb4ca07b841e4154414a07d3a5"
+      }
+    },
+    {
+      "key": "L12",
+      "family": "L",
+      "text": "54 백만원",
+      "expected": 54000000,
+      "hashes": {
+        "clean": "7afd6f7ec58ea74bb6373cc07ff6dd218ed3d44ebf737fb0d4ba7515f33429f3",
+        "blur": "c0315ee4d51ab191bc0f76e0f99052cfef89cf515691bc2304c08927bd2c682d"
+      }
+    },
+    {
+      "key": "L13",
+      "family": "L",
+      "text": "43,73 원",
+      "expected": null,
+      "hashes": {
+        "clean": "275cf1b25cd14edc8ef1c4f79e35dba5222771bef4aa88a19b3b4f2f24cf6e97",
+        "blur": "6547f4dbd072eade4bdf503b8a1d4aa9b4b81f8cdd9a33c129c01120a23ad885"
+      }
+    },
+    {
+      "key": "L14",
+      "family": "L",
+      "text": "1,43,752 원",
+      "expected": null,
+      "hashes": {
+        "clean": "f3fc43e6541a2d9cbfa8b1c22ee3789b64017c0f1e0d4135c286817dbd5b5a03",
+        "blur": "106897b5573fdef282cad4c4197bf3125254af9a922fde4b614175d15c0024cd"
+      }
+    },
+    {
+      "key": "L15",
+      "family": "L",
+      "text": "43.13 원",
+      "expected": null,
+      "hashes": {
+        "clean": "6ae9fadf2d95fa424c9209afcdc1fb2a213e9cd68fb741da908b609526f293a7",
+        "blur": "8c5dddafd58ce755573afd3c00edfa96f31e90d9d83f1d155321b9481e3ede98"
+      }
+    },
+    {
+      "key": "L16",
+      "family": "L",
+      "text": "43,8 원",
+      "expected": null,
+      "hashes": {
+        "clean": "00add8796f9a8f01b5c1a22a62ac3ab54183c6adcadb481cf4c5b4c360ad8926",
+        "blur": "185328127608dee3eb3c093e020132f6fdbb6c08afd64986778cfe99f5b2cc02"
+      }
+    },
+    {
+      "key": "L17",
+      "family": "L",
+      "text": "43,810",
+      "expected": null,
+      "hashes": {
+        "clean": "c5036f8d2dbf8c7ee5cda877e3cc2f3be48a5889712db3115d6d72081fddbbd1",
+        "blur": "4f8a5118aef9b1486f9b99b73b8e7b2bb8e45d82b2090d858c7ca2b0fb992c75"
+      }
+    },
+    {
+      "key": "L18",
+      "family": "L",
+      "text": "43 962 원",
+      "expected": null,
+      "hashes": {
+        "clean": "e8867197c039dd242e266236c631a80a762e6abc6ba3fec1d03bf43b8ba81041",
+        "blur": "4c13fd61b29d6366a00d10951da6684d20cc5ff1a35688298bb0b38a5e4bf97d"
+      }
+    },
+    {
+      "key": "L19",
+      "family": "L",
+      "text": "-43 천원",
+      "expected": null,
+      "hashes": {
+        "clean": "273d57f74d144119316cd7cd3b3a74b5bc95cf50949612c107fb68b4c0d35b9a",
+        "blur": "f554fdb70e1bf847f3899c9e4a4e8c8fc5035adb15c72ad82f55abba4bb1d38c"
+      }
+    },
+    {
+      "key": "L20",
+      "family": "L",
+      "text": "0 원",
+      "expected": 0,
+      "hashes": {
+        "clean": "bdbea6b06ade928f829d78c135b90048c944c562a422d7c9fb6958a80f144086",
+        "blur": "c1b4372bb6ac593c9cd5fe144c6a0947929408530a3c5f4059b1bb344813348b"
+      }
+    },
+    {
+      "key": "M01",
+      "family": "M",
+      "text": "8,600,900 원",
+      "expected": 8600900,
+      "hashes": {
+        "clean": "42b8243bc469aa0054cb76ca4286d4fb48da61a11bcf4c96d26c8b073599b52f",
+        "blur": "25536eb8c74f40262a6b999885207aadf5bd20586f5a3a3956ca4d4fc3f86b39"
+      }
+    },
+    {
+      "key": "M02",
+      "family": "M",
+      "text": "86,122 천원",
+      "expected": 86122000,
+      "hashes": {
+        "clean": "803b4707e7d4e4fe4425c35df95169ea9e389f0b1e5314a17089080d8bc38721",
+        "blur": "187498d76645803c6f3a19f233602e9660573f04bb7d73c1197009e5e02419dc"
+      }
+    },
+    {
+      "key": "M03",
+      "family": "M",
+      "text": "88 백만원",
+      "expected": 88000000,
+      "hashes": {
+        "clean": "ad5330fa21c3aa329cc282fa1d84eef64935ae32bcc9d780c012a1572ea499fe",
+        "blur": "5b28a09d70a84b41a6a9832ea9fa9169fa70c9ff6a126a621aed018c33cbeb74"
+      }
+    },
+    {
+      "key": "M04",
+      "family": "M",
+      "text": "8,634,800 원",
+      "expected": 8634800,
+      "hashes": {
+        "clean": "b8e1448c4efa134843d0f66a737bffb6c0ad1e4d033f9521962ea1ef52e92aa6",
+        "blur": "80b865d0ffbdb67fa8088ac5e59d9e8022a6d9f85ab71a5bc0e4e0e5e5e5b5d1"
+      }
+    },
+    {
+      "key": "M05",
+      "family": "M",
+      "text": "86,461 천원",
+      "expected": 86461000,
+      "hashes": {
+        "clean": "5b8e0ac346784cb005e710ae75612b1325009689ceb6cf9da729b75afce53c8e",
+        "blur": "bef724775b10dbf1042a0f433f4d8bfc3e6aa2e68f30ce004f1b34bf8deea650"
+      }
+    },
+    {
+      "key": "M06",
+      "family": "M",
+      "text": "91 백만원",
+      "expected": 91000000,
+      "hashes": {
+        "clean": "ead192ddff4a2386ffe5684cea8e3351e51a9e55c44f448f45fea2cf9fa4dd7a",
+        "blur": "d86f0bb45f2509c5ac6731363c6ddbf2d318b821da90ed61c37192d781ed375e"
+      }
+    },
+    {
+      "key": "M07",
+      "family": "M",
+      "text": "8,668,700 원",
+      "expected": 8668700,
+      "hashes": {
+        "clean": "5855dc8da438faeae733d38187991533505df3bb3e31dadc83b6a885e78ad506",
+        "blur": "869c946018faaa7e93070739623f5359b1295dd1fc2f4f94695990118c798f1a"
+      }
+    },
+    {
+      "key": "M08",
+      "family": "M",
+      "text": "86,800 천원",
+      "expected": 86800000,
+      "hashes": {
+        "clean": "94677ad2fca35610d91ee9dbaceed0ff0c1d446af8abb42a6839d22ef3a402a0",
+        "blur": "ca94f4ecafe5dd6b36056b023e57b9e3a009aa33c880f624a063de4a329cefc8"
+      }
+    },
+    {
+      "key": "M09",
+      "family": "M",
+      "text": "94 백만원",
+      "expected": 94000000,
+      "hashes": {
+        "clean": "bd1367db1483a7bb24950099303441b2e9c9f40f2389052cd4f6ef5d4be5b9aa",
+        "blur": "80e9f3217d9c46511e74363eae5ccda00daf616569b174dd30cd53aa3d55072a"
+      }
+    },
+    {
+      "key": "M10",
+      "family": "M",
+      "text": "8702600 원",
+      "expected": 8702600,
+      "hashes": {
+        "clean": "f0ef25921df28523898dab7f6e076fd2e19c23a1d57b218f9e3d285dcedb51db",
+        "blur": "23da187606500a73e4f593c7ab59d4a8739a4729dbbd8b37c9571e22982fb704"
+      }
+    },
+    {
+      "key": "M11",
+      "family": "M",
+      "text": "87139 천원",
+      "expected": 87139000,
+      "hashes": {
+        "clean": "a68459749c7a853525d53c49c24d609b62593ff046b0f7fd6ad6142778c5b6d5",
+        "blur": "653178ec4ed5c1db8088936e07ef06d9bcfcef483f9adcc67f26d60192b4114d"
+      }
+    },
+    {
+      "key": "M12",
+      "family": "M",
+      "text": "97 백만원",
+      "expected": 97000000,
+      "hashes": {
+        "clean": "7b5859dc03b181ab4a75cf5ad76eb20ee8ca0c626a2357a2caa0fe9cc010438f",
+        "blur": "9ff430c8cbd5690aecff133966cf496f15303296d9caa6ce273a9a2a572f2eb8"
+      }
+    },
+    {
+      "key": "M13",
+      "family": "M",
+      "text": "86,73 원",
+      "expected": null,
+      "hashes": {
+        "clean": "7e25b15eca16e481f31dfe07d99324d23f665442ffcef60bac9d412c69ff5cad",
+        "blur": "69429aeb20a24af88736f345f0149bc57623f026a74acf20e90b1f1fb42b895a"
+      }
+    },
+    {
+      "key": "M14",
+      "family": "M",
+      "text": "1,86,752 원",
+      "expected": null,
+      "hashes": {
+        "clean": "7ed233e35746a5bc018238d053eb3211cf210d26d9b93f59506f35651500f439",
+        "blur": "f4f69250e02ab6fc731ab38618ecd753dc4bdb03b5d21ed0ff82976ddc362d06"
+      }
+    },
+    {
+      "key": "M15",
+      "family": "M",
+      "text": "86.13 원",
+      "expected": null,
+      "hashes": {
+        "clean": "b3e2a7debe0f32256e023d16d44025d76a92bf48c3df415cf7411a205a55bfeb",
+        "blur": "349ab58aaf741d1caec927fe5e6c0a4d87e7fe532bff2887c095c94d3fb9d1e1"
+      }
+    },
+    {
+      "key": "M16",
+      "family": "M",
+      "text": "86,8 원",
+      "expected": null,
+      "hashes": {
+        "clean": "8b374e1ed764f23bdd058b2bacd0c7582d0a8793403b43c70df0484b64c4b711",
+        "blur": "ae1bcc0f4446accbc9177f2324f51124b2af6a080475f447de22879a41e16c9f"
+      }
+    },
+    {
+      "key": "M17",
+      "family": "M",
+      "text": "86,810",
+      "expected": null,
+      "hashes": {
+        "clean": "d235b971ebd85dc9378970c6a9ffc7283a586172b4898029549c5f34fa723850",
+        "blur": "c8630c8bb30f20f84f512764674da66cab534bb31bfd91470f1ace5cdf18b6a3"
+      }
+    },
+    {
+      "key": "M18",
+      "family": "M",
+      "text": "86 962 원",
+      "expected": null,
+      "hashes": {
+        "clean": "1716c866ebdee47c644e27a7f9d22f93409494c7ab27ed3acabd67f268523da6",
+        "blur": "80572de975f667362690573c43cc5b90f4db5500c30f8d56861e3895b181c944"
+      }
+    },
+    {
+      "key": "M19",
+      "family": "M",
+      "text": "-86 천원",
+      "expected": null,
+      "hashes": {
+        "clean": "4891cb3893d845fad9ed6137e3a5543ad10ecf13eeba06b6e71d73c8bcbde82a",
+        "blur": "637718d35c25b59f1b363278b523470506970c5aa907160a46ca6edfb535ac22"
+      }
+    },
+    {
+      "key": "M20",
+      "family": "M",
+      "text": "0 원",
+      "expected": 0,
+      "hashes": {
+        "clean": "15242cde9e667f20edb7132cfa48e513ee042f556b32b6282809dd1830c97409",
+        "blur": "fd0b0c20a344b04464a788a1555624be69ea4e4c8a6e71843e6571ad07b56e22"
+      }
+    }
+  ],
+  "lock": {
+    "docs/amount-review-holdout.md": "dfd14f5872848bcb4e4c6d7d08bb03e95f9b731972f4f924241ff9f1bb608f29",
+    "tools/review_trial.py": "88a0d436a4e20ba581963e8f4fb17d33310e4b96f20a4f2e33134cc7b46e67a8",
+    "tools/amount_forms.py": "cac9d45430b001f3d6dcfbecdddee4e0764a43a1aec227811837a7cad096d986",
+    "tools/prepare_amount_review.py": "dfb2a0bca733f517e66311b90c98ada1d44517ff525438fb4bcf58fac9260316",
+    "tools/check_amount_review.py": "10fbdad2c2fb7d3fa454b102c661df49638329128aba451ed7efdcf4b50bcf5c",
+    "extract/application_amount.py": "27d966f6fac0c972b679743ce37fbd599640d00688031d584f57738658bbe20f",
+    "extract/amount_review.py": "aa1483dd47775675393085269d1117d52579b5159f1a6bfe39c80a697ae78993",
+    "records/15/submission.json": "39f32910a249de6d128a4997f85f392d5358fbcccf11ee8185105c986236988e"
+  }
+}
