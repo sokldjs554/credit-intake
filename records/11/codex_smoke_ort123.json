@@ -1,0 +1,1316 @@
+{
+  "stage": "quant-v1",
+  "source_sha256": "4209d2d256970c33dd094e5412283144a3c8e14f94d8af577109bac8870a39c5",
+  "inputs": {
+    "head": "b915560729cc31e78bcfad8268a40c5158805a98d0836b5984a660caf8df4197",
+    "weights": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "source": "9c470de014246cda775f353dc5dfb3cf6f9c1bce42ea1b129ebd6f2a05f9b05c",
+    "images": "747d7b035582f328e700555c8478e0e67850a1c55e476ac8f35527e221c9961e",
+    "export": "eefe73952781d4c4ef1130d0fbe604172461dc054c25a4a27133c26fd193c9c2",
+    "ocr": "9a23fe396b01ca2d95050a6e41e96d0b1c08ad5e1d7468c94bb973bbb98ce87a"
+  },
+  "synthetic": true,
+  "calibration": "r1",
+  "development": "r2",
+  "packets": 6,
+  "positions": 65,
+  "unique_pairs": 22,
+  "conv_qdq": 20,
+  "results": {
+    "recorded": {
+      "stats": {
+        "fp32": {
+          "missed": 0,
+          "extra": 0,
+          "exact": 6
+        },
+        "int8": {
+          "missed": 0,
+          "extra": 0,
+          "exact": 6
+        }
+      },
+      "flips": 0,
+      "max_delta": 0.045397162437438965,
+      "rows": [
+        {
+          "packet": 1,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8891675472259521,
+          "int8": -1.8437703847885132,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8315073251724243,
+          "int8": -1.8450932502746582,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.2159852981567383,
+          "int8": 2.2379894256591797,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1178526878356934,
+          "int8": 2.11515474319458,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.139953136444092,
+          "int8": 2.131739854812622,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 10,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.112837791442871,
+          "int8": 2.1054012775421143,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 11,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1721057891845703,
+          "int8": -2.1433515548706055,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1725001335144043,
+          "int8": -2.164015293121338,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1968297958374023,
+          "int8": -2.162705898284912,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8891675472259521,
+          "int8": -1.8437703847885132,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8315073251724243,
+          "int8": -1.8450932502746582,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 4,
+          "relation": "same_type",
+          "target": 1,
+          "fp32": 2.2160181999206543,
+          "int8": 2.209174871444702,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 5,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8943954706192017,
+          "int8": -1.8662874698638916,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 6,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1904687881469727,
+          "int8": 2.2159299850463867,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 7,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1178526878356934,
+          "int8": 2.11515474319458,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 9,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 10,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.139953136444092,
+          "int8": 2.131739854812622,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 12,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.112837791442871,
+          "int8": 2.1054012775421143,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1721057891845703,
+          "int8": -2.1433515548706055,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 14,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1725001335144043,
+          "int8": -2.164015293121338,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 15,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1968297958374023,
+          "int8": -2.162705898284912,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8891675472259521,
+          "int8": -1.8437703847885132,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8315073251724243,
+          "int8": -1.8450932502746582,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.2159852981567383,
+          "int8": 2.2379894256591797,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1178526878356934,
+          "int8": 2.11515474319458,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 1.9388036727905273,
+          "int8": 1.9423658847808838,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 10,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1721057891845703,
+          "int8": -2.1433515548706055,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 11,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1725001335144043,
+          "int8": -2.164015293121338,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1968297958374023,
+          "int8": -2.162705898284912,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8891675472259521,
+          "int8": -1.8437703847885132,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8315073251724243,
+          "int8": -1.8450932502746582,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.2159852981567383,
+          "int8": 2.2379894256591797,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1178526878356934,
+          "int8": 2.11515474319458,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.144569158554077,
+          "int8": 2.1400976181030273,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 10,
+          "relation": "same_type",
+          "target": 1,
+          "fp32": 2.2461013793945312,
+          "int8": 2.235696792602539,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.112837791442871,
+          "int8": 2.1054012775421143,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1721057891845703,
+          "int8": -2.1433515548706055,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1725001335144043,
+          "int8": -2.164015293121338,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 14,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1968297958374023,
+          "int8": -2.162705898284912,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 4,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1721057891845703,
+          "int8": -2.1433515548706055,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1725001335144043,
+          "int8": -2.164015293121338,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 4,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1968297958374023,
+          "int8": -2.162705898284912,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.132835626602173,
+          "int8": 2.1239895820617676,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 6,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.1210131645202637,
+          "int8": 2.115828275680542,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.1963350772857666,
+          "int8": -2.1760902404785156,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.185471296310425,
+          "int8": -2.1829137802124023,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 9,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -2.186588764190674,
+          "int8": -2.1599113941192627,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 10,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.138904094696045,
+          "int8": 2.1340386867523193,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": 2.177334785461426,
+          "int8": 2.1799137592315674,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8891675472259521,
+          "int8": -1.8437703847885132,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -1.8315073251724243,
+          "int8": -1.8450932502746582,
+          "flip": false
+        }
+      ]
+    },
+    "missing": {
+      "stats": {
+        "fp32": {
+          "missed": 21,
+          "extra": 0,
+          "exact": 1
+        },
+        "int8": {
+          "missed": 21,
+          "extra": 0,
+          "exact": 1
+        }
+      },
+      "flips": 0,
+      "max_delta": 0.045397162437438965,
+      "rows": [
+        {
+          "packet": 1,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4732710123062134,
+          "int8": -0.4278738498687744,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.41561082005500793,
+          "int8": -0.42919665575027466,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.3666393458843231,
+          "int8": -0.3446352183818817,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.46477195620536804,
+          "int8": -0.4674700200557709,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.44267159700393677,
+          "int8": -0.45088478922843933,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 10,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.4697868227958679,
+          "int8": -0.47722330689430237,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 11,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7562091946601868,
+          "int8": -0.7274549603462219,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.756603479385376,
+          "int8": -0.7481187582015991,
+          "flip": false
+        },
+        {
+          "packet": 1,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7809332609176636,
+          "int8": -0.7468092441558838,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4732710123062134,
+          "int8": -0.4278738498687744,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.41561082005500793,
+          "int8": -0.42919665575027466,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 4,
+          "relation": "same_type",
+          "target": 1,
+          "fp32": -0.36660635471343994,
+          "int8": -0.37344980239868164,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 5,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4784989655017853,
+          "int8": -0.4503909647464752,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 6,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.39215579628944397,
+          "int8": -0.36669474840164185,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 7,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.46477195620536804,
+          "int8": -0.4674700200557709,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 9,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 10,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.44267159700393677,
+          "int8": -0.45088478922843933,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 12,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.4697868227958679,
+          "int8": -0.47722330689430237,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7562091946601868,
+          "int8": -0.7274549603462219,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 14,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.756603479385376,
+          "int8": -0.7481187582015991,
+          "flip": false
+        },
+        {
+          "packet": 2,
+          "right_page": 15,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7809332609176636,
+          "int8": -0.7468092441558838,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4732710123062134,
+          "int8": -0.4278738498687744,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.41561082005500793,
+          "int8": -0.42919665575027466,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.3666393458843231,
+          "int8": -0.3446352183818817,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.46477195620536804,
+          "int8": -0.4674700200557709,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.6438210010528564,
+          "int8": -0.6402588486671448,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 10,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7562091946601868,
+          "int8": -0.7274549603462219,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 11,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.756603479385376,
+          "int8": -0.7481187582015991,
+          "flip": false
+        },
+        {
+          "packet": 3,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7809332609176636,
+          "int8": -0.7468092441558838,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4732710123062134,
+          "int8": -0.4278738498687744,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.41561082005500793,
+          "int8": -0.42919665575027466,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 4,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.3666393458843231,
+          "int8": -0.3446352183818817,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.46477195620536804,
+          "int8": -0.4674700200557709,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 6,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 9,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.43805554509162903,
+          "int8": -0.4425271153450012,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 10,
+          "relation": "same_type",
+          "target": 1,
+          "fp32": -0.336523175239563,
+          "int8": -0.3469278812408447,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.4697868227958679,
+          "int8": -0.47722330689430237,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7562091946601868,
+          "int8": -0.7274549603462219,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.756603479385376,
+          "int8": -0.7481187582015991,
+          "flip": false
+        },
+        {
+          "packet": 4,
+          "right_page": 14,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7809332609176636,
+          "int8": -0.7468092441558838,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 5,
+          "right_page": 4,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 2,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7562091946601868,
+          "int8": -0.7274549603462219,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 3,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.756603479385376,
+          "int8": -0.7481187582015991,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 4,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7809332609176636,
+          "int8": -0.7468092441558838,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 5,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.44978901743888855,
+          "int8": -0.45863521099090576,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 6,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.46161144971847534,
+          "int8": -0.46679630875587463,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 7,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7804384827613831,
+          "int8": -0.7601937651634216,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 8,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7695747017860413,
+          "int8": -0.7670172452926636,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 9,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.7706921100616455,
+          "int8": -0.7440147995948792,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 10,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.44372063875198364,
+          "int8": -0.44858598709106445,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 11,
+          "relation": "cross_type",
+          "target": 1,
+          "fp32": -0.40528976917266846,
+          "int8": -0.4027109146118164,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 12,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.4732710123062134,
+          "int8": -0.4278738498687744,
+          "flip": false
+        },
+        {
+          "packet": 6,
+          "right_page": 13,
+          "relation": "continue",
+          "target": 0,
+          "fp32": -0.41561082005500793,
+          "int8": -0.42919665575027466,
+          "flip": false
+        }
+      ]
+    }
+  },
+  "latency": {
+    "fp32": {
+      "raw_ms": [
+        84.091081,
+        83.180247,
+        93.856739,
+        83.995225,
+        91.973496,
+        88.861904,
+        99.101316,
+        98.938717,
+        114.817318,
+        84.173284,
+        91.678956,
+        95.585961,
+        145.110076,
+        142.34427,
+        91.57019,
+        85.789988,
+        86.006738,
+        80.681311,
+        82.337856,
+        84.850646,
+        81.393587,
+        80.834674,
+        83.499256,
+        82.429785,
+        115.502431,
+        107.74765,
+        114.591713,
+        82.456186,
+        82.384848,
+        80.553806
+      ],
+      "median_ms": 85.89836299999999,
+      "p95_ms": 142.34427
+    },
+    "int8": {
+      "raw_ms": [
+        39.348742,
+        48.874638,
+        48.907709,
+        28.495726,
+        27.906444,
+        37.198497,
+        36.059353,
+        49.177271,
+        49.303841,
+        28.246409,
+        27.752867,
+        37.999396,
+        35.872143,
+        30.593577,
+        30.463809,
+        30.690164,
+        32.390687,
+        28.447204,
+        30.441535,
+        26.274824,
+        26.588271,
+        27.263951,
+        27.445048,
+        33.994461,
+        28.602782,
+        49.192419,
+        31.683699,
+        26.962472,
+        26.375106,
+        26.641041
+      ],
+      "median_ms": 30.528693,
+      "p95_ms": 49.192419
+    }
+  },
+  "model_bytes": {
+    "fp32": 44709131,
+    "int8": 11316225
+  },
+  "threads": 2,
+  "timing_pages": 5,
+  "warmups": 3,
+  "model_sha256": {
+    "fp32": "2814308790b77434f2fac0c347506314be95696e8d2897863c8249999a5c51a6",
+    "int8": "481075ee8c888b044bcee9de10737f2d77c3d728b79c41367ab4ba21f6a7dea3"
+  },
+  "python": "3.12.14",
+  "torch": "2.11.0+cpu",
+  "ort": "1.23.2",
+  "onnx_version": "1.19.1"
+}
