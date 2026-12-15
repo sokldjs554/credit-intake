@@ -1,0 +1,258 @@
+{
+  "stage": "audit-v1",
+  "tests": [
+    "빈 입력",
+    "오류와 보류 유지",
+    "중복 위치 거부",
+    "다른 묶음 거부",
+    "같은 ID 대조",
+    "동종 누락 감소",
+    "동종 누락 동률",
+    "과분할 증가",
+    "완전 일치 감소",
+    "개선 조건 충족"
+  ],
+  "python": "3.13.18",
+  "source_sha256": "74102111aa2d9fd73c9b05681236de6e787c01080127c367c99cfdc08fac076f",
+  "result_sha256": "6409475c275a39103d9ffa7a81ec65fa8fb69d09b650538510e12c1aad1a0dd0",
+  "synthetic": true,
+  "cached_predictions": true,
+  "audit": {
+    "clean": {
+      "by_seed": {
+        "14": {
+          "before": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          },
+          "review_simulation": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          }
+        },
+        "37": {
+          "before": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          },
+          "review_simulation": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          }
+        },
+        "83": {
+          "before": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          },
+          "review_simulation": {
+            "gained": 12,
+            "lost": 0,
+            "both": 0,
+            "neither": 0
+          }
+        }
+      },
+      "passed": false,
+      "reviewed_pair": {
+        "exact_packets": 0,
+        "missed_same": 0,
+        "false_splits": 59,
+        "missed_cross": 0.3333333333333333
+      },
+      "reviewed_hybrid": {
+        "exact_packets": 12,
+        "missed_same": 0,
+        "false_splits": 0,
+        "missed_cross": 0
+      }
+    },
+    "blur": {
+      "by_seed": {
+        "14": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "37": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "83": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        }
+      },
+      "passed": false,
+      "reviewed_pair": {
+        "exact_packets": 0,
+        "missed_same": 0,
+        "false_splits": 57.666666666666664,
+        "missed_cross": 0
+      },
+      "reviewed_hybrid": {
+        "exact_packets": 0,
+        "missed_same": 11,
+        "false_splits": 0,
+        "missed_cross": 43.666666666666664
+      }
+    },
+    "absent": {
+      "by_seed": {
+        "14": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "37": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "83": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        }
+      },
+      "passed": false,
+      "reviewed_pair": {
+        "exact_packets": 0,
+        "missed_same": 0,
+        "false_splits": 58.666666666666664,
+        "missed_cross": 0.6666666666666666
+      },
+      "reviewed_hybrid": {
+        "exact_packets": 0,
+        "missed_same": 12,
+        "false_splits": 0,
+        "missed_cross": 42.333333333333336
+      }
+    },
+    "moved": {
+      "by_seed": {
+        "14": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "37": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        },
+        "83": {
+          "before": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          },
+          "review_simulation": {
+            "gained": 0,
+            "lost": 0,
+            "both": 0,
+            "neither": 12
+          }
+        }
+      },
+      "passed": false,
+      "reviewed_pair": {
+        "exact_packets": 0,
+        "missed_same": 0,
+        "false_splits": 60.333333333333336,
+        "missed_cross": 0.3333333333333333
+      },
+      "reviewed_hybrid": {
+        "exact_packets": 0,
+        "missed_same": 11.333333333333334,
+        "false_splits": 0,
+        "missed_cross": 42
+      }
+    }
+  }
+}
