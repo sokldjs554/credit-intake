@@ -1,0 +1,38 @@
+{
+  "stage": "registration-tests-v1",
+  "synthetic": true,
+  "engine": "pytest",
+  "source_sha256": "2a0219d9b2f9e67f26e1442fb7cb2fe01598e0edc240af2fb61d635bc9dbde76",
+  "dependencies": {
+    "rules/registration.py": "685f40a6ce8ee24856957c0cd141227ed2477d9b45a557729c5daf3c55e944db",
+    "tools/check_registration.py": "e1e2a1ed76fd0dcaca03085dd0594bdc8337cc9806c295f51c0246cf85d14dd2",
+    "tools/registration_examples.py": "90f1d90439d4c546870d58f0a512fe66eb267fb8658f19e7ccd8ff13905411d3"
+  },
+  "groups": {
+    "original": {
+      "test_lost_after_commit": "ok",
+      "test_receipt_mismatch": "ok",
+      "test_stale_review": "ok"
+    },
+    "retry_without_lookup": {
+      "test_lost_after_commit": "AssertionError",
+      "test_receipt_mismatch": "AssertionError",
+      "test_stale_review": "ok"
+    },
+    "accept_other_revision": {
+      "test_lost_after_commit": "ok",
+      "test_receipt_mismatch": "AssertionError",
+      "test_stale_review": "ok"
+    },
+    "skip_revision_check": {
+      "test_lost_after_commit": "ok",
+      "test_receipt_mismatch": "ok",
+      "test_stale_review": "AssertionError"
+    }
+  },
+  "actor": "Codex temporary reference only, not a user submission",
+  "weak_test_rejected": true,
+  "blank_zip_created": false,
+  "python_fallback_matched": true,
+  "notebook_sha256": "c7cee74df07711f7f5a6be6d0ca3fe8550a0d32c30dcfefe8870050b3db635f3"
+}

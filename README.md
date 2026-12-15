@@ -1,6 +1,8 @@
 # 기업 여신 서류 접수 · 병합 문서 경계 탐지
 
-**진행 현황** 1~18단계 제출본을 검증했다. [18단계 검수](rules/packet_review.py)는 신청서가 중복되면 차단하고 격리 후 새 버전의 검사 결과를 요구한다. [17단계 날짜 규칙](rules/intake_dates.py)은 서울 최초 접수일을 기준으로 다섯 서류의 검수에 사용한다. [16단계 합성 평가](records/16/holdout/results.json)에서 번호·상호·대표자를 모두 확인하면 보류 대상 12건 중 잘못 통과한 건이 8건에서 0건으로 줄었다. 정상 12건 중 6건도 보류했다. 같은 상호를 두 번 똑같이 잘못 읽은 사례가 있어 자동 등록은 보류했다. 다음 실습은 [19단계 모의 전산 등록과 응답 유실 복구](notebooks/19-registration.ipynb)다. 실금융 문서 처리와 외부 전산 등록은 검증하지 않았다.
+**진행 현황** 1~19단계 제출본을 검증했다. [등록 정책](rules/registration.py)과 [로컬 HTTP 실험](records/19/http.json)에서 합성 접수 F01 저장 직후 응답을 끊고 수신 서버를 재시작했다. 등록 요청 1회와 조회 1회로 복구했다. 동시 요청 8회에도 등록번호 1개와 DB 1행만 생성됐다. 다음 실습은 [20단계 회귀 테스트 작성](notebooks/20-policy-tests.ipynb)이다.
+
+[18단계 검수](rules/packet_review.py)는 중복 신청서와 이전 검사 결과를 차단하고 [17단계 날짜 규칙](rules/intake_dates.py)은 서울 최초 접수일을 사용한다. [16단계 합성 평가](records/16/holdout/results.json)에서는 세 항목 대조로 보류 대상 12건 중 잘못 통과한 건이 8건에서 0건으로 줄었다. 정상 12건 중 6건도 보류했고 두 문서가 같은 글자를 오독한 사례가 남아 있다. 무인 등록을 채택하지 않았다. 실금융 문서의 전체 처리나 외부 기관 전산 연동은 검증하지 않았다.
 
 [INT8 실측](records/11/submission.json) · [합성 PDF 분할](records/11/split.json) · [문서 분류](records/12/evidence.html) · [제목 OCR](records/13/holdout/summary.csv) · [금액 추출](records/14/holdout/results.json) · [금액 재검사](records/15/holdout/results.json) · [기업 대조 코드](extract/company_pair.py)
 
@@ -519,10 +521,46 @@ python -m unittest discover -s tests
 
 위 세 개의 개별 재현 명령은 Python 표준 라이브러리로 실행할 수 있다. 전체 테스트는 이전 단계 의존성이 필요하다.
 
-## 19단계 응답 유실과 모의 등록 대조 · 사용자 구현 대기
+## 19단계 응답 유실과 모의 등록 대조
 
 [노트북](notebooks/19-registration.ipynb)에서 [전송 조건, 등록 영수증 대조, 다음 동작](templates/registration.py)을 구현한다. 17단계 F01의 모의 값과 18단계 검수 상태를 포함했다. 문서 ID와 전송 참조는 실습용으로 생성한다. CPU에서 인터넷과 별도 파일 없이 실행할 수 있다. 1번 실행 후 2번의 세 함수를 작성하고 2번과 3번을 차례로 실행한다.
 
 [모의 수신 코드](tools/check_registration.py)는 각 시나리오에서 SQLite 메모리 DB를 새로 만든다. 같은 키와 같은 본문을 다시 보내면 기존 결과를 반환하고 같은 키로 본문이 달라지면 충돌로 처리한다. 본문 해시는 이 합성 스키마에 한정해 키를 정렬한 UTF-8 JSON을 사용한다. 범용 RFC 8785 구현, 독립 HTTP 서버, 실제 전송·대기, 영속적인 재시도 큐는 포함하지 않는다. 장애는 코드로 주입한다.
 
 Codex가 [임시 구현](records/19/codex_smoke.json)으로 검사 47개와 시나리오 11개를 확인했다. 저장 후 응답 유실에서 등록 요청 1회와 조회 1회로 DB 1행을 확인했다. 조회 없이 재시도하는 결함을 검출했으며 미작성 시 ZIP은 생성되지 않는다. 이 기록은 사용자 제출 점수와 분리한다. nbformat 설치 후 `python -m tools.build_registration`으로 노트북을 다시 만들 수 있다.
+
+### 사용자 코드 검증 및 HTTP 복구 실험
+
+사용자의 [전송 조건·등록 결과 대조·다음 동작](rules/registration.py)과 [실행 기록](records/19/submission.json)을 원본 그대로 보존했다. Codex가 소스와 이전 단계 입력의 SHA-256을 검증하고 새 커널에서 19단계 노트북을 실행했다. 검사 47개와 시나리오 11개의 결과 JSON이 모두 일치했다.
+
+Codex가 [발신 코드](serving/dispatch.py), [별도 수신 프로세스](serving/registration_http.py), [통합 시험](tools/registration_trial.py)을 추가했다. 매 시험에 임시 SQLite 파일과 127.0.0.1의 임의 포트를 사용한다. 수신 서버가 검수 시 고정한 합성 본문 해시를 따로 보관한다. 사용자의 can_dispatch는 전달받은 두 버전만 비교할 수 있다. 발신자에게 남은 검수 결과와 본문이 모두 예전 버전이면 이 둘은 일치한다. 이 상황에서도 현재 버전과 다른 해시는 수신자가 409로 거절했다.
+
+| 합성 접수 F01의 시험 조건 | 등록 요청 | 조회 | DB 시작 → 종료 | 발신 측 판정 |
+|---|---:|---:|---:|---|
+| 저장 직후 응답 유실, 수신 프로세스 재시작 | 1 | 1 | 0 → 1 | 등록 확인 |
+| 503 후 미등록 확인 | 2 | 1 | 0 → 1 | 등록 확인 |
+| 조회 해시 불일치 | 1 | 1 | 0 → 1 | 수동 대조 |
+| 조회도 실패 | 1 | 1 | 0 → 0 | 수동 대조 |
+| 일시 장애 계속 | 4 | 4 | 0 → 0 | 재시도 종료 |
+| 이미 등록한 금액을 변경해 재전송 | 1 | 0 | 1 → 1 | 수동 대조 |
+| 이전 검수 버전 | 0 | 0 | 0 → 0 | 발신 차단 |
+| 본문과 검수 버전이 모두 오래됨 | 1 | 0 | 0 → 0 | 수신 거절 후 수동 대조 |
+
+[HTTP 원시 기록](records/19/http.json)에 순차 시나리오 13가지와 동일 키·본문의 8개 동시 요청 결과를 담았다. 두 번 실행해 기록이 일치했다. 동시 시험은 HTTP 201 한 번, 200 일곱 번, 동일 등록번호 한 개였다. 저장 직후 응답 유실은 실제 연결 종료로 재현했다. 로그의 status 0은 HTTP 응답을 받지 못했다는 내부 표기다. 재시도 1·5·25초는 설정값만 기록했다. Chromium 390px와 1280px에서 [저장 기록 화면](tools/registration_report.py)의 14개 조건과 제어 버튼을 점검했다.
+
+시험은 단일 조직의 고정 합성 입력에 한정된다. 등록번호는 비어 있지 않은 문자열인지 검사하고 접수 ID·버전·본문 해시는 전송값과 비교한다. 동시 재요청의 등록번호 동일성은 별도 시험에서 대조한다. 실제 인증, 기관 전산, 발신 프로세스 재시작 후의 영속 큐, 전체 PDF 자동 처리와 실운영 부하는 검증하지 않았다. 수신 서버는 실습 경로만 구현한다.
+
+저장소 최상위에서 아래 명령으로 재현할 수 있다. Python 3.12 표준 라이브러리와 로컬 루프백 포트를 사용한다. 시험 종료 시 수신 프로세스와 임시 DB가 정리된다.
+
+```sh
+python -m tools.recheck_registration
+python -m tools.registration_trial
+python -m tools.registration_report registration-check-19.html
+python -m unittest discover -s tests -p 'test_registration_http.py'
+```
+
+## 20단계 등록 정책 회귀 테스트 · 사용자 구현 대기
+
+[오프라인 CPU 노트북](notebooks/20-policy-tests.ipynb)에서 [테스트 세 개](templates/registration_policy_tests.py)를 직접 작성한다. [합성 입력](tools/registration_examples.py)과 사용자 등록 코드를 포함했다. 메모리 SQLite를 사용하며 별도 서버는 필요 없다. pytest가 없으면 Python으로 세 함수를 호출하고 검사 방식도 기록한다.
+
+Codex가 [임시 테스트](records/20/codex_smoke.json)로 원본 통과와 응답 유실 직후 재전송, 다른 버전 영수증 수용, 검수 버전 무시의 세 결함 검출을 확인했다. DB 행 수와 최종 상태만 검사하는 약한 테스트는 첫 결함을 놓쳐 제출 검사에서 거부됐다. 검증한 임시 코드는 사용자 작성분에 포함하지 않는다. 노트북 생성은 nbformat 설치 후 `python -m tools.build_policy_tests`로 재현할 수 있다.

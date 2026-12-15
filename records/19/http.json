@@ -1,0 +1,353 @@
+{
+  "synthetic": true,
+  "real_http": "127.0.0.1",
+  "simulated_backoff": true,
+  "submission_sha256": "0b1ae9c4fc459cef7aea4755fd7e1b928c853bfd532d1d9c8b815f7ecbb76df5",
+  "tests": 47,
+  "scenarios": 11,
+  "trials": [
+    {
+      "name": "normal",
+      "before": 0,
+      "rows": 1,
+      "restarted": false,
+      "delays": [],
+      "action": "registered",
+      "posts": 1,
+      "gets": 0,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 201,
+          "event": "created",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "lost",
+      "before": 0,
+      "rows": 1,
+      "restarted": false,
+      "delays": [],
+      "action": "registered",
+      "posts": 1,
+      "gets": 1,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 0,
+          "event": "timeout",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 200,
+          "event": "found",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "restart",
+      "before": 0,
+      "rows": 1,
+      "restarted": true,
+      "delays": [],
+      "action": "registered",
+      "posts": 1,
+      "gets": 1,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 0,
+          "event": "timeout",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 200,
+          "event": "found",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "temporary",
+      "before": 0,
+      "rows": 1,
+      "restarted": false,
+      "delays": [
+        1
+      ],
+      "action": "registered",
+      "posts": 2,
+      "gets": 1,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 404,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 1
+        },
+        {
+          "method": "POST",
+          "status": 201,
+          "event": "created",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "outage",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [
+        1,
+        5,
+        25
+      ],
+      "action": "exhausted",
+      "posts": 4,
+      "gets": 4,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 404,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 1
+        },
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 404,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 5
+        },
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 404,
+          "event": "not_found",
+          "action": "retry",
+          "delay": 25
+        },
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 404,
+          "event": "not_found",
+          "action": "exhausted",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "lookup_error",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [],
+      "action": "needs_reconciliation",
+      "posts": 1,
+      "gets": 1,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 503,
+          "event": "unavailable",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 503,
+          "event": "lookup_error",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "mismatch",
+      "before": 0,
+      "rows": 1,
+      "restarted": false,
+      "delays": [],
+      "action": "needs_reconciliation",
+      "posts": 1,
+      "gets": 1,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 0,
+          "event": "timeout",
+          "action": "lookup",
+          "delay": 0
+        },
+        {
+          "method": "GET",
+          "status": 200,
+          "event": "found",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "replay",
+      "before": 1,
+      "rows": 1,
+      "restarted": false,
+      "delays": [],
+      "action": "registered",
+      "posts": 1,
+      "gets": 0,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 200,
+          "event": "reused",
+          "action": "registered",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "different",
+      "before": 1,
+      "rows": 1,
+      "restarted": false,
+      "delays": [],
+      "action": "needs_reconciliation",
+      "posts": 1,
+      "gets": 0,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 409,
+          "event": "conflict",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "invalid",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [],
+      "action": "rejected",
+      "posts": 1,
+      "gets": 0,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 422,
+          "event": "rejected",
+          "action": "rejected",
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "name": "stale",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [],
+      "action": "blocked",
+      "posts": 0,
+      "gets": 0,
+      "trace": []
+    },
+    {
+      "name": "tax",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [],
+      "action": "blocked",
+      "posts": 0,
+      "gets": 0,
+      "trace": []
+    },
+    {
+      "name": "old_body",
+      "before": 0,
+      "rows": 0,
+      "restarted": false,
+      "delays": [],
+      "action": "needs_reconciliation",
+      "posts": 1,
+      "gets": 0,
+      "trace": [
+        {
+          "method": "POST",
+          "status": 409,
+          "event": "conflict",
+          "action": "needs_reconciliation",
+          "delay": 0
+        }
+      ]
+    }
+  ],
+  "burst": {
+    "posts": 8,
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      201
+    ],
+    "registration_ids": 1,
+    "rows": 1
+  }
+}
