@@ -1,0 +1,342 @@
+{
+  "source_sha256": "9c470de014246cda775f353dc5dfb3cf6f9c1bce42ea1b129ebd6f2a05f9b05c",
+  "tests": [
+    "서로 같은 유효 원문",
+    "판독 불가 보류",
+    "다수결 금지",
+    "입력 순서 독립",
+    "확률 0과 1",
+    "잘못된 확률",
+    "두 쪽 독립 추출과 시드",
+    "입력과 전역 난수 보존",
+    "누락 포함 다섯 단서",
+    "빈 텐서 차원"
+  ],
+  "python": "3.12.14",
+  "torch": "2.11.0+cpu",
+  "matched": 6336,
+  "max_logit_difference": 7.152557373046875e-07,
+  "order_changes": [],
+  "head_sha256": {
+    "14-False": "b915560729cc31e78bcfad8268a40c5158805a98d0836b5984a660caf8df4197",
+    "14-True": "fce5d613f04425c905ed21576029d18e2e31d49bed9ad28ca96d24ebdf97ba5c",
+    "37-False": "fa5193d01b0fd2579bc89c8c5a4a52e51781ffb833ead72615140d0a8a4835f2",
+    "37-True": "80fa27c24766421c203f9b4f1a99f49607b9fe5374b4a97b87833751b5f458c2",
+    "83-False": "fd42e04b59e8d429ec6d60d6aa329e40405258d7ec4e0c98de3060ddcb9d5141",
+    "83-True": "9f8338fc905a79f5898db29545badf7f1c71e798a3b9dafda42cdd443ff6f1b8"
+  },
+  "development": {
+    "clean": {
+      "fixed": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": false
+      },
+      "search": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": false
+      },
+      "fixed_drop": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": false
+      },
+      "search_drop": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": false
+      }
+    },
+    "blur": {
+      "fixed": {
+        "before": {
+          "missed_same": 12,
+          "missed_cross": 48,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.0
+        },
+        "review_simulation": {
+          "missed_same": 11,
+          "missed_cross": 43.666666666666664,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.16317016317016317
+        },
+        "gate": false
+      },
+      "search": {
+        "before": {
+          "missed_same": 6,
+          "missed_cross": 27,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.6206896551724138
+        },
+        "review_simulation": {
+          "missed_same": 6,
+          "missed_cross": 24,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.6666666666666666
+        },
+        "gate": true
+      },
+      "fixed_drop": {
+        "before": {
+          "missed_same": 10,
+          "missed_cross": 39.666666666666664,
+          "false_splits": 5.333333333333333,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.20462046204620463
+        },
+        "review_simulation": {
+          "missed_same": 9.333333333333334,
+          "missed_cross": 35.333333333333336,
+          "false_splits": 2.3333333333333335,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.3400765778948395
+        },
+        "gate": false
+      },
+      "search_drop": {
+        "before": {
+          "missed_same": 6,
+          "missed_cross": 23,
+          "false_splits": 2,
+          "exact_packets": 2,
+          "deferred": 0,
+          "f1": 0.6630712014471748
+        },
+        "review_simulation": {
+          "missed_same": 4.666666666666667,
+          "missed_cross": 17,
+          "false_splits": 0,
+          "exact_packets": 4,
+          "deferred": 0,
+          "f1": 0.7692170039528471
+        },
+        "gate": true
+      }
+    },
+    "absent": {
+      "fixed": {
+        "before": {
+          "missed_same": 12,
+          "missed_cross": 48,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.0
+        },
+        "review_simulation": {
+          "missed_same": 12,
+          "missed_cross": 42.333333333333336,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.1724941724941725
+        },
+        "gate": false
+      },
+      "search": {
+        "before": {
+          "missed_same": 12,
+          "missed_cross": 48,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.0
+        },
+        "review_simulation": {
+          "missed_same": 12,
+          "missed_cross": 42.333333333333336,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.1724941724941725
+        },
+        "gate": false
+      },
+      "fixed_drop": {
+        "before": {
+          "missed_same": 9.666666666666666,
+          "missed_cross": 37.333333333333336,
+          "false_splits": 10,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.20155038759689922
+        },
+        "review_simulation": {
+          "missed_same": 9.666666666666666,
+          "missed_cross": 29.666666666666668,
+          "false_splits": 9.666666666666666,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.39936633414894285
+        },
+        "gate": false
+      },
+      "search_drop": {
+        "before": {
+          "missed_same": 9.666666666666666,
+          "missed_cross": 37.333333333333336,
+          "false_splits": 10,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.20155038759689922
+        },
+        "review_simulation": {
+          "missed_same": 9.666666666666666,
+          "missed_cross": 29.666666666666668,
+          "false_splits": 9.666666666666666,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.39936633414894285
+        },
+        "gate": false
+      }
+    },
+    "moved": {
+      "fixed": {
+        "before": {
+          "missed_same": 12,
+          "missed_cross": 48,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.0
+        },
+        "review_simulation": {
+          "missed_same": 11.333333333333334,
+          "missed_cross": 42,
+          "false_splits": 0,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.1999095431931253
+        },
+        "gate": false
+      },
+      "search": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": true
+      },
+      "fixed_drop": {
+        "before": {
+          "missed_same": 10,
+          "missed_cross": 37,
+          "false_splits": 10.666666666666666,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.1984732824427481
+        },
+        "review_simulation": {
+          "missed_same": 10,
+          "missed_cross": 32.333333333333336,
+          "false_splits": 9.666666666666666,
+          "exact_packets": 0,
+          "deferred": 0,
+          "f1": 0.34242848258706465
+        },
+        "gate": false
+      },
+      "search_drop": {
+        "before": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "review_simulation": {
+          "missed_same": 0,
+          "missed_cross": 0,
+          "false_splits": 0,
+          "exact_packets": 12,
+          "deferred": 0,
+          "f1": 1.0
+        },
+        "gate": true
+      }
+    }
+  }
+}
