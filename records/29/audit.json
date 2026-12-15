@@ -1,0 +1,63 @@
+{
+  "distinct_amounts": {
+    "train": 2244,
+    "dev": 291,
+    "cal": 147,
+    "lock": 459
+  },
+  "amount_overlap_between_partitions": 0,
+  "official_test_amount_in_train_rows": 1820,
+  "official_test_by_contrast": {
+    "80to159": {
+      "n": 4835,
+      "noise_wrong": 4610,
+      "res_correct": 4505,
+      "review_correct": 3504,
+      "review_hold": 1303,
+      "noise_correct": 225,
+      "res_wrong": 330,
+      "review_wrong": 28
+    },
+    "160plus": {
+      "n": 1796,
+      "noise_wrong": 1607,
+      "res_wrong": 115,
+      "review_hold": 374,
+      "noise_correct": 189,
+      "res_correct": 1681,
+      "review_correct": 1406,
+      "review_wrong": 16
+    },
+    "under80": {
+      "n": 79,
+      "noise_wrong": 77,
+      "res_correct": 74,
+      "review_hold": 18,
+      "review_correct": 61,
+      "res_wrong": 5,
+      "noise_correct": 2
+    }
+  },
+  "A1935": {
+    "clean": {
+      "correct_greedy": false,
+      "min_emission": 0.9792860150337219,
+      "sequence_score": 0.8852095603942871
+    },
+    "noise": {
+      "correct_greedy": false,
+      "min_emission": 0.9900022745132446,
+      "sequence_score": 0.8437404036521912
+    },
+    "res": {
+      "correct_greedy": true,
+      "min_emission": 0.9696924686431885,
+      "sequence_score": 0.9116597771644592
+    },
+    "rawaug": {
+      "correct_greedy": true,
+      "min_emission": 0.9938356280326843,
+      "sequence_score": 0.9105152487754822
+    }
+  }
+}

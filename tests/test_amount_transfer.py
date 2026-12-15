@@ -130,3 +130,12 @@ def test_print_recount():
     ]
     for k, total in json.loads((folder / "printed.json").read_text()).items():
         assert summary(rows, k) == total
+
+
+def test_paired_historical_counts_and_reports():
+    from credit29.recount import run
+
+    actual = json.loads(json.dumps(run()))
+    assert actual == json.loads(Path("records/29/recount.json").read_text())
+    assert set(actual["prior_decision_and_edit_matches"].values()) == {6710}
+    assert actual["lock"]["review"]["review"]["wrong"] > 0
