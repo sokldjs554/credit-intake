@@ -1,0 +1,273 @@
+{
+  "packets": [
+    [
+      "Q5",
+      "Q27",
+      "Q9"
+    ],
+    [
+      "Q32",
+      "Q10",
+      "Q2"
+    ],
+    [
+      "X10",
+      "X12",
+      "X14",
+      "X33",
+      "Y14"
+    ],
+    [
+      "X1",
+      "X11",
+      "Y10"
+    ]
+  ],
+  "docs": {
+    "Q5": {
+      "title": "펌뱅킹 서비스 이용 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "www.citibank.co.kr",
+      "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/Firmbanking_Application_Form_201611.pdf",
+      "sha256": "25548811df5c013138d4b30c025ccd82c89cede14ed0404351930c26c07ca6b5",
+      "pixels": [
+        "a66f9b52919743ae137999aaf75395d8eba49529d03b441b5e5cdc4e6616e90a",
+        "e7795038f47788a5794acd9ec45b371c2d22ec3adb9979913258657a1bd7e38c"
+      ],
+      "max_prior": 0.420915,
+      "copy": {},
+      "terms": []
+    },
+    "Q27": {
+      "title": "구매카드 회원 가입 신청",
+      "kind": "application",
+      "pages": 6,
+      "host": "www.citibank.co.kr",
+      "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/CR-A-720_201508.pdf",
+      "sha256": "c73b7e359d4a56bd818f97ea7fecfd1f447fefd0d9ef32c7e46fe5eabbaf67ea",
+      "pixels": [
+        "e301d5f33606fd351afc584330d4cd6ce761fe3707cf7e91f05221858d432dfc",
+        "782f892cdd58ed2ae10dc22e68331d46bf29edb38dfba54e8fee0390cad088d7",
+        "4062ea27727a04331ee4a8a38c672f88ca4bb0a49a0e6a1e44ae72d7af22c6df",
+        "021891497677310ef14172c57aca5f2f279475820492160a6d2a64a95c218e84",
+        "baf84eeb1d074d9881df3c1264e1f8eaae49003fb336f98cd3fc2a360cfe672c",
+        "a5875073de5c49d7691437b66bc4e9ad234051699ce264f16da181cb0021bb8f"
+      ],
+      "max_prior": 0.928472,
+      "copy": {},
+      "terms": [
+        3
+      ]
+    },
+    "Q9": {
+      "title": "B2B 전자결제 서비스 약관",
+      "kind": "terms",
+      "pages": 4,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/CR-A-583_201710.pdf",
+      "sha256": "27476abffd368a281d95549484b4f3b35d9803f85cc22e3d3f5a37cccf4f3276",
+      "pixels": [
+        "79cef4ac27b555021e1e36e5697f1d757e648fa7d7147d321f1b5101cd23afdf",
+        "b2360b975d565d188ccdea03f486ebad55906524e0674a40a6535de371da3f6d",
+        "7e406becb59d3474fa86b7b5bcb58c9b7405d970edf755b897ab8404f1290847",
+        "d4f3ba7be90343ca1e13a5328cf6cff613e037fe9401a881273c19127097c70b"
+      ],
+      "max_prior": 0.45169,
+      "copy": {},
+      "terms": []
+    },
+    "Q32": {
+      "title": "전자무역 이용 신청",
+      "kind": "application",
+      "pages": 4,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/Elec_Trade_Application_201307.pdf",
+      "sha256": "9c693540a2a1a68df746866fa19bb3e1cd41ff1c6b0079d7af9248188927e3e9",
+      "pixels": [
+        "59fbc56b23cccc1197bf74b95a0aed45d448d7e5db1afdf07297aa76d84822d6",
+        "44255ffaadb3a4e21a61b2a089ad8b388466575c0bbec1eb221458cd34432bb5",
+        "2863f99c08b390da7eca3df1eb0ec7e11d642ea0d8e1177438cdd1bc06e9e54f",
+        "849a402a1f3480919f72b5b2a53ac00fe4123d5da983f8162e2479d08d1ec18f"
+      ],
+      "max_prior": 0.450922,
+      "copy": {
+        "2": 1
+      },
+      "terms": [
+        4
+      ]
+    },
+    "Q10": {
+      "title": "보관어음 수탁약정서",
+      "kind": "other",
+      "pages": 2,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/P_Note_Custody_Agreement_v20_Kor_2013004.pdf",
+      "sha256": "9865657ceb4a2531e41c797bcda97f87051f21d8d437502ab53345c4311033b5",
+      "pixels": [
+        "a406e5b5ee4a0a99e9070a3bb30568796aff808132faabc2bf6e6cc056f9094a",
+        "5fa2cb0d9798fae87eb47c1b1e1e5c44dd0368327850a8b9a2dc4dfd686e90e1"
+      ],
+      "max_prior": 0.385107,
+      "copy": {},
+      "terms": [
+        2
+      ]
+    },
+    "Q2": {
+      "title": "Direct CMS 약정서",
+      "kind": "other",
+      "pages": 5,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/Direct-CMS-Agreement_201305.pdf",
+      "sha256": "212b6db0b45bdc502807a4c5277fbc9db8dcd58c3eb4bd2901f797020482bab7",
+      "pixels": [
+        "ea4be65713d0b3a35093ee9e90dbbf66fd9a90ce446c8390d75acccd0d68b408",
+        "6ac96f30db146c6db7dab9682cb2a83085a1570d8bb31b797264bb284db5a218",
+        "b6c97b4c131b35b5beb778c66eac055d8328d5701fb5862c6556e45ada2681df",
+        "9776e566c6b7a7ec2c9d8fe4f17e1a1a13dec86d97ab8510b933d0bdd2cb5c18",
+        "ed516942885ea9d2bf14d552eb3e5db558bf204cecdfc40e7d195f37db88ae9f"
+      ],
+      "max_prior": 0.4585,
+      "copy": {},
+      "terms": []
+    },
+    "X10": {
+      "title": "퇴직연금 거래 신청",
+      "kind": "application",
+      "pages": 4,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20240610000000160001WF00003000000002.PDF?1718119216723",
+      "sha256": "b2dc581fc02b51c6e1af53a93c3142256af64b3e23f2e37eabb31512a23044af",
+      "pixels": [
+        "c5d33b6ba6be636bddc500c7c78a3b3974f30294a8854ec05decdd6ad8cc6ea0",
+        "b94f11d06dba5dbf667f7a36120bfccef078a653794acfd9f7ace69630413bae",
+        "5b7721d952dc6089c0985f527432b6a9d6a1242407f46ae291c68777f9103bb1",
+        "dfa8b9b5a7bdaabc80566acecb56a5fab03df17746f75a85f98c491797406092"
+      ],
+      "max_prior": 0.72171,
+      "copy": {},
+      "terms": []
+    },
+    "X12": {
+      "title": "사전지정운용방법 등록 변경 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20221014000000870013WF00001000000001.PDF",
+      "sha256": "9ab2d28fff36fdedcda1718c31844d0d91958909d740d48671bfcbfb0052b640",
+      "pixels": [
+        "faa9977faddde62dd38ac3329651ec090ae7186f97f01da6852420504a5a3deb",
+        "adb1732351f461f12b38c6e98d5313464cd4d10ace4d61fcaa857635fff1c152"
+      ],
+      "max_prior": 0.804153,
+      "copy": {},
+      "terms": []
+    },
+    "X14": {
+      "title": "개인형퇴직연금 운용관리계약 신청",
+      "kind": "application",
+      "pages": 3,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20080709565000010046WF00001000000001.PDF?1755184895524=",
+      "sha256": "e989f6c5c08b576ee965c34c830bc35fddc9f1eb40eb67038eeacb46fd0c9f62",
+      "pixels": [
+        "a0e20240781bb4128da1e5c807a396c388429669653b1c5dfe07264295b6ff2a",
+        "9eb74b97577eba72b841ac5999319a3d2ec23cebf30e29eb30c29f7238aed4ef",
+        "b02b215247d8ac602ac27c3cf45a474c80fa7a27c069f3a2e37ef799ffe2d923"
+      ],
+      "max_prior": 0.799579,
+      "copy": {},
+      "terms": []
+    },
+    "X33": {
+      "title": "개인신용정보 동의서",
+      "kind": "other",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20120518193800010018WF00001000000001.PDF?1674746609713=",
+      "sha256": "cdfec66aa260dda56b9ae303930a7f35848729ad74c7d2e2ac6d8707245e2bc5",
+      "pixels": [
+        "72f21c61c13c3016b45e9ee657b5fb17d69d6d6577be7258428ae861aa662952",
+        "ea10391124b9e9f050f30a051ccf4106aab4cd6c94a99febf74077a75ca4a240"
+      ],
+      "max_prior": 0.407256,
+      "copy": {},
+      "terms": []
+    },
+    "Y14": {
+      "title": "앱카드 상호연동서비스 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "img2.kbcard.com",
+      "url": "https://img2.kbcard.com/obj/contents/download/terms_appcard_crossservice_20260520.pdf",
+      "sha256": "191dbcaea5d6b1e7c7339f1caac3e7264000852fcd6f68209a2a2b97f8ba462a",
+      "pixels": [
+        "56e2e7b518f03c6a4ebf8a8da5d8217980eeaf29d8c4fe0876d542887bf944d9",
+        "b4500c8ae91b387ed208d307a660cbf69b3eb007cefdac3fbbe06a29fc830e29",
+        "16185256ac9a9cbba6aea9f0944bf79b4836c87c6034fbf4ef84e3a5046d0121",
+        "a911b1d0bcf26e11bd81c099e419de8a8ab84124b149ac06a0ed1574aa18d191",
+        "cc4b1b7f199a06e0dd71a9757656340ea97790d0b87696c1dfaac72853f37230"
+      ],
+      "max_prior": 0.41335,
+      "copy": {},
+      "terms": []
+    },
+    "X1": {
+      "title": "퇴직연금 운용관리계약서",
+      "kind": "other",
+      "pages": 6,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20060326254600010028WF00001000000001.PDF?1687360920181=",
+      "sha256": "3af8d7b3600b84943ba5e2b9552747f0d61a9a3103c38ff79f7c0ded3dc21f7e",
+      "pixels": [
+        "43233761621734e28f511e0174214a81ef5ff713038dd0ab27107c61799b8f67",
+        "60df07395ac732476c26b314227e1f1d150f1a4219625f3b486cd9e3e318abbd",
+        "bd05b1882445a182894329bb9f28361ca06e4802b4f6007a61eb5de239bd2053",
+        "3691700f255078f07ed286192b1ade03cac2b477e70a5ca5ee9313d8b57b350d",
+        "186c830ae117d7cbed6a8b9f2e2b8e0357f93ad2b0b3ac42d7aa807b16c4627b",
+        "aa5b5641ebb862340d2709d1b79d3b696f189ead9e67f07bb2b2cae3075e02a1"
+      ],
+      "max_prior": 0.480029,
+      "copy": {},
+      "terms": []
+    },
+    "X11": {
+      "title": "퇴직연금 자산관리 신탁계약서",
+      "kind": "other",
+      "pages": 4,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20170220750400010010WF00001000000001.PDF?1701012076684=",
+      "sha256": "d8ae2843cf4d43a538e803ee6d029ad26260074deba4626bf1dd3aff7bfd03c8",
+      "pixels": [
+        "aeefaec89aa28122c2cc238822cb767679f1759d5bc7c5facfe2728bc1d2dfc3",
+        "13b3c8073e907d65004fee118817caa0be3a894e396fa1b19ed0833681b877e2",
+        "7074477f94696c6039613a84ceb03bee22fdd4f73031c821cdd54e568ce8e257",
+        "97454583238c8743d0a40dfde93112cb2e0051dcabc17e7cff3ad71ebd89c9db"
+      ],
+      "max_prior": 0.930027,
+      "copy": {},
+      "terms": []
+    },
+    "Y10": {
+      "title": "오픈뱅킹서비스 약관",
+      "kind": "terms",
+      "pages": 6,
+      "host": "img2.kbcard.com",
+      "url": "https://img2.kbcard.com/obj/contents/download/openbanking_termsconditions210507.pdf",
+      "sha256": "9ea9ac77d807a63a755f76a659f0adbfe50e576a18722659221f29bb91210ad1",
+      "pixels": [
+        "1ffb1d2657f2ada8ef546e6ea09edc3f789532d5eeedf5e815c345862e14a79a",
+        "e5b76e7aeeea4ecc95b0a26670aee5f053c1838456022623a5c7287053603b10",
+        "eafd1fb0b6728e250141393b742cc807a7ec0d56566c0fbbca8d28b5e02241e9",
+        "ddd04e856faf9c4e5a470bc9ea0ae74863dcadd1240b5d08266eab1c83afab67",
+        "4e19c3888b801bfd41f87dbc9528fb4c679e8b15a6afd593b7c1c724d57fad24",
+        "c46c2411a85dc89d3bb7a40154d3dbd258ab0cc067e1da24df7c8e53d17fedb7"
+      ],
+      "max_prior": 0.454308,
+      "copy": {},
+      "terms": []
+    }
+  }
+}
