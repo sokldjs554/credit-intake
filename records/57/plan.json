@@ -1,0 +1,441 @@
+{
+  "packets": [
+    [
+      "Q89",
+      "Q88",
+      "S3"
+    ],
+    [
+      "S17",
+      "P20",
+      "Q50"
+    ],
+    [
+      "Q48",
+      "Q45",
+      "Q51"
+    ],
+    [
+      "R48",
+      "R50"
+    ],
+    [
+      "H19",
+      "H25",
+      "H64"
+    ],
+    [
+      "H85",
+      "H24",
+      "S23"
+    ],
+    [
+      "H4",
+      "R71"
+    ],
+    [
+      "H116",
+      "H65",
+      "S57"
+    ]
+  ],
+  "docs": {
+    "Q89": {
+      "title": "보험금 청구서",
+      "kind": "claim",
+      "pages": 5,
+      "host": "www.kyobo.com",
+      "url": "https://www.kyobo.com/file/ajax/rn-download?fName=/dta/2024/01/05/ZDlmYTQzZGMt_%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C%20%EB%B0%8F%20%EC%83%81%EC%84%B8%20%EB%8F%99%EC%9D%98%EC%84%9C(24.1%EC%9B%94).pdf&rName=%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C%20%EB%B0%8F%20%EC%83%81%EC%84%B8%20%EB%8F%99%EC%9D%98%EC%84%9C(24.1%EC%9B%94).pdf",
+      "sha256": "cd7348b0cbc367b035509a8153d8772153e149bf8daa8360a7c322063d727110",
+      "pixels": [
+        "deb4df1328f356e70af1836019ded2ced02f573358edd009c508b6a1d4211489",
+        "c19a178855d0744ca714e8e7fec490308934be67b8ef2b0364200d8bba8d33d9",
+        "94504bae94a45a126d3f4084d651499448ffcd0c2f1201afde239d92f397e445",
+        "75f5026d716c25aa5467144141eaad1a145b2b88f653bcbd1a4b47f760a7b3eb",
+        "1a23769cbc6e615846cd2390b8a86e73bd718e7ba79ddd3e0177aa673441ed1b"
+      ],
+      "max_prior": 0.722624,
+      "copy": {},
+      "terms": []
+    },
+    "Q88": {
+      "title": "퇴직보험 인터넷서비스 안내 및 신청",
+      "kind": "other",
+      "pages": 4,
+      "host": "kyobo.com",
+      "url": "https://kyobo.com/pdf/co/retirement_insurance_app_form.pdf",
+      "sha256": "11cd3abca1fd56743502ec9fe20b07c5258b5cec3a059a79628f0b734c54a70b",
+      "pixels": [
+        "2e7b68b2f88334d09ac7f31d3143df390ed851642cdddedc772ec2fef7b2140c",
+        "66ab11a6c972892924351a4077abaea76a3ffc33a5fefb5cc33639fb7c887a09",
+        "f8a2b9fd3d9e3d4af07442119221c72eda75b9f175d89b75223a2083c81098ef",
+        "c3129569f02f034869ebb39e576d33a6ab7affb798759496f27633f3e78a256f"
+      ],
+      "max_prior": 0.407582,
+      "copy": {},
+      "terms": [
+        3
+      ]
+    },
+    "S3": {
+      "title": "여신거래기본약관 가계용",
+      "kind": "terms",
+      "pages": 3,
+      "host": "kyobo.com",
+      "url": "https://kyobo.com/dgt/web/contents/pdf/loan/digital_ln_20241017_all.pdf",
+      "sha256": "c70d354ec6b181982199ad825a34946a911252ce3103657fcc501a33db618164",
+      "pixels": [
+        "e8a582b4f7a5c1aa0338d0991aa2cf942b12af1ab8abf9f48568183f3ce16884",
+        "298d6be2997c4af19c31772ef4487fbd03f625eb1c1009e841bc3a7aef2608b9",
+        "4566ff686c6a17dc7c499dfcf3eee050f92fdeb49c36c5f20e5eae4c9e3ce8b0"
+      ],
+      "max_prior": 0.510673,
+      "copy": {},
+      "terms": []
+    },
+    "S17": {
+      "title": "우리오토서비스 신청서",
+      "kind": "application",
+      "pages": 1,
+      "host": "spot.wooribank.com",
+      "url": "https://spot.wooribank.com/pot/pib/dream/termsGuide/download.jsp?PLM_BIZ_DSCD=00&PLM_ANX_SAVE_FILE_NM=PLM_P00XXXXXXX_D04K4_20190701213040000397.pdf&PLM_PDCD=1000090581&PLM_PAPS_CD=D04K4&PLM_BIZ_DSCD=00&VIEW_SUM=30&VIEW_SUM=30&PLM_ATFL_NM=%EC%9A%B0%EB%A6%AC%20%EC%98%A4%ED%86%A0%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%8B%A0%EC%B2%AD%EC%84%9C%20(%EB%8C%80%EC%B6%9C%EC%97%B0%EA%B3%84%ED%98%95)",
+      "sha256": "ccbd01144d48917fad680694b2db924db98fdbd0096d8548a7d079443df2791a",
+      "pixels": [
+        "ff57ae6a9ffd7f2719acfdf93bba41a93a2bef791bc6b344e9b3bae8a9117cd5"
+      ],
+      "max_prior": 0.317355,
+      "copy": {},
+      "terms": []
+    },
+    "P20": {
+      "title": "협력기업 상호지원 약정서",
+      "kind": "other",
+      "pages": 7,
+      "host": "spot.wooribank.com",
+      "url": "https://spot.wooribank.com/pot/pot/mall/comm/download.jsp?PLM_BIZ_DSCD=02&PLM_ANX_SAVE_FILE_NM=PLM_P020000088_DH002_20190118091354000331.pdf&PLM_ATFL_NM=190107%20302236_%ED%98%91%EB%A0%A5%EA%B8%B0%EC%97%85%EC%83%81%ED%98%B8%EC%A7%80%EC%9B%90%EC%95%BD%EC%A0%95%EC%84%9C.pdf",
+      "sha256": "fb749c1c63e215a2db055ccd17e4fd6bcfa1076a4e1041b4893d41a98d24b648",
+      "pixels": [
+        "7a1eb68004a57ae1eb44e5bb95037b38b3357cca2de420a045b09d3f2610349e",
+        "9d9c3d9fc596ac757d7643330f0fc1ae4711ae49cf7ae5e650e3657771266918",
+        "20b8975ac3f25a00366bd554f97b6aa93e1e1c9cfcbd846ce4ebeb1825428ed4",
+        "eb163e21af2feefc9430ae3ed560b9e6a3b9e96ef0e6b6b8dd1e1965c0c30e3e",
+        "057f6a4d74b95f8c0d95ec4ecbc22ad4cc8c3612f58bf6e7b51a6b72d8c90d88",
+        "79d71bb93f41507510b3c013849ffa92ad9397df851525e3a7306da154ff858c",
+        "75c9689cdebc20e6dc7ee588933a0bb154914f81218e761a008b0eacb8bb00de"
+      ],
+      "max_prior": 0.460126,
+      "copy": {},
+      "terms": []
+    },
+    "Q50": {
+      "title": "거치식 예금 약관",
+      "kind": "terms",
+      "pages": 3,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/201911/P020191128767058582816.pdf",
+      "sha256": "53e30e3c8f3a4a02ebf69c4d9ceb853591fd5543dca770e5191d8239eaad35c1",
+      "pixels": [
+        "8403abb5e75db9e9cee3962555586bec5c6e5ab14d8fec8971ba5d2bde84ecf7",
+        "5debbfc63aefcccd31f8698e4b7499a27a297232c75ec9e57808c6666790782f",
+        "df3dd0dc2f88aea0145d1245f769e43867bf3180053b9256306c2c86ce7cdc2c"
+      ],
+      "max_prior": 0.390265,
+      "copy": {},
+      "terms": []
+    },
+    "Q48": {
+      "title": "채무조정 요청권 안내 및 요청서",
+      "kind": "other",
+      "pages": 7,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/202502/P020250205653756392617.pdf",
+      "sha256": "5c6abffb05ad6835e13b29f883a81a150845404697c066dba7d8a97886d00b55",
+      "pixels": [
+        "32c079a30be6bd980ec16539792369c22fe5a8b32c2eb55a0f5f52745c4378f4",
+        "3f48ea9d0eaf32641c87cf3ab6deecf5b4baf83b8bf5a9fc8e8ed3eeb8607bcd",
+        "f40c6da50a33cdce8128da0aff204a6f74dc8d3010d99fa7e56469c1d3a0560c",
+        "617fbc16b8054c930ceea60193a38637f05f68d8c6aaff81abf45b8f2828f80c",
+        "1e0c0a51a0982513471da97598d6fe1cfdac16b22fdb4eec5620632bf495a915",
+        "58458333bbc96c236a9f8608cb95459b289f9951490dbf6f87a4207d332f182b",
+        "1c6cf6a9c4f29718e8ff9529d68575d737e5ec46393b7d6c036b27f760b19c1d"
+      ],
+      "max_prior": 0.548422,
+      "copy": {},
+      "terms": []
+    },
+    "Q45": {
+      "title": "은행여신거래기본약관 가계용",
+      "kind": "terms",
+      "pages": 7,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/202308/P020230821381279625676.pdf",
+      "sha256": "b6dca19c95bfce62db9bdcb39eef859c2b73ccad9a119b562e1474f36b5ed49d",
+      "pixels": [
+        "9bc03dce2ce435570bdd8e2974f74037c4b0d1c9cf7f1d5c54372d0a0ef4ad14",
+        "20e1b9c41b6303a0d240d35316399d1773248d4d85c6e0ee5aece5592722bb2d",
+        "ffb5658ed062597eb08f2c1a7f9d3a6701aca61c73f2f644bc530a352d86dc9d",
+        "698864cb2c7aa37840d71646aec8d5fd694980d563ebbb179f2297a5480818fe",
+        "609a97b34bc971f2e5ab29ebab3b0c2243a11bb903b84dae6d7cd88a2eaf83ae",
+        "48258dbf991f86bd68ccd96b360763fa5296202edabf868c0773c7c5a61f8660",
+        "a8a6409e1243b887bec6743d91324c56dfc82ef269fdf06f8c1a36fb07b41134"
+      ],
+      "max_prior": 0.51354,
+      "copy": {},
+      "terms": []
+    },
+    "Q51": {
+      "title": "계좌내역 글로벌 통보 이용약관",
+      "kind": "terms",
+      "pages": 3,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/202402/P020240209656811319301.pdf",
+      "sha256": "e935ce09ac91bead46534dc37d956cc9f18ce4c5634ca2ac216cc5841852b5a4",
+      "pixels": [
+        "dfc18d8f897dbe85c84d8dfd75be86b18b65e3f749920bcaad387f609f86c2b2",
+        "237f4644458d380621e474db15990b52517575f84663fe5d1993266f3d75c91e",
+        "3557d0605a9d39e966469e5c24f6c12eaa87641ea7e63dc5a83fa8a01cabb65a"
+      ],
+      "max_prior": 0.352684,
+      "copy": {},
+      "terms": []
+    },
+    "R48": {
+      "title": "외화증권매매거래 계좌설정약관",
+      "kind": "terms",
+      "pages": 11,
+      "host": "imfnsec.com",
+      "url": "https://imfnsec.com/upload/C_A001/2023/01/%5B11172245%5D11111.pdf",
+      "sha256": "01055b56286b31431d3ece1f70975e405e640f548bb192afe11468e41822b0e8",
+      "pixels": [
+        "19e90f7a3d1939083fdc6f18a6fa137ee69517238f0ee05e96b896e37a222e99",
+        "81cc246e25c3e3027749174111a6c1eecc3170379d2c6a152830570567ddab6e",
+        "cc5a6a5764e93ee6bfff32fcddca29a80d3257efb7d1abab10dacf1ce388ddc0",
+        "8b297a0e544220777a29c6cb6b8a57ef053935282d3ec1318f796bc26ff4307f",
+        "3263fd43534290a5b6936be13905304e73f7b8f4c61fdca286d86f273afb7236",
+        "7cec8750f7dc3c0c971bc9a535379a6a705bbd1f87837d8aa6e416b640116d45",
+        "125d69e6896ea3d5d7a566158b5d13a671d2a80b5af1c5c0133d081d11c764b0",
+        "00a772dcb1355bea8da7034975246521c2c7711cd9bda6a2064c21a3c0123b7e",
+        "ef82379ed0a5895f16b60ad7f3a0723627698ef9ff96e27f23d7c1a837f99d80",
+        "01e8c951852347b3deb191611ff6a2fb7f841c79e73229c298cea25b90099d66",
+        "0d3344cd516fac802dbf4dee091d197e064410d23ac8aaeaf94f04378c8a0024"
+      ],
+      "max_prior": 0.447518,
+      "copy": {},
+      "terms": []
+    },
+    "R50": {
+      "title": "CMS 입금이체서비스 이용약관",
+      "kind": "terms",
+      "pages": 3,
+      "host": "www.imfnsec.com",
+      "url": "https://www.imfnsec.com/upload/C_A001/2012/10/20121012_yak_cms.pdf",
+      "sha256": "d8f2ad7593eab8e0d386aeb6e7f87eae8855b6d35a69a76ef4fbf64e536fce37",
+      "pixels": [
+        "0b195ee971cf893bbb5cf82ae1eab6539e94d548b957ff93792e86eaef95ae83",
+        "878706fe6869919095eea2e5264c673d8f494bdf18652f1ca9ee5bb3c91514b2",
+        "1c42f21f82810f42f14fd924cf798eae423aa58e1187c123ab3d6d781d01cbf9"
+      ],
+      "max_prior": 0.428578,
+      "copy": {},
+      "terms": []
+    },
+    "H19": {
+      "title": "외국인투자기업 등록신청서",
+      "kind": "application",
+      "pages": 6,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20110124732400010005WF00003000000010.PDF?1698160945520=",
+      "sha256": "613e75b830ddc2d46fe44bf2766c0cea679023a43e53e4047bffd2400970fcb2",
+      "pixels": [
+        "37c13bb66fb8058591870846c72a1cfb0162ca17f201e9c2b1543fb87c0235a7",
+        "9da0ed319bbad83065cadb1614b7f040b310f2910c3fc9dc9d348a553a6c073a",
+        "818ea3a7480fbf433761b0fa6e66aea4d4945ea3742e511987dd9368913444d1",
+        "baa8594693056b833a0fd62cbafa34eb6331c1539d5edbd8099b1161b7e84eb0",
+        "9ecae2e9164596d68633717953ea30545f9b0639f81ba182e501ed0430b8c75b",
+        "468df9e763779f73668a5c9de5d8f05f882c4eff3722764d775b383f72d6899b"
+      ],
+      "max_prior": 0.431584,
+      "copy": {},
+      "terms": []
+    },
+    "H25": {
+      "title": "미성년자 계좌신규 통합동의서",
+      "kind": "other",
+      "pages": 1,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20200615000000520002WF00003000000007.PDF?1629771621955=",
+      "sha256": "dffbdee3f1dc4cc8fe790dd3e799a9882997f17cd4cd00672c4f1809c1981c8c",
+      "pixels": [
+        "84214ad3755d2a19c516462e64841a5165aa2c3d0b1df2702d43f34f72979e9a"
+      ],
+      "max_prior": 0.296128,
+      "copy": {},
+      "terms": []
+    },
+    "H64": {
+      "title": "퇴직연금 지수연동예금 특약",
+      "kind": "terms",
+      "pages": 5,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/yak/20260422000000220001LC000030.PDF?1781191201226",
+      "sha256": "95632b71e756046713295a83f15384efb229ead57a153ce22589d9e0c6a53248",
+      "pixels": [
+        "e4b4097db61ca71fa58f915383321367a75cbe95f9529cb12701975c5a521c12",
+        "600d9cec66643b7c89a49be3aee9567b1630ffb9347e752dd9ef96734d1dd7cd",
+        "64ec95a2ee7bb147a174b1fc8cfe06cc0bb1098026e94ae006865bfeb222845b",
+        "a5fbb77b1551ccba9575e8a4f55dcc832d1dd091e35c276bc180310a2346d702",
+        "3e90730a435f713973af652e339b07fd5fa7ab707fdf02b8d2f150d103d57492"
+      ],
+      "max_prior": 0.388451,
+      "copy": {},
+      "terms": []
+    },
+    "H85": {
+      "title": "개인보험 보험금 청구서",
+      "kind": "claim",
+      "pages": 8,
+      "host": "www.chubb.com",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/kr-kr/claims/individual-insurance/documents/pdf/claims-form-personal-insurance-death-feb-2024.pdf",
+      "sha256": "1d7f8e3973c4ee43f11ba675751f5dc837b75b067250ac4996c805e81f3d2a52",
+      "pixels": [
+        "21d996870074788bd368a150cb7025ebb3560d775e13a266eb4270d845154bb1",
+        "d61ffc3c4dba8c911d07bd8e4502be65c50004fc21bfad77e884a477f27c0a3a",
+        "fa577875480f4444d41348a9e095e47b8ca805598f42be3cf23582d95323ea37",
+        "67f7b388fb90e26c65cbc164affcfe6483b4ba9ccba959f96afd5557835ace72",
+        "f92e82e860cf4b8656ae03c94299397a0000e5ed878b5eb4b1f9fda2e2a557c5",
+        "65f3a9c1d0311061c71e3bb8ade0ff8961d3f151bd9d39c773b8da2450038a91",
+        "198c440b66e4aa2ea0da7f0080e126de3a2f4c9ace57c37d2326669333cbd37a",
+        "70c34422d620d63cce0adec8fe8da40f2a147769d815da69e6acadf43cb4d8c8"
+      ],
+      "max_prior": 0.474433,
+      "copy": {},
+      "terms": []
+    },
+    "H24": {
+      "title": "금융상품 청약철회 신청서",
+      "kind": "application",
+      "pages": 1,
+      "host": "mercedes-benz-financial.co.kr",
+      "url": "https://mercedes-benz-financial.co.kr/wp-content/uploads/2022/01/%EC%B2%AD%EC%95%BD%EC%B2%A0%ED%9A%8C%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "49fae3ba709433d8552435f5bffd828900ae605dc89b483c872610bf28209a33",
+      "pixels": [
+        "9e79ea1b412493e4d98b320f06c3dfd9d025f9eb51f3ec577de5d9d3ade984d0"
+      ],
+      "max_prior": 0.359161,
+      "copy": {},
+      "terms": []
+    },
+    "S23": {
+      "title": "리스약관",
+      "kind": "terms",
+      "pages": 2,
+      "host": "mercedes-benz-financial.co.kr",
+      "url": "https://mercedes-benz-financial.co.kr/wp-content/uploads/2017/11/%EB%A6%AC%EC%8A%A4%EC%95%BD%EA%B4%80_160512.pdf",
+      "sha256": "bc9cb8fdc03c7fe6993322ce28ecc18345431a29b9c81555e358499074706d3b",
+      "pixels": [
+        "2721b701c3140966e7a00b2a5b5d0d7d0fbcff26f5bb9f07d931bd91b5c2e1f6",
+        "85ae1ef539e31fc2c0944aba61d413e412af964e1d8fc4079cd5a2e242c7f376"
+      ],
+      "max_prior": 0.510904,
+      "copy": {},
+      "terms": []
+    },
+    "H4": {
+      "title": "온라인 트레이딩서비스 약관 개정안 및 전문",
+      "kind": "other",
+      "pages": 12,
+      "host": "www.kbsec.com",
+      "url": "https://www.kbsec.com/Board/notice/data/202505/new_old_1746144345867.pdf",
+      "sha256": "f1716a8394fe3a6224b54025348ab2f45cc2ce752872828271210e82c20c0dae",
+      "pixels": [
+        "0b401fe8aed59bb55e271d60c887f3820cfd040f4fb248fb45abedd63b361782",
+        "d261c97bf40f7e1420892a9793f8cc2f74743eb336226b41310f1a3a8324c306",
+        "aabb7a9a31e3a42f82924245474c687fcecb26631134af51558352bac854e424",
+        "314692392216cd55eb1d5be3eb0e4b539bba0e3aa60ab0e68779c7b94135a7a6",
+        "48510ace3992049990e64cfb76873f959af3e10d964b37853a8ebfb6fae9ffe3",
+        "596c0a7f4b94190b6aa268d630b61762fa04355fe00f9f42560e102a33c6f169",
+        "48ae04888f9393744ccc64c86e5fa74896dcb5e1e806c90db41250ead7b6561d",
+        "9c15ec059f9a9c2eca90deab4d7430df6d3b003a3fe66d6a8463a18d1c10d1b7",
+        "6d0b8a4de3e9302309c0819e081eb91b4eb51cb530f3201b20a39caebd2d2668",
+        "69c62d430245be7bb650428fb05fd6251f24914fc4888ffd2a21a264ad8a973a",
+        "24dfbda64b3bb63a11a98a90b334ffbb4227a761a22b00f9fdeca6dca98401b0",
+        "614296cce63f9dbabc9aa4c7826b0c5da572b01cc7a42dd905210f552d1d233c"
+      ],
+      "max_prior": 0.480976,
+      "copy": {},
+      "terms": [
+        3
+      ]
+    },
+    "R71": {
+      "title": "출금이체약관",
+      "kind": "terms",
+      "pages": 2,
+      "host": "file.shinhansec.com",
+      "url": "https://file.shinhansec.com/filedoc/clause/y_23.pdf",
+      "sha256": "d04b6d025bb7cfd38a8f4ba42ba38b3770da042de4c81da10a540148d8178442",
+      "pixels": [
+        "fb65a7c43344ecc4b5ad5e3f411277309160a3017308c5fa4be7afc77da882ba",
+        "a1c8f0ce467f71825ffba4f7f5d1fee7f2ce7d0056c5cfa5b971662a36fd409b"
+      ],
+      "max_prior": 0.396684,
+      "copy": {},
+      "terms": []
+    },
+    "H116": {
+      "title": "인터넷뱅킹서비스 약관 공시 및 전문",
+      "kind": "other",
+      "pages": 5,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Seoul/2/I311608168702682.pdf",
+      "sha256": "470a84cc45b699c97d23689b92b6321257d0d69d4452113fe7758e3d264cd8d6",
+      "pixels": [
+        "671c36d4c91a877ea1908694e808e005ba5c8ea1da0e1dc2a5b33fa0994d29e6",
+        "9cb37ac69721d0b2e658722a8c7cbcf5a8c0a77508c6838a0498c9dc7f072978",
+        "a66d3b5b0fbd99e3443f90c8965984cd438383448a077b801ac1234ce197d92c",
+        "a6bdcb98939ffbd1b587b9dc111acf5471bc47879ef859029f7139bbe9b373bc",
+        "8d8e0500dfec4225032baa9b03282ac5ccd4be87f3912901e811116b4a9b81fa"
+      ],
+      "max_prior": 0.449186,
+      "copy": {},
+      "terms": [
+        2
+      ]
+    },
+    "H65": {
+      "title": "B2B 법인카드 결제 약관 대비표",
+      "kind": "other",
+      "pages": 2,
+      "host": "www.standardchartered.co.kr",
+      "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/t_b2bserv_220720.pdf",
+      "sha256": "37b5994ff619ce705916d5192d32c8193df16fbd62086a0ce7934c7fff84c8aa",
+      "pixels": [
+        "6d70964be558c6f65b9427a252dbea15dac45b4cf843694f613c1c5594e18ed3",
+        "cfc4433b80925e16500373f79df74ac1f11e227ddb219673879d4b1de5592414"
+      ],
+      "max_prior": 0.547042,
+      "copy": {},
+      "terms": []
+    },
+    "S57": {
+      "title": "전자금융 이체한도 추가약정서",
+      "kind": "other",
+      "pages": 1,
+      "host": "img2.kbstar.com",
+      "url": "https://img2.kbstar.com/obj/ocommon/251210_limit_agreement_full.pdf",
+      "sha256": "712b288cfe2b28029c29d2798c398ae52d59887506ce8a82c23fe0db37bae1e5",
+      "pixels": [
+        "6df293a3b9a98b7a8200e9181ff246994ba9bd3b9b72de30b43f2d2d4d63c2a4"
+      ],
+      "max_prior": 0.428183,
+      "copy": {},
+      "terms": []
+    }
+  },
+  "unseen_packets": [
+    1,
+    2,
+    3,
+    4
+  ]
+}
