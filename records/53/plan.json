@@ -1,0 +1,753 @@
+{
+ "packets": [
+  [
+   "F46",
+   "F43",
+   "G42"
+  ],
+  [
+   "F21",
+   "F33"
+  ],
+  [
+   "F22",
+   "B10",
+   "B29"
+  ],
+  [
+   "F25",
+   "G31",
+   "G44"
+  ],
+  [
+   "F27",
+   "F28",
+   "F24",
+   "G34"
+  ],
+  [
+   "F11",
+   "N42",
+   "B24"
+  ],
+  [
+   "G24",
+   "F14",
+   "F16",
+   "F12",
+   "N21"
+  ],
+  [
+   "G50",
+   "B23"
+  ],
+  [
+   "G53",
+   "G51",
+   "N26"
+  ],
+  [
+   "G2",
+   "G15",
+   "G8"
+  ],
+  [
+   "N5",
+   "F1"
+  ],
+  [
+   "N25",
+   "F5"
+  ],
+  [
+   "G0",
+   "G12"
+  ]
+ ],
+ "docs": {
+  "F46": {
+   "title": "융자신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 8,
+   "url": "https://img.shinhan.com/sbank2016/form/20070626656500010023WF00001000000001.PDF?1633078187490=",
+   "sha256": "df25ba2d5caf642a1d1b23ed82b7dfc0a6dfbff48d19342aa99c36bed2a66a67",
+   "pixels": [
+    "045a8de26483e618747775279e8bb43039e35c86133512058665e78c4b17b3ee",
+    "b7abe3a3d3b909322fc6cb4f67d8b36ab5cda900c5ee942940f8d0c6f1b3d689",
+    "cf2b670f05e6b061056db6e8355a1a6d057db0e1b0d7df6567122ff1f0aec39f",
+    "f86023fb6f8c975542216275a442fdc0855069d95ec99c67594a90e9b096217f",
+    "b9a160c488e427c2274656eacb516781614bfde9f9a3b41ba0fec1c45de43a74",
+    "0594fd3699b7be7afcbacc295e861047fb7b7cff8168fad19b9c0a77a4136471",
+    "e9a33272b2841dc0c9f1e09c0a3701a5ebb1c506d82a3eebe29f8bcbb34183db",
+    "45dde6de73bf8ebc7f7f2145e31f377e8c89cccf455302612eed975de3afd4ec"
+   ],
+   "prior": 0.684008,
+   "copy": {
+    "4": 3,
+    "6": 5
+   },
+   "terms": []
+  },
+  "F43": {
+   "title": "주택도시기금 대출거래약정서",
+   "host": "Shinhan",
+   "kind": "other",
+   "pages": 6,
+   "url": "https://img.shinhan.com/sbank2016/yak/20210707000000090016LC00003000000140.PDF?1714144801750=",
+   "sha256": "5807e87b3d3b9961718f12aaf30c2662f505353e6d371e1ad172b1ec18ba7367",
+   "pixels": [
+    "7fbab5439ce5317e1511951ef3a8876705b3cef5b8a108e2dc545f6a608f53d3",
+    "afdbc6a284e6c2f10a535839279e7384b90e7ccbe50d2856a94c20f59aaeba61",
+    "0de18489987434753fea60ead44665f10f319194cc2d2d7656ff396cbeb706e5",
+    "976d99710a92aa1dd3d04c4127fd9aa2cab0eb5e60aaa44eda6cba46cb1d5347",
+    "551af48cf090b596e7fc96e6c1ce85ddc9098c38598dc411bddbd01c0daaa999",
+    "9b5cf1041d2f60be92e1e7fa2ccc1137b4e8f0fc6a877294af309073f92ac9a8"
+   ],
+   "prior": 0.624399,
+   "copy": {
+    "4": 1,
+    "6": 3
+   },
+   "terms": []
+  },
+  "G42": {
+   "title": "국민성장펀드 추가확인서",
+   "host": "Shinhan",
+   "kind": "other",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20260518000000100001WF00001000000001.PDF?1779118031717=",
+   "sha256": "0a13d6bf0aa89c1f61526069980a98e71a28bc786b00afa32fd2a644e9270a90",
+   "pixels": [
+    "d4dcaee03dc0f92a19b84252bf463d1ac2dce48bc28dbac772f165fe26cede2c",
+    "a4009928fcc492e03aaaf154e2c3e0d88053369c473fd36496dcfe5fde69a8a4"
+   ],
+   "prior": 0.351853,
+   "copy": {
+    "2": 1
+   },
+   "terms": []
+  },
+  "F21": {
+   "title": "기업 CMS 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 7,
+   "url": "https://img.shinhan.com/sbank2016/form/20060725110200010020WF00003000000047.PDF?1763306892843=",
+   "sha256": "26f9f6fd33c9369514bef1c2291f0e1c633d1ab15777899ca82787b156730a5c",
+   "pixels": [
+    "d468ab43dee7abed82dad4d87144cd7cd5abc7fa3b137ebcbe6df4d1d64eb31c",
+    "21ba52effeee350c49b3814330efb301af4b3a76ad2dd951db410a64ffb4e809",
+    "f44bb66a5339dfe01be1df305d01c5c0fe70797e82807ea0030fadabd36ab8ed",
+    "97dd4951bc75e9bda4aac711326e717a0d56a6ca36d4933e9f5b5e6bc2cc9920",
+    "c85bf335e69849f8db6291b141cf6c558f05fa4d5346e62b80683814bea81009",
+    "d55bda8debd571735f6a4fed267ee7a8aa99591f51a145eb5a7a06c98272143c",
+    "d071045b8aa3d0d21147f00e2ba1553553c64b5564d7bda7931b7373d98f83f0"
+   ],
+   "prior": 0.649309,
+   "copy": {},
+   "terms": [
+    5
+   ]
+  },
+  "F33": {
+   "title": "기업뱅킹 이용약관",
+   "host": "Shinhan",
+   "kind": "terms",
+   "pages": 10,
+   "url": "https://img.shinhan.com/sbank2016/yak/910000027_yak_20200717132501.pdf?1594960474686=",
+   "sha256": "02079ccaa5240fb691f44bebc92461338ff322ea0e357f3764cb2a7438295ca6",
+   "pixels": [
+    "d796a46675802fc40dd0f3ad7bada0d45679d8f2dd9a6aad3a2af9b4eb079fd7",
+    "acc27c38c8718c5ff13591cc9b6812a40903d5abb82f6ce284d37dee51432625",
+    "06868de89409c640c13233dd2674cd4deabc4c835a53cf2c1975fe0cc7c57813",
+    "131ecce56f6c6628d785e426c36c38f1b248456d7fbec6b902746c29b37e8143",
+    "0c0b8c7b5c89abc170646ba96c270695dfc3050452cc6bdaad488a2c5f013cfa",
+    "ee12b6dd24cbbb39c7148c37e4f0a5b3d188ba432c1b9f87366321d34ba44379",
+    "e2c7782ab708b2944ab876d725ad7bf762162f3c09cba88bd68667b1814c1f47",
+    "d023e00c14e54fe32feec906a0cfd9d5b14d42474b58ce8ea32a145b5f37c96f",
+    "73b04f41e549b6b458814da2c80f21674ed01f782dd700c05e4e48b585959f69",
+    "9f0f4274ff5ec384f47ef80353b9eaa99fc4adce5d45f7456fa8471bfa1d4f63"
+   ],
+   "prior": 0.45354,
+   "copy": {},
+   "terms": []
+  },
+  "F22": {
+   "title": "언택트 기부 서비스 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 3,
+   "url": "https://img.shinhan.com/sbank2016/form/20210308000001040004WF00003000000011.PDF?1738682585321=",
+   "sha256": "5515c5a2fa8a918ee818a36f29a6d19ecbc3c6badda48901ba254edc52e9fcd1",
+   "pixels": [
+    "32645fc62ef990d792807f1e096cf65f2110f8b0a38a8c9b4bea6553f830aedc",
+    "2b8e2b55f754eaf1765283aa35b90fb498662babb6e7b9dd6facdc75636c1778",
+    "4c40fb06549dd0482a5e536910db3ebf86d8629a3d29dc85eabde7dc42a60dd7"
+   ],
+   "prior": 0.649403,
+   "copy": {
+    "2": 1
+   },
+   "terms": [
+    3
+   ]
+  },
+  "B10": {
+   "title": "선물하기 이용 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 7,
+   "url": "https://img.shinhan.com/sbank2016/form/20240311000000770001WF00001000000001.PDF?1710430253617=",
+   "sha256": "21ca2f49cd0d5c4b3510995df727c976beabb95d297a9a47ebd23b15901a4200",
+   "pixels": [
+    "2e3cc7c83bc096a1b835bc7258a9aad3b3824c656a8d6c3363b254d5277201a4",
+    "1c0abfecae244243e0405629b7fda95eacdd93af2fecf923a219b7fb99265ed2",
+    "1c27411c41e5e9fab5786ff728387636c780bf1b1d480d1a6a1d6eecf70f61e5",
+    "7bdc6f269907e3a1a96714264908c47227acd3cf8efe5de67c792cf39404a4b0",
+    "c50cb8bf74850d53b0960d8921b5d960ba1a5bd90fe2f49811c236bacec6ba3b",
+    "a7cf711c53ff6f126c721c52b116b6e44fde963f534c1d4280561565c9e2ea60",
+    "65e848c2e5b6e2f0b02f515277bdf166c8c5f81a92065dc4892e2f1dec69bc53"
+   ],
+   "prior": 0.776227,
+   "copy": {},
+   "terms": [
+    3,
+    7
+   ]
+  },
+  "B29": {
+   "title": "ERP 연동 서비스 이용약관",
+   "host": "Shinhan",
+   "kind": "terms",
+   "pages": 3,
+   "url": "https://img.shinhan.com/sbank2016/yak/20220720000000210002LC00003000000028.PDF?1682004087332=",
+   "sha256": "15f490fd540b5d640666a1cd05b4a4230310893598dc1d7c80f1866c3714fca6",
+   "pixels": [
+    "9d381d583bcd5d629158f534bde21a53b92aa7dda5a7b49268ee2eedfc6426dd",
+    "60d3eba21df8d42d58ec667dde3eaf0db344d2050b0156ddca0b923414a9eb14",
+    "38800bb822de27501f7e4ec63a50616374b4cc4b55370fdb96e424b9dfb109bc"
+   ],
+   "prior": 0.433343,
+   "copy": {},
+   "terms": []
+  },
+  "F25": {
+   "title": "수입인수보증 신규 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20230616000000270002WF00001000000001.PDF?1688311301375=",
+   "sha256": "baa21ea05575057bbe5e0cba7a719d2ec74c9789bc099d1ee340c3ddbe6bca39",
+   "pixels": [
+    "213ef078fd5bcd95cb80fe5f2da398a1c0ff2da7064bb126c895413129fd4bb3",
+    "d5e743dc78593df153bb9cbcd041dd8fb6e70a7a6d5cb6155664e886dda4006b"
+   ],
+   "prior": 0.638007,
+   "copy": {
+    "2": 1
+   },
+   "terms": []
+  },
+  "G31": {
+   "title": "지급보증거래약정서",
+   "host": "Shinhan",
+   "kind": "other",
+   "pages": 5,
+   "url": "https://img.shinhan.com/nexhpe/download/ftpfile/data0/20161208174627_42051097.pdf",
+   "sha256": "be2c3f640347d242fc8643f4dcc7e2164b1435b5f769d86da2f0b63e30d30829",
+   "pixels": [
+    "74c3412839c1e0b44721971ed1863b58a342fce0192730e457c1ce5802fe0bed",
+    "7bf3a92bd979b66c2418583e3d03c1199af0246127aa67e470ab41688ec4a10f",
+    "6ccd7e0d6668cce7c318a2885d109fc27125c1f75ca55d957f653817ec4c6460",
+    "fad5f7505096ee314603cdb105e90fb210254cc93ab6f58bc9c07753800bc1dd",
+    "ca25c7c44bbea91aa13f18d31d8c2de470708018797e6ce86e247ab7e754539d"
+   ],
+   "prior": 0.647907,
+   "copy": {
+    "5": 4
+   },
+   "terms": [
+    4
+   ]
+  },
+  "G44": {
+   "title": "해외송금 자동입금 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 1,
+   "url": "https://img.shinhan.com/sbank2016/form/20160526690700010015WF00003000000028.PDF",
+   "sha256": "abcb1ea91c043d47005bf897ab744bf2fb2893fe2e4f3b0c20a5d1edef6c0fdd",
+   "pixels": [
+    "448e06cdeca1edbc4f584e18a724f4f2b8974dcadde43f41aa17c75d0412d582"
+   ],
+   "prior": 0.38254,
+   "copy": {},
+   "terms": []
+  },
+  "F27": {
+   "title": "전자금융서비스 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/910000064_form_20190925145838.pdf?1569391256799=",
+   "sha256": "7e84f769196031e4a345396830c7bb15ec806430839f18b2cc940b34e52b40a8",
+   "pixels": [
+    "73d948be68aacb1af8271e41ad964410ca6bbed529ffce31d895131f0941e48e",
+    "792c92d39f0f0888c885a112c5e49e9a031b4988dd93ea25da820a4fe0706774"
+   ],
+   "prior": 0.61002,
+   "copy": {},
+   "terms": []
+  },
+  "F28": {
+   "title": "은행거래 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/900000017_form_20201008133603.pdf?1602131765244=",
+   "sha256": "d07e28799f984589129bcb8da1a4ed5e7a6826104ed61be5a672d7df249cb2af",
+   "pixels": [
+    "a24a380b792663e210de5ee19365bdf82df14a9dff60b01d42e1f9a4d95b8a1b",
+    "cf41989fa29955c245e8fe1671e6540a1f810fe0263a216edc34bb17f8d1bc58"
+   ],
+   "prior": 0.760168,
+   "copy": {},
+   "terms": []
+  },
+  "F24": {
+   "title": "오픈뱅킹 안심차단 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 1,
+   "url": "https://img.shinhan.com/sbank2016/form/20250225000000510002WF00003000000006.PDF",
+   "sha256": "15222120fe315a28b136369407d3afaea706cb4a70920d0685ab4f9ca1e312a3",
+   "pixels": [
+    "5ee78d0ada1864d054ae950e3b11751dd9f106e770472ab0a1a3bfacf3260968"
+   ],
+   "prior": 0.356629,
+   "copy": {},
+   "terms": []
+  },
+  "G34": {
+   "title": "금융정보조회약관",
+   "host": "Shinhan",
+   "kind": "terms",
+   "pages": 4,
+   "url": "https://img.shinhan.com/sbank2016/yak/20241217000000340001LC00003000000002.PDF?1735140012134=",
+   "sha256": "36a5ac76c3c2c7ff63c35c877a17ee2148fed6f5c535a277855b4c91c111eae9",
+   "pixels": [
+    "0dc393be66cc48fe20e566b9208c6c62f418d73067ac6712e19f99588a771983",
+    "6fffe09dcc53e1a472fb06f037898dae88436ddaea6bc1b2435eb768ebe67dff",
+    "f7a3f147061822f3bf69a21843e8568ca37fc8611b299f15d6ee1c56539d661d",
+    "9d4240e3b4bb4d282092155c678063364af770d5a4a7f415b8e27d1cb635fd93"
+   ],
+   "prior": 0.413671,
+   "copy": {},
+   "terms": []
+  },
+  "F11": {
+   "title": "비대면 금융사고 책임분담 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 10,
+   "url": "https://img.shinhan.com/sbank2016/form/20240215000000320004WF00001000000001.PDF",
+   "sha256": "3e2e5038a6c3e21f16dac984d587a509869b1eb997c9a6486370846bc49ce138",
+   "pixels": [
+    "778d198b4cd9a1be353acdd6bead7d81e68a0552c5937b121c0e308ed935bca8",
+    "471ffd149727b0e2c536702103a6850723f18db66d5ca2951ec33a4bbc22da54",
+    "155e5b135ad11dc4fee7a565b132e9777991f4fabb563b03cd68c2455c33fd6d",
+    "73af8f4ca93a800d9b469f033c5e91404469a7104c3da32ef5d4670211c8b152",
+    "61bc3fec6ab650bb860c61a7f8e7cb344bb81f8be30580179934cca190384ecd",
+    "002b66947df8d769cf572b425fc194aa37d83e39070470d6536d7e7088d6ba0e",
+    "78bb202e595e6f13a85d592fc1ac6d93be7f4e659703a4bd14abb7d873dd1a2e",
+    "517a9166b4b4d4cb196a20fdf499f636e7a1d1e7169117c6c338bb072b4e81e6",
+    "43f86d0fc7349a6baad68f39fa1fd7290ef18a964102a378ede21455f4296b29",
+    "3b8c1921ff1e9ff9c2a05e921c26ef40163a18fee9329c2b5da58b01f321bfb6"
+   ],
+   "prior": 0.677467,
+   "copy": {},
+   "terms": []
+  },
+  "N42": {
+   "title": "인터넷금융 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 1,
+   "url": "https://img.shinhan.com/sbank2016/form/20170210747900010009WF00003000000017.PDF?1785079224750=",
+   "sha256": "90e1a97032476c2972a56ec7abb7c02ca1bd18a7f44e4a6d8112af926ac66200",
+   "pixels": [
+    "328b51dde0e12d97bba5e0b00fb337b2e47f6e38cc2f503a09272d4a106dd6f3"
+   ],
+   "prior": 0.429131,
+   "copy": {},
+   "terms": []
+  },
+  "B24": {
+   "title": "현금카드 가맹점 가입신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20120904220900010007WF00003000000016.PDF?1706023258241",
+   "sha256": "cb75bc47064d2c7e0818b916562fde6c830b3bf70310502a13d75214b46b53db",
+   "pixels": [
+    "d0c3c6defb1e6dd68e625c015c55d5b914f743052b4cbefe39f99972210f548f",
+    "f2050c708b5cd5c588e8e9e8548b5cd7a5cefe9b1498672c7716f5972eaf353d"
+   ],
+   "prior": 0.427901,
+   "copy": {},
+   "terms": []
+  },
+  "G24": {
+   "title": "퇴직연금 특약거래 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20170124745200010008WF00003000000017.PDF?1695568814465",
+   "sha256": "e888e46ec3b161e4c553352257ce4008fb81e253ba0d4b81a250ced6a34d3432",
+   "pixels": [
+    "93ee5fbcd2c9ff9392dd6c0a4dd430f055cee075e126208415691b606003f6c5",
+    "e1897c1b6f34d15f34f4359010a36d664be6e42816ff74f5c34e2ffe4979fc15"
+   ],
+   "prior": 0.323037,
+   "copy": {},
+   "terms": [
+    2
+   ]
+  },
+  "F14": {
+   "title": "연금지급 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20200929000000560006WF00001000000001.PDF?1651591335587=",
+   "sha256": "e6db43e4d26591c5467bdc9db096472353d790c5e14c97bc2d25ebf72ee6f893",
+   "pixels": [
+    "0fa2ddc44afcd1f24065533c49a21e5e53d057bcaf570dc48890445ee84c4eca",
+    "bf851f3821424e55a568eb7c5728d5475d836154e8cde144881636da7f616f52"
+   ],
+   "prior": 0.723863,
+   "copy": {},
+   "terms": []
+  },
+  "F16": {
+   "title": "미납부담금 및 지연이자 삭제 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 1,
+   "url": "https://img.shinhan.com/sbank2016/form/20140117467600010009WF00003000000012.PDF?1768749640783=",
+   "sha256": "0a0e39a02f3af8c566b1139bcf65794cd77e310f805975d5a9697e8db049a6fc",
+   "pixels": [
+    "5c507f0d4484157ee26e5db03aa3998219300dcade9beefe05d6a9587b2ee94d"
+   ],
+   "prior": 0.299211,
+   "copy": {},
+   "terms": []
+  },
+  "F12": {
+   "title": "개인형 퇴직연금 중도인출 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 4,
+   "url": "https://img.shinhan.com/sbank2016/form/20150507585600010031WF000030.PDF?1707664809566=",
+   "sha256": "500fa5b5ce978cb8081cf5b70bce856f6742cb2937002596708a9df2e717bb99",
+   "pixels": [
+    "01b5f83cc78696da64626f29517a20cbbd4a71f74a6f9c8faf593191cc21a53d",
+    "de87e36b8cb40509a371218aabc8aff9e223414c0035076e09ee17fdf5e20dc4",
+    "3b75c7ef5d073399171bcbb216173d5102d19a476800b9b4d819fe55402676e8",
+    "94bd4b3223201e55b417f5a53392af4bb485806484fa326df8d082a63c434489"
+   ],
+   "prior": 0.353568,
+   "copy": {},
+   "terms": []
+  },
+  "N21": {
+   "title": "확정기여형 퇴직연금 중도인출 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 4,
+   "url": "https://img.shinhan.com/sbank2016/form/20080709566100010051WF00003000000125.PDF",
+   "sha256": "5545b6c7d0ab78bd04b44b304ed9a6ed1a145a75047e9cc2fb65d225ee8ef7c6",
+   "pixels": [
+    "0c2df0b6ca4b6c99acb13d9b8a29c321e0499a887826d5bc05f884739530bc0d",
+    "3ce94d9783e9b89f4c8e05a8aa1f87471cee725ae013ca771ef6428dbe145c60",
+    "0cac31574d013ab26130214b852d1c77b78c1bf09d086d967ac78058d03b96cb",
+    "90af2661b9e494af6a12146f016e9e850074e4b591814ca2609876c22be85d01"
+   ],
+   "prior": 0.322259,
+   "copy": {},
+   "terms": []
+  },
+  "G50": {
+   "title": "특정금전신탁 신규가입 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 11,
+   "url": "https://img.shinhan.com/sbank2016/form/20160713700800010032WF00001000000001.PDF?1773415309002=",
+   "sha256": "f73ca95e6063b67ec2d1d0d1c97241b41ced27b3a243d24ef97bbcd76a638298",
+   "pixels": [
+    "b7a0c94fcb4e314b892c1f1f974697245b4ad9a2fc22ba42a2415ebccce49525",
+    "5812edd69b6dae10bd3a069f172f6037e8f5317d3d5b62d4f0252aa32c189bd6",
+    "fc7ed0baf6c3996493a4568d3a32201b820432404f50e0015772574e2143e98a",
+    "a5ef590203fd1f41ee0faa0d68eee7b70d8f1158c0d0b87b3547a7db8f747eef",
+    "135d9f161e3305d1136e5244d5fc7890d9524de9fc6491b4d81f371e1c94f6c1",
+    "37cc4205f362ba4564b8f1f759ed7da3bc75f76022fd26732cfb1389726f8a48",
+    "d91365b23dd1f14ae860a5b58cf97551e1a8c56e00f5cd68c83668714989d6d9",
+    "37cc4205f362ba4564b8f1f759ed7da3bc75f76022fd26732cfb1389726f8a48",
+    "ea69d66759c0a1ea03c972eff4603c072f9a8e36dc38bde85285267ec85ef653",
+    "68dfe60a482c75b08224f6e96e9c210afa73ea3d4350b92ec2fbc094330ae584",
+    "bde3e13ec8d8aaa55aa04e11430f8d5845d02414a1cd9b821e0828263fe97a6c"
+   ],
+   "prior": 0.701182,
+   "copy": {
+    "7": 5,
+    "10": 9
+   },
+   "terms": []
+  },
+  "B23": {
+   "title": "자동이체 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 1,
+   "url": "https://img.shinhan.com/sbank2016/form/20080623341600010002WF00003000000004.PDF?1677165728967=",
+   "sha256": "25424280484e682703424d0d2726b8e5d30cba7400712e8e9212a2cf5028a190",
+   "pixels": [
+    "b35a9de359a1d462d2458f32d2b6061464cbcba4f7eb2a549e7c5ae4755937f9"
+   ],
+   "prior": 0.361088,
+   "copy": {},
+   "terms": []
+  },
+  "G53": {
+   "title": "전세보증금반환보증 신청서",
+   "host": "Shinhan",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20150714622000010011WF00003000000029.PDF?1625645532547=",
+   "sha256": "c222a1f1849a6da60a516e35a1424ea975d36f01fc7967aef1e98941dc6abc2f",
+   "pixels": [
+    "742770d2df6ff8b23d3a184b1f64ea947048ece3e14928a5b6b2d75c5baf7ff1",
+    "57391e5625497bd3b40f030cd1f877560279d4fa64690b55f61db136d1c69740"
+   ],
+   "prior": 0.316617,
+   "copy": {},
+   "terms": []
+  },
+  "G51": {
+   "title": "임대차계약 확인서",
+   "host": "Shinhan",
+   "kind": "other",
+   "pages": 2,
+   "url": "https://img.shinhan.com/sbank2016/form/20150713621400010004WF00001000000001.PDF?1737559312415=",
+   "sha256": "9adeffe026839b4ed71ca37c3e7d2001ba43ab9de3f4d4f67b73bf4fcab11989",
+   "pixels": [
+    "6691e338e8df1c9fcc31552c3fac5c15a6f1c85cd8a92fd8d8a8b7b91dca582f",
+    "8fbe339cf295e38bd0b9fd00a81878e902cd1339f12cfed917129bc5bbe0163b"
+   ],
+   "prior": 0.351889,
+   "copy": {},
+   "terms": []
+  },
+  "N26": {
+   "title": "해외직접투자 신고서",
+   "host": "Shinhan",
+   "kind": "other",
+   "pages": 3,
+   "url": "https://img.shinhan.com/sbank2016/form/20060419702000010022WF00003000000051.PDF?1770650548034=",
+   "sha256": "7372d6aefb179544ba8d374b404d76b1c39732ce87e23bb15ffba483ed6d7b66",
+   "pixels": [
+    "55f388a548ccaa75edb25128df5d5c5fd8c3efbbd911a0ee18075ffec0482639",
+    "f7e57a749634b5e320f5fa8792c948c455f7b48e31a9ae860ce39e6fb9850b6a",
+    "27610a037700f0dc1c31863702f7265dcd94f905216cdb8dc5801fac8fa108a2"
+   ],
+   "prior": 0.34313,
+   "copy": {},
+   "terms": []
+  },
+  "G2": {
+   "title": "대출약정서",
+   "host": "KB",
+   "kind": "other",
+   "pages": 9,
+   "url": "https://img2.kbstar.com/obj/ocommon/241017_Contact_5.pdf",
+   "sha256": "13a7d587dde279c51a4fa3ffa8e0976b5587c8c02df59334d5f04bfdbd4c3e48",
+   "pixels": [
+    "aaf0bed59bbfeb690c4c5b20302d3be6443cc4975f3a6db61773d2e493d0c9d1",
+    "d0b725a4e655605275f7beb9aafb4d60cc5ffb27f51b9e290c9d18d1c6ed71e0",
+    "d97266110fa93c4c3ce7ae962fbd55312042291159ca313567ba56ddffb9c443",
+    "b97641e38954f76051aca329bfe8bfdab0867bb1c2fc3a6d64f2277c83566a3d",
+    "39c696272afc02c2e5f0def1b57b78424754386b40c2a124e621df61d04968b5",
+    "df69ceda466e65802f9f614a1f4d6e496eb54bebcbaef6ec310a75a24ce705d9",
+    "bd3edfed5b9d50b95e6123045b0a3f33b5137021f3c576a3fc124004ecf4b590",
+    "b97641e38954f76051aca329bfe8bfdab0867bb1c2fc3a6d64f2277c83566a3d",
+    "7b8c473ef1b445c01e6ea0ff79ee2ead679a7d1b14897f4c75df042782163565"
+   ],
+   "prior": 0.549203,
+   "copy": {
+    "5": 1
+   },
+   "terms": []
+  },
+  "G15": {
+   "title": "CMS 출금이체 자동이체약관",
+   "host": "KB",
+   "kind": "terms",
+   "pages": 2,
+   "url": "http://img2.kbstar.com/obj/card/download/agreement17.pdf",
+   "sha256": "c3a7865e61472538fbb83a076c4488168506514ef218f32778f34a8ec7b6a5e9",
+   "pixels": [
+    "a163ae403eb62446734bdc78b31849612ef2b1bb2af7ac9367e858683a32672e",
+    "958b5b87a33c72da42e63d2518967e8521624c659fe14c483627e198e302d0e9"
+   ],
+   "prior": 0.426755,
+   "copy": {},
+   "terms": []
+  },
+  "G8": {
+   "title": "대출거래약정서",
+   "host": "KB",
+   "kind": "other",
+   "pages": 3,
+   "url": "https://img2.kbstar.com/obj/ocommon/240731_Contract_2.pdf",
+   "sha256": "c0d1069a6f9c5cf1d95d1586398953c2dc8ff96de0af24bb1e57ecae137e066f",
+   "pixels": [
+    "47e346d3f9ad185df310e211cb55d84173c9756e714526fec3cd02e34a649952",
+    "ade40ac9e1db23e504acbff017184b7b7399349fb2fcac25f8060c4e4507a86b",
+    "cdfd1cf489aa74c99ef627e3e075d6050811a586818c0e9f69cc6de171c9b650"
+   ],
+   "prior": 0.40681,
+   "copy": {},
+   "terms": []
+  },
+  "N5": {
+   "title": "대출거래약정서 가계용",
+   "host": "SC",
+   "kind": "other",
+   "pages": 6,
+   "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/a_loan237_230320.pdf",
+   "sha256": "174fd2b076918ae64b75bebc3cedc9800ed920e7552649bbf2e8bf52c8472df6",
+   "pixels": [
+    "c68a9e36aae2954322b63ec777d3c81d49c711f4319d9031e0c1f18065b65822",
+    "bb7486ec0ace97bff9ce07ccc8ebad8a30b63fccafdfdefdb3465945b5825b74",
+    "4f3020f84a7774b00a7ef1afafefe621ba2e3ac104558815a366fe56924a0609",
+    "4e198f2ea006687d99c26c78e85cda9e1931e5b81376e9328bdac62d6806b526",
+    "bb7486ec0ace97bff9ce07ccc8ebad8a30b63fccafdfdefdb3465945b5825b74",
+    "4f3020f84a7774b00a7ef1afafefe621ba2e3ac104558815a366fe56924a0609"
+   ],
+   "prior": 0.48897,
+   "copy": {
+    "4": 1
+   },
+   "terms": []
+  },
+  "F1": {
+   "title": "외환거래기본약관",
+   "host": "SC",
+   "kind": "terms",
+   "pages": 9,
+   "url": "https://opt1.standardchartered.co.kr/hp/cms/hp/pdf/Acrobat_Document.pdf",
+   "sha256": "7e6039cf3015d2fafcdddd337552f4b09b531a1b5fdd368b1110ebc84de3a2e6",
+   "pixels": [
+    "f1acad04bb74bb7441b588f73852485cc9abf517b1f969d0e0da4e11a1725064",
+    "2d744c159f97550fe50953c44dd43ab94fcb95c3e77cb06d516b5b3c19d177a0",
+    "b4a8bd2c468e9cb84af64ecb990573f9eb58669d4806dd6055032cb2a0812890",
+    "858c5436ee73aeb7844877bb6584f153a54d23cf7e289b74031eff74ee16b35b",
+    "73d25adec3a22b82df2727c1694baf36416e8d36cd7d667aa740076f7486af9c",
+    "bdbf1f399a89d25f610ea43551dfe5ed80710c3d23e5f9d46b2a66033f03fb21",
+    "89da74ec8d6e0138c43dc9bb5d2baaf48b779b04f1f36ee7d097a4e8f6f28734",
+    "18e9213b0fd4eaf5020475c73e87e3b0c3382c64f9255faed4508cfb0f411da5",
+    "3d34094a20d003d565b3e66cc2e86bdc2587789e1940d7f671f5dc05593abd48"
+   ],
+   "prior": 0.501504,
+   "copy": {},
+   "terms": []
+  },
+  "N25": {
+   "title": "할부금융약정서",
+   "host": "MB",
+   "kind": "other",
+   "pages": 6,
+   "url": "https://mercedes-benz-financial.co.kr/wp-content/uploads/2026/04/260413_New_IF_Package-2.pdf",
+   "sha256": "4b2fa08b331a935c9c2e060ee8ab837e54116771f26d686163ae2f3a7e883371",
+   "pixels": [
+    "8e59120ba38494a7d42e6ae035b897fae2d86e05b30dce8ad17c4c7b9def1d3c",
+    "ed48268bfe096091fc884cb39a83630f0c65da9f2a73a76105fb5579a26159be",
+    "04108a041e2fab844fb320ed70db446af588e24e77909a9ed417651ecc9996b9",
+    "3e3caf5a6c5a282e353a3332d1b93797dd5039be6050a30c2dd73605815c03ac",
+    "40692efc89b425df70d2929930d55bd9187c2872342382282db3c743e9b7d972",
+    "2858a55f3b44523352af971b6c6abb7121ad2d596fe34cd8303e317deabf5361"
+   ],
+   "prior": 0.550396,
+   "copy": {},
+   "terms": [
+    2,
+    3,
+    5
+   ]
+  },
+  "F5": {
+   "title": "자동계좌이체 서비스 이용계약",
+   "host": "SC",
+   "kind": "other",
+   "pages": 6,
+   "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/a_sbanksvc_230612.pdf",
+   "sha256": "a7a1e7ba844775bd3219ae5a2934d3bbd9eca57bf8077134f24ee8343af6f52c",
+   "pixels": [
+    "ff828ef45f44fe5d4590e0dfba69d017416583d382231070ef159559edd9fc8d",
+    "ce24f116e3e2fc7aa42ee5e0dc6e1b896ea040e20aa6df8313b003e34ade753a",
+    "634a1c2c2baf78cba7f5b34b35d90bc8690fd70a86f5d7453660695f7d565587",
+    "68b1871df7a67c6cf81b08677c0830212d483e3b19551b85ea09bcfc0fc031c1",
+    "7acd11760aa6f5286e5fea2c75673ceb4ce5a0addda332a5a1fed40189ce7ee8",
+    "085f75e07efabf9f8f041f3f49a30c73a7d337df68503c12adef20da6a542d09"
+   ],
+   "prior": 0.498096,
+   "copy": {},
+   "terms": []
+  },
+  "G0": {
+   "title": "전자금융서비스 이용약관",
+   "host": "KB",
+   "kind": "terms",
+   "pages": 8,
+   "url": "https://img2.kbstar.com/obj/ocommon/251210_service_terms_full.pdf",
+   "sha256": "868f1595794fb209b76e70cdbeb884a022bd2ea1deb9ae3c66d9e3996b9ffd9a",
+   "pixels": [
+    "965e555f71623d39c1e4373f654b6fda3bace307516a0a3ae8ff9b3cb47801a1",
+    "ff3a9e76cb23b80e2163cf4ce80e54ade624f41edc2bd6fb45802c65315f279d",
+    "c63ae59ac2888f6fadc9e85fb9c9c20df98a2ba0ba207224522fea48d53cd64a",
+    "9273e8e5e14357a7837794ad2f37482a9c50f8364d2d92264f07a406651bf1bd",
+    "4091cb30a9a3528e8a1c9b6c78c15a304f6e47e98410e9b26d2b21fe778b4a9d",
+    "7214c792d526722be6cc342fda7fa1a1e55f3aac87ab892f1aa584d35725861f",
+    "24b53c862feffa92edc3170b6bf89338006c12addbbe20a3c675d450e7e58542",
+    "a55266d99d72908676879ec529e3c99fe772ee9ca9d5ad4d139edc7c7a2b4963"
+   ],
+   "prior": 0.458245,
+   "copy": {},
+   "terms": []
+  },
+  "G12": {
+   "title": "모바일 현금카드 이용약관",
+   "host": "KB",
+   "kind": "terms",
+   "pages": 10,
+   "url": "http://img2.kbstar.com/obj/ocommon/261030_mobile_debit_card_full.pdf",
+   "sha256": "321c6c1cba3ff1ffc8eae18b29ce0b3f8b63f8b8d0f3ac412abd4d1cad928be0",
+   "pixels": [
+    "5345bfdd92363fcf603594649971c0fd33495414c55dd1af2dc44d3403005a9e",
+    "2315662e66af535f857b4c707539cdfa43855b1798762dfb8cbacd18e4c7b81e",
+    "a9fd533ffae106a064a51bdf68417e7f041b127d79d7de47f7aff9c60c81e03f",
+    "029b1cebe1152c5c2984e5193e5af69dd8e5f02214b97e10b3c80198fc73631c",
+    "8268f748eb69bf6f2daf137937b4341b978ba7f9d5dcf37cbe0caab1c0e175e9",
+    "805709d00f970ad20e05a3a284093d493b41abb44be6886b178c52812ce51e70",
+    "4a3eeaee0a5c86f0213da3f64e79f4c0c19d997f83f443ebd26be09edaab8d82",
+    "4649056fe3fb2982f0283d60e622b5155823cfa248523016473300fc2183c651",
+    "9812351cc78341246174763c5924db07390d4993be0ba0f0f8f6397d24f66765",
+    "8aa09b2a2c0e68771a30a8d37fd0faa07ae9c769ee405cc09ea6839a9583caeb"
+   ],
+   "prior": 0.398775,
+   "copy": {},
+   "terms": []
+  }
+ }
+}
