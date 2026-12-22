@@ -8,6 +8,12 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 44 · 기업번호 검수와 모의 접수
+
+네 문서의 기업번호에 두 OCR과 문서 간 대조를 적용했다. 합성 대체 모델에서 기존 기준은 4/8회, 새 기준은 8/8회 기대대로 처리했다. 같은 합성 PDF 네 종을 반복한 회귀 시험이다. 모든 근거가 동시에 같은 오답을 내면 여전히 통과한다. 사용자 Windows 모델 검증은 별도다.
+
+[결과와 한계](docs/review44.md) · [실행 방법](stage44/README.txt) · [결함 검사](tests/test_review44.py) · [프로젝트 범위](README.md)
+
 ## 43 · 추가 학습 CNN의 경량화와 검수
 
 [실행 및 비교 기준](docs/review43.md) · [합성 시험 원시 집계](records/43/synthetic1.json) · [Windows 실행법](stage43/README.txt)

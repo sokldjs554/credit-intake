@@ -1,0 +1,7 @@
+Package sha256 aa783281a81777a21215fd13a4904536ee659abb1cd3b3d06523f5cffcfee672
+Manifest and model checked. Synthetic ONNX only. Windows 43.1 private weights were not supplied.
+Linux Python 3.12, torch 2.11.0 CPU, tesseract 5.5.4, ORT 1.23.2
+Two extractions, each with four PDF cases read twice. 4/8 baseline and 8/8 packet per run. All 12 isolated negative controls blocked per H07 repeat. Common wrong value passed the gate in the separate non-writing control.
+Reproducible ZIP matched byte for byte. Python 3.11 syntax and Windows launcher line endings checked. Rehearsal using tools/smoke44.py also matched.
+Local HTML markup loaded into Chromium at 1366x900 and 390x844 for both reports. 8 details toggled and 24 crops loaded per report at each width, no horizontal overflow.
+python -B -m pytest tests -q: 153 passed, 6 subtests, one anyio deprecation warning.
