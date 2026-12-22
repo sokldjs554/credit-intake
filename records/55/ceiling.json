@@ -1,0 +1,92 @@
+{
+ "assumption": "Every flagged boundary corrected perfectly, labels used only for this diagnostic",
+ "results": {
+  "original": {
+   "before": {
+    "review": 17,
+    "exact_docs": 5,
+    "docs": 11,
+    "multi_exact": 1,
+    "multi": 4,
+    "fp": 0,
+    "fn": 4
+   },
+   "middle": {
+    "review": 20,
+    "exact_docs": 9,
+    "docs": 11,
+    "multi_exact": 3,
+    "multi": 4,
+    "fp": 0,
+    "fn": 1
+   },
+   "after": {
+    "review": 21,
+    "exact_docs": 9,
+    "docs": 11,
+    "multi_exact": 3,
+    "multi": 4,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "reordered": {
+   "before": {
+    "review": 16,
+    "exact_docs": 8,
+    "docs": 11,
+    "multi_exact": 2,
+    "multi": 4,
+    "fp": 0,
+    "fn": 2
+   },
+   "middle": {
+    "review": 17,
+    "exact_docs": 9,
+    "docs": 11,
+    "multi_exact": 3,
+    "multi": 4,
+    "fp": 0,
+    "fn": 1
+   },
+   "after": {
+    "review": 20,
+    "exact_docs": 9,
+    "docs": 11,
+    "multi_exact": 3,
+    "multi": 4,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "jpeg": {
+   "before": {
+    "review": 19,
+    "exact_docs": 6,
+    "docs": 11,
+    "multi_exact": 1,
+    "multi": 4,
+    "fp": 0,
+    "fn": 3
+   },
+   "middle": {
+    "review": 23,
+    "exact_docs": 9,
+    "docs": 11,
+    "multi_exact": 2,
+    "multi": 4,
+    "fp": 0,
+    "fn": 1
+   },
+   "after": {
+    "review": 40,
+    "exact_docs": 11,
+    "docs": 11,
+    "multi_exact": 4,
+    "multi": 4,
+    "fp": 0,
+    "fn": 0
+   }
+  }
+ }
+}

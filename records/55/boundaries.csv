@@ -1,0 +1,154 @@
+﻿구분,조건,묶음,다음 쪽,정답,53.1,54,55,53.1 검수,54 검수,55 검수,55 이유,55 판정,미표시 오류
+참고,original,1,2,0,0,0,0,1,1,1,repeated_title,일치,0
+참고,original,1,3,1,1,1,1,1,1,1,form_start,일치,0
+참고,original,1,4,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,original,1,5,0,0,0,0,1,1,1,ordered_pages,일치,0
+참고,original,1,6,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,original,1,7,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,original,1,8,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,original,1,9,1,1,1,1,1,1,1,changed_code,일치,0
+참고,original,1,10,0,0,0,0,0,0,0,article_text,일치,0
+참고,original,1,11,0,0,0,0,0,0,0,visual107,일치,0
+참고,original,1,12,0,0,0,0,0,0,0,article_text,일치,0
+참고,reordered,1,2,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,reordered,1,3,0,0,0,0,1,1,1,ordered_pages,일치,0
+참고,reordered,1,4,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,reordered,1,5,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,reordered,1,6,0,0,0,0,0,0,0,ordered_pages,일치,0
+참고,reordered,1,7,1,1,1,1,1,1,1,changed_code,일치,0
+참고,reordered,1,8,0,0,0,0,0,0,0,article_text,일치,0
+참고,reordered,1,9,0,0,0,0,0,0,0,visual107,일치,0
+참고,reordered,1,10,0,0,0,0,0,0,0,article_text,일치,0
+참고,reordered,1,11,1,1,1,1,1,1,1,distinct_title,일치,0
+참고,reordered,1,12,0,0,0,0,1,1,1,repeated_title,일치,0
+참고,jpeg,1,2,0,0,0,0,1,1,1,repeated_title,일치,0
+참고,jpeg,1,3,1,1,1,1,0,1,1,distinct_title,일치,0
+참고,jpeg,1,4,0,0,0,0,0,0,1,visual107,일치,0
+참고,jpeg,1,5,0,1,1,1,0,0,1,visual107,과분할,0
+참고,jpeg,1,6,0,0,0,0,0,0,1,visual107,일치,0
+참고,jpeg,1,7,0,0,0,0,0,1,1,visual107,일치,0
+참고,jpeg,1,8,0,0,0,0,0,1,1,visual107,일치,0
+참고,jpeg,1,9,1,1,1,1,1,1,1,weak_terms,일치,0
+참고,jpeg,1,10,0,0,0,0,0,0,1,visual107,일치,0
+참고,jpeg,1,11,0,0,0,0,0,0,1,visual107,일치,0
+참고,jpeg,1,12,0,0,0,0,0,0,1,article_text,일치,0
+주 평가,original,2,2,0,0,0,0,1,1,1,client_counterpart,일치,0
+주 평가,original,2,3,0,0,0,0,1,1,1,shared_code,일치,0
+주 평가,original,2,4,0,0,0,0,1,1,1,attachment,일치,0
+주 평가,original,2,5,1,1,1,1,1,1,1,changed_code,일치,0
+주 평가,original,2,6,0,1,1,1,1,1,1,separate_terms,과분할,0
+주 평가,original,2,7,1,1,1,1,0,0,1,new_contract,일치,0
+주 평가,original,2,8,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,original,2,9,0,0,0,0,0,0,0,body,일치,0
+주 평가,original,2,10,0,0,0,0,0,0,0,article_text,일치,0
+주 평가,original,2,11,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,2,2,0,1,1,1,1,1,1,separate_terms,과분할,0
+주 평가,reordered,2,3,1,1,1,1,0,0,1,new_contract,일치,0
+주 평가,reordered,2,4,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,reordered,2,5,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,2,6,0,0,0,0,0,0,0,article_text,일치,0
+주 평가,reordered,2,7,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,2,8,1,1,1,1,0,0,1,distinct_title,일치,0
+주 평가,reordered,2,9,0,0,0,0,1,1,1,client_counterpart,일치,0
+주 평가,reordered,2,10,0,0,0,0,1,1,1,shared_code,일치,0
+주 평가,reordered,2,11,0,0,0,0,1,1,1,attachment,일치,0
+주 평가,jpeg,2,2,0,0,0,0,1,1,1,related_title,일치,0
+주 평가,jpeg,2,3,0,0,0,0,1,1,1,related_title,일치,0
+주 평가,jpeg,2,4,0,0,0,0,1,1,1,attachment,일치,0
+주 평가,jpeg,2,5,1,1,1,1,0,1,1,visual107,일치,0
+주 평가,jpeg,2,6,0,1,1,1,1,1,1,weak_terms,과분할,0
+주 평가,jpeg,2,7,1,1,1,1,0,1,1,new_contract,일치,0
+주 평가,jpeg,2,8,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,2,9,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,2,10,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,2,11,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,original,3,2,0,1,1,1,1,1,1,distinct_title,과분할,0
+주 평가,original,3,3,0,0,0,0,0,0,0,shared_print_code,일치,0
+주 평가,original,3,4,0,0,0,0,0,0,0,shared_print_code,일치,0
+주 평가,original,3,5,1,0,1,1,0,1,1,first_folio_title,일치,0
+주 평가,original,3,6,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,3,7,1,0,1,1,0,1,1,first_folio_title,일치,0
+주 평가,original,3,8,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,3,9,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,3,10,1,0,0,0,0,0,0,visual107,누락,1
+주 평가,original,3,11,0,0,0,0,1,1,1,personal_details,일치,0
+주 평가,original,3,12,1,1,1,1,1,1,1,weak_terms,일치,0
+주 평가,original,3,13,0,1,1,1,1,1,1,visual107,과분할,0
+주 평가,original,3,14,0,0,0,0,0,0,0,article_text,일치,0
+주 평가,original,3,15,0,0,0,0,0,0,0,body,일치,0
+주 평가,original,3,16,0,0,0,0,1,1,1,weak_terms,일치,0
+주 평가,reordered,3,2,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,3,3,1,0,1,1,0,1,1,first_folio_title,일치,0
+주 평가,reordered,3,4,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,3,5,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,3,6,1,0,0,0,0,0,0,visual107,누락,1
+주 평가,reordered,3,7,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,3,8,1,1,1,1,1,1,1,weak_terms,일치,0
+주 평가,reordered,3,9,0,1,1,1,1,1,1,visual107,과분할,0
+주 평가,reordered,3,10,0,0,0,0,0,0,0,article_text,일치,0
+주 평가,reordered,3,11,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,3,12,0,0,0,0,1,1,1,weak_terms,일치,0
+주 평가,reordered,3,13,1,1,1,1,0,0,1,distinct_title,일치,0
+주 평가,reordered,3,14,0,1,1,1,1,1,1,distinct_title,과분할,0
+주 평가,reordered,3,15,0,0,0,0,0,0,0,shared_print_code,일치,0
+주 평가,reordered,3,16,0,0,0,0,0,0,0,shared_print_code,일치,0
+주 평가,jpeg,3,2,0,1,1,1,1,1,1,distinct_title,과분할,0
+주 평가,jpeg,3,3,0,0,0,0,1,1,1,repeated_title,일치,0
+주 평가,jpeg,3,4,0,0,0,0,1,1,1,repeated_title,일치,0
+주 평가,jpeg,3,5,1,0,0,0,0,0,1,visual107,누락,0
+주 평가,jpeg,3,6,0,1,1,1,1,1,1,distinct_title,과분할,0
+주 평가,jpeg,3,7,1,0,1,1,0,1,1,first_folio_title,일치,0
+주 평가,jpeg,3,8,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,3,9,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,3,10,1,0,0,0,1,1,1,visual107,누락,0
+주 평가,jpeg,3,11,0,0,0,0,1,1,1,personal_details,일치,0
+주 평가,jpeg,3,12,1,1,1,1,1,1,1,weak_terms,일치,0
+주 평가,jpeg,3,13,0,1,1,1,1,1,1,visual107,과분할,0
+주 평가,jpeg,3,14,0,0,0,0,0,0,1,article_text,일치,0
+주 평가,jpeg,3,15,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,3,16,0,0,0,0,1,1,1,weak_terms,일치,0
+주 평가,original,4,2,0,0,0,0,1,1,1,ordered_pages,일치,0
+주 평가,original,4,3,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,4,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,5,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,6,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,7,1,0,0,1,0,1,1,completed_sequence,일치,0
+주 평가,original,4,8,0,0,0,0,1,1,1,ordered_pages,일치,0
+주 평가,original,4,9,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,10,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,original,4,11,1,0,0,0,1,1,1,attachment,누락,0
+주 평가,original,4,12,0,0,0,0,0,0,0,visual107,일치,0
+주 평가,original,4,13,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,original,4,14,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,original,4,15,0,1,1,1,1,1,1,visual107,과분할,0
+주 평가,original,4,16,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,4,2,0,0,0,0,1,1,1,ordered_pages,일치,0
+주 평가,reordered,4,3,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,4,4,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,4,5,1,1,1,1,1,1,1,weak_terms,일치,0
+주 평가,reordered,4,6,0,0,0,0,0,0,0,visual107,일치,0
+주 평가,reordered,4,7,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,reordered,4,8,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,reordered,4,9,0,1,1,1,1,1,1,visual107,과분할,0
+주 평가,reordered,4,10,0,0,0,0,0,0,0,body,일치,0
+주 평가,reordered,4,11,1,1,1,1,1,1,1,form_start,일치,0
+주 평가,reordered,4,12,0,0,0,0,1,1,1,ordered_pages,일치,0
+주 평가,reordered,4,13,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,4,14,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,4,15,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,reordered,4,16,0,0,0,0,0,0,0,ordered_pages,일치,0
+주 평가,jpeg,4,2,0,1,0,0,1,1,1,folio_sequence,일치,0
+주 평가,jpeg,4,3,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,4,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,5,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,6,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,7,1,0,0,0,0,1,1,visual107,누락,0
+주 평가,jpeg,4,8,0,1,0,0,1,1,1,folio_sequence,일치,0
+주 평가,jpeg,4,9,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,10,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,11,1,0,0,0,1,1,1,attachment,누락,0
+주 평가,jpeg,4,12,0,0,0,0,0,0,1,visual107,일치,0
+주 평가,jpeg,4,13,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,jpeg,4,14,0,0,0,0,1,1,1,article_text,일치,0
+주 평가,jpeg,4,15,0,0,0,0,1,1,1,visual107,일치,0
+주 평가,jpeg,4,16,0,0,0,0,0,0,1,visual107,일치,0
