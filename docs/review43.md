@@ -13,40 +13,6 @@ PyTorch CNN을 ONNX로 내보내고 같은 입력에서 FP32와 혼합 INT8을 �
 5. 프로세스 메모리는 실행 엔진별 새 프로세스에서 합성 텐서 32회로 측정한다. 라이브러리 로딩 이후의 RSS 변화와 프로세스 전체 최고 사용량을 구분한다. Windows는 작업 집합 크기, Linux는 VmRSS와 VmHWM을 사용한다. 최고 사용량에는 런타임 자체도 포함된다.
 6. 신뢰도 보정은 39단계로만 학습한다. 40에서 보정 도입 여부와 임계값을 선택한 뒤 세 엔진에 똑같이 적용한다. trial은 후보 점수, calibrated는 채택 점수다. 보류가 없는 정답률과 통과 중 오기입률의 분모는 다르다. 판단 문턱을 넘지 못한 값은 모의 등록도 차단한다.
 
-## Codex가 확인한 합성 예비 시험
-
-[실행 1](../records/43/synthetic1.json) · [실행 2](../records/43/synthetic2.json) · [테스트 기록](../records/43/checks.txt)
-
-Linux CPU에서 과거 합성 숫자열 300개와 합성 초기 모델로 실험했다. 76개 학습, 76개 보정, 76개 기준 선택, 72개 시험이다. 정적 양자화는 사용 가능한 학습 칸 76개만 썼다. 독립 금융 성능으로 인용하지 않는다.
-
-|엔진|파일 바이트|72칸 정답|모델 p50 1차 / 2차 ms|첫 실행 프로세스 최고 MiB|
-|---|---:|---:|---:|---:|
-|PyTorch|500,061|58|2.219 / 2.209|241.13|
-|ONNX FP32|494,892|58|0.459 / 0.457|49.32|
-|혼합 INT8|143,352|59|0.491 / 0.483|49.63|
-
-표의 시간은 라운드별 중앙값 세 개의 중앙값이다. FP32는 문자열 변경이 없었다. 혼합 INT8은 FP32보다 71.03% 작았지만 두 실행 모두 더 느렸다. 3칸의 판독이 달라져 2칸은 정답으로, 1칸은 오답으로 바뀌었다.
-
-PyTorch의 ECE는 0.3800에서 0.1095, Brier 점수는 0.3032에서 0.1275로 낮아졌다. 고정 기준을 만족하는 임계값이 없어 전량 보류했다. 통과 오류율은 정의되지 않는다. 같은 19칸을 보류하는 일괄 검수에서도 53칸 중 4칸이 오답이었다. 합성 PDF는 엔진마다 4/8회만 기대와 일치했다. 가림 및 근거 부족을 차단했지만 정상 접수와 혼입 격리 후 정상 접수도 막았다. 조건을 완화해 점수를 다시 산출하지 않았다.
-
-## 재현
-
-Windows는 START-43.cmd를 실행한다. 종료 뒤 집계는 사용자 홈의 credit33-results/comparison-43-*.json이다. 모델·원본·정책 파일은 공유하지 않는다. PDF 검사만 중단된 경우 PDF-ONLY-43.cmd로 다시 실행한다. 파일 지문이 바뀌면 재사용을 거부한다.
-
-아래는 개발용 Linux 재현 순서다. B는 기존 credit42, credit33-replay와 새 credit43을 나란히 두는 폴더다. 기존 실험 의존성, Tesseract 바인딩, PDFium과 DejaVu 글꼴을 사용한다.
-
-```bash
-REPO="$PWD"
-python tools/build43.py /tmp/credit43.zip
-unzip -o /tmp/credit43.zip -d "$B"
-cd "$B/credit33-replay"
-export PYTHONPATH="$PWD:$PYTHONPATH" OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_THREAD_LIMIT=1
-python "$B/credit43/test43.py" "$B/credit42"
-python "$B/credit43/synthetic43.py" "$B/credit42" /tmp/metrics43.json --pdf
-python "$REPO/tools/smoke43.py" "$B"
-```
-
-사용자가 구현한 ViT 학습 함수와 기존 문서 처리·검수 규칙을 재사용한다. Codex가 43단계 복원, 벤치마크, 보정, 통합 코드 및 합성 시험을 진행했다. 공개 데모와 실제 금융기관 전산은 변경하지 않았다.
 ## 합성 예비 시험
 
 [실행 1](../records/43/synthetic1.json) · [실행 2](../records/43/synthetic2.json) · [테스트 기록](../records/43/checks.txt)
