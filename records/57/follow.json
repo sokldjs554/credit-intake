@@ -1,0 +1,419 @@
+{
+  "packets": [
+    [
+      "Q47",
+      "Q39"
+    ],
+    [
+      "R41",
+      "R54"
+    ],
+    [
+      "S58",
+      "H74"
+    ],
+    [
+      "U0",
+      "U2",
+      "U8"
+    ],
+    [
+      "H7",
+      "U11",
+      "U12"
+    ],
+    [
+      "U3",
+      "U6"
+    ],
+    [
+      "U33",
+      "U50",
+      "H58"
+    ],
+    [
+      "U34",
+      "H50"
+    ]
+  ],
+  "docs": {
+    "Q47": {
+      "title": "민원 접수 및 처리 절차",
+      "kind": "other",
+      "pages": 3,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/202201/P020220114855370481485.pdf",
+      "sha256": "764d0623f2857255efb2fd3662656fcd10a4ce05e84c2c30b1c8d60a2ba8541d",
+      "pixels": [
+        "38562090094428d1589ce0db7c12cf716cc6d261a3be605ebbb2d2f1f94481cf",
+        "d473b61f6567073d0a0abf90eba8e383256b7030682da809cf7b00fe11ab15fd",
+        "1334beded6ec72704deaf9a74a9ba4012ed162e95aa9fba4d580c429c00acb9a"
+      ],
+      "max_prior": 0.477394,
+      "copy": {},
+      "terms": []
+    },
+    "Q39": {
+      "title": "온라인 거래 서비스 약관",
+      "kind": "terms",
+      "pages": 12,
+      "host": "hanwhawm.com",
+      "url": "http://hanwhawm.com/main/common/common_file/fileView.cmd?category=1&dir=notice/2016/02&file=20160201024813611.pdf&store=20160201024813611.pdf",
+      "sha256": "8746965e1e5d15129018c7ed7578616fe8bb355e4deffef8ec327528563ef78a",
+      "pixels": [
+        "c0d5f7450cdcef81bf4b4768c065722479680264684fe88d141df77be4125445",
+        "f2bfcd97c93597088b490779a97ad40ed316ed31d26ff0929c1f4af455211086",
+        "5896ba880f0cc9e96af074faf341abce6aacc4796865e8c3e41c7ab1071f7e1c",
+        "28f31ba1776621a43fbf5d5ba59e7f65fd0e5a011ed4c4789b25cee636d31dd4",
+        "2e20d7ce28b431a6748ba9d7009e0f5c37fd0a78662f809fd0292adf8b050d98",
+        "b902e498355c38ccab479106fc28f67677d23544134676216c019aa26abc10da",
+        "b2671d9fe1620876df3091490cc3a084fdf5b9b36a1ebf9a56d50b026f30459d",
+        "b682baffd211457d1f3509ce4407f4d0d8afd357e6acc1b345707e8f88d22915",
+        "f0aa600034ab79c2615f33d664132cc45789e2a14a67346300f7602487362b20",
+        "a743481ddc1a168a2dc35a5fc587061ff927226250691f4f8d9822758c440cee",
+        "b0a76c0c5505aa70d90cfa11aa0c7d83a3fa4dccb9729fd650ad025effb1887d",
+        "d7c604e2ed9ed4b4d5d19195dfaaff2b93bc2446bdaab5ff319046d42b273075"
+      ],
+      "max_prior": 0.486309,
+      "copy": {},
+      "terms": []
+    },
+    "R41": {
+      "title": "외국환 거래 약정서",
+      "kind": "other",
+      "pages": 12,
+      "host": "www.kr.abchina.com",
+      "url": "http://www.kr.abchina.com/kr/news/201301/W020130111526360322620.pdf",
+      "sha256": "ada7ea5c34fcc4082acd9daadbf5342bc26ab3ff9e843c3a632397f4728c41bb",
+      "pixels": [
+        "4d1739027dd6d248257716fea7c1f96f12ddc70e7c4e533a66fe02cf53f26a83",
+        "dc9dd72e0052afd4d69dbf4571b3f87089c015ae4f9102e42904e8891df11a1b",
+        "42f507b698e9ae1d1f981f9e788effe78a69f05ef4537a0978eb72e1539e1060",
+        "175ce5fb5db15a4b2a142c3f072bf23a6d18254c82064c17810bb5cac8b5bf2f",
+        "2241fde44694a8b31eb16f6dcbb9d1a9e73edefd4d5dc702c362ac29c9f65c65",
+        "8066185680931151e0d103222d2835124e9f0abc9f3fd4104366faee41918b30",
+        "d92e3e83dc888128933b7ba51d46d9dc6e482a758e2bad99798c4f7fc55b4db1",
+        "34292b6dea1b0ea653dac0ac767e305b45faf613f05316b8b7a12543b3b6e9cb",
+        "9c84dfdc10bdc2903ea53cf7457e1ceddb7e70c9add6bc682815ccb673669140",
+        "becaf77f9cef701acca730e0cc1bb293fd9ce55a31d9a665ab9bfed7113c53db",
+        "e9ad82831d63aa83ad8e34e923c088e7dda27011e12d59b1c3c8992b335d006e",
+        "24fedd0f2b712d52a16ffe8d364a50dd5b183aa81d79d83ef5bf3cf04da8474b"
+      ],
+      "max_prior": 0.490987,
+      "copy": {},
+      "terms": []
+    },
+    "R54": {
+      "title": "계좌통합관리서비스 이용약관 개정대비표",
+      "kind": "other",
+      "pages": 3,
+      "host": "m.imfnsec.com",
+      "url": "https://m.imfnsec.com:442/upload/C_A001/2022/11/[23143247]202212272.pdf",
+      "sha256": "ea7e831580c77319112f7ad3b1b5d9852e7bd5d50a9014b6d9609666ce44a2ec",
+      "pixels": [
+        "f965a6e30d885bbe4b8fd92dff7fc0e009662cab1effe7b89c2d734e6640b59d",
+        "441c6a97a6f38fb5ceed7609d3ab959cb0f42ea98d26d4b55e0f6b45b7e62cc8",
+        "98664ec3a31148068197e44200c01c7eb9663b3070937c27251d6095b9f5de2c"
+      ],
+      "max_prior": 0.611798,
+      "copy": {},
+      "terms": []
+    },
+    "S58": {
+      "title": "온라인 및 ARS 서비스 약관",
+      "kind": "terms",
+      "pages": 13,
+      "host": "www.myasset.com",
+      "url": "https://www.myasset.com/myasset/static/notice/230327_03.pdf",
+      "sha256": "c8517eff0cc7e6dca65af343ee2d38a4b54205ae3ff0204dbabea5e679b8515b",
+      "pixels": [
+        "15be69c5e9cd09eb5597df6b64f7d34b6388ea3152df3ce8314f79b7c46ef325",
+        "c1314c08a69e42ccc597d7da05867a33fb8dd27a75c3754b0950127faf5ba21f",
+        "61d67fd11a1954837fd7d4f9a34ee32fe78a9ccb923d8a9762ed36cb15a0e6d4",
+        "dc37f14f004e75e3e92c626062c8f09b9af5d522086a31ab65529e2538503b74",
+        "4ebcdbb5ae5e224dc872e513a14d0a87f021c2c71a13d479275146c911abee8b",
+        "bed9d9aa7da193f110e567dd1893b431dfc9c4685222628e439f2a0765fd307a",
+        "3fd8cf35b124be129b16394e33505614c0e83ff56a6c0245b9d5e36dcc91aaaa",
+        "720c2812424bee7b73a7af2d282aba2a47f5dafcf98363765dc422fdb43e6508",
+        "b8f8d896094df783f11575b407ac83c1e2236df718b457badd953ed672dc256e",
+        "fdb3858dc801075a33090331da886ececd7104877b2f3a5a8f873e5fc4d5f91b",
+        "00940bb0b6a8971f349eb5143bd9dda3cddd54db18c1a39a4bb8e3764e6bf92a",
+        "953b8e33927915b5d06463c27897d33e8a966d34c59072b9a8621ef4128759cb",
+        "de41f24feaaf80cd517b6af84497bb7c337867d4cc360dabb855fd89804d0827"
+      ],
+      "max_prior": 0.467364,
+      "copy": {},
+      "terms": []
+    },
+    "H74": {
+      "title": "전자금융서비스 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "m.lina.co.kr",
+      "url": "https://m.lina.co.kr/upload/cms/customer/notice/__icsFiles/artimage/email/terms_201909.pdf",
+      "sha256": "68c95bb92e7bcd469c7f782dbebfe694de5629e73d155f1baf471d23adc59dd2",
+      "pixels": [
+        "e3cefdd2ec4490663175166ecbd9a73bde3e7451e28d27153381ca3d80de9817",
+        "05e4b2ceb05d8e4760680347310c376d64eb746911b896f0ed28d74b34b4b57c",
+        "97e7c6565efec8d98c56c98ec9ae6fef659e46062e12b71bf5a25b2421e086fc",
+        "17b5b824f23f9dfb1117bda544326c2383d02a3390af540106ccc72285d77b3c",
+        "8d1919aca37c2cde87a57ec154de0382d069da1031845a086a453569271189ff"
+      ],
+      "max_prior": 0.459295,
+      "copy": {},
+      "terms": []
+    },
+    "U0": {
+      "title": "맞춤식 자동송금 약관 공시 및 전문",
+      "kind": "other",
+      "pages": 5,
+      "host": "v.icbc.com.cn",
+      "url": "http://v.icbc.com.cn/userfiles/resources/icbc/haiwai/seoul/download/20230503_OMD.pdf",
+      "sha256": "1924abc27db8469ed900eba2107be2456ecbb31d873605c4b0821fa50c9433e7",
+      "pixels": [
+        "31d5c3811069f8591e5b4733e184bba34b15e4c41b285a61dd982d03dca51e18",
+        "967cd50769a86f0af685fe03f37606d8c9506248fff5e73b7db620b9e4ed46bf",
+        "a0eba402e1ed750f2647110b59c0e7330f453ed661c1da209d44bdd777b81d93",
+        "695280a6672fa9eab92ae2a37552e1fa5a7a7a677c83ba60a94e98fe4254990f",
+        "783bbbc8337490d91565037d2bb2fa5d41bcb532371243ea7300dbe0810ed01d"
+      ],
+      "max_prior": 0.431292,
+      "copy": {},
+      "terms": [
+        2
+      ]
+    },
+    "U2": {
+      "title": "전자무역업무 표준약관 공시 및 전문",
+      "kind": "other",
+      "pages": 5,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/seoul/download/20240604_etfagreement.pdf",
+      "sha256": "a6aba1156a54d40c74d267677468c00a73c4535db677bae7fe6237983c233e70",
+      "pixels": [
+        "a59c22e879f6404581ab2fe98345f0e48b7d440c3c824259f1e0bf510411c28d",
+        "236bd2728ad2fc4db1d873b925aa2af4425cf6e81ac324e1b95695415c531f77",
+        "dde8c3d2d65790596f8624d1fd23a4555b9bd6c7d63ce814bdea893c071f7691",
+        "144bd9c833e09a33761b5ca5a55cfc95bbc753acd7687fd617cd22a86fe99248",
+        "9515b9ee2d401ea645ba1ad61fc8616b11f497610eb93faab537dba2584c7af9"
+      ],
+      "max_prior": 0.439982,
+      "copy": {},
+      "terms": [
+        3
+      ]
+    },
+    "U8": {
+      "title": "은행 여신 거래 기본약관 기업용",
+      "kind": "terms",
+      "pages": 3,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/seoul/download/20260629gtc.pdf",
+      "sha256": "dd30c63b38dc1ba48ff2d64505b97fa7c138fd73c510896cad21c127168e679d",
+      "pixels": [
+        "be84977ea9f01840b7675aa63b4834daa71ccb8ca4284c6cdd38b6035755b8c1",
+        "18fca9d576ef20f040d682b8dc09bda1f2ed72875f1819c7d947caead0b868f8",
+        "b88d5b85e10a610fcbf4f6c4e59a82fbfd5a43ae83e6727cbbb28f83cf8c88ec"
+      ],
+      "max_prior": 0.433845,
+      "copy": {},
+      "terms": []
+    },
+    "H7": {
+      "title": "제휴기관 계좌 개설 약관 개정 및 전문",
+      "kind": "other",
+      "pages": 8,
+      "host": "www.kbsec.com",
+      "url": "https://www.kbsec.com/Board/notice/data/202407/7.(20240828)_1721807832344.pdf",
+      "sha256": "3dd3a8c77cc2fa304bc65a714655d1c158db1a120e69295ae9cf31cdcaf610cf",
+      "pixels": [
+        "63496fb3d8aabba5a75d963f3b83f35f491d855b4682388ced93d30c1d0cc690",
+        "1f5033a535ed7e57e945b955491f21f2bb8b02d68963d247fcee0a2dc89c1b74",
+        "95bbc6d79fa825ab1cee5a119c7df9e722b77dd22d4105688be46a852c0677fb",
+        "d28d08a597fabfa2ff3cdce19774bc610f3ce6a22e1896b2bdbaf32f3c81558e",
+        "afc9446d7d97c1bf3c7ccc6b6399e0a447330d9a546bfae29582774309dc8ec6",
+        "cea057e37e0c0aa8386f17523f1529ccffaccdd4384469f691649c97a8071ec5",
+        "d65e428b39740498ecc0bcd3657f98a9bd9dda7e31605056eff75ec47cc19e20",
+        "c0c8403996bc03d3961a99d0a909e7a1930852f08709d628f3573d3acae94fb5"
+      ],
+      "max_prior": 0.452497,
+      "copy": {},
+      "terms": [
+        3
+      ]
+    },
+    "U11": {
+      "title": "계좌 없이 둘러보기 서비스 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "fdata.kbsec.com",
+      "url": "https://fdata.kbsec.com/agree/basic12.pdf",
+      "sha256": "69e25670481e2d50fc3894c402cb6119c3ff29935be2ad3f4ae92e8fe257d3bb",
+      "pixels": [
+        "4bb21a0505d33f74e7d5d61c3ffd828e1cec0790d7fea62574a1c13e62583111",
+        "5001314b6a103dcec41c35c78b9f99b3e8682eaa1199b2965ddb1ce219d4229c",
+        "2ecfec252b596434e65519876333b74b1716deb70d91544fd84c574be38404ba",
+        "eaf6a2a09b6063bc820638506d8b4e8d299424530799aab74f58fa8743924131",
+        "f24424ed0a65249fd183d4ebf845ff460a810e6f5b88d251cd5e6c67afba12fc"
+      ],
+      "max_prior": 0.451361,
+      "copy": {},
+      "terms": []
+    },
+    "U12": {
+      "title": "국내주식 ETF 온라인 적립식 자동매수 서비스 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "fdata.kbsec.com",
+      "url": "https://fdata.kbsec.com/agree/goods14.pdf",
+      "sha256": "55f4ed15c60bbb7b1ac50b06a5d06683e6992cf4345dc569d25c05a437a524a5",
+      "pixels": [
+        "9633eeb39a42fd99458d4c7b1aebff31905d4dafd0105f37b7e9cdefcefb3281",
+        "bd781143a62799567ee7e53ba0fb71b1fd72570a8f0be8abb9ad9fcad07e5ce2",
+        "0a634b7f6cc5ee5dd9f36b75d8bb299b0b7449aa7410bb6614691c0779c89492",
+        "fff2bb5640841274f4ea05ca37cc672390e1880087e65ae680c7813abddf0bd1",
+        "774d717a121c83f696c4f408b8444b17dc7f979b41e01f296014e1fa5468dfe9"
+      ],
+      "max_prior": 0.378524,
+      "copy": {},
+      "terms": []
+    },
+    "U3": {
+      "title": "전자금융거래기본약관 개정대비표",
+      "kind": "other",
+      "pages": 2,
+      "host": "v.icbc.com.cn",
+      "url": "http://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Seoul/home_%E5%AE%A2%E6%88%B7%E6%9C%8D%E5%8A%A1_%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2_%E5%85%B6%E4%BB%96%E5%85%AC%E7%A4%BA/I271551171023128.pdf",
+      "sha256": "9be976564c71bc00f4b5cad0f9d489875deb653abde5a1a021472b1594c217e5",
+      "pixels": [
+        "3464adfe1b077590919138f61e21a0310827b3f459c60796d6cda28edc68389a",
+        "074921a9f757dd167bfcd0cb2f6908bf537dcbf5efaae7b1f20c7d5982eec7fe"
+      ],
+      "max_prior": 0.325692,
+      "copy": {},
+      "terms": []
+    },
+    "U6": {
+      "title": "전자금융거래기본약관",
+      "kind": "terms",
+      "pages": 10,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Seoul/download/20220805_OMD_EBK.pdf",
+      "sha256": "6242e4fd5bbd922e10d8140c2299eb55cc9ef851240744821033b1495b5b087f",
+      "pixels": [
+        "8befb0d77f0aafd2b2eec610995335460f3c2ea82df268f861d06f02c1a5d181",
+        "e49c030e584d2440fc3c715a3eb20525c0360224a151ae2ebfa08fc1b0740d6a",
+        "d6a008ac199439cf0c2a3e5dbff82d5ecd32e7d668c87c03db9f0a87af119715",
+        "f5afca5a72f2a229823cbb70c6f3eeec2e405053e53f0ddd62448384d1e52679",
+        "dcc79020205a29a404a0e2f31111fd9347c0007fc002daabb3dd8e5d6d005a65",
+        "fb5a54d840c53e1ee181dcd9c8bc9f8d6774e88b95eb292edd7b519439cdc7de",
+        "04442c949c007d6a0df90350ef312374e7e2cc7ac6a9355c0249c32c41d45a4e",
+        "4223132a30e2fc9e254b0b37ce124a736176487ec49d4060926a8468bc52910b",
+        "18a728ffacfd4dc98a8ff79847f98d702fb74830996624f12e40486593290776",
+        "8c6a61ea8b09618470ee5571deed304f5fb1ad4d67f2e58c05c7823a593f3d17"
+      ],
+      "max_prior": 0.514918,
+      "copy": {},
+      "terms": []
+    },
+    "U33": {
+      "title": "주택도시기금 가계대출 약정서",
+      "kind": "other",
+      "pages": 6,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20080303085100010049WF00003000000114.PDF?1696519208143=",
+      "sha256": "bde7a3aba61569a51e35dcd074a112e72c0509def9fe04040435a1da2c83c3ba",
+      "pixels": [
+        "f4d9e7d84de11d4bed28f6e4e1b898fdc0e9c7c9f117e9f1394dceeb8658d041",
+        "7109e091543ed1d2c9ac36c6aed06559ee06f01c2c2bc3850efebe96b4e52c98",
+        "152c77fbbb298d74d25bcf9677ce8a58dc496d8364f5d9c623aad5b5ed54e26b",
+        "6d681254969df3f05cf6db1ef268b3f139b70d29eda58f536c159d4156805d4c",
+        "cd6764e794f8e4fa824d33544618bdea0f4021eb265617d7c2f67f6f0af99983",
+        "18f70c78c8346488dac8d1f1aae30d62431a8891b0be455a785684b9c8d890d6"
+      ],
+      "max_prior": 0.87761,
+      "copy": {
+        "4": 1
+      },
+      "terms": []
+    },
+    "U50": {
+      "title": "외국환 거래 추가약정서",
+      "kind": "other",
+      "pages": 5,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/yak/20230607000001230003LC000030.PDF?1764256801854=",
+      "sha256": "ea84506bebe164a322921292ef6f6166b14522a2733fcc77360db8b9fd829ca8",
+      "pixels": [
+        "345e2d65c671cf4cacc42dfd1c331bcee70460cef6d8e54ee8e44ebeea8e462b",
+        "aae2d3ebc13f4bb2eea9d81b8a0e6d0ea41ef2d5806a40b5ee46e75e7a671c31",
+        "6c1b913cf8ffbea47cec675e11831865ff63660368d187872c67632f61fb0b59",
+        "06196297b9316ea72d7898c96386c473ebfc81faae3acfe914a5c94e630a4fda",
+        "06196297b9316ea72d7898c96386c473ebfc81faae3acfe914a5c94e630a4fda"
+      ],
+      "max_prior": 0.382132,
+      "copy": {},
+      "terms": []
+    },
+    "H58": {
+      "title": "한도거래 추가약정서",
+      "kind": "other",
+      "pages": 3,
+      "host": "img2.kbstar.com",
+      "url": "https://img2.kbstar.com/obj/ocommon/0223additional_agreement.pdf",
+      "sha256": "eb287d178bf305b3cf1cd25a4178fec58a9d3da00d479916969f931bd5cdbabe",
+      "pixels": [
+        "f72d434d03ca4491d74ea13df8ffb14d4a421aff6f087f751ac6ed7844ff06f7",
+        "3f123049a76ca8ccc188324461aecbb6bb8daf90eed8c956946572afdedf8240",
+        "80cc9f8391c168ae2aac2088d50bcf1f503d27781bc9709a299524298cadb75a"
+      ],
+      "max_prior": 0.517466,
+      "copy": {},
+      "terms": []
+    },
+    "U34": {
+      "title": "신용보증 상담 및 동의 서류 묶음",
+      "kind": "other",
+      "pages": 15,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/nexhpe/news/form_N015_all.pdf",
+      "sha256": "10227804aaee47c33f92a386363b21631451aeacf42c42a98a7abaffcf5da275",
+      "pixels": [
+        "9005bcd4fad4e4fd423be15f87f8d38b452d1ad8a3a6bb383df54119c4ccf40f",
+        "0d21568b265c49681522515deb11ede4fc8973cf4c54a21158f918ae53e9f7dd",
+        "358faa4c5a67ff64f5e299b1074fe30f3e5ed81b19c5caae260541f6e04563ed",
+        "1de308c6e4d81d28495f653f42c45b163d41cf53c500f927670c47a2379be3d3",
+        "279f4391c23a4188bbbcc7df0694b24bf2ae06598bfc1edd57ae52ee16c9755e",
+        "52b9e82b62cba1142ffa65978a56f0d43c370262391ed70e21e46762745a4568",
+        "fac4ea80bf04763a8230189563862c294a2fa6b2e0e4d5c67b1d97ce7013a50f",
+        "54358bfd728eb33d9721c8bc7d6c01de609796ed294fc8acb1680163b6fd6e33",
+        "0467cebb31ed9566db1109890686d0809c44ffe3512fad66325d5b360206c0b2",
+        "dc4b688aa3aafa63ac90d075129292800987648381791be0e0e159d154e1878e",
+        "5a921da69b1915a2813042ef714c96934f99fbb80882f7adc6735065dbc28d19",
+        "15c0917fcff82d6def5e1d82712916f0bcd70765e10208c8d4c70a6272aaf85e",
+        "923a2f3f1e55c4fa60188ce0d02cbd48db1c54047034408a1bb0b663e878bb88",
+        "d6b3b87a712dfebc54d5550f80bcfb8266766f86575e6abde8327280ff1ea4d7",
+        "cbaa84120488f06a6a0a2e99cc306ccfd0ec02e83cc8edcbce3bd65b23a47e97"
+      ],
+      "max_prior": 0.654547,
+      "copy": {},
+      "terms": []
+    },
+    "H50": {
+      "title": "번들상품 캐쉬백 약정서",
+      "kind": "other",
+      "pages": 2,
+      "host": "www.standardchartered.co.kr",
+      "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/a_cashbag_220919.pdf",
+      "sha256": "b5694deb7f0b8eefe22fcf41b913db86f89a4abc04850062c6f9eac8d4d0db73",
+      "pixels": [
+        "1f979981c5dce886f1b6198460c7360def59b8a8b1d476373bda96b73a143bc8",
+        "f25acc0035424c4ec12c492179b8fff3d96d6ed6dfa09ce33a245f0492298ca8"
+      ],
+      "max_prior": 0.41449,
+      "copy": {},
+      "terms": []
+    }
+  },
+  "unseen_packets": []
+}
