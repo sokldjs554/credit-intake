@@ -1,0 +1,10 @@
+43.1 Windows kit, SHA-256 197851dfa6516927e9849e784d19d5728bf6b4a442350a4095a7ac2a97e68fc5
+Linux CPU test, Python 3.12, generated fixtures only. No private Windows data, no Windows GUI.
+From credit33-replay with original extracted credit42 alongside credit431
+  python -B ../credit431/test_recovery43.py ../credit42
+  python -B ../credit431/test43.py ../credit42
+  python -B <repo>/tools/smoke43.py ..
+Two extracts, each with 10 recovery tests + 13 controls and a launcher smoke test passed.
+Recovery tests use the original 40 training code on 32 generated examples, then 42 training on 2,380 repeated synthetic rows. Compared both 42 weight digests and the rebuilt review policy to the corresponding saved-teacher path.
+Smoke replaces data selection, restore, historical metrics check and PDF receiver. Actual CPU runtime conversion, memory calls, result writes, reload and changed-model rejection were exercised.
+Repository python -B -m pytest -q tests — 140 passed, 6 subtests, one anyio deprecation warning.

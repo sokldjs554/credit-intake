@@ -1,7 +1,7 @@
 """Rebuild the ordered 42 splits and append a disjoint continuation, without touching 42."""
 from collections import Counter
 from contextlib import ExitStack
-import json
+import recovery43
 from pathlib import Path
 
 import run as job
@@ -89,21 +89,20 @@ def check_policy(rule,digests):
     c.require(digests==rule['networks'],'42 가중치 불일치 · 기존 Windows 환경을 확인하세요.')
 
 
-def restore(ref,paths,root,batches):
-    cnn,vit,fp=job.start_models(paths,ref)
+def restore(ref,request,root,batches):
+    rule=request[2]
+    rebuilt=rule is None
+    cnn,vit,fp,report=recovery43.load_models(ref,request,root,batches[0])
     train=[row for pp in batches[1:3] for page in pp for row in page]
     c.require(len(train)==2380,'추가 학습 분모 오류')
     models,loss=st.train_pair(cnn,vit,train)
     digests=[eng.digest(net.net) for net in models]
-    old=root/'policy-42-v1.json'
-    if old.is_file():
-        rule=json.loads(old.read_bytes())
-    else:
-        print('기존 정책 파일 없음 · 39·40단계에서 지문 재구성')
+    if rebuilt:
+        print('42 정책 재구성 · 기존 자료로만 지문 대조')
         nets=[fp,*models]
         weights=st.fit_ranker(nets,batches[3])
         cut=st.lock_cut(st.get_queue(nets,weights,batches[4]))
         rule=dict(weights=weights,cut=cut,networks=digests,selection=SPLIT42)
     check_policy(rule,digests)
     print('42 · CNN 및 ViT 지문 일치',flush=True)
-    return models[0],train,dict(n=len(train),loss=loss,matched_42=True,policy_rebuilt=not old.is_file())
+    return models[0],train,dict(n=len(train),loss=loss,matched_42=True,policy_rebuilt=rebuilt,recovery40=report)

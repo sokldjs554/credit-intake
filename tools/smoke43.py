@@ -1,6 +1,6 @@
 """Exercise the extracted launcher with substitutes for protected inputs and the PDF receiver.
 
-Run in credit33-replay with the parent of credit42 and credit43 as the argument.
+Run in credit33-replay with the parent of credit42 and credit431 as the argument.
 No changes are made to the actual Windows results folder or the deployed kit.
 """
 from pathlib import Path
@@ -10,7 +10,7 @@ import json
 import sys
 
 base=Path(sys.argv[1]).resolve()
-sys.path.insert(0,str(base/'credit43'))
+sys.path.insert(0,str(base/'credit431'))
 import start43
 kit=start43.checked_kit(base)
 import inputs as d
@@ -31,7 +31,6 @@ def simulate_pdf(root,nets,rule,folder):
 
 
 with (TemporaryDirectory() as tmp,
-      patch.object(d.base,'locate',return_value=dict(cnn=0,vit=0,fp32=0)),
       patch.object(d,'restore',return_value=(net,data[:128],{})),
       patch.object(start43,'do_pdf',simulate_pdf),
       patch.object(start43,'compact_check',return_value={'synthetic':True})):

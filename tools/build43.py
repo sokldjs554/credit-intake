@@ -7,7 +7,7 @@ import sys
 root=Path(__file__).resolve().parents[1]
 def build(path):
     files=[root/'stage43'/n for n in (
-        'start43.py','inputs.py','compare43.py','memory43.py','pdf43.py','synthetic43.py',
+        'start43.py','recovery43.py','test_recovery43.py','inputs.py','compare43.py','memory43.py','pdf43.py','synthetic43.py',
         'START-43.cmd','PDF-ONLY-43.cmd','README.txt','test43.py')]
     files.extend([root/'pdf421'/n for n in ('paired.py','replay.py')])
     files.append(root/'records/43/protocol.md')
@@ -18,7 +18,7 @@ def build(path):
                 data=data.replace(b'\n',b'\r\n')
             if f.suffix=='.txt':
                 data=b'\xef\xbb\xbf'+data
-            package.writestr('credit43/'+f.name,data)
+            package.writestr('credit431/'+f.name,data)
     with ZipFile(path) as package:
         if package.testzip() is not None or len(package.namelist())!=len(files):
             raise ValueError('archive')

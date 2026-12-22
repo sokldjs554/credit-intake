@@ -46,7 +46,7 @@ def resume(root,kit,d,t,source):
         nets[k]=d.eng.Runner(d.eng.session(folder/t.FILES[k]))
     pdf=do_pdf(kit,nets,frozen['rule'],folder)
     name='pdf-only-43-'+str(time.time_ns())
-    d.job.save(root,name,dict(version='43.0',source=source,pdf=pdf,auto_registration=False))
+    d.job.save(root,name,dict(version='43.1',source=source,pdf=pdf,auto_registration=False))
     print('PDF 별도 결과',name+'.json',flush=True)
 
 
@@ -70,25 +70,13 @@ def run(base_dir,root,pdf_only=False):
     if pdf_only:
         return resume(root,kit,d,t,source)
     ref=d.base.reference(root)
-    paths=d.base.locate(root,ref)
-    if len(paths)!=3:
-        from tkinter import Tk,filedialog
-        ui=Tk()
-        ui.withdraw()
-        try:
-            print('40단계 가중치 폴더 확인 필요 · ZIP 선택은 다음 단계입니다.',flush=True)
-            where=filedialog.askdirectory(parent=ui,title='private-40 모델 폴더 선택')
-        finally:
-            ui.destroy()
-        if where:
-            paths.update(d.base.locate(Path(where),ref))
-    d.c.require(len(paths)==3,'40단계 ocr.pt, vit.pt, ocr-fp32.onnx 지문 확인 필요')
-    print('1/5 · 기초 모델 확인 완료 · 표본과 중복 확인',flush=True)
+    request=d.recovery43.plan(root,ref,base_dir,d.POLICY42,d.SPLIT42)
+    print('1/5 · 표본과 중복 확인',flush=True)
     batches,selection=d.collect(ref,root,source)
     uid=str(time.time_ns())
     folder=root/('private-43-'+uid)
     folder.mkdir(mode=0o700)
-    result=dict(version='43.0',code=source,auto_registration=False,selection=selection,
+    result=dict(version='43.1',code=source,auto_registration=False,selection=selection,
                 runtime=dict(os=platform.system(),python=platform.python_version(),torch=str(t.torch.__version__),
                              numpy=t.np.__version__,onnx=d.eng.onnx.__version__,ort=d.eng.ort.__version__,
                              opencv=d.job.cv2.__version__,threads=1,batch=1))
@@ -96,7 +84,7 @@ def run(base_dir,root,pdf_only=False):
         job.save(folder,'progress',result)
     progress()
     print('2/5 · 42단계 재학습, 가중치 대조 및 저장',flush=True)
-    model,train,result['training']=d.restore(ref,paths,root,batches)
+    model,train,result['training']=d.restore(ref,request,root,batches)
     progress()
     nets,info=t.save_export(model,train,folder)
     result['conversion']=info

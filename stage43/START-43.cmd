@@ -16,7 +16,7 @@ set "OPENBLAS_NUM_THREADS=1"
 set "MKL_NUM_THREADS=1"
 set "PYTHONPATH=%USERPROFILE%\credit42-pdf-v1;%USERPROFILE%\credit40-onnx-v1;%BASE%\credit33-replay"
 pushd "%BASE%\credit33-replay" || goto location
-echo Stage 43 - local CPU. Do not close the window.
+echo Stage 43.1 - local CPU. Do not close the window.
 "%PY%" -B -u "%KIT%start43.py" "%BASE%" %1
 if errorlevel 1 goto failed
 popd
