@@ -1,0 +1,6 @@
+{"packet": 1, "kind": "contracts", "truth": [0, 0, 0, 0, 1, 0, 0, 1, 0, 0], "before": [0, 0, 0, 0, 1, 0, 0, 1, 0, 0], "after": [0, 0, 0, 0, 1, 0, 0, 1, 0, 0], "registration": false}
+{"packet": 2, "kind": "contracts", "truth": [0, 1, 0, 0, 1, 0, 0], "before": [0, 1, 0, 0, 1, 0, 0], "after": [0, 1, 0, 0, 1, 0, 0], "registration": false}
+{"packet": 3, "kind": "contracts", "truth": [0, 1, 0, 0, 0, 0, 1, 0, 0], "before": [0, 1, 0, 0, 0, 0, 1, 0, 0], "after": [0, 1, 0, 0, 0, 0, 1, 0, 0], "registration": false}
+{"packet": 4, "kind": "contracts", "truth": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0], "before": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0], "after": [0, 0, 0, 0, 0, 1, 0, 1, 0, 0], "registration": false}
+{"packet": 5, "kind": "productmanuals", "truth": [0, 1, 0, 0, 0, 1, 0, 0, 0], "before": [0, 1, 1, 0, 0, 1, 1, 0, 0], "after": [0, 1, 0, 0, 0, 1, 0, 0, 0], "registration": false}
+{"packet": 6, "kind": "productmanuals", "truth": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "before": [0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0], "after": [0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], "registration": false}

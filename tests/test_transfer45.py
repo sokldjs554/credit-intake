@@ -63,3 +63,59 @@ def test_no_digest_overlap():
     assert len(docs)==len({x['digest'] for x in docs})==72
     assert not old.intersection(x['digest'] for x in docs)
     assert sum(x['pages'] for x in docs)==len({p for x in docs for p in x['pixels']})==174
+
+from stage45.evidence import agree
+from stage47.headers import normalize,combine
+
+def test_zero_requires_evidence():
+    assert agree('0.00',None,'0')[0] is None
+    assert agree('0.00','0','0')[0]=='0.00'
+    assert agree('0','0','1')[0] is None
+    assert agree('33','34','34')[1]=='model_conflict'
+    assert agree(None,'11','11')[0] is None
+
+def test_same_heading_suppressed_across_body():
+    h=normalize('예금 상품 설명서 １２')
+    assert h==normalize('예금상품설명서12')
+    hits,why=combine([(True,h),(True,None),(True,h),(True,'대출약관'),(False,None)],
+                     [1,1,0,1])
+    assert hits==[0,0,1,1]
+    assert why==['body','same_heading','new_heading','image_fallback']
+
+def test_manifest47_disjoint():
+    first=sum(manifest('46/manifest.json')['groups'],[])
+    spec=manifest('47/manifest.json')
+    dev=spec['dev']
+    second=sum(spec['groups'],[])
+    assert len(second)==24 and sum(r['pages'] for r in second)==86
+    pixels=[p for x in first+dev+second for p in x['pixels']]
+    assert len(set(pixels))==len(pixels)
+
+from stage47.revision import revised
+
+def test_product_summary_then_full_then_new_application():
+    a='예금상품설명서'
+    x=[(True,t) for t in [a+'요약',None,a+'전체',a+'요약','다른상품설명서전체','제3조계약내용']]
+    assert revised(x)==[0,0,1,1,0]
+
+def test_unreadable_packet_not_merged():
+    assert revised([(True,'대출약관'),(False,None)]) is None
+    assert revised([(True,'대출약관'),(True,'대출약관')])==[1]
+
+def test_followup_disjoint():
+    previous=sum(manifest('46/manifest.json')['groups'],[])
+    spec=manifest('47/manifest.json')
+    first=previous+spec['dev']+sum(spec['groups'],[])
+    extra=sum(manifest('47/extra.json'),[])
+    assert len(extra)==18 and sum(r['pages'] for r in extra)==63
+    assert not {p for r in extra for p in r['pixels']}.intersection(p for r in first for p in r['pixels'])
+    assert len({p for r in extra for p in r['pixels']})==63
+
+def test_audit_actual_runs():
+    import audit_transfer as a
+    assert a.vlm()['all']['table']['correct']==49
+    assert a.vlm()['masked']['filled']==8
+    assert a.evidence()['guarded']==dict(correct=28,wrong=0,hold=2,exact=8,no_evidence_fills=0)
+    assert a.manuals()['all']['combined']['fp']==9
+    assert a.followup()['after']['exact']==6
+    assert a.boundary()['original']['all']['combined']['fn']==9

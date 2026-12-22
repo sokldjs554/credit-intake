@@ -6,7 +6,10 @@ import urllib.request
 from .reader import trial
 
 def download(folder):
-    for stage,row in trial():
+    import json
+    from .reader import ROOT
+    extra=[(25,r) for r in json.loads((ROOT/'records/25/statements.json').read_text()) if r['scope']=='group']
+    for stage,row in trial()+extra:
         path=folder/str(stage)/row['key']
         path.parent.mkdir(parents=True,exist_ok=True)
         if path.exists():

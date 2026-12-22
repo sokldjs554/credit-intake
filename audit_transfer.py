@@ -102,5 +102,53 @@ def boundary():
     return {v:{d:compare([r for r in data if r['variant']==v and d in ('all',r['domain'])])
                for d in (['all','kr','irs','rvl'] if v=='original' else ['all'])} for v in variants}
 
+def evidence(path='45/evidence.jsonl'):
+    data=rows(path)
+    gold={r['key']:r['values'] for r in read('25/statements.json') if r['scope']=='group'}
+    pairs={(k,False) for k in gold}|{(k,True) for k in ('w0','w4','w6','w8')}
+    need(len(data)==len(pairs) and pairs=={(r['key'],r['masked']) for r in data},'evidence inputs')
+    out={}
+    for m in ('model','source','guarded'):
+        masked=[f[m] for r in data if r['masked'] for f in r['fields']]
+        need(len(masked)==12,'negative sample count')
+        normal=[r for r in data if not r['masked']]
+        states=[[state(f[m],t) for f,t in zip(r['fields'],gold[r['key']],strict=True)] for r in normal]
+        out[m]=dict(count(sum(states,[])),exact=states.count(['correct']*3),
+                    no_evidence_fills=sum(v is not None for v in masked))
+    for r in data:
+        need(not r['registration'],'registration enabled')
+        for f in r['fields']:
+            if f['guarded'] is not None:
+                need(f['box'] and Decimal(f['guarded'])==Decimal(f['model'])==
+                     Decimal(f['source'])==Decimal(f['visible']),'incorrect agreement')
+    return out
+
+def manuals():
+    data=rows('47/results.jsonl')
+    groups=read('47/manifest.json')['groups']
+    need(len(groups)==len(data)==8,'missing packet')
+    for i,(g,r) in enumerate(zip(groups,data),1):
+        truth=[int(p==0) for d in g for p in range(d['pages'])][1:]
+        need(r['truth']==truth and r['packet']==i and r['kind']==g[0]['kind'] and
+             not r['registration'],'invalid manual record')
+    return {d:{method:aggregate([confusion(r['truth'],r[method]) for r in data if d in ('all',r['kind'])])
+               for method in ('visual','large_title','combined')} for d in ('all','contracts','productmanuals')}
+
+def followup():
+    groups=read('47/extra.json')
+    data=rows('47/extra.jsonl')
+    need(len(data)==len(groups)==6,'incomplete follow-up')
+    for i,(g,r) in enumerate(zip(groups,data),1):
+        t=[int(j==0) for d in g for j in range(d['pages'])][1:]
+        need(r['packet']==i and r['truth']==t and r['kind']==g[0]['kind'] and not r['registration'],'extra row')
+    output={}
+    for m in ['before','after']:
+        valid=[r for r in data if r[m] is not None]
+        score=aggregate([confusion(r['truth'],r[m]) for r in valid]) if valid else {'exact':0}
+        output[m]=dict(score,held=len(data)-len(valid),total=len(data))
+    return output
+
 if __name__=='__main__':
-    print(json.dumps(dict(vlm=vlm(),boundary=boundary()),indent=2,ensure_ascii=False))
+    print(json.dumps(dict(vlm=vlm(),evidence=evidence(),thread_limit=evidence('45/thread-limit.jsonl'),
+                          boundary=boundary(),manuals=manuals(),followup=followup()),
+                     indent=2,ensure_ascii=False))
