@@ -1,0 +1,2428 @@
+{
+ "cross56": {
+  "Citi-HSBC-SC": {
+   "pages": 116,
+   "packets": 1,
+   "docs": 30,
+   "exact_docs": 18,
+   "multi": 9,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "separate": 7,
+   "merged_terms": 0,
+   "tp": 26,
+   "fp": 19,
+   "fn": 3,
+   "exact_packet": 0,
+   "review": 52,
+   "found": 20
+  },
+  "KB": {
+   "pages": 204,
+   "packets": 1,
+   "docs": 55,
+   "exact_docs": 24,
+   "multi": 23,
+   "multi_exact": 5,
+   "multi_uncut": 8,
+   "separate": 17,
+   "merged_terms": 2,
+   "tp": 47,
+   "fp": 31,
+   "fn": 7,
+   "exact_packet": 0,
+   "review": 88,
+   "found": 35
+  },
+  "Shinhan": {
+   "pages": 149,
+   "packets": 1,
+   "docs": 41,
+   "exact_docs": 25,
+   "separate": 5,
+   "merged_terms": 1,
+   "multi": 22,
+   "multi_exact": 13,
+   "multi_uncut": 13,
+   "tp": 38,
+   "fp": 20,
+   "fn": 2,
+   "exact_packet": 0,
+   "review": 62,
+   "found": 20
+  },
+  "other": {
+   "pages": 117,
+   "packets": 1,
+   "docs": 45,
+   "exact_docs": 8,
+   "multi": 6,
+   "multi_exact": 0,
+   "multi_uncut": 6,
+   "separate": 4,
+   "merged_terms": 0,
+   "tp": 20,
+   "fp": 2,
+   "fn": 24,
+   "exact_packet": 0,
+   "review": 30,
+   "found": 9
+  }
+ },
+ "cross57": {
+  "Citi-HSBC-SC": {
+   "pages": 116,
+   "packets": 1,
+   "docs": 30,
+   "exact_docs": 19,
+   "multi": 9,
+   "multi_exact": 4,
+   "multi_uncut": 4,
+   "separate": 7,
+   "merged_terms": 1,
+   "tp": 27,
+   "fp": 18,
+   "fn": 2,
+   "exact_packet": 0,
+   "review": 47,
+   "found": 19
+  },
+  "KB": {
+   "pages": 204,
+   "packets": 1,
+   "docs": 55,
+   "exact_docs": 33,
+   "multi": 23,
+   "multi_exact": 11,
+   "multi_uncut": 13,
+   "separate": 17,
+   "merged_terms": 2,
+   "tp": 50,
+   "fp": 21,
+   "fn": 4,
+   "exact_packet": 0,
+   "review": 80,
+   "found": 22
+  },
+  "Shinhan": {
+   "pages": 149,
+   "packets": 1,
+   "docs": 41,
+   "exact_docs": 28,
+   "separate": 5,
+   "merged_terms": 1,
+   "multi": 22,
+   "multi_exact": 13,
+   "multi_uncut": 15,
+   "tp": 38,
+   "fp": 10,
+   "fn": 2,
+   "exact_packet": 0,
+   "review": 60,
+   "found": 11
+  },
+  "other": {
+   "pages": 117,
+   "packets": 1,
+   "docs": 45,
+   "exact_docs": 20,
+   "multi": 6,
+   "multi_exact": 2,
+   "multi_uncut": 6,
+   "separate": 4,
+   "merged_terms": 0,
+   "tp": 30,
+   "fp": 1,
+   "fn": 14,
+   "exact_packet": 0,
+   "review": 35,
+   "found": 4
+  }
+ },
+ "dev": {
+  "before": {
+   "pages": 95,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 15,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 12,
+   "fp": 5,
+   "fn": 2,
+   "exact_packet": 4,
+   "review": 22,
+   "found": 7,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "attached": 2,
+   "cut_terms": 1,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.77419,
+   "hosts": {
+    "img.shinhan.com": {
+     "docs": 6,
+     "ok": 6,
+     "multi": 2,
+     "multi_ok": 2
+    },
+    "v.icbc.com.cn": {
+     "docs": 2,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "hsbc.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "pic.bankofchina.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "kbinsure.co.kr": {
+     "docs": 2,
+     "ok": 0
+    },
+    "www.kbinsure.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "www.citibank.co.kr": {
+     "docs": 1,
+     "ok": 0
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "failed": [
+      "B17",
+      "B20"
+     ],
+     "extra": [
+      5,
+      6,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       19
+      ]
+     ],
+     "failed": [
+      "B4"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "T13",
+      "T14"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ]
+     ],
+     "failed": [
+      "C19",
+      "C20"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 87,
+   "claims": {
+    "exact": 0,
+    "total": 0
+   },
+   "new_sites": {
+    "exact": 0,
+    "total": 0
+   }
+  },
+  "after": {
+   "pages": 95,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 20,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 14,
+   "fp": 2,
+   "fn": 0,
+   "exact_packet": 6,
+   "review": 23,
+   "found": 2,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "attached": 2,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 0.93333,
+   "hosts": {
+    "img.shinhan.com": {
+     "docs": 6,
+     "ok": 6,
+     "multi": 2,
+     "multi_ok": 2
+    },
+    "v.icbc.com.cn": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "hsbc.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "kbinsure.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "www.kbinsure.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.citibank.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       14
+      ]
+     ],
+     "failed": [
+      "B17"
+     ],
+     "extra": [
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       12,
+       19
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "T13"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 87,
+   "claims": {
+    "exact": 0,
+    "total": 0
+   },
+   "new_sites": {
+    "exact": 0,
+    "total": 0
+   }
+  },
+  "checks": {
+   "more_exact": true,
+   "sites": true,
+   "fewer_attachment_cuts": true,
+   "merged_terms": true,
+   "fp": true,
+   "fn": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "passed": true
+ },
+ "ablation": {
+  "base_plain": 80,
+  "base_balanced": 73,
+  "layout_plain": 101,
+  "layout_balanced": 100
+ },
+ "original": {
+  "before": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 17,
+   "attached": 3,
+   "cut_terms": 1,
+   "separate": 8,
+   "merged_terms": 0,
+   "tp": 14,
+   "fp": 8,
+   "fn": 0,
+   "exact_packet": 4,
+   "review": 32,
+   "found": 8,
+   "multi": 1,
+   "multi_exact": 0,
+   "multi_uncut": 0,
+   "f1": 0.77778,
+   "hosts": {
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 3
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 2,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "failed": [
+      "Q89",
+      "Q88"
+     ],
+     "extra": [
+      2,
+      5,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [
+      "Q48"
+     ],
+     "extra": [
+      2,
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [
+      "H19"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       13,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      3,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 8,
+    "total": 11
+   }
+  },
+  "after": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 17,
+   "attached": 3,
+   "cut_terms": 0,
+   "separate": 8,
+   "merged_terms": 0,
+   "tp": 14,
+   "fp": 6,
+   "fn": 0,
+   "exact_packet": 5,
+   "review": 33,
+   "found": 6,
+   "multi": 1,
+   "multi_exact": 1,
+   "multi_uncut": 1,
+   "f1": 0.82353,
+   "hosts": {
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 2
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 3,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "failed": [
+      "Q89",
+      "Q88"
+     ],
+     "extra": [
+      2,
+      5,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [
+      "Q48",
+      "Q45"
+     ],
+     "extra": [
+      5,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       12
+      ],
+      [
+       13,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 7,
+    "total": 11
+   }
+  },
+  "checks": {
+   "more_exact": false,
+   "sites": false,
+   "fewer_attachment_cuts": true,
+   "merged_terms": true,
+   "fp": true,
+   "fn": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "passed": false
+ },
+ "reordered": {
+  "before": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 16,
+   "attached": 3,
+   "cut_terms": 1,
+   "separate": 6,
+   "merged_terms": 0,
+   "tp": 13,
+   "fp": 8,
+   "fn": 1,
+   "exact_packet": 4,
+   "review": 32,
+   "found": 9,
+   "multi": 1,
+   "multi_exact": 0,
+   "multi_uncut": 0,
+   "f1": 0.74286,
+   "hosts": {
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 2
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 2,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "Q88",
+      "Q89"
+     ],
+     "extra": [
+      2,
+      9,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [
+      "Q51",
+      "Q48"
+     ],
+     "extra": [
+      12,
+      15
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [
+      "H19"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      5,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 7,
+    "total": 11
+   }
+  },
+  "after": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 17,
+   "attached": 3,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 0,
+   "tp": 14,
+   "fp": 6,
+   "fn": 0,
+   "exact_packet": 5,
+   "review": 33,
+   "found": 6,
+   "multi": 1,
+   "multi_exact": 1,
+   "multi_uncut": 1,
+   "f1": 0.82353,
+   "hosts": {
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 2
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 3,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "Q88",
+      "Q89"
+     ],
+     "extra": [
+      4,
+      9,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [
+      "Q45",
+      "Q48"
+     ],
+     "extra": [
+      7,
+      15
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 7,
+    "total": 11
+   }
+  },
+  "checks": {
+   "more_exact": true,
+   "sites": true,
+   "fewer_attachment_cuts": true,
+   "merged_terms": true,
+   "fp": true,
+   "fn": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "passed": true
+ },
+ "jpeg": {
+  "before": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 20,
+   "attached": 3,
+   "cut_terms": 1,
+   "separate": 8,
+   "merged_terms": 0,
+   "tp": 14,
+   "fp": 3,
+   "fn": 0,
+   "exact_packet": 6,
+   "review": 29,
+   "found": 3,
+   "multi": 1,
+   "multi_exact": 1,
+   "multi_uncut": 1,
+   "f1": 0.90323,
+   "hosts": {
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 4
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 3,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "failed": [
+      "Q89"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       13,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      3,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 10,
+    "total": 11
+   }
+  },
+  "after": {
+   "pages": 99,
+   "packets": 8,
+   "docs": 22,
+   "exact_docs": 20,
+   "attached": 3,
+   "cut_terms": 1,
+   "separate": 8,
+   "merged_terms": 0,
+   "tp": 14,
+   "fp": 3,
+   "fn": 0,
+   "exact_packet": 6,
+   "review": 29,
+   "found": 3,
+   "multi": 1,
+   "multi_exact": 1,
+   "multi_uncut": 1,
+   "f1": 0.90323,
+   "hosts": {
+    "www.kyobo.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "kyobo.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "spot.wooribank.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "pic.bankofchina.com": {
+     "docs": 4,
+     "ok": 4
+    },
+    "imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.imfnsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img.shinhan.com": {
+     "docs": 3,
+     "ok": 3,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.kbsec.com": {
+     "docs": 1,
+     "ok": 0
+    },
+    "file.shinhansec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "v.icbc.com.cn": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "failed": [
+      "Q89"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       15,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       13,
+       14
+      ]
+     ],
+     "failed": [
+      "H4"
+     ],
+     "extra": [
+      3,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 91,
+   "claims": {
+    "exact": 1,
+    "total": 2
+   },
+   "new_sites": {
+    "exact": 10,
+    "total": 11
+   }
+  },
+  "checks": {
+   "more_exact": false,
+   "sites": true,
+   "fewer_attachment_cuts": false,
+   "merged_terms": true,
+   "fp": true,
+   "fn": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "passed": false
+ }
+}

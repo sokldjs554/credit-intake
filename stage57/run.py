@@ -53,7 +53,7 @@ def run(c22, c25, weights, past, root, out, mode):
                 meta = dict(packet=i, variant=v)
                 print(json.dumps(dict(**meta, **rec)), file=f, flush=True)
                 print(
-                    json.dumps(dict(**meta, prior_ms=ms[0], extra_ms=ms[1])),
+                    json.dumps(dict(**meta, prior_ms=ms[0], total_ms=ms[1])),
                     file=times,
                     flush=True,
                 )
