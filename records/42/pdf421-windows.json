@@ -1,0 +1,1151 @@
+{
+  "version": "42.1",
+  "completed": true,
+  "onnxruntime": "1.23.2",
+  "passed": 8,
+  "registration": "synthetic loopback only",
+  "model": "40 FP32",
+  "source": "synthetic PDFs",
+  "all_expected": true,
+  "tesseract": "tesseract 5.5.4",
+  "rows": [
+    {
+      "key": "H07",
+      "repeat": 1,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4330601692199707
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9386343359947205,
+            0.0021176165901124477,
+            0.025478702038526535,
+            0.010594713501632214,
+            0.023174673318862915
+          ],
+          "reference_probabilities": [
+            0.9921221137046814,
+            0.0035745392087846994,
+            3.3316460758214816e-05,
+            0.0024421310517936945,
+            0.0018277568742632866
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 4,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.6854066252708435,
+            0.002860607812181115,
+            0.20710903406143188,
+            0.027360159903764725,
+            0.07726352661848068
+          ],
+          "reference_probabilities": [
+            0.013454394415020943,
+            0.982174277305603,
+            0.0003288865846116096,
+            0.003952023107558489,
+            9.036484698299319e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 5,
+          "last": 8,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.0009254139149561524,
+            3.1431241950485855e-05,
+            0.9924015998840332,
+            0.0007405104697681963,
+            0.005901125259697437
+          ],
+          "reference_probabilities": [
+            0.001170160248875618,
+            0.00120363209862262,
+            0.9396447539329529,
+            0.0005428999429568648,
+            0.05743853747844696
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 9,
+          "last": 9,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.5566154718399048,
+            0.00615149550139904,
+            0.1420857012271881,
+            0.22487539052963257,
+            0.07027195394039154
+          ],
+          "reference_probabilities": [
+            0.16933558881282806,
+            0.085576131939888,
+            0.0016313808737322688,
+            0.7426557540893555,
+            0.0008011212921701372
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "recovered",
+          "chosen": 3,
+          "reason": "recovered"
+        },
+        {
+          "first": 10,
+          "last": 13,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.008191400207579136,
+            8.134279778460041e-05,
+            0.8789502382278442,
+            0.005104989279061556,
+            0.10767211019992828
+          ],
+          "reference_probabilities": [
+            0.0058504496701061726,
+            0.00027835211949422956,
+            0.01690129190683365,
+            0.00018237846961710602,
+            0.9767875075340271
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4
+      },
+      "initial": "ready",
+      "quarantined": false,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 4617.86,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 5099.1
+    },
+    {
+      "key": "H02",
+      "repeat": 1,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4318490028381348
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9470865726470947,
+            0.0014583043521270156,
+            0.027170255780220032,
+            0.007116272114217281,
+            0.017168642953038216
+          ],
+          "reference_probabilities": [
+            0.9925966262817383,
+            0.0037552055437117815,
+            3.0328543289215304e-05,
+            0.0017315963050350547,
+            0.0018862219294533134
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 5,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.951292872428894,
+            0.001294489367865026,
+            0.01978995092213154,
+            0.0067815459333360195,
+            0.020841173827648163
+          ],
+          "reference_probabilities": [
+            0.990513801574707,
+            0.004886699840426445,
+            4.0115210140356794e-05,
+            0.002480363706126809,
+            0.002079059137031436
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 6,
+          "last": 6,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.7343682050704956,
+            0.002287438604980707,
+            0.16229942440986633,
+            0.020774614065885544,
+            0.08027027547359467
+          ],
+          "reference_probabilities": [
+            0.009941407479345798,
+            0.9877005815505981,
+            0.00018788593297358602,
+            0.0021002721041440964,
+            6.97796349413693e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 7,
+          "last": 10,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.000839953834656626,
+            2.9998112950124778e-05,
+            0.9945287108421326,
+            0.0007704579620622098,
+            0.003830775385722518
+          ],
+          "reference_probabilities": [
+            0.0012488790089264512,
+            0.0013885144144296646,
+            0.9403872489929199,
+            0.0005794339231215417,
+            0.056395795196294785
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 11,
+          "last": 11,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.6054365634918213,
+            0.006789140868932009,
+            0.1558951884508133,
+            0.16784408688545227,
+            0.06403499841690063
+          ],
+          "reference_probabilities": [
+            0.12441619485616684,
+            0.056445032358169556,
+            0.0019993202295154333,
+            0.8164772391319275,
+            0.0006622424116358161
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "confirmed",
+          "chosen": 3,
+          "reason": "confirmed"
+        },
+        {
+          "first": 12,
+          "last": 15,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.008411557413637638,
+            6.514558481285349e-05,
+            0.8994104862213135,
+            0.003720584325492382,
+            0.08839232474565506
+          ],
+          "reference_probabilities": [
+            0.006115581374615431,
+            0.00031817163107916713,
+            0.012764534913003445,
+            0.00015581796469632536,
+            0.9806458950042725
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 15,
+      "docs": 6,
+      "title_retries": 2,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4,
+        "missing_base": 1
+      },
+      "initial": "needs_review",
+      "quarantined": true,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 5580.41,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 6008.86
+    },
+    {
+      "key": "H06",
+      "repeat": 1,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.488546371459961
+      },
+      "trace": [],
+      "pages": 13,
+      "docs": 0,
+      "title_retries": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 1994.75,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 1994.81
+    },
+    {
+      "key": "N05",
+      "repeat": 1,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4620025157928467
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9498069882392883,
+            0.0012398300459608436,
+            0.02074725367128849,
+            0.010484217666089535,
+            0.017721669748425484
+          ],
+          "reference_probabilities": [
+            0.9927886128425598,
+            0.003135830629616976,
+            3.381660280865617e-05,
+            0.0021452433429658413,
+            0.0018965110648423433
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 4,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.7447317838668823,
+            0.003799774684011936,
+            0.10833048075437546,
+            0.02574566751718521,
+            0.1173924133181572
+          ],
+          "reference_probabilities": [
+            0.01001861970871687,
+            0.9867510199546814,
+            0.0002733024302870035,
+            0.002901471219956875,
+            5.5623066145926714e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 5,
+          "last": 8,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.0009580936748534441,
+            5.3302956075640395e-05,
+            0.9891991019248962,
+            0.001040058908984065,
+            0.008749453350901604
+          ],
+          "reference_probabilities": [
+            0.0011232226388528943,
+            0.0010037439642474055,
+            0.9402143955230713,
+            0.0005756210302934051,
+            0.05708295851945877
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 9,
+          "last": 9,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.5709233283996582,
+            0.006010315380990505,
+            0.12772603332996368,
+            0.22432127594947815,
+            0.07101905345916748
+          ],
+          "reference_probabilities": [
+            0.17677702009677887,
+            0.08367131650447845,
+            0.001832443755120039,
+            0.7368846535682678,
+            0.0008346385438926518
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "recovered",
+          "chosen": 3,
+          "reason": "recovered"
+        },
+        {
+          "first": 10,
+          "last": 13,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.00678660674020648,
+            5.4520056437468156e-05,
+            0.855435311794281,
+            0.0044267550110816956,
+            0.13329678773880005
+          ],
+          "reference_probabilities": [
+            0.0077982088550925255,
+            0.00034769956255331635,
+            0.021771099418401718,
+            0.00023983046412467957,
+            0.9698431491851807
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "missing_base": 4
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "field:company",
+        "field:financial_id",
+        "field:account_id",
+        "numeric:1-1",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 4815.48,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 4815.57
+    },
+    {
+      "key": "H07",
+      "repeat": 2,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4330601692199707
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9386343359947205,
+            0.0021176165901124477,
+            0.025478702038526535,
+            0.010594713501632214,
+            0.023174673318862915
+          ],
+          "reference_probabilities": [
+            0.9921221137046814,
+            0.0035745392087846994,
+            3.3316460758214816e-05,
+            0.0024421310517936945,
+            0.0018277568742632866
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 4,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.6854066252708435,
+            0.002860607812181115,
+            0.20710903406143188,
+            0.027360159903764725,
+            0.07726352661848068
+          ],
+          "reference_probabilities": [
+            0.013454394415020943,
+            0.982174277305603,
+            0.0003288865846116096,
+            0.003952023107558489,
+            9.036484698299319e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 5,
+          "last": 8,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.0009254139149561524,
+            3.1431241950485855e-05,
+            0.9924015998840332,
+            0.0007405104697681963,
+            0.005901125259697437
+          ],
+          "reference_probabilities": [
+            0.001170160248875618,
+            0.00120363209862262,
+            0.9396447539329529,
+            0.0005428999429568648,
+            0.05743853747844696
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 9,
+          "last": 9,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.5566154718399048,
+            0.00615149550139904,
+            0.1420857012271881,
+            0.22487539052963257,
+            0.07027195394039154
+          ],
+          "reference_probabilities": [
+            0.16933558881282806,
+            0.085576131939888,
+            0.0016313808737322688,
+            0.7426557540893555,
+            0.0008011212921701372
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "recovered",
+          "chosen": 3,
+          "reason": "recovered"
+        },
+        {
+          "first": 10,
+          "last": 13,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.008191400207579136,
+            8.134279778460041e-05,
+            0.8789502382278442,
+            0.005104989279061556,
+            0.10767211019992828
+          ],
+          "reference_probabilities": [
+            0.0058504496701061726,
+            0.00027835211949422956,
+            0.01690129190683365,
+            0.00018237846961710602,
+            0.9767875075340271
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4
+      },
+      "initial": "ready",
+      "quarantined": false,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 4605.52,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 4944.09
+    },
+    {
+      "key": "H02",
+      "repeat": 2,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4318490028381348
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9470865726470947,
+            0.0014583043521270156,
+            0.027170255780220032,
+            0.007116272114217281,
+            0.017168642953038216
+          ],
+          "reference_probabilities": [
+            0.9925966262817383,
+            0.0037552055437117815,
+            3.0328543289215304e-05,
+            0.0017315963050350547,
+            0.0018862219294533134
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 5,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.951292872428894,
+            0.001294489367865026,
+            0.01978995092213154,
+            0.0067815459333360195,
+            0.020841173827648163
+          ],
+          "reference_probabilities": [
+            0.990513801574707,
+            0.004886699840426445,
+            4.0115210140356794e-05,
+            0.002480363706126809,
+            0.002079059137031436
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 6,
+          "last": 6,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.7343682050704956,
+            0.002287438604980707,
+            0.16229942440986633,
+            0.020774614065885544,
+            0.08027027547359467
+          ],
+          "reference_probabilities": [
+            0.009941407479345798,
+            0.9877005815505981,
+            0.00018788593297358602,
+            0.0021002721041440964,
+            6.97796349413693e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 7,
+          "last": 10,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.000839953834656626,
+            2.9998112950124778e-05,
+            0.9945287108421326,
+            0.0007704579620622098,
+            0.003830775385722518
+          ],
+          "reference_probabilities": [
+            0.0012488790089264512,
+            0.0013885144144296646,
+            0.9403872489929199,
+            0.0005794339231215417,
+            0.056395795196294785
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 11,
+          "last": 11,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.6054365634918213,
+            0.006789140868932009,
+            0.1558951884508133,
+            0.16784408688545227,
+            0.06403499841690063
+          ],
+          "reference_probabilities": [
+            0.12441619485616684,
+            0.056445032358169556,
+            0.0019993202295154333,
+            0.8164772391319275,
+            0.0006622424116358161
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "confirmed",
+          "chosen": 3,
+          "reason": "confirmed"
+        },
+        {
+          "first": 12,
+          "last": 15,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.008411557413637638,
+            6.514558481285349e-05,
+            0.8994104862213135,
+            0.003720584325492382,
+            0.08839232474565506
+          ],
+          "reference_probabilities": [
+            0.006115581374615431,
+            0.00031817163107916713,
+            0.012764534913003445,
+            0.00015581796469632536,
+            0.9806458950042725
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 15,
+      "docs": 6,
+      "title_retries": 2,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4,
+        "missing_base": 1
+      },
+      "initial": "needs_review",
+      "quarantined": true,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 5370.12,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 5722.29
+    },
+    {
+      "key": "H06",
+      "repeat": 2,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.488546371459961
+      },
+      "trace": [],
+      "pages": 13,
+      "docs": 0,
+      "title_retries": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2007.08,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 2007.21
+    },
+    {
+      "key": "N05",
+      "repeat": 2,
+      "parallel": {
+        "split_match": true,
+        "max_feature_difference": 3.4620025157928467
+      },
+      "trace": [
+        {
+          "first": 1,
+          "last": 3,
+          "ocr": {
+            "2": 0,
+            "3": "other",
+            "4": 0
+          },
+          "native_probabilities": [
+            0.9498069882392883,
+            0.0012398300459608436,
+            0.02074725367128849,
+            0.010484217666089535,
+            0.017721669748425484
+          ],
+          "reference_probabilities": [
+            0.9927886128425598,
+            0.003135830629616976,
+            3.381660280865617e-05,
+            0.0021452433429658413,
+            0.0018965110648423433
+          ],
+          "old": 0,
+          "old_reason": "confirmed",
+          "reference": 0,
+          "reference_reason": "confirmed",
+          "chosen": 0,
+          "reason": "confirmed"
+        },
+        {
+          "first": 4,
+          "last": 4,
+          "ocr": {
+            "2": 1,
+            "3": 1
+          },
+          "native_probabilities": [
+            0.7447317838668823,
+            0.003799774684011936,
+            0.10833048075437546,
+            0.02574566751718521,
+            0.1173924133181572
+          ],
+          "reference_probabilities": [
+            0.01001861970871687,
+            0.9867510199546814,
+            0.0002733024302870035,
+            0.002901471219956875,
+            5.5623066145926714e-05
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 1,
+          "reference_reason": "confirmed",
+          "chosen": 1,
+          "reason": "confirmed"
+        },
+        {
+          "first": 5,
+          "last": 8,
+          "ocr": {
+            "2": 2,
+            "3": 2
+          },
+          "native_probabilities": [
+            0.0009580936748534441,
+            5.3302956075640395e-05,
+            0.9891991019248962,
+            0.001040058908984065,
+            0.008749453350901604
+          ],
+          "reference_probabilities": [
+            0.0011232226388528943,
+            0.0010037439642474055,
+            0.9402143955230713,
+            0.0005756210302934051,
+            0.05708295851945877
+          ],
+          "old": 2,
+          "old_reason": "confirmed",
+          "reference": 2,
+          "reference_reason": "confirmed",
+          "chosen": 2,
+          "reason": "confirmed"
+        },
+        {
+          "first": 9,
+          "last": 9,
+          "ocr": {
+            "2": 3,
+            "3": 3
+          },
+          "native_probabilities": [
+            0.5709233283996582,
+            0.006010315380990505,
+            0.12772603332996368,
+            0.22432127594947815,
+            0.07101905345916748
+          ],
+          "reference_probabilities": [
+            0.17677702009677887,
+            0.08367131650447845,
+            0.001832443755120039,
+            0.7368846535682678,
+            0.0008346385438926518
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 3,
+          "reference_reason": "recovered",
+          "chosen": 3,
+          "reason": "recovered"
+        },
+        {
+          "first": 10,
+          "last": 13,
+          "ocr": {
+            "2": 4,
+            "3": 4
+          },
+          "native_probabilities": [
+            0.00678660674020648,
+            5.4520056437468156e-05,
+            0.855435311794281,
+            0.0044267550110816956,
+            0.13329678773880005
+          ],
+          "reference_probabilities": [
+            0.0077982088550925255,
+            0.00034769956255331635,
+            0.021771099418401718,
+            0.00023983046412467957,
+            0.9698431491851807
+          ],
+          "old": -1,
+          "old_reason": "disagree",
+          "reference": 4,
+          "reference_reason": "confirmed",
+          "chosen": 4,
+          "reason": "confirmed"
+        }
+      ],
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "missing_base": 4
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "field:company",
+        "field:financial_id",
+        "field:account_id",
+        "numeric:1-1",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 4379.03,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 4379.18
+    }
+  ],
+  "manifest": "4e6ae32fcb84c30ac99e6b900295bf7bbbd74a79e8c54072386f1b902d523981",
+  "source_sha256": "05932146f4dd63b072ac73a03210bc91946a2364cc68453d605d083479c7c04f"
+}
