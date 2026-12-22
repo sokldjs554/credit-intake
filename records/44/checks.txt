@@ -5,3 +5,9 @@ Two extractions, each with four PDF cases read twice. 4/8 baseline and 8/8 packe
 Reproducible ZIP matched byte for byte. Python 3.11 syntax and Windows launcher line endings checked. Rehearsal using tools/smoke44.py also matched.
 Local HTML markup loaded into Chromium at 1366x900 and 390x844 for both reports. 8 details toggled and 24 crops loaded per report at each width, no horizontal overflow.
 python -B -m pytest tests -q: 153 passed, 6 subtests, one anyio deprecation warning.
+
+Windows user report comparison-44-1797917618732436900.json (synthetic cases, 43.1 FP32).
+SHA-256 f7a8feaa038b8e99f33edf3e0c1aaa71c542aa22d07f5b6d911ca0f4558d796a
+tools/audit44.py checked the model identity, five source fingerprints, previous 43.1 FP32 outcomes, all 8 rows, controls and medians. No private model was uploaded.
+python -B -m pytest tests -q: 165 passed, 6 subtests, one anyio deprecation warning.
+Git copy uses LF. JSON values unchanged. SHA-256 a9c28e7c3c58d31e89e7b68a02a53c84283f2a5adcf09fcbb0b964d29eefcdbb

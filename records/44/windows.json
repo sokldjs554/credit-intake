@@ -1,0 +1,591 @@
+{
+  "version": "44.0",
+  "model_sha256": "765493bcb5ca34f43d48083eb487c63c2622ad075f88e3389ebff1e528f71023",
+  "surrogate": false,
+  "synthetic_only": true,
+  "runtime": {
+    "tesseract": "tesseract 5.5.4",
+    "ort": "1.23.2",
+    "torch": "2.2.2+cpu",
+    "os": "win32"
+  },
+  "receiver": "temporary-loopback",
+  "auto_registration": false,
+  "summary": {
+    "baseline": {
+      "passed": 4,
+      "held": 8,
+      "writes": 0,
+      "wrong_writes": 0,
+      "median_ms": 3373.0484500001694
+    },
+    "packet": {
+      "passed": 8,
+      "held": 4,
+      "writes": 4,
+      "wrong_writes": 0,
+      "median_ms": 3548.903799999607
+    }
+  },
+  "rows": [
+    {
+      "repeat": 1,
+      "key": "H07",
+      "analysis_ms": 3816.923399999723,
+      "baseline": {
+        "initial": "ready",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "confidence:1-1",
+          "confidence:4-1",
+          "confidence:5-1",
+          "confidence:10-1"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": false,
+        "total_ms": 3861.849599998095
+      },
+      "packet": {
+        "initial": "ready",
+        "proof": {
+          "eligible": true,
+          "reasons": [],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "ok"
+            },
+            {
+              "kind": 1,
+              "page": 4,
+              "status": "ok"
+            },
+            {
+              "kind": 2,
+              "page": 5,
+              "status": "ok"
+            },
+            {
+              "kind": 4,
+              "page": 10,
+              "status": "ok"
+            }
+          ]
+        },
+        "state": "ready",
+        "issues": [],
+        "quarantined": false,
+        "exact": true,
+        "split": true,
+        "classes": true,
+        "rows": 1,
+        "repeat_ok": true,
+        "passed": true,
+        "total_ms": 4153.348199999527
+      },
+      "controls": {
+        "blocked": {
+          "one_conflict": true,
+          "empty": true,
+          "wrong_page": true,
+          "wrong_label": true,
+          "base_split": true,
+          "cnn_split": true,
+          "changed_payload": true,
+          "old_revision": true,
+          "missing_number": true,
+          "duplicate_number": true,
+          "prior_hold": true,
+          "fake_quarantine": true
+        },
+        "common_error_undetected": true
+      }
+    },
+    {
+      "repeat": 1,
+      "key": "H02",
+      "analysis_ms": 4233.2177000007505,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "field:numeric:1-1",
+          "field:numeric:6-1",
+          "field:numeric:7-1",
+          "field:numeric:12-1"
+        ],
+        "quarantined": true,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": false,
+        "total_ms": 4233.416400000351
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": true,
+          "reasons": [],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "ok"
+            },
+            {
+              "kind": 1,
+              "page": 6,
+              "status": "ok"
+            },
+            {
+              "kind": 2,
+              "page": 7,
+              "status": "ok"
+            },
+            {
+              "kind": 4,
+              "page": 12,
+              "status": "ok"
+            }
+          ]
+        },
+        "state": "ready",
+        "issues": [],
+        "quarantined": true,
+        "exact": true,
+        "split": true,
+        "classes": true,
+        "rows": 1,
+        "repeat_ok": true,
+        "passed": true,
+        "total_ms": 4536.56950000186
+      }
+    },
+    {
+      "repeat": 1,
+      "key": "H06",
+      "analysis_ms": 1418.2467000009638,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "footer"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": false,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 1418.2758000006288
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": false,
+          "reasons": [
+            "prior_hold",
+            "coverage",
+            "composition",
+            "incomplete"
+          ],
+          "evidence": []
+        },
+        "state": "needs_review",
+        "issues": [
+          "footer",
+          "packet44:coverage",
+          "packet44:composition",
+          "packet44:incomplete"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": false,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 1418.292800000927
+      }
+    },
+    {
+      "repeat": 1,
+      "key": "N05",
+      "analysis_ms": 3376.2064000002283,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "numeric:1-1",
+          "numeric:4-1",
+          "numeric:5-1",
+          "numeric:10-1"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 3376.241200001459
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": false,
+          "reasons": [
+            "prior_hold",
+            "format",
+            "incomplete"
+          ],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "format"
+            },
+            {
+              "kind": 1,
+              "page": 4,
+              "status": "format"
+            },
+            {
+              "kind": 2,
+              "page": 5,
+              "status": "format"
+            },
+            {
+              "kind": 4,
+              "page": 10,
+              "status": "format"
+            }
+          ]
+        },
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "numeric:1-1",
+          "numeric:4-1",
+          "numeric:5-1",
+          "numeric:10-1",
+          "packet44:format",
+          "packet44:incomplete"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 3376.277299999856
+      }
+    },
+    {
+      "repeat": 2,
+      "key": "H07",
+      "analysis_ms": 3342.3359999997047,
+      "baseline": {
+        "initial": "ready",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "confidence:1-1",
+          "confidence:4-1",
+          "confidence:5-1",
+          "confidence:10-1"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": false,
+        "total_ms": 3342.3703000007663
+      },
+      "packet": {
+        "initial": "ready",
+        "proof": {
+          "eligible": true,
+          "reasons": [],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "ok"
+            },
+            {
+              "kind": 1,
+              "page": 4,
+              "status": "ok"
+            },
+            {
+              "kind": 2,
+              "page": 5,
+              "status": "ok"
+            },
+            {
+              "kind": 4,
+              "page": 10,
+              "status": "ok"
+            }
+          ]
+        },
+        "state": "ready",
+        "issues": [],
+        "quarantined": false,
+        "exact": true,
+        "split": true,
+        "classes": true,
+        "rows": 1,
+        "repeat_ok": true,
+        "passed": true,
+        "total_ms": 3721.5302999993582
+      },
+      "controls": {
+        "blocked": {
+          "one_conflict": true,
+          "empty": true,
+          "wrong_page": true,
+          "wrong_label": true,
+          "base_split": true,
+          "cnn_split": true,
+          "changed_payload": true,
+          "old_revision": true,
+          "missing_number": true,
+          "duplicate_number": true,
+          "prior_hold": true,
+          "fake_quarantine": true
+        },
+        "common_error_undetected": true
+      }
+    },
+    {
+      "repeat": 2,
+      "key": "H02",
+      "analysis_ms": 4174.98759999944,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "field:numeric:1-1",
+          "field:numeric:6-1",
+          "field:numeric:7-1",
+          "field:numeric:12-1"
+        ],
+        "quarantined": true,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": false,
+        "total_ms": 4175.1857999988715
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": true,
+          "reasons": [],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "ok"
+            },
+            {
+              "kind": 1,
+              "page": 6,
+              "status": "ok"
+            },
+            {
+              "kind": 2,
+              "page": 7,
+              "status": "ok"
+            },
+            {
+              "kind": 4,
+              "page": 12,
+              "status": "ok"
+            }
+          ]
+        },
+        "state": "ready",
+        "issues": [],
+        "quarantined": true,
+        "exact": true,
+        "split": true,
+        "classes": true,
+        "rows": 1,
+        "repeat_ok": true,
+        "passed": true,
+        "total_ms": 4476.707599998917
+      }
+    },
+    {
+      "repeat": 2,
+      "key": "H06",
+      "analysis_ms": 1410.8329999999114,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "footer"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": false,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 1410.87829999924
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": false,
+          "reasons": [
+            "prior_hold",
+            "coverage",
+            "composition",
+            "incomplete"
+          ],
+          "evidence": []
+        },
+        "state": "needs_review",
+        "issues": [
+          "footer",
+          "packet44:coverage",
+          "packet44:composition",
+          "packet44:incomplete"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": false,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 1410.8761999996204
+      }
+    },
+    {
+      "repeat": 2,
+      "key": "N05",
+      "analysis_ms": 3369.8234999992565,
+      "baseline": {
+        "initial": "needs_review",
+        "proof": null,
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "numeric:1-1",
+          "numeric:4-1",
+          "numeric:5-1",
+          "numeric:10-1"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 3369.8556999988796
+      },
+      "packet": {
+        "initial": "needs_review",
+        "proof": {
+          "eligible": false,
+          "reasons": [
+            "prior_hold",
+            "format",
+            "incomplete"
+          ],
+          "evidence": [
+            {
+              "kind": 0,
+              "page": 1,
+              "status": "format"
+            },
+            {
+              "kind": 1,
+              "page": 4,
+              "status": "format"
+            },
+            {
+              "kind": 2,
+              "page": 5,
+              "status": "format"
+            },
+            {
+              "kind": 4,
+              "page": 10,
+              "status": "format"
+            }
+          ]
+        },
+        "state": "needs_review",
+        "issues": [
+          "field:company",
+          "field:financial_id",
+          "field:account_id",
+          "numeric:1-1",
+          "numeric:4-1",
+          "numeric:5-1",
+          "numeric:10-1",
+          "packet44:format",
+          "packet44:incomplete"
+        ],
+        "quarantined": false,
+        "exact": null,
+        "split": true,
+        "classes": true,
+        "rows": 0,
+        "repeat_ok": false,
+        "passed": true,
+        "total_ms": 3369.8903000004066
+      }
+    }
+  ],
+  "controls_pass": true,
+  "regression_pass": true,
+  "source": {
+    "controls44.py": "f2956149ae6016b8ba60873649dee4124da355b2b43b4ebda574c268e496e35d",
+    "paired.py": "05932146f4dd63b072ac73a03210bc91946a2364cc68453d605d083479c7c04f",
+    "proof44.py": "4a79f028171acf36c440a2192236ed0d9b21e14d5f2b7dda84a281bebbcfc30f",
+    "report44.py": "d23b7c9d920cd0cf4c1996ba11a72d174e5990c13d81f7372611b5a72256364b",
+    "run44.py": "215e2f1a1aa33bb7f6bc19a48e18d36888134a6aacfeae8caf173d99ea3f6bbb"
+  }
+}
