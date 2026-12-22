@@ -1,0 +1,488 @@
+{
+  "packets": [
+    [
+      "V15",
+      "V16",
+      "V17",
+      "V10"
+    ],
+    [
+      "B15",
+      "C12",
+      "V25"
+    ],
+    [
+      "V29",
+      "G47",
+      "S21"
+    ],
+    [
+      "I0",
+      "I16",
+      "I2",
+      "I6"
+    ],
+    [
+      "I5",
+      "I8",
+      "V8"
+    ],
+    [
+      "C25",
+      "D6",
+      "V0"
+    ],
+    [
+      "S0",
+      "S1",
+      "T15"
+    ],
+    [
+      "T16",
+      "T17",
+      "S20"
+    ]
+  ],
+  "docs": {
+    "V15": {
+      "title": "모바일 인터넷뱅킹 이용신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "www.citibank.co.kr",
+      "url": "https://www.citibank.co.kr/download/cms/css/BANK_FORMS/m_banking_DE-A-392.pdf",
+      "sha256": "57da0f1dcedd885ab66c9867034a0b56a0f0579562c277c403ff306e9cea4db3",
+      "pixels": [
+        "54418d2dd3e86b5f5c66cad471bcb348f4cb64c07e4c05456f6be98527cf18b2",
+        "ed452bcca904147e9682362c5282f466d145ef2481d64d52204414564b00a7ce"
+      ],
+      "max_prior": 0.419175,
+      "copy": {},
+      "terms": []
+    },
+    "V16": {
+      "title": "CAT-i Pro 신청",
+      "kind": "application",
+      "pages": 4,
+      "host": "www.citibank.co.kr",
+      "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/DE-A-110_201408.PDF",
+      "sha256": "2a827cdb805249f2e0f44518153a32cba017828f02569ac958cfb43b960944c6",
+      "pixels": [
+        "6e47e48df0cd66de9fabd752f1a3bce6369ea5322f4a3f58b3064ca7aa65895d",
+        "d9807a17d76995f31a9531d563a7060814dbff920c9b3ea48c4eee08c2e29eb5",
+        "28678dae84d9920bd82a60c95c95c7cc83c6705336e2d3541b43a12e8a189ff5",
+        "e0fd17e9d051649e921cdfaa42b4ecbcf19a73e4de4e40607d4ea72249d4d0f6"
+      ],
+      "max_prior": 0.897532,
+      "copy": {
+        "3": 1
+      },
+      "terms": [
+        4
+      ]
+    },
+    "V17": {
+      "title": "외화송금·지급 신청",
+      "kind": "application",
+      "pages": 4,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/FX-A-102_201305.pdf",
+      "sha256": "1c2fb4b5e77e29c35ca19c3f8d818b1e4fa28bdc3878920e34ed2c2f0fb5d4f0",
+      "pixels": [
+        "0e1b672ea4702e597661be717e37b61fdc03a68cd717fdbb249eae812ca151c8",
+        "3440d6f9ae8f272359db35806837f83bf3b2b3970491a5f3b65762836e801ad7",
+        "73bee5f4b5bb332f60183de9a582a3d0a5fabdba321d9276ed6fb5135ec571c2",
+        "aca7e16b5d9e786d65bc4d4106cd25d792a4beada54b929942167f28bea4e18d"
+      ],
+      "max_prior": 0.487385,
+      "copy": {},
+      "terms": [
+        4
+      ]
+    },
+    "V10": {
+      "title": "위임장",
+      "kind": "other",
+      "pages": 1,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/Auto_Transfer_POA_201307.pdf",
+      "sha256": "3a27227dc597dc9f4064fe05644655c08b6583d66604effa0494e8796f3392f0",
+      "pixels": [
+        "8879274eeeb19d3ad28db649d374fcdca2a7725d790213da9e478599815086b4"
+      ],
+      "max_prior": 0.345936,
+      "copy": {},
+      "terms": []
+    },
+    "B15": {
+      "title": "서류제출 자동화 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20231116000000460002WF00003000000005.PDF?1762874570879",
+      "sha256": "959a116d050ad2f5ba7296d4f8409a5e72dc69b7f8d25548c1580364b4426eb2",
+      "pixels": [
+        "d781e174d3c7f2c95995efb4478bf2b51a966e6c74f03ddc77b4ca7ba8219460",
+        "7739f225a94980d5e15a6b2741a89b8153449ff8be97b9be45c15173e34dba3a"
+      ],
+      "max_prior": 0.439627,
+      "copy": {},
+      "terms": []
+    },
+    "C12": {
+      "title": "신탁형 계좌 가입 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20230407000000310005WF00001000000001.PDF",
+      "sha256": "88af07133e08c013c3ef0fa5c086fad0583af9ab59a95945b7f7cb10802d0fa0",
+      "pixels": [
+        "1d45bb4abcb224839a37c9ce828e9a02b58a091234b78d735c873c7f7060dd84",
+        "2b50df98c7cff724c76892d81eb48916b085c066e550b587449816f205356a48"
+      ],
+      "max_prior": 0.912316,
+      "copy": {},
+      "terms": []
+    },
+    "V25": {
+      "title": "환전서비스 약관",
+      "kind": "terms",
+      "pages": 4,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/yak/20191121083200000002LC00003000000029.PDF?1748964002335=",
+      "sha256": "2ba6815481942e231059ec87ea2dfca62518b68acf51c511443043a32e7eaac0",
+      "pixels": [
+        "d637834a280e667c80a880dc6b8d74ef98fd72e82022bdd69118b0c02a63a338",
+        "c04ee7c18c8023dfdb75a2975674e50fe8b60252566a683da1014443e1faf688",
+        "b84a64cd490427b4d56dbe2accfd53945417c10b60280afcd2983c791de84b7f",
+        "a0c0a83a4e495c0681e2ee2891f11e48938a2d239311058b9a7ea1e7ffc7468c"
+      ],
+      "max_prior": 0.442267,
+      "copy": {},
+      "terms": []
+    },
+    "V29": {
+      "title": "취소불능 화환신용장 발행 신청",
+      "kind": "application",
+      "pages": 3,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/biz/contents/forms/admin/92006041810120.pdf",
+      "sha256": "a838ccca739c60d90b92a24658798fe0a31ba08223f65de708b37d77467cb9ea",
+      "pixels": [
+        "53c6d0c947ff6ab39c81e4d6c24e501d19df92aaf248dd2f5d79d0bd07851fb6",
+        "81f595a89414ec913fe629c69300ee9549ad60a3ca8ae3085654c5e2671bfd65",
+        "c7b2a692fcf99c0ae034f7983bc377fb926e90d8636ac2a1a700db5873cbe003"
+      ],
+      "max_prior": 0.76533,
+      "copy": {
+        "3": 1
+      },
+      "terms": []
+    },
+    "G47": {
+      "title": "외화송금 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/950000003_form_20200713095648.pdf?1594602371892=",
+      "sha256": "f42d090dd31b910d8d63c52a48cf79d23837720d26aae12ac8226773987ffb2c",
+      "pixels": [
+        "c85a5e359342c0ecd43c94f07fe65f3aec2aa96905e99c24010e19541a5cbb1d",
+        "7b4e2787bab18c3f708e3ceb03a6734cbc5b685c1129145a73f0df23d5d018aa"
+      ],
+      "max_prior": 0.719755,
+      "copy": {
+        "2": 1
+      },
+      "terms": []
+    },
+    "S21": {
+      "title": "해외송금서비스 약관",
+      "kind": "terms",
+      "pages": 4,
+      "host": "img2.kbstar.com",
+      "url": "https://img2.kbstar.com/obj/ocommon/230428_kbwise_terms.pdf",
+      "sha256": "f9f73c1bdca2c1666ac5f893461ffa59de75b81e6d5ab840e3f1ce35ec8523f8",
+      "pixels": [
+        "31ccbca2bfe1a1300d3e74343dc8100daca7b338d75c1cca0af742b9e384f1e4",
+        "efd5b33d379e13316e31db2306c8a44128abbc965edea66a1826de26a3d6b17d",
+        "110156d6f96d958a21b190958275228a97f012b02f3e19ca2ae0c731781656a7",
+        "5edd246d7f05862a8d2d407021db49780facb7e6971530680332686cb6dac561"
+      ],
+      "max_prior": 0.361673,
+      "copy": {},
+      "terms": []
+    },
+    "I0": {
+      "title": "대출안심 특약 신청",
+      "kind": "application",
+      "pages": 1,
+      "host": "cardif.co.kr",
+      "url": "https://cardif.co.kr/cmsHtml/customer-center/HCWGI009M/%EB%8C%80%EC%B6%9C%EC%95%88%EC%8B%AC%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8A%B9%EC%95%BD%EC%8B%A0%EC%B2%AD%EC%84%9C_PDF.pdf",
+      "sha256": "b06581cc2bd2d36fe60d228b56ee92d051252566e19436ad874b760e175fcc99",
+      "pixels": [
+        "289c3b9a6d645508ff40e91f1ada58961ccf50586de9f936fa9817912963408a"
+      ],
+      "max_prior": 0.379034,
+      "copy": {},
+      "terms": []
+    },
+    "I16": {
+      "title": "계약변경 신청",
+      "kind": "application",
+      "pages": 2,
+      "host": "www.aia.co.kr",
+      "url": "https://www.aia.co.kr/content/dam/kr/ko/docs/customer/forms/pos-policychange/AIA_kr_Form028_202402.pdf",
+      "sha256": "e387ab2eaf0aeb9418421b2ed1fddc03b009caf79d7bfef2455c3d144b13410a",
+      "pixels": [
+        "ae37a3666dc8d345c47d3dc2e6394785dc04efd56c55a8243fef5f1200cfe435",
+        "6c0c28bdbb188c9ada8af161d9562af03e371debf4b98e74970d639be72f4df8"
+      ],
+      "max_prior": 0.383945,
+      "copy": {},
+      "terms": []
+    },
+    "I2": {
+      "title": "특약 대출기관 변경 신청",
+      "kind": "application",
+      "pages": 1,
+      "host": "cardif.co.kr",
+      "url": "https://cardif.co.kr/cmsHtml/customer-center/HCWGI009M/%EB%8C%80%EC%B6%9C%EC%95%88%EC%8B%AC%EC%84%9C%EB%B9%84%EC%8A%A4%ED%8A%B9%EC%95%BD_%EB%8C%80%EC%B6%9C%EA%B8%B0%EA%B4%80%EB%B3%80%EA%B2%BD%EC%8B%A0%EC%B2%AD%EC%84%9C_PDF.pdf",
+      "sha256": "5b8479061c5a86f68bf30a3b1f0d0450157b620338fa956c9b621ea42fb47874",
+      "pixels": [
+        "68c4d028354e8eae5983d3c63f699011012b2b6d330aaf4edd899d2ffb1f4d90"
+      ],
+      "max_prior": 0.569187,
+      "copy": {},
+      "terms": []
+    },
+    "I6": {
+      "title": "여행보험 청구서",
+      "kind": "other",
+      "pages": 2,
+      "host": "chubb.com",
+      "url": "https://chubb.com/kr-kr/_assets/documents/claims-form-travel-insurance-kr-may-2017.pdf",
+      "sha256": "2144ec73be57966c0020e5a9e5b73bbe01ffce56fefc3eea57e5b19dbe021558",
+      "pixels": [
+        "0153811cffd18561b5822b22512c22730f304e793ac514ff7cf432f7eb8ce9c0",
+        "adaa4ed1a60aa30043ca9ffb5e63969db34f53dd0d8cd37791f757ed0d8a79c1"
+      ],
+      "max_prior": 0.39417,
+      "copy": {},
+      "terms": []
+    },
+    "I5": {
+      "title": "치과보험 청구 서류",
+      "kind": "other",
+      "pages": 6,
+      "host": "chubb.com",
+      "url": "https://chubb.com/kr-kr/_assets/documents/claims-form-dental-insurance-july-2020.pdf.pdf",
+      "sha256": "a4cf795f3eda4f1b3cde671aa6b28fcea815d1fc7bf21e1beb5875991bfc3313",
+      "pixels": [
+        "f8021abc172445db0e3aeffb52a2dd880af8ae15748d7e61da11b1f2158ec201",
+        "0fca9fe4ed9351eb65dc871d321e9502f458424d027461de290e91c6e2da219d",
+        "912108f7b7f4787b0d6c5fa5e51143292ff9cf2d62cf4ffa2fc26341f8ca361e",
+        "01e76440fc9882863a835c7cafa2c9c35bf4534af4e9e436cce34228540630c8",
+        "6003763c170ded15f26ba469941b992dd85e8142652db316a619805a81da92b4",
+        "a4db4c7e297fabade65887f66905ac8d2de37f9f4c2ff7124e99c0b4b02100cd"
+      ],
+      "max_prior": 0.585979,
+      "copy": {},
+      "terms": []
+    },
+    "I8": {
+      "title": "보험금 청구 서류",
+      "kind": "other",
+      "pages": 4,
+      "host": "ga.lina.co.kr",
+      "url": "https://ga.lina.co.kr/help/gap/GA/plnrDlgtRcInsmClmb.pdf",
+      "sha256": "604e1fa5c69c079df005d42fc4ad0a89ee4ea8e83d707b5443ad91449e6f4a9b",
+      "pixels": [
+        "77f427c9fc4e528527de1a4ec2095aca483426c99842eb266d5abef8187890b6",
+        "e17e10bee2dfa21d49dcd0c7817edd4d8ad245eedc97c1de2e8b47c988b3833d",
+        "cc775c24d6954635ed8d9de24d8e8c2471a53f9ab8267c3a18d19886a1e739ff",
+        "80decf25602d18f753fa71769cd10ab87411187adc2a6ee140cec85350a887f3"
+      ],
+      "max_prior": 0.675966,
+      "copy": {},
+      "terms": []
+    },
+    "V8": {
+      "title": "금리인하 요구권 안내",
+      "kind": "other",
+      "pages": 2,
+      "host": "hsbc.co.kr",
+      "url": "https://hsbc.co.kr/-/media/media/korea/pdf/ask-for-lower-interest-rate-kr.pdf",
+      "sha256": "8e6df7c89d767c984644091a87e830cfd8f5c231825040fea9ad3bc0258b3729",
+      "pixels": [
+        "eb2063a84099f7af600e258a36dff6f37b96ac45e51c5ab01109ea7703f59232",
+        "e79203fd0dd370c02191c83d28a8a85d0a185072d32ed0d8c064bb3d46a870ba"
+      ],
+      "max_prior": 0.407937,
+      "copy": {},
+      "terms": []
+    },
+    "C25": {
+      "title": "법인카드 회원약관",
+      "kind": "terms",
+      "pages": 2,
+      "host": "image.lottecard.co.kr",
+      "url": "https://image.lottecard.co.kr/webapp/file/corp_revise_terms_20220302.pdf",
+      "sha256": "f302cdeb4515dc05c2567221092966110c8a4e7ebeca5d42770f6c1bdcf28dc9",
+      "pixels": [
+        "3f78cb9d51a26aed3d215a8e4a9a4ccc95173fa8c9569d390b09a1a348e163a8",
+        "5cb754532aeab196cf2fea08bf7f1f17e11fa45a4cc26a46b17878e8fe2d2e55"
+      ],
+      "max_prior": 0.579467,
+      "copy": {},
+      "terms": []
+    },
+    "D6": {
+      "title": "자동차 운용리스 약정서",
+      "kind": "other",
+      "pages": 8,
+      "host": "mercedes-benz-financial.co.kr",
+      "url": "https://mercedes-benz-financial.co.kr/wp-content/uploads/2024/10/240926_New_OL_Package-2.pdf",
+      "sha256": "3da91cbf32d69d82eb0dd4669347366310b4737266c823c20ae3d570328c078b",
+      "pixels": [
+        "ec3e5d5c454552845b0cab8b2a52be9dd19490f26236b933fe1568c2abe92282",
+        "802cdd0d5fa53fe661568296d063dbdc4bbaf7ac535a10de2faae3751f1e1e6d",
+        "21812e402c8e65b0c449a2605ea822cee959fbecf312a09ebb6f6af8b4969600",
+        "3127066378fd81a9316a06fce12f8938faf3445a8bbade88943f0edf4383e02c",
+        "7fd47668ebe107c565f3f2a856b581f71236652cab90ea9b93460b35a49007af",
+        "122361775a1196ee2f96eb2ef362cbe8e691ea6bda4979d6ad9e657ae2b78815",
+        "68d98bd61f31d4d079d789eae855dcb74d3050faa9b6a5e81f7d82f13157b2dd",
+        "027a0da0528533028bd7d370755ad27a8d62e9721ee724167fbc745d7a15aca5"
+      ],
+      "max_prior": 0.880337,
+      "copy": {},
+      "terms": [
+        3,
+        5,
+        7
+      ]
+    },
+    "V0": {
+      "title": "계좌이동 서비스 약관",
+      "kind": "terms",
+      "pages": 2,
+      "host": "epostbank.go.kr",
+      "url": "https://epostbank.go.kr/cms/docimg/i-board/terms/2026/06/%EA%B3%84%EC%A2%8C%EC%9D%B4%EB%8F%99%EC%84%9C%EB%B9%84%EC%8A%A4_%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80(260715).pdf",
+      "sha256": "16e07a596e4b8b7084107d666a7628e19a0cb1a2dd5a0a9e0fff9bb6c0712bca",
+      "pixels": [
+        "545864a236a7d67611908e99a0f2d11ed81e31607ba0a6c78c1fae77f5cbd988",
+        "75d386ae95abaeb2faf9ab476d2b884e9733f86c320b641aec2be072b634fa96"
+      ],
+      "max_prior": 0.352676,
+      "copy": {},
+      "terms": []
+    },
+    "S0": {
+      "title": "전자금융거래 이용약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "www.standardchartered.co.kr",
+      "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/201710_el_agree.pdf",
+      "sha256": "f18ab3800f5c2c18fe11178782a38de27a70c18ec97cd04e124d75e731eedb8a",
+      "pixels": [
+        "8d98f8284123e754ff74996c00ed84755ad5ae4e6dc1ac0c5dfed4a8a12ec489",
+        "8735f007fee878cf3edcc2993530f667ea01067b0a3be30c6e233aaaa9476e6f",
+        "960e972ee04ad068c7002ab7cf046631fc2d195ff35e23d8e9fe63a883aedf81",
+        "d20979ffd76dddcaf8d643828c7b5125bf10ca2d5115ced812e42e4e95907c95",
+        "90968f2e4543dec019b1641b4948e353cbb1f95175538eca35fafb3e32b2a58d"
+      ],
+      "max_prior": 0.418103,
+      "copy": {},
+      "terms": []
+    },
+    "S1": {
+      "title": "계좌통합관리 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "www.standardchartered.co.kr",
+      "url": "https://www.standardchartered.co.kr/hp/cms/hp/pdf/a_general_account_210430.pdf",
+      "sha256": "4c6759d534c3d71b724df2f6649ca1c7642d423c1d3eef2dc746c5120c960b4b",
+      "pixels": [
+        "a1b7a80b5e7beea36ce20289a2aa6ec2b660b1f99cc2ba4f177a4da2e58ee1a8",
+        "181ffdaea0cade0d22cf58bfb8b906c15def52210570f9b9339050e4509c6454",
+        "39d23492eef72f2c82ae3a29627e0949fd6867077506fd58ae49452964cd9ca2",
+        "489bfdd174d3d208608a0ccd95c7d4fd8ba45489a116ce1e6219a2055e159d50",
+        "403b1922f99dc9a3aee08b6397034609bdc4f2417e9295ff7ac3ec594638750f"
+      ],
+      "max_prior": 0.392378,
+      "copy": {},
+      "terms": []
+    },
+    "T15": {
+      "title": "주식·ETF 적립식 매수약관",
+      "kind": "terms",
+      "pages": 6,
+      "host": "fdata.kbsec.com",
+      "url": "https://fdata.kbsec.com/agree/product62.pdf",
+      "sha256": "d7134d9e6b83c6de952537eda02ed1224be0cbc97f9910339ad41e1ee582ecd3",
+      "pixels": [
+        "f18705b2097a0d3881134ad36f1386a32c17fab209c9642a89a92e6dac5284d0",
+        "ba547c17131068920763e2e2f4d1e62911a63ef5a94240db2af8fc7044fe62f1",
+        "e46af555817e1b8c1b415b158217db2cd28346b7e677320600837e9c020bc64f",
+        "fe0c5ad2730dae1b2612846e7506f4b918a280ecee809128aadfaebce691edf0",
+        "9b528a4a10a0b55a3ec6373eca79f660924256b26cf65006b5f312b43e45fd2f",
+        "40c14be310890b8692341f6c30fc18571138d110907f99f6914b1f90754f938e"
+      ],
+      "max_prior": 0.405518,
+      "copy": {},
+      "terms": []
+    },
+    "T16": {
+      "title": "상속 명의변경 작성 예시",
+      "kind": "example",
+      "pages": 4,
+      "host": "download.kiwoom.com",
+      "url": "https://download.kiwoom.com/online/service/Inherit_Sample.pdf",
+      "sha256": "b9e124bb35a272b83e69a3845c7dceeb0e7b312f4803788a8bcd26cf999347fb",
+      "pixels": [
+        "50df0de07175456b3a15fe5a764b80a9066178876b1d30be634c24078d5a32b1",
+        "da785c730701d462148e7ef7d8c25bc6d8bd14748724a3930af03863bb65b06d",
+        "bc2944e904e2a33df78af59ede107877b6023c0f81b3a66cc8e3b18e2e2f0180",
+        "983a4a2e5d79c11d021dab47cea489deca998b7bd8cead59a42bbede3c73fea8"
+      ],
+      "max_prior": 0.451459,
+      "copy": {},
+      "terms": []
+    },
+    "T17": {
+      "title": "주식 적립식 자동주문 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "download.kiwoom.com",
+      "url": "https://download.kiwoom.com/web/stkAuto.pdf",
+      "sha256": "efe93ccd7727538627980d1021d04e27ba1ed8adb7a0985a27497418c295e245",
+      "pixels": [
+        "a9e64bc86df09f8e617250b1676278d47293fa32cae79f4045d76e7c728baefe",
+        "e80821f8bf18f399825fc4d0d4024d613c34f9e02119718dfaab828563b77a09",
+        "6d401fd0d1d463f78d5f5941b24563cacfe8aa0cbaf730c4685d4664c830f9aa",
+        "7aac6904f400ca82728795d02436e34708712a9f53b9ac35918b590223ab40fa",
+        "0dcfd26b7f342b1d57899ae56cdb774d71c67fa92e974c8d43126d720b9f71da"
+      ],
+      "max_prior": 0.460078,
+      "copy": {},
+      "terms": []
+    },
+    "S20": {
+      "title": "계좌종합관리 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "img2.kbstar.com",
+      "url": "http://img2.kbstar.com/obj/ocommon/260430_intraservicetable_full.pdf",
+      "sha256": "60bdea10c368a9c76faa29fb234a68b840ecd601b806c5389bcc441e7b73ea95",
+      "pixels": [
+        "31c54c6a467e9f3fb94ac0b8459f2f6c7dab5e3c7066dc863f5d97aedb24bfeb",
+        "6478fed66b8d8186e2ba8d8de78cc5a42bd6828e0a53c39d42f6f2707b494674",
+        "b452da613c3ae1ac7f13a8541b42bfd0d1f33e29187c0ea20a76819c2f4fcc22",
+        "e3b77f3426cc51034a7bbb6ea6c81c160479a55441703db6015975732d820388",
+        "a5f17bb25b09a4ad81f3221cfcdf7225d724f54dbf34cea848839a582965764d"
+      ],
+      "max_prior": 0.535534,
+      "copy": {},
+      "terms": []
+    }
+  }
+}
