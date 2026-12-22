@@ -8,7 +8,13 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
-## 현재 검토본 41 · 기업번호를 다시 읽어 등록을 차단하는 조건
+## 41.1 사용자 재현 결과
+
+[사용자 실행 후 판정](docs/review41.md) · [집계 검산](tools/verify_diagnostic.py)
+
+개인 실행 환경의 집계는 제외했다. 합성 데이터의 조건과 검산 명령은 단계별 기록을 참고한다.
+
+## 검토본 41 · 기업번호를 다시 읽어 등록을 차단하는 조건
 
 [분석과 실행](docs/review41.md) · [검수 코드](serving/crosscheck.py) · [회귀 검사](tests/test_review41.py) · [직접 구현한 ViT](experiments/credit40/practice/my_vit.py) · [신뢰도 보정](experiments/credit40/risk40.py) · [ONNX 비교](experiments/credit40/engine40.py)
 
