@@ -1,0 +1,795 @@
+{
+ "pages": 455,
+ "docs": 134,
+ "counts": {
+  "inside": 321,
+  "same_host": 809,
+  "other_host": 938
+ },
+ "shape": [
+  4136,
+  91
+ ],
+ "models": [
+  {
+   "seed": 56,
+   "loss": [
+    [
+     1,
+     0.6658558
+    ],
+    [
+     20,
+     0.1957704
+    ],
+    [
+     40,
+     0.1141718
+    ],
+    [
+     60,
+     0.0756614
+    ],
+    [
+     80,
+     0.0545496
+    ]
+   ],
+   "digest": "89f3d981c53afa9ab8a29ad1ddabdf0ef07cb0cee1a452a912342a12b87a4d75",
+   "parameters": 2977
+  },
+  {
+   "seed": 156,
+   "loss": [
+    [
+     1,
+     0.6806312
+    ],
+    [
+     20,
+     0.1975056
+    ],
+    [
+     40,
+     0.1192246
+    ],
+    [
+     60,
+     0.0818379
+    ],
+    [
+     80,
+     0.0585113
+    ]
+   ],
+   "digest": "b160c4f7753fece831cd9312522b8853cebb3642235600e2984dba14e35665ac",
+   "parameters": 2977
+  },
+  {
+   "seed": 256,
+   "loss": [
+    [
+     1,
+     0.6621488
+    ],
+    [
+     20,
+     0.2029162
+    ],
+    [
+     40,
+     0.1223005
+    ],
+    [
+     60,
+     0.0796949
+    ],
+    [
+     80,
+     0.0562551
+    ]
+   ],
+   "digest": "928a53edbf151feb8cd5d0af9f5ea2d3f1fbfee6e085c94b470cc15ccb849b7d",
+   "parameters": 2977
+  }
+ ],
+ "dev": [
+  {
+   "packet": 1,
+   "scores": [
+    0.955654,
+    0.999115,
+    0.99484,
+    0.999853,
+    0.016797,
+    0.990688,
+    0.008107,
+    0.997329,
+    0.495155,
+    0.848467
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "distinct_title",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "supporting_material",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "original_and_counterpart",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "terms_after_copy",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "unrelated_opening",
+     "review": true,
+     "flags": [
+      "override",
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "consent",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "original_and_counterpart",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "attachment",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "standalone_title",
+     "review": true,
+     "flags": [
+      "context_change",
+      "proposed_start"
+     ]
+    }
+   ]
+  },
+  {
+   "packet": 2,
+   "scores": [
+    0.005552,
+    1.0,
+    0.0,
+    0.999973,
+    0.001134,
+    2e-06,
+    0.0
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "possible_title"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "form_start",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "ordered_pages",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "weak_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": true,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 3,
+   "scores": [
+    0.011599,
+    0.001317,
+    0.652913,
+    0.002825,
+    0.983631,
+    0.000158,
+    0.066755,
+    2e-05
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "image_pair"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "image_pair"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "possible_title",
+      "ocr_header",
+      "image_pair"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "possible_title",
+      "ocr_header",
+      "image_pair"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "weak_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "weak_terms",
+     "review": true,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 4,
+   "scores": [
+    0.460982,
+    0.014499,
+    0.842642,
+    0.762388,
+    0.000243
+   ],
+   "before": [
+    {
+     "split": 1,
+     "reason": "distinct_title",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "shared_code",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "distinct_title",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "distinct_title",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "related_title",
+     "review": true,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 5,
+   "scores": [
+    0.11414,
+    0.000467,
+    1e-06,
+    0.064075,
+    0.000128,
+    0.99963,
+    2e-06,
+    0.0,
+    0.0,
+    0.997555,
+    1e-05
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "running_bands",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "consent",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "repeated_title",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "form_start",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "ordered_pages",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "ordered_pages",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "ordered_pages",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 6,
+   "scores": [
+    0.046641,
+    0.999805,
+    0.0,
+    0.001927,
+    0.0,
+    0.000828,
+    0.0,
+    0.001096,
+    0.0,
+    0.999477,
+    0.000147
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "new_contract",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "shared_series",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "shared_series",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "shared_series",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "shared_series",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "separate_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 7,
+   "scores": [
+    2.5e-05,
+    1.5e-05,
+    0.001833,
+    0.0,
+    0.998969,
+    1.2e-05,
+    1.9e-05,
+    4e-06,
+    0.0,
+    0.983123,
+    0.021456,
+    0.012193,
+    0.002536,
+    0.005187,
+    0.001261
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "continued_folio",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "continued_folio",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "continued_folio",
+     "review": true,
+     "flags": [
+      "context_change"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": true,
+     "flags": [
+      "possible_title"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "dated_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "packet": 8,
+   "scores": [
+    0.088901,
+    0.020838,
+    0.561508,
+    0.991022,
+    3e-06,
+    0.00323,
+    0.0,
+    2e-06,
+    0.998962,
+    0.029412,
+    5.6e-05,
+    6.8e-05,
+    0.026275
+   ],
+   "before": [
+    {
+     "split": 0,
+     "reason": "data_consent_attachment",
+     "review": true,
+     "flags": [
+      "override",
+      "image_pair"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "ocr_header",
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "visual107",
+     "review": true,
+     "flags": [
+      "ocr_header",
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 1,
+     "reason": "weak_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "visual_reset",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": true,
+     "flags": []
+    },
+    {
+     "split": 1,
+     "reason": "weak_terms",
+     "review": true,
+     "flags": [
+      "proposed_start"
+     ]
+    },
+    {
+     "split": 0,
+     "reason": "article_text",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "visual107",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": false,
+     "flags": []
+    },
+    {
+     "split": 0,
+     "reason": "body",
+     "review": true,
+     "flags": [
+      "possible_title"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+legacy FileExistsError reproduced
+기존 PDF 재사용 · 16쪽 · 구조 검사만 완료 · 다운로드 없음
+기존 PDF 재사용 · 16쪽 · 구조 검사만 완료 · 다운로드 없음
+기존 PDF 재사용 · 16쪽 · 구조 검사만 완료 · 다운로드 없음
+same bytes, answer reuse OK
