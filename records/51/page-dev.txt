@@ -1,0 +1,6 @@
+method 0 threshold 0.4 TP FP FN exact 24 12 0 6
+method 0 threshold 0.5 TP FP FN exact 15 6 9 2
+method 0 threshold 0.6 TP FP FN exact 2 2 22 0
+method 1 threshold 0.4 TP FP FN exact 24 14 0 6
+method 1 threshold 0.5 TP FP FN exact 17 6 7 2
+method 1 threshold 0.6 TP FP FN exact 3 2 21 0
