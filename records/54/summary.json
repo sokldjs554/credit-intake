@@ -1,0 +1,3073 @@
+{
+ "original": {
+  "before": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 17,
+   "multi": 8,
+   "multi_exact": 4,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 0,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 0,
+   "tp": 15,
+   "fp": 12,
+   "fn": 3,
+   "exact_packet": 3,
+   "review": 33,
+   "found": 9,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.66667,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 3,
+     "multi": 4,
+     "multi_ok": 2
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17",
+      "V10"
+     ],
+     "extra": [
+      4,
+      5,
+      9
+     ],
+     "missed": [
+      7,
+      11
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "V29",
+      "G47"
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      2,
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "T16",
+      "T17"
+     ],
+     "extra": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 6,
+   "silent_misses": 2,
+   "review_total": 80
+  },
+  "after": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 17,
+   "multi": 8,
+   "multi_exact": 4,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 0,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 0,
+   "tp": 16,
+   "fp": 11,
+   "fn": 2,
+   "exact_packet": 3,
+   "review": 37,
+   "found": 9,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.71111,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 3,
+     "multi": 4,
+     "multi_ok": 2
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17",
+      "V10"
+     ],
+     "extra": [
+      4,
+      5,
+      9
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "V29",
+      "G47"
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      2,
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "T16",
+      "T17"
+     ],
+     "extra": [
+      3,
+      4,
+      7
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 4,
+   "silent_misses": 0,
+   "review_total": 80
+  },
+  "checks": {
+   "more_multi": false,
+   "exact_docs": true,
+   "linked": true,
+   "fn": true,
+   "fp": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": false,
+  "extra_ocr_pages": 9
+ },
+ "reordered": {
+  "before": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 19,
+   "multi": 8,
+   "multi_exact": 6,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 0,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 2,
+   "tp": 16,
+   "fp": 12,
+   "fn": 2,
+   "exact_packet": 4,
+   "review": 34,
+   "found": 9,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.69565,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 5,
+     "multi": 4,
+     "multi_ok": 4
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17",
+      "V10"
+     ],
+     "extra": [
+      2,
+      3,
+      7
+     ],
+     "missed": [
+      5,
+      9
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      8,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      13,
+      14,
+      15
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "T17",
+      "T16"
+     ],
+     "extra": [
+      3,
+      12,
+      13,
+      14
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 5,
+   "silent_misses": 1,
+   "review_total": 80
+  },
+  "after": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 19,
+   "multi": 8,
+   "multi_exact": 6,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 0,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 2,
+   "tp": 17,
+   "fp": 11,
+   "fn": 1,
+   "exact_packet": 4,
+   "review": 36,
+   "found": 8,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.73913,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 5,
+     "multi": 4,
+     "multi_ok": 4
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17",
+      "V10"
+     ],
+     "extra": [
+      2,
+      3,
+      7
+     ],
+     "missed": [
+      9
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      8,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      13,
+      14,
+      15
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "T17",
+      "T16"
+     ],
+     "extra": [
+      3,
+      13,
+      14
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 4,
+   "silent_misses": 0,
+   "review_total": 80
+  },
+  "checks": {
+   "more_multi": false,
+   "exact_docs": true,
+   "linked": true,
+   "fn": true,
+   "fp": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": false,
+  "extra_ocr_pages": 9
+ },
+ "jpeg": {
+  "before": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 16,
+   "multi": 8,
+   "multi_exact": 4,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 1,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 0,
+   "tp": 16,
+   "fp": 10,
+   "fn": 2,
+   "exact_packet": 1,
+   "review": 29,
+   "found": 7,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.72727,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 3,
+     "multi": 4,
+     "multi_ok": 2
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 0
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 0
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "V29",
+      "G47"
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [
+      "I6"
+     ],
+     "extra": [
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      2,
+      5,
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "D6"
+     ],
+     "extra": [
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "T16",
+      "T17"
+     ],
+     "extra": [
+      4,
+      7
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 5,
+   "silent_misses": 1,
+   "review_total": 80
+  },
+  "after": {
+   "pages": 88,
+   "packets": 8,
+   "docs": 26,
+   "exact_docs": 20,
+   "multi": 8,
+   "multi_exact": 6,
+   "multi_uncut": 6,
+   "attached": 5,
+   "cut_terms": 0,
+   "copies": 3,
+   "cut_copy": 1,
+   "linked": 2,
+   "copy_exact_packet_doc": 2,
+   "tp": 17,
+   "fp": 8,
+   "fn": 1,
+   "exact_packet": 4,
+   "review": 43,
+   "found": 9,
+   "separate": 7,
+   "merged_terms": 0,
+   "f1": 0.7907,
+   "hosts": {
+    "www.citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "citibank.co.kr": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "img.shinhan.com": {
+     "docs": 5,
+     "ok": 5,
+     "multi": 4,
+     "multi_ok": 4
+    },
+    "img2.kbstar.com": {
+     "docs": 2,
+     "ok": 2
+    },
+    "cardif.co.kr": {
+     "docs": 2,
+     "ok": 2
+    },
+    "www.aia.co.kr": {
+     "docs": 1,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1
+    },
+    "ga.lina.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "hsbc.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "image.lottecard.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "mercedes-benz-financial.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "epostbank.go.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.standardchartered.co.kr": {
+     "docs": 2,
+     "ok": 1
+    },
+    "fdata.kbsec.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "download.kiwoom.com": {
+     "docs": 2,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "V16",
+      "V17"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "I5"
+     ],
+     "extra": [
+      2,
+      5,
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       16
+      ]
+     ],
+     "failed": [
+      "S0"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "T16",
+      "T17"
+     ],
+     "extra": [
+      4,
+      7
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 80
+  },
+  "checks": {
+   "more_multi": true,
+   "exact_docs": true,
+   "linked": true,
+   "fn": true,
+   "fp": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "extra_ocr_pages": 88
+ },
+ "repeated": 8,
+ "dev": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 25,
+   "multi": 15,
+   "multi_exact": 12,
+   "multi_uncut": 13,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 11,
+   "tp": 21,
+   "fp": 6,
+   "fn": 3,
+   "exact_packet": 6,
+   "review": 70,
+   "found": 7,
+   "attached": 9,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 2,
+   "f1": 0.82353,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 21,
+     "multi": 15,
+     "multi_ok": 12
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       17
+      ]
+     ],
+     "failed": [
+      "F21",
+      "F33"
+     ],
+     "extra": [],
+     "missed": [
+      8
+     ]
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B29"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 2,
+   "silent_misses": 0,
+   "review_total": 154
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 37,
+   "multi": 15,
+   "multi_exact": 15,
+   "multi_uncut": 15,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 12,
+   "tp": 24,
+   "fp": 0,
+   "fn": 0,
+   "exact_packet": 13,
+   "review": 76,
+   "found": 0,
+   "attached": 9,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 1.0,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 28,
+     "multi": 15,
+     "multi_ok": 15
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 5
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 3
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 154
+  },
+  "checks": {
+   "more_multi": true,
+   "exact_docs": true,
+   "linked": true,
+   "fn": true,
+   "fp": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "extra_ocr_pages": 6
+ },
+ "dev2": {
+  "before": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 11,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 9,
+   "fp": 4,
+   "fn": 1,
+   "exact_packet": 2,
+   "review": 23,
+   "found": 4,
+   "separate": 4,
+   "merged_terms": 0,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "f1": 0.78261,
+   "hosts": {
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 2,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1"
+     ],
+     "extra": [],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       13
+      ],
+      [
+       14,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      9,
+      10,
+      11
+     ],
+     "missed": []
+    }
+   ],
+   "unflagged": 1,
+   "silent_misses": 1,
+   "review_total": 64
+  },
+  "after": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 15,
+   "multi": 3,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "tp": 10,
+   "fp": 0,
+   "fn": 0,
+   "exact_packet": 5,
+   "review": 29,
+   "found": 0,
+   "separate": 4,
+   "merged_terms": 0,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "f1": 1.0,
+   "hosts": {
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 3,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 3
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 2,
+     "multi": 2,
+     "multi_ok": 2
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 2
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       13
+      ],
+      [
+       14,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ],
+   "unflagged": 0,
+   "silent_misses": 0,
+   "review_total": 64
+  },
+  "checks": {
+   "more_multi": true,
+   "exact_docs": true,
+   "linked": true,
+   "fn": true,
+   "fp": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "unflagged": true
+  },
+  "all_errors_flagged": true,
+  "extra_ocr_pages": 0
+ }
+}
