@@ -52,7 +52,7 @@ def compare(pages,index,heads,cache):
         cache.update(zip(pending,pool.map(previous_page,pending.values())))
     tokens,counters=zip(*(cache[h] for h in keys))
     visual=index.score(images)[1:]
-    old=[choose(s,t,l,r) for s,t,l,r in zip(visual,tokens[1:],counters,counters[1:],strict=True)]
+    old=[choose(s,t,l,r) for s,t,l,r in zip(visual,tokens[1:],counters[:-1],counters[1:],strict=True)]
     pred,probs=predict(index,heads,images)
     pred['combined']=[x[0] for x in old]
     pred['visual']=[int(s>=.5) for s in visual]
