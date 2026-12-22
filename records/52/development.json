@@ -1,0 +1,1536 @@
+{
+ "original": {
+  "pair71": {
+   "packets": 12,
+   "exact": 4,
+   "tp": 23,
+   "fp": 16,
+   "fn": 1,
+   "pages": 81,
+   "docs": 36,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 25,
+   "multi": 11,
+   "multi_exact": 4,
+   "multi_uncut": 4,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "f1": 0.73016,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ]
+     ],
+     "extra": [
+      3,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [
+      3,
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [
+      4,
+      7,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "pair107": {
+   "packets": 12,
+   "exact": 3,
+   "tp": 22,
+   "fp": 16,
+   "fn": 2,
+   "pages": 81,
+   "docs": 36,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 24,
+   "multi": 11,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "f1": 0.70968,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ]
+     ],
+     "extra": [
+      3,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "extra": [
+      5
+     ],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [
+      4,
+      7,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    }
+   ]
+  },
+  "pair143": {
+   "packets": 12,
+   "exact": 4,
+   "tp": 20,
+   "fp": 6,
+   "fn": 4,
+   "pages": 81,
+   "docs": 36,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 24,
+   "multi": 11,
+   "multi_exact": 6,
+   "multi_uncut": 7,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "f1": 0.8,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    }
+   ]
+  },
+  "ocr_only": {
+   "packets": 12,
+   "exact": 3,
+   "tp": 20,
+   "fp": 9,
+   "fn": 4,
+   "pages": 81,
+   "docs": 36,
+   "flagged": 22,
+   "flagged_errors": 12,
+   "ranges": 23,
+   "multi": 11,
+   "multi_exact": 4,
+   "multi_uncut": 6,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "f1": 0.75472,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "extra": [
+      2,
+      3,
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      7
+     ]
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "context": {
+   "packets": 12,
+   "exact": 12,
+   "tp": 24,
+   "fp": 0,
+   "fn": 0,
+   "pages": 81,
+   "docs": 36,
+   "flagged": 25,
+   "flagged_errors": 0,
+   "ranges": 36,
+   "multi": 11,
+   "multi_exact": 11,
+   "multi_uncut": 11,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "f1": 1.0,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": true,
+   "fewer_false_cuts": false,
+   "misses_not_increased": true
+  }
+ }
+}

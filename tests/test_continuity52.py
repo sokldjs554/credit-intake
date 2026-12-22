@@ -52,3 +52,38 @@ def test_ocr():
 def test_bad(scores):
     with pytest.raises(ValueError):
         segment([describe("", "")] * 2, scores)
+
+
+def test_two_sided():
+    from audit52 import score
+
+    spec = dict(
+        packets=[["a", "b", "c"]],
+        docs={
+            k: dict(
+                title="신청서", kind="application", pages=n, roles={"2": "terms"} if n == 2 else {}
+            )
+            for k, n in zip("abc", [1, 2, 1])
+        },
+    )
+
+    def metrics(v):
+        return score(spec, dict(packet=1, shift=0, scores={"pair107": v}), "pair107")[0]
+
+    assert metrics([1, 0, 1])["multi_exact"] == 1
+    assert metrics([1, 1, 1])["terms_fp"] == 1
+    for votes in ([0, 0, 1], [1, 0, 0], [1, 1, 1]):
+        assert metrics(votes)["multi_exact"] == 0
+    with pytest.raises(ValueError):
+        metrics([1, 1])
+
+
+def test_single_page_and_limits(monkeypatch):
+    from stage52 import review
+
+    monkeypatch.setattr(review, "infer", lambda *_: dict(scores={"pair107": []}, context=[]))
+    result = review.review(None, None, b"%PDF-")
+    assert result["proposed_ranges"] == [[1, 1]]
+    assert result["registration"] is False
+    with pytest.raises(ValueError):
+        review.review(None, None, b"")

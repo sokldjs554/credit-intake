@@ -1,0 +1,628 @@
+{
+ "packets": [
+  [
+   "P10854",
+   "P10544",
+   "P10543",
+   "P10542"
+  ],
+  [
+   "P9730",
+   "P9601",
+   "P11191"
+  ],
+  [
+   "P6772",
+   "P7175",
+   "P8608",
+   "P8607"
+  ],
+  [
+   "P7727",
+   "P9990",
+   "P8332"
+  ],
+  [
+   "P10388",
+   "P10250",
+   "P8110"
+  ],
+  [
+   "P11354",
+   "P9566",
+   "P10248",
+   "P10249"
+  ],
+  [
+   "H038",
+   "H005",
+   "H016",
+   "H039"
+  ],
+  [
+   "H008",
+   "H009"
+  ],
+  [
+   "H025",
+   "H026",
+   "H052",
+   "H056"
+  ],
+  [
+   "H033",
+   "H034",
+   "H049",
+   "I000"
+  ],
+  [
+   "C4",
+   "C100",
+   "C101"
+  ],
+  [
+   "C99",
+   "A148",
+   "A153"
+  ]
+ ],
+ "docs": {
+  "P10854": {
+   "title": "정보변경신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10854",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "9ba86106b4a4967e3381421dc2f1d10f59aad16ae0f17bcca3dd421e2bd8347e"
+   ],
+   "sha256": "1e89ecfaf198ad33742c6c808c60073d3da5557e71f5390de5c2ebd71cbc4fc3",
+   "vs478": 0.354014
+  },
+  "P10544": {
+   "title": "자료열람 요청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10544",
+   "pages": 2,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "a97a76e711728bef5237ba2358b6edc546e152a5b16b0120b5a13cbd444d071b",
+    "480a6e6957a3c4e060537d1cc33c9f5431f6cc42389dafac9ee551c5f8e67e89"
+   ],
+   "sha256": "d198eaa6096b8e3ac1b70fd19d88c89ce06b9038200ab03032d39b13def50a13",
+   "vs478": 0.449615
+  },
+  "P10543": {
+   "title": "청약 철회 요청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10543",
+   "pages": 1,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "1e35e29a9a20b1ce32435615b118a9699f8a1849af8de6fe7742af6780e1028f"
+   ],
+   "sha256": "ee85dcaeecac36c7124fab7205024d14c96325baca5f5531c6be225b080bb56f",
+   "vs478": 0.316831
+  },
+  "P10542": {
+   "title": "위법계약 해지 요구서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10542",
+   "pages": 1,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "bb2dc81d3cb7f4ede05778f5726ebbbd83df221fcbed15a7e1c9b5ce47b260c7"
+   ],
+   "sha256": "1ac4abfe7d55dd87253ef7916a144054dab49ab2afa04a7afb6f697fb37c4da8",
+   "vs478": 0.399831
+  },
+  "P9730": {
+   "title": "본인계좌 일괄지급정지[해제] 신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=9730",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "cba33d3f4b11cae23b7279cbfc821576b9d67981273e24b9231e33f82f9d0e76"
+   ],
+   "sha256": "4c0ef557e7a046a240d587cfdab5fb2db50e1b4ee8bb6d0b04fee6240de048bd",
+   "vs478": 0.334692
+  },
+  "P9601": {
+   "title": "질권 설정(해지)신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=9601",
+   "pages": 3,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "9efe8bde35fce3dc171a27811b12fc8db4870d00db0ed53de3c183a54fef4da9",
+    "4d5fab2968d8b574a68f4eadd1a64d5356f27cad82c6131aee8d4bab336d3d38",
+    "27f22b68f0b8a4ed753be4f8c78517713b6ff8999eb96715126b1bca7f557cb5"
+   ],
+   "sha256": "d27a0086dd9ea0ba01658e151e4043b84391a0c4c5bf4dcbdcf4a98db06b642c",
+   "vs478": 0.345992
+  },
+  "P11191": {
+   "title": "자금이체 신청서(압류금지 예금 지급 동의)",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=11191",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "b052165c619f9cd77ec83f72b5f7e57c0349748540d0985a49dd5871e47c0302"
+   ],
+   "sha256": "b37b8a6c3f371635f6f9bcc0bcd80b3e18592bd7aaf0dcfda1b6ec53872126ba",
+   "vs478": 0.414048
+  },
+  "P6772": {
+   "title": "보이스피싱 피해 구제 취소 신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=6772",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "2e08ea32f42a47753d79c8803fc491ba9d951b8a20e6cbeb8f36bad01d19ff95"
+   ],
+   "sha256": "abf9406efe8a340df4853a8739ce77f2095c4420b3ac2aad4be061dc739e369f",
+   "vs478": 0.463758
+  },
+  "P7175": {
+   "title": "이의제기신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=7175",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "3d1c13ee98d1cbd8965137704f2c667af616697f4acbd66084e21d12d6842cbe"
+   ],
+   "sha256": "5034af1bc84578b6247f73aecec598dfb9fe531e4c8a5148d4a752ffad3bc7ce",
+   "vs478": 0.418092
+  },
+  "P8608": {
+   "title": "의무보유예탁 지정해지 신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=8608",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "7e4a6e62f555ee36ba0fe2fc9add08972a517ee3d152c18a05364b50a8a068a5"
+   ],
+   "sha256": "f7445ae60562b5fb2af2c211ca2fc38822c638852713bc8783e9e41682452d7e",
+   "vs478": 0.331919
+  },
+  "P8607": {
+   "title": "소유자증명서 발급 신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=8607",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "b488415053c900143f5106f4c9e7da8a0a87ab8b0f5bb689fa2a83a2022ebe3d"
+   ],
+   "sha256": "a292ecf864b8762d74ea9b55f5d3d308f4583bfcc5b8f6755e3d14090e69db5a",
+   "vs478": 0.319804
+  },
+  "P7727": {
+   "title": "제증명 신청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=7727",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "c154a1ebcd928602aff0b5cebe724b588e2f94d5f0fedb9530dca0ee2a062e15"
+   ],
+   "sha256": "a2084dce34023e410037eba3f9f88ff3e6e97215ccbcc2521f827bf438614300",
+   "vs478": 0.313836
+  },
+  "P9990": {
+   "title": "비대면 금융사고 책임분담기준 신청 서식",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=9990",
+   "pages": 3,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "f28fbe787e2a9460b6043e88f3591e9e2bd19e41e2eca29e6631ce0da26c91a9",
+    "90c94e66633b343029a10cd7b4e849bf38e17b29317c00e1f1f5cf7b6a2f2305",
+    "3c05b30677c49aeae11571696703a82859932b07ea05356e93d1d1d5092f98ee"
+   ],
+   "sha256": "00e765c0ad54e9f282fc4a66dadc93a1577f5c8e6c95e4462288653b08e10225",
+   "vs478": 0.481688
+  },
+  "P8332": {
+   "title": "제신고 철회 및 변경 의뢰서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=8332",
+   "pages": 1,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "50719cf52c43d86f776e960a031622b5e18672c5b7959afe60bf6db6449717b4"
+   ],
+   "sha256": "23cac8a91f8c74cc3a5db64683d5ed4700b3b14fbb18fa7d4fa27720a128c1f6",
+   "vs478": 0.312184
+  },
+  "P10388": {
+   "title": "개인(신용)정보 수집・이용 동의서(상속인용)",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10388",
+   "pages": 1,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "fcee1bcde6ba1c5db2fca07d549190b9290565c1252060538cc0411256967040"
+   ],
+   "sha256": "00879db28df3b63d8d60be990a56f5e512759cd2aad435fe9a3b552de02ab39d",
+   "vs478": 0.389938
+  },
+  "P10250": {
+   "title": "개인(신용)정보조회·수집·이용·제공동의서(채무조정용)",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10250",
+   "pages": 3,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "1f828a20608939319900018e72d1f199ea3badbc38daffb61c82aeeeb6f09bce",
+    "3d1677f4c60dd71147eaf403f81ef1ebc947134db182f5c0e482020b500c7ada",
+    "a6ada2a9fe85518ef573c6f9c3c7252f5a88b73b4200420abbb691eef21f936e"
+   ],
+   "sha256": "db3a6df258d12407a385493b3a3fd1fc5ae1a6481cac5a127989b55a0ae1f6ed",
+   "vs478": 0.448351
+  },
+  "P8110": {
+   "title": "계약 체결 이행 등록을 위한 필수 동의서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=8110",
+   "pages": 2,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "a91077978964c6c69bc46b4c5b547ce12b8e889ea61df65f7badfdaecbf2366f",
+    "19417bc7d53d0b7e465029f9648ad49bc08f23b197d61bf56acbbf42fde31227"
+   ],
+   "sha256": "a759ac61caecbf982cad80ff9d9e41dda01c7afe5b67405d7f593abfa056c830",
+   "vs478": 0.659278
+  },
+  "P11354": {
+   "title": "지급 청구서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=11354",
+   "pages": 1,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "017cbf6c3b6959970b544bc78592853bbfdb657a714deda3d6ed99b2e6fef2c7"
+   ],
+   "sha256": "041408053be0f37df54abe2aaf354f50833ea86284ad26bb51bfd91214083ca7",
+   "vs478": 0.313093
+  },
+  "P9566": {
+   "title": "상속관련 서류",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=9566",
+   "pages": 2,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "ca9f03b36c4794cfed3998dbbf7b521a7078d276d95e2324f92585bbce5ef68d",
+    "62ff97f81cd710eb01d0ac4d8c7a16a38dd7e2b0561e6494fc8a8613147f01b2"
+   ],
+   "sha256": "33737f377489387ececc5deed74c25a933ecd374e80f6ff4c6474e256b8d0193",
+   "vs478": 0.414308
+  },
+  "P10248": {
+   "title": "채무조정 요청서",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10248",
+   "pages": 2,
+   "kind": "request",
+   "roles": {},
+   "pixels": [
+    "a3e66e9d09aa9845c958414e81c13ea1468647f3f8b055d4b559610620885ae6",
+    "9cd15e68541a94ceacbb8899410528c0df40e0dbed867225036e362c20a5ba7a"
+   ],
+   "sha256": "cbbc6a87893415d374597c66595cbe4640f91864ab14d86ccb19c9318ab3047f",
+   "vs478": 0.342941
+  },
+  "P10249": {
+   "title": "채무조정안",
+   "url": "https://www.kakaopaysec.com/downloadFile.do?id=10249",
+   "pages": 1,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "3c8348c5c231e7c34f0221210d957ebc8de4ed6d316e9c233f69f346f312da6d"
+   ],
+   "sha256": "1e86000f34062cdf7d0d39c6b11a519984c51d8296c9d082cbb0ceeb890e98a6",
+   "vs478": 0.293779
+  },
+  "H038": {
+   "title": "명판, 인감 및 서명 신고서",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_019_kr.pdf",
+   "pages": 1,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "8580fa974536918da8039fdf0b4a934c57e01620ce05319e440badcb61ac019a"
+   ],
+   "sha256": "a0dac9541acd038de3d68bfa4f8b71b00c5d9cf5a5f7ecdcb2995fb17caafbd9",
+   "vs478": 0.289365
+  },
+  "H005": {
+   "title": "매매계좌설정신청서_국문",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/trading-account-establishment-application-form-korean.pdf",
+   "pages": 3,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "38ad17f800d0a08c1f9cf79602459cbf806f391c5ac392c8c6eb6aae195c02c4",
+    "a52462414d3b910563eb1b9ffaee07f26c4386e75a6bbed36b5766e5fffe5982",
+    "37a981e36f08e0577a3c518bafc8d0ccc923a977f7c1cf59e6fdf6eecae9a6c7"
+   ],
+   "sha256": "a671e221babffcfc8f8840f183d3e6f12db89bb11ea29d18774deca40104299d",
+   "vs478": 0.558774
+  },
+  "H016": {
+   "title": "자동대체 약정서",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_003_kr.pdf",
+   "pages": 1,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "c46b07efe5d6f8559567bee160dc9e005501a09458eb98a0c0668019ffcc8c98"
+   ],
+   "sha256": "d99679d2909caf3963e535596f6de7bbfc0c6c95dc0f985088ef20d446e72f86",
+   "vs478": 0.364454
+  },
+  "H039": {
+   "title": "수령증",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_020_kr.pdf",
+   "pages": 1,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "af931503300e73f71b609f1f6b425cc840f8cb12efcde3c57872408e7ac20836"
+   ],
+   "sha256": "7a7be9686d36b9558938a8852a360facb11c1f5f294ca4f6d3d684e406568f11",
+   "vs478": 0.294299
+  },
+  "H008": {
+   "title": "수출거래 약정서",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_001_kr.pdf",
+   "pages": 6,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "27f462cc63d82ea35d3dd888831b85f2b86f0e757d6ebdaa50d57b774a000285",
+    "5e126fb3feee6363afb23db4c940c629024e9414606d03708a721ad1b1efc50b",
+    "b8d6cf1a6a26d8ed55570eda8b5da7cfa9e8e72b7df669aef55078683239100a",
+    "024324f94677c57e10d703d6429e431ce77347e953de873052c06b6cb02f0b5a",
+    "e8bd709ed5394d6a7b457936d40ee411cdf6f0bdf2c89b79ad3ce340a05972e5",
+    "5deee5242d1e3efd4f529630759d9be2aa9e8cdf71a6b3d35233b2dc2760754e"
+   ],
+   "sha256": "8924c61217ef0f916a1c74bf9f2c89ad7141a133f97bf2a90fef65029896744d",
+   "vs478": 0.438559
+  },
+  "H009": {
+   "title": "수입거래 약정서",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_002_kr.pdf",
+   "pages": 6,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "4d694c1850b3c791fac8bff3047d57298aecf83df6aaa1f4f516701f28046cb9",
+    "c4bbe36b3deae69598fe68c462500c01a716d713e14b3f8c7f0afe106ca03aed",
+    "2e698ce67f422cfd2827afab5398cad5187b248c07d3bd8fb356e814d96e6f45",
+    "428e9aced6264fd735e0aa07e90258869a959c7c51086fb1c9c84cf7b2a78129",
+    "dd54b6e9b62fba6e8273051a9703d4194a2ec574d5ac79a10dba278e5119e18f",
+    "3861068ed276b9b698e177c1763c65b21bcf7f8112814c189d58b33b3b347047"
+   ],
+   "sha256": "8f552079bde94e4165daf3bfd2cc3ab3df331164d6b96409bc7456e5b1994988",
+   "vs478": 0.457547
+  },
+  "H025": {
+   "title": "지급보증거래약정서",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_009_kr.pdf",
+   "pages": 3,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "9612f0ebd52d45336fd519b8c86b7bf57025ce82e9b48537b87fd864ac1ede1b",
+    "c78c45de9cbfdd584a2c09d71c0d36a7a1e3a480017ccc586907552b74475222",
+    "6c2e2dd9dba6b0eae2cd7330151827a740cd77d6940480449439388ecfce4631"
+   ],
+   "sha256": "ced3e06f93e4c12613a693ea0842c16a49088fbd385a6483f81f258097b6a64a",
+   "vs478": 0.369222
+  },
+  "H026": {
+   "title": "지급보증거래 이용약관 (보증처용)",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_009_kr_before.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "roles": {},
+   "pixels": [
+    "cc1538ccfa77325adf50ea6ec29665de6ecf7560ee3e06116be9423c97aa0bf4"
+   ],
+   "sha256": "445597111bd661c74f5999390eea462cc22304a19fc4cf5032dfb642b2eb8804",
+   "vs478": 0.382819
+  },
+  "H052": {
+   "title": "보통예금약관",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_term_004_20111230_kr.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "roles": {},
+   "pixels": [
+    "5a029786324c0fe226886df8d72e86d8fe11e1bcaa015a1ac89eda5ae75016ad"
+   ],
+   "sha256": "88ee93600e40d0fa8f43eacc7d2901b43a42aa3ff44319b1d99ffed626fa955f",
+   "vs478": 0.281155
+  },
+  "H056": {
+   "title": "외화보통예금약관",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_term_009_kr.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "roles": {},
+   "pixels": [
+    "fd30a1acdccfac051196f4950d040d710d39193d76668f7357c46dae2986a198"
+   ],
+   "sha256": "0ae18d39d697a25e200b9ae4d98006b79078d741eb1f440bbf099ccafa9df27e",
+   "vs478": 0.357434
+  },
+  "H033": {
+   "title": "여신거래약정서(기업용)",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz-agreement-003-05-kr-20190415.pdf",
+   "pages": 4,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "6271676d25ed302233cb97ed3d96c955132b08a894f4922aaeafcc1682c07cda",
+    "18d364abac91d6101509b23885ebc8e4a31c9e15f87eb3f355d7d1f6e9cf9ffa",
+    "1fa0d2534d2b0a8fc0f1f6b7a3ff377d84e9114ea644d5f4ddff9cd7337a3f2b",
+    "cd5b96a765d76dfd899dc9f77b6ed7c6ef14ae850fc4b58a0d9d2b8bc163d885"
+   ],
+   "sha256": "87d2911ff39c132befdc2ac7c87161d6e7131d444b40ab303782f9b3dfe22272",
+   "vs478": 0.427724
+  },
+  "H034": {
+   "title": "추가약정서(기업용)",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_037_02_kr.pdf",
+   "pages": 4,
+   "kind": "agreement",
+   "roles": {},
+   "pixels": [
+    "b4e93432e40a9c14d9325b0e490c880d882d1933172d23c72161a4938c92a2bc",
+    "43d8fbcc6e387b6ff9854eb44a771e4ed8d368522315ab8a175f4654b7255b03",
+    "fd2fa87e43ec67ea4169e1caf992a9e5495e0b3e69293ecbc81f32e95dcdc9c7",
+    "9d2da2ab76ffc639d64032db99b5357b4c9ea6bfccbbe23ae2e8824986a1a25e"
+   ],
+   "sha256": "2af560ada93efa6cd322254ef0ee940e082743051b5279d28290b114467c21dd",
+   "vs478": 0.409147
+  },
+  "H049": {
+   "title": "은행여신거래 기본약관 (기업용)",
+   "url": "https://www.hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_term_002_09_kr.pdf",
+   "pages": 7,
+   "kind": "terms",
+   "roles": {},
+   "pixels": [
+    "0455b35f7a814b78ca2acbc24f126bdf77037c65fd37e8e74d9de857f8c5f787",
+    "9ec9bd03ec97bc615124160d4347a1366ebd7b3530e9124567ddf9f968a5c2c8",
+    "7995feaee5c608060c6268b02101fbfd79e14881fcdb7921cd04353c4a623e66",
+    "06921402cb8b43bac2270da02e8707de40cca3eeaaa0230c3c5829d6ef09c6a0",
+    "81e222729a545fdcf9b40612edad804d83617c66abbb8c33129d15ebc4794d50",
+    "49d8ca99657bd64488575eba9d95cc68568a836fe23e749759458b3a6b831fbc",
+    "fddb0fd95bcf4bbc6a76602b369c3100822d5e06f8d17898a367b2dc6a323384"
+   ],
+   "sha256": "939217a7a01d7eb0d116513f19d167302123c8a475a4a28b366dbcb1e126a2c6",
+   "vs478": 0.587786
+  },
+  "I000": {
+   "title": "계약변경신청서",
+   "url": "https://www.kbinsure.co.kr/images/doc/atoins/CT05_A018R.pdf",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "045fd50c180db49384219a5d74339eda0a83fa66b453c21ec945c7dda4bbf94c"
+   ],
+   "sha256": "088250e0aaec9e0d8790e14c83c7922bfda970f8183e7917135aacf5e5f8768a",
+   "vs478": 0.280712
+  },
+  "C4": {
+   "title": "멀티뱅크서비스 이용 신청서(펌기반용)",
+   "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/5_Multi_Bank_Service_Application(Firm)_201612.pdf",
+   "pages": 2,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "c677f2f6957c9cd3f8cef6030e276a97398b48d334aea3604d9c9a3895843165",
+    "e9ae87f8c3abedcf9033b77d9e331af20499391aa6418c4916eda83a86f6ca2e"
+   ],
+   "sha256": "77431e6009e69ace18dba4bacb8c2a770ea99d1904484d0bac517ef73bf3453e",
+   "vs478": 0.873124
+  },
+  "C100": {
+   "title": "대리점카드 가맹점 가입신청서 및 대리점카드 업무약관",
+   "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/대리점카드 가맹점 가입신청서 및 대리점카드 업무약관 (CRA725)_202405.pdf",
+   "pages": 7,
+   "kind": "application",
+   "roles": {
+    "4": "terms"
+   },
+   "pixels": [
+    "a5b65ca2053d2ef15219f3546ebaefd0904351606de447159a44ff4425bac969",
+    "5fc11be5e31804183446c8445043d1d5bfca799a45c8fd9afc070d723b94f397",
+    "fac1e7ddc86b64d4cadbadbfb841f9d86b9a2c193da0df9048986e5fc96ee616",
+    "260c2b86182b9e8642b4d52000bebe2ba58baf75b0bd61c27fe4bcb9b184cf0c",
+    "d724724e563830445cdc43b160e1d827d2fdfc4a4be1f4c647f8196205d9c566",
+    "db2b621fd5b18b28c2de3e4e607694693f9622b5f9403a897c305bf80b39398c",
+    "2edf3fd45991725c1d704590bff3b5d27c5cc71d28901f1d28fd2d129fc03d0d"
+   ],
+   "sha256": "d6b7ce7db8881ba8276a42068c7b648f0dd2eeadb3bd42c9cd44a899a69bf2dd",
+   "vs478": 0.576113
+  },
+  "C101": {
+   "title": "대리점카드 회원 가입신청서 및 특약",
+   "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/CR-A-307_201606.PDF",
+   "pages": 4,
+   "kind": "application",
+   "roles": {
+    "2": "rider"
+   },
+   "pixels": [
+    "acf7a37ec53a7f3fb298444a0e9a10f08e9ee5c7c6a9c9d7392b043c699f7f78",
+    "e6b95f3950a3a20118b575e16b50f54b1a6d97e9a168f47528d4e910a7922743",
+    "f2a08d0ddb316b93776668a91b3a7308ce0ae0bda4d28e4fed3e81552cad99c4",
+    "64f5e2ba37ae4dcd8a8852c69c837df79fa9ac2155b078393192e7c445aab9cb"
+   ],
+   "sha256": "87543c4b17ceb614c203eef22a9fe9dbe1e9ee9c54da79c175f41478974f9750",
+   "vs478": 0.366851
+  },
+  "C99": {
+   "title": "구매카드 가맹점 가입신청서 및 특약",
+   "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/CR-A-309_201508.PDF",
+   "pages": 9,
+   "kind": "application",
+   "roles": {
+    "2": "rider",
+    "3": "copy",
+    "4": "rider",
+    "5": "copy",
+    "6": "rider"
+   },
+   "pixels": [
+    "41468328253e08a5dd271f9ecefc7cb3b59a64ec3f8955fd269e5125749b9607",
+    "8b323e17927218dd5df38329a775825c473d1cc750201fbf2d090c75bb9c263e",
+    "aded1612b496cee538dfd2cd34c164d6970db486d52b6f9863d7dc50eced920f",
+    "6b6d0a225e9c1b9d75c999f9ba50b5f8b3fce106d7dc0c2a5d6a0bc0803c1c92",
+    "f4a5dd5b710a765664599f5dd461e5dbfd289a2af1e491ad49a30b481abfd935",
+    "6b6d0a225e9c1b9d75c999f9ba50b5f8b3fce106d7dc0c2a5d6a0bc0803c1c92",
+    "22fdaf944fe5b4a551ed7b107be6961ad4556b79aba6b8bc2d7dbcb55df4558a",
+    "2faa2eaf5170ad0422dcdbfab91c9ce527b11649102100011e8a869f9226ed9b",
+    "d53234a7d02644f6a004e995b8af8dbc4e8cb9ed67dfb77ccba04931f6a9b624"
+   ],
+   "sha256": "67b9b087ff064e306897d59fc606b5fc04a42cea7f6567737cb84be1613b84c4",
+   "vs478": 0.402778
+  },
+  "A148": {
+   "title": "보험계약대출약정서",
+   "url": "https://www.aia.co.kr/content/dam/kr-wise/ko/docs/customer/forms/pos-disbursement/AIA_kr_Form042_251001.pdf",
+   "pages": 1,
+   "kind": "other",
+   "roles": {},
+   "pixels": [
+    "060d812481dcc4036747f9f4ba7621c7ba27f6f41777b15685db17413ed615e0"
+   ],
+   "sha256": "961385b6beb09c74c6573eac9532f9f4fd65e91473d274fa9042df9597cf5b12",
+   "vs478": 0.37921
+  },
+  "A153": {
+   "title": "자동이체 신청서",
+   "url": "https://www.aia.co.kr/content/dam/kr-wise/ko/docs/customer/forms/pos-groupservice/AIA_kr_Form041_201801.pdf",
+   "pages": 1,
+   "kind": "application",
+   "roles": {},
+   "pixels": [
+    "63b144ee1d5279e90acd50ab4be5413c8fd76b1eca52e643c627b5eba2569f7f"
+   ],
+   "sha256": "d3f7461ac516201f60a34dede8f3a63bdb16d74ea7501a25328fbb101c2839ca",
+   "vs478": 0.451376
+  }
+ },
+ "independent_groups": 10
+}
