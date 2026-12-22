@@ -1,0 +1,431 @@
+{
+  "packets": [
+    [
+      "A0",
+      "S15",
+      "A19"
+    ],
+    [
+      "A21",
+      "A35",
+      "A12"
+    ],
+    [
+      "B17",
+      "B20"
+    ],
+    [
+      "B8",
+      "B4",
+      "B22"
+    ],
+    [
+      "T13",
+      "T14",
+      "D0"
+    ],
+    [
+      "C33",
+      "C19",
+      "C20"
+    ],
+    [
+      "F12",
+      "F11",
+      "T25"
+    ],
+    [
+      "C12",
+      "C1"
+    ]
+  ],
+  "docs": {
+    "A0": {
+      "title": "퇴직연금 이전 신청",
+      "kind": "application",
+      "pages": 1,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20211109000000400002WF00003000000005.PDF?1636989647191",
+      "sha256": "00586137336582d7b8e8c44831c6ed3132a01feb3e82259b216be51f20676aee",
+      "pixels": [
+        "f9f5168f5f8d0c3a0f7eb120ee742d54423f39a1d500bf0895e9ed64a7c2ce5e"
+      ],
+      "max_prior": 0.46493,
+      "copy": {},
+      "terms": []
+    },
+    "S15": {
+      "title": "대출상담 및 가계대출 신청",
+      "kind": "application",
+      "pages": 3,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/930000024_form_20190906085756.pdf?1567727952567",
+      "sha256": "fc9eea6511ec7525e059a52b31d61cb2d3552b5879893f859891c1e0d3a92bc0",
+      "pixels": [
+        "50df9edfbeeb05e446cd68d861175985b0c52f580fa57c08f13f597008921f87",
+        "ee39739dcdb00e113727836d5271352cc6cb92f3bdb53f95a3128774798668c3",
+        "e36cdc420ffd14e2fe1e716b9795a7861b0388e64c5fce7f158539be3d03cdeb"
+      ],
+      "max_prior": 0.856815,
+      "copy": {},
+      "terms": []
+    },
+    "A19": {
+      "title": "연계대출 개인신용정보 동의서",
+      "kind": "other",
+      "pages": 2,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20120410170700010012WF00003000000019.PDF?1620573736300=",
+      "sha256": "2c3c91b3643ec649c6a510a920e0f6565b77180537cecab3b326e5af3270b38b",
+      "pixels": [
+        "a7e9025edd30a1cecb703c4b57c42367367ce6c2bf894cc84c0229916dc18043",
+        "7ccea87f0bb922245b51674715ccab734e68d7ea6c34e43890d93a04dfdbfcda"
+      ],
+      "max_prior": 0.486653,
+      "copy": {},
+      "terms": []
+    },
+    "A21": {
+      "title": "원격거래서비스 약정서",
+      "kind": "other",
+      "pages": 4,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20121205246800010011WF00001000000001.PDF?1745508154232=",
+      "sha256": "2dba5376adf7ef81f1a78fedbb29793c0c2cca10b969b90aba70fef9092f0c29",
+      "pixels": [
+        "1a406743dd8fc80f4560b42fa2b173b4e7bfecc552dc250358b1b873b8573fbd",
+        "e1fcc7fc9aafb0a0b1a1971cc7e5eb180ce4bfb66a0a647eaa4e2aa666e2addc",
+        "88c8c99695414cee886405d8b8be65d5014cac32120cbeb4b9f0ab460cccab72",
+        "57fdd721fd3041174cfc2b19bc8bab3ea327c9d549f2d4246b152be1eb6411b2"
+      ],
+      "max_prior": 0.79144,
+      "copy": {},
+      "terms": []
+    },
+    "A35": {
+      "title": "서울특별시 도시철도공채 매입 신청",
+      "kind": "application",
+      "pages": 4,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20180904906600010010WF00003000000017.PDF",
+      "sha256": "b7c8fb839bf0935ce5b481a2f119b441b61b2a1dd183295efbea4cee29d8f9de",
+      "pixels": [
+        "4459535aab22b3a3afb6d4da0a5ac78536c8d81ab3bb76e842cdaaf9fdfd365d",
+        "36d5bc2454871678cb5f2a7492e03a6bc71c761df94d566d7c75b49c6779fbd8",
+        "3adf4d6be25e65aa0d701f1d28d92bf6efe7bb898bdaa854b6ecdb8954a48594",
+        "20b9ddaf041a0ebd1a23467c6ca828099e428c1a5851c31081996289110a4058"
+      ],
+      "max_prior": 0.806269,
+      "copy": {
+        "3": 1
+      },
+      "terms": []
+    },
+    "A12": {
+      "title": "신생아 특례대출 신청",
+      "kind": "application",
+      "pages": 1,
+      "host": "img.shinhan.com",
+      "url": "https://img.shinhan.com/sbank2016/form/20240702000000120001WF00001000000001.PDF?1720365676308",
+      "sha256": "294f71fdcc91d495568f64190e511b80541ba9207b2796580fa98e01ec376103",
+      "pixels": [
+        "eb65153feee8cc34bc8967342c6de3bfb7f0a4c0f67b6e6edd779ce3592af11d"
+      ],
+      "max_prior": 0.771516,
+      "copy": {},
+      "terms": []
+    },
+    "B17": {
+      "title": "외화송금 신청",
+      "kind": "application",
+      "pages": 6,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/Resources/ICBC/haiwai/Seoul/download/I301448444365341.pdf",
+      "sha256": "1c1f1018fe9527deb7a7c9732ca9ffdbb77403b1a13a6add528814c00ed35645",
+      "pixels": [
+        "4a8288abefb06454f51897992bc39314f82f0bc1d5927dad36b0f0298dea4d26",
+        "725dfffc86c8768402ef3d5b673ec8a84f9163f672827dea583a1288eb528a21",
+        "d955daac7c09454fe4c14910aead3ed6cb128eb59e3f20fb0b4f01df5e05e0bc",
+        "0f0696958975ddfa6da5e51a7c147df3328fa5909e4ca364b3bca4f545c91a58",
+        "bdd3902c3ca33a6bd707ebd4d19978ec90b57bb026334d4927e8d1f4a848f061",
+        "24fedd0f2b712d52a16ffe8d364a50dd5b183aa81d79d83ef5bf3cf04da8474b"
+      ],
+      "max_prior": 0.463914,
+      "copy": {},
+      "terms": [
+        4
+      ]
+    },
+    "B20": {
+      "title": "서울지점 전자금융서비스 약관 변경 공시",
+      "kind": "other",
+      "pages": 8,
+      "host": "v.icbc.com.cn",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/seoul/download/2026_efs_tnc.pdf",
+      "sha256": "a94361a0dcdcbeeae43d1d71fe423a52e5f8ab3a96d178f932f212539245941c",
+      "pixels": [
+        "8307ceb001da4877b677b506685493dae1764ae7006c074a74ec5979c418ca3d",
+        "74d39ee4ce5f582549fb13c198547d36185dfe51f7bc751328db9d9976016eef",
+        "1c4b3751902eb9a5a00a357bca673446f0d714493bf1fea4738d6adefcd69b14",
+        "a81abe4b336ce48b24e2d4e716a63043d4b71763e90c9652b88aa7cc6efeb2e0",
+        "a8103d2b2972e2fde1c9d49c4dba321adbecd241ca333d8f773a95cd7f9cd1eb",
+        "502d09750de0fa1d218a2f4479195ba0f3efc5b865e54e0ffba49af30ee6f0a7",
+        "1e05d8a9744dbc269d692c64938c8fb64c940195679e6878934bf95e3187b915",
+        "b56596c4f79ef721a75c59d07ec573628625991612e203ae2923a45f2e73f6b7"
+      ],
+      "max_prior": 0.476332,
+      "copy": {},
+      "terms": [
+        5
+      ]
+    },
+    "B8": {
+      "title": "외화보통예금 설명서",
+      "kind": "other",
+      "pages": 3,
+      "host": "hsbc.co.kr",
+      "url": "https://hsbc.co.kr/-/media/korea/attachments/korea-kr/deposit-product/fcy-savings-account-kr-updated-1.pdf",
+      "sha256": "51ee487de2a68b9763ca2e20d8775eee480268dc69c02aeb4256374b9b1cba73",
+      "pixels": [
+        "5991309590c7af11f8e2a949ba2c33d1af3598d36c76a011413254a540f4abbe",
+        "2b3c9d26a40f780f1b9816af7b776ce15ae1e77070f45d5cf9bfd72fcf589cce",
+        "8337d7de33026488e394982028a8041313ccf0af9e09f137e5e85457f471cca2"
+      ],
+      "max_prior": 0.574329,
+      "copy": {},
+      "terms": []
+    },
+    "B4": {
+      "title": "선물환거래계약서",
+      "kind": "other",
+      "pages": 8,
+      "host": "hsbc.co.kr",
+      "url": "https://hsbc.co.kr/-/media/media/korea/pdf/tnc/term_banking_011_kr.pdf",
+      "sha256": "d125c5bef4f95d2d5aae55d1208117ffa6171002ad2fca759b245ffdb8d5b858",
+      "pixels": [
+        "bf19731397fac68081bebe97d93ebdbe085469faf143cbc847be7914c90faa87",
+        "cab35f0b6e1e7645a0cac35336057799f23891d5b20034bad80324a94d0d03d9",
+        "f9fe544388d2e8e203e888bd8d915b3572ad47363b4aa61ec287954be5bcd296",
+        "d6b341f603b5aa09b74f78125a8a932d16906ef17dd94be03cd2e6450c8b646a",
+        "a61d994b5b1f57b7c5f0da2f5362e2a1f05a7d4ca11db5d90e6a63406c77838c",
+        "188a15c3da40c02a08473d8a62ba7e2baf560d315b9fd4a23b0b1865779b2e9d",
+        "1a018acad84c1bc854c2c1be6ff60067b6ce345bffcdc4f135094e4cbd380ff3",
+        "4ea537047868147d52727b4883dc8ffe6bc2ea5a24fd00b4c0e846391157925f"
+      ],
+      "max_prior": 0.420585,
+      "copy": {},
+      "terms": []
+    },
+    "B22": {
+      "title": "외화예금거래기본약관",
+      "kind": "terms",
+      "pages": 8,
+      "host": "pic.bankofchina.com",
+      "url": "https://pic.bankofchina.com/bocappd/korea/202312/P020231222351941310964.pdf",
+      "sha256": "8c65dbe6e035ab493301e3f5141f3add89b90c9850d02c89356c6f3701d43177",
+      "pixels": [
+        "23b94aaaa814ae0d7aaa53a0c6e9313b93fa8da12cc890a2c86c65abcc92215b",
+        "513b9161305c399860682219a72f43e05e8ccba5704002d14baaa26f97906fde",
+        "6d0b3ad659032721149a64eaac9511a35bd4ffface5ccaec03be35077a9ae13a",
+        "4c61f9b9a409894b6fa8607c8fc30570fd0a4c094dfdb7f0c805b290afc7f80a",
+        "a35b8004b1886518431a6f5f145f0024fc31919b1bd628350ee4747d13d32976",
+        "a36a00aa1fa518978cafccab9e8e2dd4940e6fabba7fae8ddd7757718559b8c9",
+        "c6c44597b93c28e6379e4525f212f4f3be8e8a7deec7ddfce90bb866101a5193",
+        "38f6506afcf7fe55dc2334efcfc60a26ebaa96d2d4999149390d26d9678368aa"
+      ],
+      "max_prior": 0.367544,
+      "copy": {},
+      "terms": []
+    },
+    "T13": {
+      "title": "재물·배상책임 보험금 청구서",
+      "kind": "other",
+      "pages": 5,
+      "host": "kbinsure.co.kr",
+      "url": "https://kbinsure.co.kr/images/claim_svc/reqdoc_prprt.pdf",
+      "sha256": "4f2525867ba64e462d932afb09b78293bdd08a58ed529bc6aa3de25bd3dcdc4a",
+      "pixels": [
+        "4dde5bc802b4142c2ab0a667b9b491c97cf206efe937b530604d519c364da4e4",
+        "47179b748350964cc6948e4a8a69b40fad1f487cb43d2ee0f1dd307cd6c964c4",
+        "6ba01ad4b2b460285a369a55256aa58e6d9658d38def2be69bfa406694d611bc",
+        "a502f97772583f20799d8227de73df2773edc8d6a7e5aebd3f9c04d14d6b275f",
+        "a6b2d9d346c9be96385a4269fb959b878595e986315d92c872a31c893263a5bd"
+      ],
+      "max_prior": 0.324368,
+      "copy": {},
+      "terms": []
+    },
+    "T14": {
+      "title": "통합위임장",
+      "kind": "other",
+      "pages": 6,
+      "host": "kbinsure.co.kr",
+      "url": "https://kbinsure.co.kr/images/claim_svc/ltatny.pdf",
+      "sha256": "5af243afc03fabbfb12203738b1fa3d6d71c848f1f01cf45cd4e96d7b09a4612",
+      "pixels": [
+        "4358490e4f9448a37728905560bcaea8153ebb024c0a641eadfadc763f3c04f7",
+        "a345b097c38aaa8aab0c9420274773055c9e535c258bc405f15bdd95b09105f3",
+        "394d637807882460998bf12fb2dbe108259ba732dd2b3475d7f6e9dad6225776",
+        "2ceb7793760f02edc3b61d1171f7b09bbb602a6078184e7893d69133467c73c4",
+        "b73059a874c81530a592440fbba907c8a21db4dfae8c2f5100f4c9bddeb85f4c",
+        "9d2b9e34f90cfa07e370968be2775d6b0078478a14c4f70f6939c4b62698e4b4"
+      ],
+      "max_prior": 0.355238,
+      "copy": {},
+      "terms": []
+    },
+    "D0": {
+      "title": "실손보험 접수 대행 신청",
+      "kind": "application",
+      "pages": 1,
+      "host": "www.kbinsure.co.kr",
+      "url": "https://www.kbinsure.co.kr/images/claim_svc/rcv_vcxt_apfm.pdf?v=1",
+      "sha256": "8c30c7635ca5f076558d8325ca0ba402387889f4d611a28724aebc24a2fe1a82",
+      "pixels": [
+        "a3ff43a65d5568dc9a0ac7fc59cd2f1b67342656e9e326a8905a88ecdbeb6515"
+      ],
+      "max_prior": 0.369731,
+      "copy": {},
+      "terms": []
+    },
+    "C33": {
+      "title": "디지털회원가입용 동의서",
+      "kind": "other",
+      "pages": 2,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/download/cms/css/BANK_TERMS/digital_agreement_ko.pdf",
+      "sha256": "226b30796c8bc46fb8acbb144332f237d35caa29a5cc300c1b73595e4d7bc8a4",
+      "pixels": [
+        "e001674c45eeff59fd49be7e94745d04b818be547d96f9094bad793de5c7c946",
+        "e4263647436a9bb69399450b661c27ef36b08c74ad7433a2cb615b7e2462d0d6"
+      ],
+      "max_prior": 0.640274,
+      "copy": {},
+      "terms": []
+    },
+    "C19": {
+      "title": "외환거래기본약관",
+      "kind": "terms",
+      "pages": 3,
+      "host": "citibank.co.kr",
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/%EC%99%B8%ED%99%98%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B3%B8%EC%95%BD%EA%B4%80(%EA%B0%9C%EC%A0%95%EC%A0%84%EB%AC%B8).pdf",
+      "sha256": "8042babede8e532ebcd3d6d2fad2e02d5a96f46950afcf6e1d27655ddb58344a",
+      "pixels": [
+        "783877be9ea325f2232b71e8eadf91edad070106f9d235d19dcf48f52104587f",
+        "060be5fc1916858ee07c57e26542b0af5211af396aa8ed0346682f77d9d670df",
+        "e09b93a7f7b501df1b7563f9d8b3e124b76f2faeb17db326f4336ce24bd725d9"
+      ],
+      "max_prior": 0.458942,
+      "copy": {},
+      "terms": []
+    },
+    "C20": {
+      "title": "기업금융 온라인뱅킹 이용약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "www.citibank.co.kr",
+      "url": "https://www.citibank.co.kr/cgrp_pjt/down/kor/Cat-I%20TC%20KOR.pdf",
+      "sha256": "d4de3c74806c988fa23fc5f1984d410085f440c16bd120d1b5e96c4d62a33c72",
+      "pixels": [
+        "da97b3e0ba2bff329ce422092e0dd9587687f94103a3d31061a5d56d93f1ab71",
+        "3a4093be8209fd0b68174cb2004e120e6a32c135999bb4d3df49231fe13950f8",
+        "22dc78dbe7908d494b1fd6eea42aaecadc7c28258da77f08eb809fa762760124",
+        "0792de96238bb2f8e1fe2305d91eaf723ba6d678fe6730836de17d17d83ef0a4",
+        "2bccd9d9e0573e72c308df238e3fb4bd380eb1f27d2ce8fff7f5f55fa31d775f"
+      ],
+      "max_prior": 0.448493,
+      "copy": {},
+      "terms": []
+    },
+    "F12": {
+      "title": "통합증거금 서비스 안내서",
+      "kind": "other",
+      "pages": 6,
+      "host": "file.shinhansec.com",
+      "url": "https://file.shinhansec.com/filedoc/clause/FS_deposit.pdf",
+      "sha256": "7e2cb7e0d2780d7012e8201230eb18f4b36b4f57e917c01cb83fec2337938fdf",
+      "pixels": [
+        "f9278b9e791599c98245857b9cb0c026aec2b03a606d3856854326bb40caf265",
+        "6ea8e81309bf9fb46abdd1ae109f28d94abad61a1de8862d6ac51c539bea731c",
+        "c08de818e5c2a825510dad32dc9819aadb0141d3554ab27d0a518a3917ac8158",
+        "cf59872f2254f70b1b3c0f173056a6822e6bf8056ed13fff069b11075da2b077",
+        "b75ff2ee0844e9129f1eadcabd2a215e14feabfbd7c81474ac67bd20246d5051",
+        "6bf802aef07006d7775ea29c7ece9aeb21c632642ff09829cb8cc2968434c00e"
+      ],
+      "max_prior": 0.45915,
+      "copy": {},
+      "terms": []
+    },
+    "F11": {
+      "title": "비상장주식 중개서비스 약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "file.shinhansec.com",
+      "url": "http://file.shinhansec.com/filedoc/clause/y_190.pdf",
+      "sha256": "69b183f09422d38e2d99f2764d2253128c67160966c548a9881abff8aa85c281",
+      "pixels": [
+        "3d05976bacf0cf20e686e8b15b7c2bda66230f4f812f155faedb9a4b7bfc232b",
+        "abf2fd681c90b9824c21f7642f2232d1102450f19d5b15f765186ebc9a26e7f3",
+        "02b55f427f111b20db9f63cbd8eefc498651215a9b8dd4b7d9f42590a01e65e8",
+        "e81ab7cc909f6a514a056969b5462de2d48f2fe7303b32403b27f87ae5c66361",
+        "bb27bd59a96bab7356c220dfe60efad4f0c580b35cc58ff489d6713a05732c35"
+      ],
+      "max_prior": 0.493403,
+      "copy": {},
+      "terms": []
+    },
+    "T25": {
+      "title": "벤처기업투자신탁저축약관",
+      "kind": "terms",
+      "pages": 5,
+      "host": "fdata.kbsec.com",
+      "url": "https://fdata.kbsec.com/agree/goods22.pdf",
+      "sha256": "1f69e784c0108482344217aa3c0cdc4e89625aaf01fa4efaade269fe80db2bc8",
+      "pixels": [
+        "545a93f4b81b93ad0178bb7a4d5c5e49d215bfac075231c3023d24991a3694c3",
+        "03e79dda03d63d5ae2b4ea74fb20444a8c359895e4715d480af971cda15a17a6",
+        "aa180ce4e18542b74e412be9424b5800939c8f0468f34045c54b34e852ab75d3",
+        "940b7b432eb0c99c7690a76326c7d98d52ba9134f53891b34606afcb47c5ddf2",
+        "3213ad4daf681d996e2f569379933436aca83936e67b71af55553f1ef8d25942"
+      ],
+      "max_prior": 0.580344,
+      "copy": {},
+      "terms": []
+    },
+    "C12": {
+      "title": "바로ERP 서비스 이용약관",
+      "kind": "terms",
+      "pages": 6,
+      "host": "img2.kbstar.com",
+      "url": "https://img2.kbstar.com/obj/ocommon/20230321_ERP_contract.pdf",
+      "sha256": "8e91a59d73b89cbd26e8c378db7c584e1fc25cac6baa2f72271a884d0972bfe2",
+      "pixels": [
+        "05565eea0ef7bbff7c397456dcea1ef1e9f90f868568063f62edc8f013927826",
+        "b3a85d60e9540285fe38b3a6092180d2285d655d73224874a627694b8d50a555",
+        "39221e449ebf17bb222595e460a014f44e53ca11d9f4d4a888464b1a30125d26",
+        "1d6cb24715d3645acfec553d81ea136c816b8cb91506989b183f415a124b01a3",
+        "09f477fc3b550ce467658ce237797abf70a45cb21880b29123b4d205c0f1dc7c",
+        "c50173916129b5010b1ee8151bd55c75d84299107070b627415f7b046f0e0cec"
+      ],
+      "max_prior": 0.544303,
+      "copy": {},
+      "terms": []
+    },
+    "C1": {
+      "title": "청년 주택드림 청약통장 약관",
+      "kind": "terms",
+      "pages": 3,
+      "host": "img2.kbstar.com",
+      "url": "https://img2.kbstar.com/obj/ocommon/dream03.pdf",
+      "sha256": "f1904370a151f234f3348b410629111b60ba30a2949f4c9819384678ae0acd66",
+      "pixels": [
+        "743fedd95d6b5440b17f07771ad0d7de9e281fb5738bd26e45fa0c3c2c3910df",
+        "c1f6b5ccce6e1618e1093bcbef727d2a88142e051ac91b44b92903e06245e7c9",
+        "189280e8f7f194d2fa863fca081b0ff02bfa387e5e5259171b4e0f51046b89c0"
+      ],
+      "max_prior": 0.362472,
+      "copy": {},
+      "terms": []
+    }
+  }
+}
