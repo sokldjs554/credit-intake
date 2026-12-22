@@ -87,3 +87,16 @@ def test_single_page_and_limits(monkeypatch):
     assert result["registration"] is False
     with pytest.raises(ValueError):
         review.review(None, None, b"")
+
+
+def test_gates():
+    from stage52.guard import header, transition
+
+    def do(a, b, p=0.9):
+        return transition([header(a, "")], header(b, ""), p, p, 0.01)[0]
+
+    assert not do("대출신청서", "대출거래약관")
+    assert do("대출약정서", "대출거래약관", 0.1)
+    assert not do("점포 신청서", "※ 본 신청서를 받은 경우", 0.6)
+    assert not do("임대차 신청서", "개인정보 수집 동의서 1/2", 0.6)
+    assert do("대출신청서", "송금신청서", 0.1)
