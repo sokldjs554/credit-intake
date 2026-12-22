@@ -48,3 +48,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from audit571 import verify
+
+    verify()

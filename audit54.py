@@ -29,7 +29,7 @@ def score(s, records, variant):
         )
         m["review_total"] = m["pages"] - m["packets"]
     a, b = r["before"], r["after"]
-    r["checks"] = {"more_multi": b["multi_exact"] > a["multi_exact"]}
+    r["checks"] = {"more_multi": b.get("multi_exact", 0) > a.get("multi_exact", 0)}
     for k in ("exact_docs", "linked"):
         r["checks"][k] = b.get(k, 0) >= a.get(k, 0)
     for k in ("fn", "fp", "cut_terms", "merged_terms", "unflagged"):

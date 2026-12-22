@@ -7,12 +7,13 @@ from audit54 import spec as previous
 from audit55 import spec as old
 from audit56 import spec
 from audit57 import spec as latest
+from audit571 import spec as follow
 from stage53.disjoint import check, training, first, PLAN, verified, corpus, hold
 
 
-def run(c22, c25, weights, past, old52, old53, old54, old55, new, fresh):
+def run(c22, c25, weights, past, old52, old53, old54, old55, new, fresh, more):
     _, _, _, h, _ = training(c22, c25, weights, past)
-    for p in (old52, old53, old54, old55, new, fresh):
+    for p in (old52, old53, old54, old55, new, fresh, more):
         p.mkdir(parents=True, exist_ok=True)
     for d in (first(), json.loads(PLAN.with_name("second.json").read_bytes())):
         h = np.vstack([h] + [verified(d, g, old52)[1] for g in d["packets"]])
@@ -23,6 +24,7 @@ def run(c22, c25, weights, past, old52, old53, old54, old55, new, fresh):
         (897, old(), old55),
         (952, spec(), new),
         (1047, latest(), fresh),
+        (1146, follow(), more),
     ]:
         if len(h) != expected:
             raise ValueError("wrong history count")

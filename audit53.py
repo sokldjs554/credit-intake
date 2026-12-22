@@ -112,7 +112,7 @@ def summarize(s, records, variant):
         result[method] = dict(total, hosts=hosts, detail=detail)
     a, b = result["before"], result["after"]
     result["checks"] = {
-        "more_multi": a["multi_exact"] < b["multi_exact"],
+        "more_multi": a.get("multi_exact", 0) < b.get("multi_exact", 0),
         **{k: b.get(k, 0) <= a.get(k, 0) for k in ("cut_copy", "cut_terms", "merged_terms", "fn")},
     }
     return result

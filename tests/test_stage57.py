@@ -93,16 +93,86 @@ def test_no_review_lost_on_development():
             for a, b in zip(r["before"], r["after"], strict=True)
         )
 
+
 def test_shared_start_clock():
     from audit57 import durations
-    for label in ['extra_ms','total_ms']:
-        assert durations({'prior_ms':100,label:110})==(100,10,110)
+
+    for label in ["extra_ms", "total_ms"]:
+        assert durations({"prior_ms": 100, label: 110}) == (100, 10, 110)
     with pytest.raises(ValueError):
-        durations(dict(prior_ms=20,extra_ms=4,total_ms=24))
+        durations(dict(prior_ms=20, extra_ms=4, total_ms=24))
+
 
 def test_counterexample_requires_review():
     # A standalone copy with the same title after a notice can still be merged.
-    topic='신규전자서비스이용약관'
-    flag=attachment([topic+'개정안',topic+'제1조'])[0]
-    record=one(1,1,notice=flag)
-    assert record['split']==0 and record['review']
+    topic = "신규전자서비스이용약관"
+    flag = attachment([topic + "개정안", topic + "제1조"])[0]
+    record = one(1, 1, notice=flag)
+    assert record["split"] == 0 and record["review"]
+
+
+def test_same_title_standalone():
+    from stage57.veto import relation
+
+    x = "전자금융거래기본약관"
+    assert relation([x + "개정대비표", x + "제1조"]) == ["ambiguous"]
+    assert relation([x + "공시사항", x + "제1조"]) == ["notice"]
+    assert relation(["다른내용공시사항", x + "제1조"]) == ["none"]
+
+
+@pytest.mark.parametrize("base", [0, 1])
+@pytest.mark.parametrize("p", [0, 0.1999, 0.2, 0.5, 1])
+def test_never_create_extra_cut(base, p):
+    from stage57.veto import revise
+
+    r = dict(
+        before=[dict(split=base, review=False)],
+        scores=[p],
+        evidence=[dict(text=True, consent=False, appendix=False)],
+    )
+    result = revise(r, ["none"])[0]
+    assert result["split"] == int(base and p >= 0.2)
+    assert result["split"] <= base
+    if base != result["split"]:
+        assert result["review"]
+    assert revise(r, ["ambiguous"])[0]["split"] == base
+    assert revise(r, ["ambiguous"])[0]["review"]
+    r["evidence"][0]["text"] = False
+    assert revise(r, ["notice"])[0]["split"] == base
+
+
+def test_same_document_never_counted_twice():
+    from audit571 import spec as later
+
+    left, right = [{d["sha256"] for d in s["docs"].values()} for s in (spec(), later())]
+    assert not (left & right)
+    assert len(right) == 19
+    assert sum(d["pages"] for d in later()["docs"].values()) == 122
+
+
+def test_missing_application_group_is_not_an_improvement():
+    from audit54 import score
+
+    s = dict(
+        packets=[["A", "B"]], docs={k: dict(pages=1, kind="terms") for k in ["A", "B"]}
+    )
+    pred = [dict(split=1, review=True)]
+    row = dict(packet=1, variant="original", before=pred, after=pred, extra_ocr_pages=0)
+    assert not score(s, [row], "original")["checks"]["more_multi"]
+
+
+def test_replay_follow():
+    import audit571
+
+    s = audit571.report()
+    assert s["original"]["before"]["docs"] == 19
+    assert s["original"]["before"]["review_total"] == 114
+    assert audit571.export() == (R / "follow.csv").read_bytes()
+    assert s == json.loads((R / "follow-summary.json").read_bytes())
+
+
+def test_all_recorded_results():
+    from audit57 import report, export
+
+    assert report() == json.loads((R / "summary.json").read_bytes())
+    assert export() == (R / "boundaries.csv").read_bytes()

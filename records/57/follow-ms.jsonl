@@ -1,0 +1,16 @@
+{"variant": "original", "packet": 1, "prior_ms": 4470.658012, "first_ms": 4722.160289, "total_ms": 4939.15595}
+{"variant": "original", "packet": 2, "prior_ms": 7390.462148, "first_ms": 7759.859402, "total_ms": 8047.073961}
+{"variant": "original", "packet": 3, "prior_ms": 7458.711142, "first_ms": 8014.499252, "total_ms": 8637.502412}
+{"variant": "original", "packet": 4, "prior_ms": 7238.755494, "first_ms": 7738.420151, "total_ms": 8033.385386}
+{"variant": "original", "packet": 5, "prior_ms": 5655.106464, "first_ms": 6250.346338, "total_ms": 6521.843755}
+{"variant": "original", "packet": 6, "prior_ms": 3584.917338, "first_ms": 3854.638988, "total_ms": 4011.615558}
+{"variant": "original", "packet": 7, "prior_ms": 5053.463543, "first_ms": 5452.198714, "total_ms": 5826.943444}
+{"variant": "original", "packet": 8, "prior_ms": 6716.782536, "first_ms": 7152.290839, "total_ms": 7509.941618}
+{"variant": "reordered", "packet": 1, "prior_ms": 4131.099376, "first_ms": 4409.205199, "total_ms": 4583.208902}
+{"variant": "reordered", "packet": 2, "prior_ms": 5311.694608, "first_ms": 5583.683621, "total_ms": 5843.935965000001}
+{"variant": "reordered", "packet": 3, "prior_ms": 5195.709551, "first_ms": 5526.979772, "total_ms": 5748.824624}
+{"variant": "reordered", "packet": 4, "prior_ms": 4632.576096, "first_ms": 5017.921119, "total_ms": 5308.363821}
+{"variant": "reordered", "packet": 5, "prior_ms": 3871.817677, "first_ms": 4116.320905, "total_ms": 4309.828823999999}
+{"variant": "reordered", "packet": 6, "prior_ms": 3089.08333, "first_ms": 3335.960864, "total_ms": 3506.8568020000002}
+{"variant": "reordered", "packet": 7, "prior_ms": 5229.402147, "first_ms": 5705.768974, "total_ms": 6213.41296}
+{"variant": "reordered", "packet": 8, "prior_ms": 5127.001216, "first_ms": 5681.801445, "total_ms": 5936.26173}
