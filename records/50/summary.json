@@ -1,0 +1,565 @@
+{
+  "standard": {
+    "ocr": {
+      "counts": {
+        "correct": 48,
+        "wrong": 0,
+        "hold": 0,
+        "extra_wrong": 0,
+        "pages": 118,
+        "documents": 16,
+        "packets": 6,
+        "title_tp": 3,
+        "title_fp": 0,
+        "title_fn": 7,
+        "title_exact": 1,
+        "cut_tp": 10,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 6,
+        "kind_exact": 16,
+        "located": 48,
+        "image_raw_correct": 48,
+        "image_raw_hold": 0,
+        "vlm_filled": 0,
+        "vlm_raw_correct": 0,
+        "second_ocr": 0,
+        "three": 16,
+        "complete_packets": 6
+      },
+      "calls": 0,
+      "pdf_ms": [
+        1065.53,
+        1159.71
+      ],
+      "vlm_ms": null,
+      "failures": [],
+      "mask": [
+        9,
+        0,
+        0
+      ]
+    },
+    "select": {
+      "counts": {
+        "correct": 48,
+        "wrong": 0,
+        "hold": 0,
+        "extra_wrong": 0,
+        "pages": 118,
+        "documents": 16,
+        "packets": 6,
+        "title_tp": 3,
+        "title_fp": 0,
+        "title_fn": 7,
+        "title_exact": 1,
+        "cut_tp": 10,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 6,
+        "kind_exact": 16,
+        "located": 48,
+        "image_raw_correct": 48,
+        "image_raw_hold": 0,
+        "vlm_filled": 0,
+        "vlm_raw_correct": 0,
+        "second_ocr": 0,
+        "three": 16,
+        "complete_packets": 6
+      },
+      "calls": 0,
+      "pdf_ms": [
+        1060.41,
+        1335.74
+      ],
+      "vlm_ms": null,
+      "failures": [],
+      "mask": [
+        9,
+        0,
+        0
+      ]
+    },
+    "all": {
+      "counts": {
+        "correct": 39,
+        "wrong": 0,
+        "hold": 9,
+        "extra_wrong": 0,
+        "pages": 118,
+        "documents": 16,
+        "packets": 6,
+        "title_tp": 3,
+        "title_fp": 0,
+        "title_fn": 7,
+        "title_exact": 1,
+        "cut_tp": 10,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 6,
+        "kind_exact": 16,
+        "located": 48,
+        "image_raw_correct": 48,
+        "image_raw_hold": 0,
+        "vlm_filled": 42,
+        "vlm_raw_correct": 39,
+        "second_ocr": 0,
+        "three": 13,
+        "complete_packets": 3
+      },
+      "calls": 16,
+      "pdf_ms": [
+        34526.9,
+        36542.49
+      ],
+      "vlm_ms": [
+        11436.85,
+        13223.08
+      ],
+      "failures": [
+        [
+          "h6",
+          1,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h6",
+          2,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h6",
+          3,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          1,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          2,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          3,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          1,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          2,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          3,
+          "vlm_disagrees_or_missing"
+        ]
+      ],
+      "mask": [
+        9,
+        0,
+        0
+      ]
+    }
+  },
+  "stress": {
+    "ocr": {
+      "counts": {
+        "correct": 2,
+        "wrong": 0,
+        "hold": 22,
+        "extra_wrong": 0,
+        "pages": 60,
+        "documents": 8,
+        "packets": 4,
+        "title_tp": 1,
+        "title_fp": 0,
+        "title_fn": 3,
+        "title_exact": 1,
+        "cut_tp": 4,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 4,
+        "kind_exact": 8,
+        "located": 24,
+        "image_raw_correct": 2,
+        "image_raw_hold": 6,
+        "vlm_filled": 0,
+        "vlm_raw_correct": 0,
+        "second_ocr": 0,
+        "three": 0,
+        "complete_packets": 0
+      },
+      "calls": 0,
+      "pdf_ms": [
+        715.62,
+        770.94
+      ],
+      "vlm_ms": null,
+      "failures": [
+        [
+          "g1",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g1",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h1",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h1",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h1",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h2",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h2",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h2",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g2",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g2",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g3",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g3",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g3",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g4",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g4",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "g4",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          3,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          1,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          2,
+          "ocr_disagrees_or_missing"
+        ],
+        [
+          "h3",
+          3,
+          "ocr_disagrees_or_missing"
+        ]
+      ]
+    },
+    "standard": {
+      "counts": {
+        "correct": 24,
+        "wrong": 0,
+        "hold": 0,
+        "extra_wrong": 0,
+        "pages": 60,
+        "documents": 8,
+        "packets": 4,
+        "title_tp": 1,
+        "title_fp": 0,
+        "title_fn": 3,
+        "title_exact": 1,
+        "cut_tp": 4,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 4,
+        "kind_exact": 8,
+        "located": 24,
+        "image_raw_correct": 24,
+        "image_raw_hold": 0,
+        "vlm_filled": 0,
+        "vlm_raw_correct": 0,
+        "second_ocr": 0,
+        "three": 8,
+        "complete_packets": 4
+      },
+      "calls": 0,
+      "pdf_ms": [
+        698.35,
+        798.79
+      ],
+      "vlm_ms": null,
+      "failures": []
+    },
+    "retry": {
+      "counts": {
+        "correct": 24,
+        "wrong": 0,
+        "hold": 0,
+        "extra_wrong": 0,
+        "pages": 60,
+        "documents": 8,
+        "packets": 4,
+        "title_tp": 1,
+        "title_fp": 0,
+        "title_fn": 3,
+        "title_exact": 1,
+        "cut_tp": 4,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 4,
+        "kind_exact": 8,
+        "located": 24,
+        "image_raw_correct": 2,
+        "image_raw_hold": 6,
+        "vlm_filled": 0,
+        "vlm_raw_correct": 0,
+        "second_ocr": 22,
+        "three": 8,
+        "complete_packets": 4
+      },
+      "calls": 0,
+      "pdf_ms": [
+        1232.45,
+        1297.32
+      ],
+      "vlm_ms": null,
+      "failures": []
+    },
+    "select": {
+      "counts": {
+        "correct": 21,
+        "wrong": 0,
+        "hold": 3,
+        "extra_wrong": 0,
+        "pages": 60,
+        "documents": 8,
+        "packets": 4,
+        "title_tp": 1,
+        "title_fp": 0,
+        "title_fn": 3,
+        "title_exact": 1,
+        "cut_tp": 4,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 4,
+        "kind_exact": 8,
+        "located": 24,
+        "image_raw_correct": 2,
+        "image_raw_hold": 6,
+        "vlm_filled": 21,
+        "vlm_raw_correct": 21,
+        "second_ocr": 0,
+        "three": 7,
+        "complete_packets": 3
+      },
+      "calls": 8,
+      "pdf_ms": [
+        23821.28,
+        26768.27
+      ],
+      "vlm_ms": [
+        11717.33,
+        14108.93
+      ],
+      "failures": [
+        [
+          "h4",
+          1,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          2,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          3,
+          "vlm_disagrees_or_missing"
+        ]
+      ]
+    },
+    "all": {
+      "counts": {
+        "correct": 21,
+        "wrong": 0,
+        "hold": 3,
+        "extra_wrong": 0,
+        "pages": 60,
+        "documents": 8,
+        "packets": 4,
+        "title_tp": 1,
+        "title_fp": 0,
+        "title_fn": 3,
+        "title_exact": 1,
+        "cut_tp": 4,
+        "cut_fp": 0,
+        "cut_fn": 0,
+        "cut_exact": 4,
+        "kind_exact": 8,
+        "located": 24,
+        "image_raw_correct": 2,
+        "image_raw_hold": 6,
+        "vlm_filled": 21,
+        "vlm_raw_correct": 21,
+        "second_ocr": 0,
+        "three": 7,
+        "complete_packets": 3
+      },
+      "calls": 8,
+      "pdf_ms": [
+        23812.32,
+        28131.96
+      ],
+      "vlm_ms": [
+        11221.85,
+        14310.37
+      ],
+      "failures": [
+        [
+          "h4",
+          1,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          2,
+          "vlm_disagrees_or_missing"
+        ],
+        [
+          "h4",
+          3,
+          "vlm_disagrees_or_missing"
+        ]
+      ]
+    }
+  },
+  "controls": {
+    "tp": 5,
+    "fp": 2,
+    "fn": 5,
+    "exact": 1,
+    "clean_flags": 0,
+    "held": 6
+  },
+  "service": {
+    "levels": {
+      "1": {
+        "http_ms": [
+          1196.99,
+          1391.85
+        ],
+        "packets_per_second": 0.893,
+        "peak_tree_mib": 145.59
+      },
+      "2": {
+        "http_ms": [
+          1211.47,
+          1656.45
+        ],
+        "packets_per_second": 1.735,
+        "peak_tree_mib": 225.81
+      },
+      "4": {
+        "http_ms": [
+          2108.72,
+          2700.78
+        ],
+        "packets_per_second": 1.816,
+        "peak_tree_mib": 224.93
+      }
+    },
+    "checks": 13
+  },
+  "repeat": {
+    "levels": {
+      "1": {
+        "http_ms": [
+          1142.16,
+          1458.22
+        ],
+        "packets_per_second": 0.898,
+        "peak_tree_mib": 145.62
+      },
+      "2": {
+        "http_ms": [
+          1261.66,
+          1613.41
+        ],
+        "packets_per_second": 1.667,
+        "peak_tree_mib": 223.09
+      },
+      "4": {
+        "http_ms": [
+          2004.59,
+          2617.54
+        ],
+        "packets_per_second": 1.827,
+        "peak_tree_mib": 225.38
+      }
+    },
+    "checks": 13
+  }
+}

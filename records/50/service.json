@@ -1,0 +1,306 @@
+{
+  "load": [
+    {
+      "concurrency": 1,
+      "packet": 1,
+      "status": 201,
+      "ms": 1291.55,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 2,
+      "status": 201,
+      "ms": 1294.68,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 3,
+      "status": 201,
+      "ms": 1272.01,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 4,
+      "status": 201,
+      "ms": 1083.85,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 5,
+      "status": 201,
+      "ms": 812.36,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 6,
+      "status": 201,
+      "ms": 831.52,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 1,
+      "status": 201,
+      "ms": 1335.02,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 2,
+      "status": 201,
+      "ms": 1269.48,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 3,
+      "status": 201,
+      "ms": 1391.85,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 4,
+      "status": 201,
+      "ms": 1124.5,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 5,
+      "status": 201,
+      "ms": 923.71,
+      "match": true
+    },
+    {
+      "concurrency": 1,
+      "packet": 6,
+      "status": 201,
+      "ms": 803.85,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 1,
+      "status": 201,
+      "ms": 1656.45,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 2,
+      "status": 201,
+      "ms": 1314.68,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 3,
+      "status": 201,
+      "ms": 1308.35,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 4,
+      "status": 201,
+      "ms": 1206.29,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 5,
+      "status": 201,
+      "ms": 870.13,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 6,
+      "status": 201,
+      "ms": 783.3,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 1,
+      "status": 201,
+      "ms": 1311.25,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 2,
+      "status": 201,
+      "ms": 1216.65,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 3,
+      "status": 201,
+      "ms": 1272.56,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 4,
+      "status": 201,
+      "ms": 1180.74,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 5,
+      "status": 201,
+      "ms": 844.35,
+      "match": true
+    },
+    {
+      "concurrency": 2,
+      "packet": 6,
+      "status": 201,
+      "ms": 837.36,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 1,
+      "status": 201,
+      "ms": 1121.58,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 2,
+      "status": 201,
+      "ms": 1072.87,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 3,
+      "status": 201,
+      "ms": 2388.73,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 4,
+      "status": 201,
+      "ms": 2245.21,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 5,
+      "status": 201,
+      "ms": 1975.53,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 6,
+      "status": 201,
+      "ms": 2078.35,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 1,
+      "status": 201,
+      "ms": 2195.96,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 2,
+      "status": 201,
+      "ms": 2123.15,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 3,
+      "status": 201,
+      "ms": 2700.78,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 4,
+      "status": 201,
+      "ms": 2617.5,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 5,
+      "status": 201,
+      "ms": 2083.32,
+      "match": true
+    },
+    {
+      "concurrency": 4,
+      "packet": 6,
+      "status": 201,
+      "ms": 2094.28,
+      "match": true
+    }
+  ],
+  "groups": {
+    "1": {
+      "seconds": 13.4363,
+      "peak_tree_mib": 145.59,
+      "samples": 591
+    },
+    "2": {
+      "seconds": 6.9156,
+      "peak_tree_mib": 225.81,
+      "samples": 302
+    },
+    "4": {
+      "seconds": 6.6083,
+      "peak_tree_mib": 224.93,
+      "samples": 285
+    }
+  },
+  "codes": {
+    "malformed": 422,
+    "empty": 413,
+    "simultaneous": [
+      201,
+      409
+    ],
+    "changed_input": 409,
+    "dropped": true,
+    "retry": 200,
+    "deadline": 504,
+    "retry_slow": 201,
+    "busy": 503,
+    "retry_full": 201,
+    "restart": 200,
+    "committed": 46,
+    "invalid_writes": 0
+  },
+  "checks": {
+    "malformed": true,
+    "empty": true,
+    "simultaneous": true,
+    "changed_input": true,
+    "dropped": true,
+    "retry": true,
+    "deadline": true,
+    "retry_slow": true,
+    "busy": true,
+    "retry_full": true,
+    "restart": true,
+    "committed": true,
+    "invalid_writes": true
+  }
+}

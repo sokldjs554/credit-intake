@@ -102,12 +102,26 @@ def trial(extra,folder):
     files=['49/stress.jsonl'] if extra else ['48/ocr.jsonl','49/vlm.jsonl']
     items=[json.loads(s) for name in files for s in (folder/name).read_text().splitlines()]
     modes=['ocr','standard','retry','select','all'] if extra else ['ocr','select','all']
+    if len(items)!=len(modes)*(len(spec['packets'])+int(not extra)):
+        raise ValueError('unexpected rows')
+    inputs={}
     report={}
     for mode in modes:
         group=[r for r in items if r['mode']==mode]
         rows=[r for r in group if not r['masked']]
         if [r['packet'] for r in rows]!=list(range(1,len(spec['packets'])+1)):
             raise ValueError('missing or duplicate run')
+        for r in rows:
+            raw=[(d['start'],d['end'],d['kind'],f['name'],f['box'],f['ocr'],f['native'])
+                 for d in r['documents'] for f in d['fields']]
+            key=(r['packet'],mode=='standard')
+            if inputs.setdefault(key,raw)!=raw:
+                raise ValueError('OCR or location differs between comparable runs')
+            for d in r['documents']:
+                need=mode=='all' or (mode=='select' and any(
+                    f['ink'] and f['ocr']!=f['native'] for f in d['fields']))
+                if d['fields'] and need!=(d['vlm_ms'] is not None):
+                    raise ValueError('routing mismatch')
         report[mode]=score(spec,rows)
         masks=[r for r in group if r['masked']]
         if [r['packet'] for r in masks]!=([] if extra else [1]):
@@ -141,7 +155,10 @@ def load_test(data):
         report[str(n)]=dict(http_ms=duration([r['ms'] for r in rows]),
                             packets_per_second=round(len(rows)/run['seconds'],3),
                             peak_tree_mib=run['peak_tree_mib'])
-    if not data['checks'] or not all(data['checks'].values()):
+    expected=dict(malformed=422,empty=413,simultaneous=[201,409],changed_input=409,dropped=True,
+                  retry=200,deadline=504,retry_slow=201,busy=503,retry_full=201,restart=200,
+                  committed=46,invalid_writes=0)
+    if data['codes']!=expected or data['checks']!=dict.fromkeys(expected,True):
         raise ValueError('fault check')
     return dict(levels=report,checks=len(data['checks']))
 
@@ -150,4 +167,6 @@ if __name__=='__main__':
     summary=dict(standard=trial(False,folder),stress=trial(True,folder),
                  controls=controls(read(folder/'48/controls.json')),
                  service=load_test(read(folder/'50/service.json')))
+    if (folder/'50/repeat.json').is_file():
+        summary['repeat']=load_test(read(folder/'50/repeat.json'))
     print(json.dumps(summary,indent=2))
