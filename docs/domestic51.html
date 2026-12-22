@@ -1,0 +1,148 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>공개 금융 서류 검증 기록 · 51</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 51</header><h1>신청서에 붙은 약관도 새 문서일까?</h1>
+<p><strong>신청서 25부 중 시작과 끝을 모두 맞힌 건수가 10부에서 15부로 늘었다.</strong> 본문 다음에 표나 약관이 나오면 제목이 새로 보인다는 이유로 한 서류를 여러 부로 자르는 일이 잦았다. 앞뒤 쪽의 배치와 시각적 유사도를 함께 학습하자 과분할은 30곳에서 16곳으로 줄었다. 다만 여러 쪽짜리 신청서 11부 중 8부는 여전히 범위가 틀렸다.</p>
+<h2>평가를 어떻게 분리했나</h2>
+<p><a href="https://www.citibank.co.kr/cgrp_pjt/jsp/ko/fcb/fcb010010v.jsp?gnbname=fcb">한국씨티은행 기업금융 서식</a> 23부와 <a href="https://www.aia.co.kr/ko/customer-support/customer-guide/forms.html">AIA생명 서식</a> 13부를 사용했다. 두 기관은 이번 분류기 학습과 개발에 쓰지 않았다. 원문을 공개한 기관의 목록에서 제목에 ‘신청’이 들어간 25부를 구분했다. 나머지 11부는 약정서·청구서 등이다. 실제 작성된 신청서, 손글씨 또는 대출 신청액 판독은 평가하지 않았다.</p>
+<ol>
+<li>파일과 쪽 지문, 축소한 회색 이미지의 유사도를 확인했다. 다른 문서와 비슷한 두 부와 한 파일 안에 반복 쪽이 있는 한 부를 뺐다. 36부 81쪽을 2~4부씩 12개 PDF로 구성했다. 기관이 바뀌는 것만으로 경계를 찾지 못하도록 각각 한 기관의 서류만 합쳤다.</li>
+<li>원본 파일 하나를 한 부로 간주했다. 파일에 함께 배포된 약관과 고객용 사본도 같은 부에 포함했다. 실제 기관의 분류 정책과는 다를 수 있다. 병합본의 첫 쪽은 경계 점수에서 제외했다. 예측에는 336×470 이미지 외에 파일명·정답 길이·기관·문자층을 제공하지 않았다.</li>
+<li>평가 목록과 기준을 62ce13f에, 모델과 임계값을 1071495에 고정했다. 채점 전 배열 길이 오류와 OCR 시간 초과를 수정했고 부분 실행은 버렸다. 최종 실행은 7b24c10 기준이다. 채점 뒤 모델이나 기준을 바꾸지 않았다.</li>
+</ol>
+<h2>무엇이 효과가 있었나</h2>
+<p>기존 방식은 첫 장과 닮은 예시를 찾고 제목 OCR과 쪽 번호를 조합한다. 개발 자료에서 한 쪽만 보는 선형 분류기를 추가해도 나아지지 않았다. 이어지는 두 쪽을 음성, 서로 다른 서류의 끝과 시작을 양성으로 구성했다. 동결한 ResNet-18의 전체·상단 특징과 앞뒤 쪽의 여백, 획 밀도, 배치 유사도를 입력으로 사용했다.</p>
+<p>PyTorch로 선형 분류층을 학습했다. 원본 107부 273쪽에서 경계 조합 11,342개와 내부 연속 쌍 166개를 만들고 두 집단의 손실 기여도를 절반씩 맞췄다. 조합 수가 독립 문서 수를 의미하지 않는다. 기존 자료 71부에 개발용 카카오뱅크 서식 36부를 더한 모델이 사전 지정한 주 비교 대상이다.</p>
+<section><table>
+<thead>
+<tr>
+<th>방식</th>
+<th style="text-align: right;">신청서 양끝 일치</th>
+<th style="text-align: right;">전체 서류 양끝 일치</th>
+<th style="text-align: right;">묶음 완전 일치</th>
+<th style="text-align: right;">경계 적중</th>
+<th style="text-align: right;">과분할</th>
+<th style="text-align: right;">누락</th>
+<th style="text-align: right;">경계 F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>이전 시각 특징 투표</td>
+<td style="text-align: right;">9/25</td>
+<td style="text-align: right;">14/36</td>
+<td style="text-align: right;">0/12</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0.540</td>
+</tr>
+<tr>
+<td>기존 OCR 결합</td>
+<td style="text-align: right;">10/25</td>
+<td style="text-align: right;">15/36</td>
+<td style="text-align: right;">0/12</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.521</td>
+</tr>
+<tr>
+<td>쪽 쌍 학습 71부</td>
+<td style="text-align: right;">17/25</td>
+<td style="text-align: right;">25/36</td>
+<td style="text-align: right;">4/12</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.730</td>
+</tr>
+<tr>
+<td>쪽 쌍 학습 107부</td>
+<td style="text-align: right;">15/25</td>
+<td style="text-align: right;">24/36</td>
+<td style="text-align: right;">3/12</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.710</td>
+</tr>
+</tbody>
+</table></section>
+<p>기존 OCR 결합 대비 107부 모델의 경계 F1 차이는 +18.91%p였다. 묶음 단위로 짝을 유지한 부트스트랩 5,000회에서 95% 구간은 +8.36~+34.51%p다. 두 기관 안에서 만든 12묶음의 변동만 반영한다. 다른 기관까지 같은 개선 폭을 기대할 근거는 부족하다.</p>
+<p><strong>학습 자료를 늘린 효과는 확인되지 않았다.</strong> 같은 71부로 학습 방식을 바꾼 비교 모델이 107부 모델보다 신청서를 두 부 더 맞혔다. 그 차이는 AIA생명에서 발생했다. 평가 후 더 나은 모델을 주 결과로 바꾸지 않았다.</p>
+<section><table>
+<thead>
+<tr>
+<th>표본</th>
+<th style="text-align: right;">기존 양끝 일치</th>
+<th style="text-align: right;">107부 모델 양끝 일치</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>한국씨티은행 신청 관련 서식</td>
+<td style="text-align: right;">7/16</td>
+<td style="text-align: right;">10/16</td>
+</tr>
+<tr>
+<td>AIA생명 신청 관련 서식</td>
+<td style="text-align: right;">3/9</td>
+<td style="text-align: right;">5/9</td>
+</tr>
+<tr>
+<td>한 쪽짜리</td>
+<td style="text-align: right;">8/14</td>
+<td style="text-align: right;">12/14</td>
+</tr>
+<tr>
+<td>여러 쪽짜리</td>
+<td style="text-align: right;">2/11</td>
+<td style="text-align: right;">3/11</td>
+</tr>
+</tbody>
+</table></section>
+<p>같은 서류를 JPEG 품질 35로 압축하면 경계 F1은 0.548→0.704, 신청서 양끝 일치는 11→15부였다. 순서를 한 부씩 돌렸을 때는 0.541→0.710, 10→15부였다. 원본 PDF를 직접 합쳐 별도 검수 명령의 함수를 다시 실행한 12건에서도 기존·신규 범위, 새 모델 점수와 검수 표시가 재현됐다. 어느 반복도 새 표본으로 더하지 않았다.</p>
+<h2>검수자가 확인해야 할 두 장면</h2>
+<ul>
+<li><strong>2번 묶음 2~4쪽.</strong> 한국씨티은행 지급보증거래 신청서 C68에는 은행용 신청서와 약관, 고객용 신청서와 약관이 이어진다. 모델은 네 쪽을 네 부로 잘랐다. 같은 신청서 제목이 반복되는 사본을 별도 접수로 오인할 수 있다. 경계 점수가 높아 세 오류 모두 우선 검수 표시에서 빠졌다.</li>
+<li><strong>12번 묶음 5쪽.</strong> AIA생명 제증명서 발급 신청 관련 서식 A152 뒤에 별도 전체해지 신청서 A155가 왔다. 모델 점수 0.382는 고정 임계값 0.5보다 낮아 둘을 붙였다. 우선 검수 목록에 이 쪽이 포함됐다.</li>
+</ul>
+<p>전체 69개 판정 지점 중 33곳에 우선 확인 표시가 붙었다. 실제 오류 18곳 중 8곳만 포함됐다. 표시 밖에도 과분할 10곳이 남아 <strong>모든 묶음의 범위를 사람이 확인</strong>하도록 유지했다. 자동 등록은 꺼져 있다. 다음 검증에서는 같은 신청서의 사본과 실질적으로 별개인 접수를 구별할 독립적인 업무 기준이 필요하다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>51단계 실행 방법</h1>
+<h2>기록 검산</h2>
+<p>ZIP을 풀고 credit51 폴더에서 아래 한 줄을 실행한다. Python 표준 라이브러리만 필요하다. 설치된 Python 명령이 python3 또는 py -3.12이면 그 명령을 쓴다.</p>
+<pre><code class="language-bash">python audit51.py
+</code></pre>
+<p>정답 문서 길이로부터 경계를 다시 만들고 원시 예측으로 점수를 계산한다. 실제 모델을 실행하려면 아래 절차를 따른다. ZIP은 이번 실험에 필요한 코드와 기록만 담은 검토본이다.</p>
+<ul>
+<li>records/51/plan.json에 원본 출처, 각 PDF·쪽의 지문, 원본 쪽수와 묶음 순서가 있다. protocol.md가 사전 평가 기준이다.</li>
+<li>records/51/page-dev.txt와 pair-dev.txt는 기존 자료의 개발 표본 결과다. method 0은 시각 특징, 1은 쪽 배치 특징 추가다. pair-dev 첫 열은 시각 특징 배율이다.</li>
+<li>records/51/results.jsonl은 원래 순서, JPEG 품질 35, 첫 서류를 뒤로 보낸 순서의 쪽별 경계 판정이다. votes 배열의 첫 항목은 병합본 2쪽 앞의 경계다. 1은 새 문서다. scores는 확률 보정을 거치지 않은 모델 점수다. review는 우선 확인할 쪽이다.</li>
+<li>records/51/summary.json에서 original이 주 결과다. matched는 신청서 양끝 일치 수, ranges는 전체 서류 양끝 일치 수, exact는 묶음 전체 일치 수다. flagged_errors는 각 방식의 오답 중 공통 검수 목록에 포함된 수다. failures에서 과분할(extra)과 누락(missed)의 문서·쪽을 확인한다.</li>
+<li>records/51/repeat.jsonl은 원본 PDF를 직접 병합한 뒤 검수 함수를 다시 실행한 결과다. 한 묶음의 동일 순서 반복은 추가 표본으로 세지 않는다.</li>
+</ul>
+<h2>CPU에서 다시 학습하고 평가하기</h2>
+<p>검증 환경은 Linux, Python 3.12, Torch CPU, Tesseract 5.5.0이다. GPU는 필요 없다. Tesseract 5 실행 파일과 영문·한국어 언어팩이 필요하다. Windows는 WSL 등 리눅스 환경을 고려할 수 있다. Windows와 Mac의 새 환경 설치는 이 단계에서 검증하지 않았다. 작업 폴더는 신뢰할 수 있는 로컬 경로를 사용한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+mkdir -p local/{ref22,ref25,model,pdfs,out,tess}
+export TESSDATA_PREFIX=&quot;$PWD/local/tess&quot;
+for lang in eng kor; do curl -fL &quot;https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/$lang.traineddata&quot; -o &quot;$TESSDATA_PREFIX/$lang.traineddata&quot;; done
+tesseract --list-langs
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python -m pytest -q tests/test_domestic51.py
+python -m stage51.run local/ref22 local/ref25 local/model local/pdfs local/out/results.jsonl
+python audit51.py local/out/results.jsonl
+python -m stage51.replay local/ref22 local/ref25 local/model local/pdfs local/out/repeat.jsonl
+</code></pre>
+<p>첫 실행은 기존 참조 PDF, 공개 데이터 일부, ResNet-18 가중치와 두 기관의 PDF를 사용한다. 캐시에 없으면 내려받으며 파일 지문이 바뀌면 중단한다. 이번 재검증에서는 기존 참조 자료와 가중치는 캐시를 사용했다. 원본·가중치와 고객 데이터는 동봉하지 않는다. 출처가 개정되거나 내려가면 이 표본과 동일한 재실행이 불가능할 수 있다. 출력 파일은 새 이름을 사용한다.</p>
+<p>개발용 36부에서 임계값 후보를 다시 비교하려면 위 캐시를 준비한 뒤 다음을 실행한다.</p>
+<pre><code class="language-bash">python -m stage51.dev local/ref22 local/ref25 local/model local/pdfs
+python -m stage51.tune local/ref22 local/ref25 local/model local/pdfs
+</code></pre>
+<h2>정답을 보지 않고 한 묶음 대조하기</h2>
+<p>첫 명령은 공개 서식 PDF를 합친다. 만들어진 example.pdf에서 각 신청서의 첫 쪽과 끝 쪽을 먼저 적고 두 번째 명령을 실행한다. 검수 명령은 평가 정답과 기관 목록을 읽지 않는다. 실행할 때마다 이전 자료로 모델을 재구성한다.</p>
+<pre><code class="language-bash">python -c &quot;from stage51.replay import merge,plan,Path; s=plan(); Path('local/example.pdf').write_bytes(merge(s['packets'][0],s['docs'],Path('local/pdfs')))&quot;
+python -m stage51.review local/ref22 local/ref25 local/model local/pdfs local/example.pdf local/out/review.json
+</code></pre>
+<p>before는 기존 구간, proposed_ranges는 학습한 모델의 제안이다. 쪽 번호는 1부터 시작하고 양 끝을 포함한다. check_pages에는 두 방식이 다르거나 새 모델 점수가 0.35~0.65인 쪽이 들어간다. 검수 목록이 비어도 자동 승인하지 않는다. 입력 한도는 1~20쪽, 25 MiB다. 신뢰할 수 있는 공개 PDF로만 확인한다. 원문과 개인 정보를 외부로 보내지 않는다.</p>
+<p>전체 저장소에서 pytest 219개와 하위 검사 6개가 통과했다. anyio의 pytest API 변경 예고 경고 한 건이 있었다. 전달 ZIP에는 51단계 관련 테스트 9개가 들어 있다. 기존 자료는 로컬 참조용이다. RVL-CDIP-N MP의 원 저자 및 재구성자 jordyvl, CC BY-NC 4.0 등 원 자료별 이용 범위를 확인한다. 공개 서식은 재배포하지 않는다.</p></details></html>
