@@ -1,0 +1,7822 @@
+{
+ "original": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 23,
+   "multi": 15,
+   "multi_exact": 12,
+   "multi_uncut": 12,
+   "copies": 12,
+   "cut_copy": 3,
+   "linked": 9,
+   "copy_exact_packet_doc": 8,
+   "tp": 22,
+   "fp": 17,
+   "fn": 2,
+   "exact_packet": 5,
+   "review": 78,
+   "found": 17,
+   "attached": 9,
+   "cut_terms": 4,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.69841,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 20,
+     "multi": 15,
+     "multi_ok": 12
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "F43"
+     ],
+     "extra": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      10,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "N25",
+      "F5"
+     ],
+     "extra": [
+      2,
+      5,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 24,
+   "multi": 15,
+   "multi_exact": 11,
+   "multi_uncut": 11,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 9,
+   "tp": 22,
+   "fp": 11,
+   "fn": 2,
+   "exact_packet": 6,
+   "review": 70,
+   "found": 11,
+   "attached": 9,
+   "cut_terms": 3,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.77193,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 21,
+     "multi": 15,
+     "multi_ok": 11
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      10,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      4,
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "N25",
+      "F5"
+     ],
+     "extra": [
+      2,
+      5,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "scan": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 22,
+   "multi": 15,
+   "multi_exact": 8,
+   "multi_uncut": 8,
+   "copies": 12,
+   "cut_copy": 2,
+   "linked": 10,
+   "copy_exact_packet_doc": 6,
+   "tp": 22,
+   "fp": 21,
+   "fn": 2,
+   "exact_packet": 4,
+   "review": 62,
+   "found": 21,
+   "attached": 9,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.65672,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 16,
+     "multi": 15,
+     "multi_ok": 8
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 2
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 3
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10"
+     ],
+     "extra": [
+      7,
+      8,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "F12",
+      "N21"
+     ],
+     "extra": [
+      7,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G8"
+     ],
+     "extra": [
+      9,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      7,
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 22,
+   "multi": 15,
+   "multi_exact": 8,
+   "multi_uncut": 8,
+   "copies": 12,
+   "cut_copy": 2,
+   "linked": 10,
+   "copy_exact_packet_doc": 6,
+   "tp": 22,
+   "fp": 20,
+   "fn": 2,
+   "exact_packet": 4,
+   "review": 68,
+   "found": 20,
+   "attached": 9,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.66667,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 16,
+     "multi": 15,
+     "multi_ok": 8
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 2
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 3
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10"
+     ],
+     "extra": [
+      7,
+      8,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "F12",
+      "N21"
+     ],
+     "extra": [
+      7,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G8"
+     ],
+     "extra": [
+      9,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "reordered": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 21,
+   "copies": 12,
+   "cut_copy": 3,
+   "linked": 9,
+   "copy_exact_packet_doc": 5,
+   "multi": 15,
+   "multi_exact": 11,
+   "multi_uncut": 11,
+   "tp": 21,
+   "fp": 18,
+   "fn": 3,
+   "exact_packet": 5,
+   "review": 73,
+   "found": 18,
+   "attached": 9,
+   "cut_terms": 4,
+   "separate": 3,
+   "merged_terms": 1,
+   "f1": 0.66667,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 18,
+     "multi": 15,
+     "multi_ok": 11
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "F43",
+      "G42",
+      "F46"
+     ],
+     "extra": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      15
+     ],
+     "missed": [
+      9
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       10
+      ],
+      [
+       11,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      7,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      3,
+      4,
+      5
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B24",
+      "F11"
+     ],
+     "extra": [
+      3,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "G15",
+      "G8",
+      "G2"
+     ],
+     "extra": [
+      14
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "F5",
+      "N25"
+     ],
+     "extra": [
+      6,
+      8,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       10
+      ],
+      [
+       11,
+       17
+      ],
+      [
+       18,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      18
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 22,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 9,
+   "multi": 15,
+   "multi_exact": 9,
+   "multi_uncut": 11,
+   "tp": 21,
+   "fp": 11,
+   "fn": 3,
+   "exact_packet": 5,
+   "review": 65,
+   "found": 12,
+   "attached": 9,
+   "cut_terms": 3,
+   "separate": 3,
+   "merged_terms": 1,
+   "f1": 0.75,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 19,
+     "multi": 15,
+     "multi_ok": 9
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       10
+      ],
+      [
+       11,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      7,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B24",
+      "F11"
+     ],
+     "extra": [
+      3,
+      7,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       13
+      ]
+     ],
+     "failed": [
+      "N21",
+      "G24"
+     ],
+     "extra": [],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       14,
+       14
+      ]
+     ],
+     "failed": [
+      "G15",
+      "G8",
+      "G2"
+     ],
+     "extra": [
+      14
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [
+      "F5",
+      "N25"
+     ],
+     "extra": [
+      6,
+      8,
+      11
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       10
+      ],
+      [
+       11,
+       17
+      ],
+      [
+       18,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      18
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "repeated": 13,
+ "dev_kb": {
+  "before": {
+   "pages": 124,
+   "packets": 13,
+   "docs": 41,
+   "exact_docs": 32,
+   "multi": 23,
+   "multi_exact": 18,
+   "multi_uncut": 21,
+   "tp": 24,
+   "fp": 3,
+   "fn": 4,
+   "exact_packet": 8,
+   "review": 45,
+   "found": 5,
+   "attached": 6,
+   "cut_terms": 0,
+   "separate": 7,
+   "merged_terms": 3,
+   "copies": 2,
+   "cut_copy": 0,
+   "linked": 2,
+   "copy_exact_packet_doc": 2,
+   "f1": 0.87273,
+   "hosts": {
+    "old": {
+     "docs": 41,
+     "ok": 32,
+     "multi": 23,
+     "multi_ok": 18
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "failed": [
+      "K049",
+      "T046"
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "failed": [
+      "K071"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       6
+      ]
+     ],
+     "failed": [
+      "K093",
+      "T066",
+      "K094",
+      "T068"
+     ],
+     "extra": [],
+     "missed": [
+      3,
+      4,
+      6
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "failed": [
+      "K115"
+     ],
+     "extra": [
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "T004"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 124,
+   "packets": 13,
+   "docs": 41,
+   "exact_docs": 41,
+   "multi": 23,
+   "multi_exact": 23,
+   "multi_uncut": 23,
+   "tp": 28,
+   "fp": 0,
+   "fn": 0,
+   "exact_packet": 13,
+   "review": 43,
+   "found": 0,
+   "attached": 6,
+   "cut_terms": 0,
+   "separate": 7,
+   "merged_terms": 0,
+   "copies": 2,
+   "cut_copy": 0,
+   "linked": 2,
+   "copy_exact_packet_doc": 2,
+   "f1": 1.0,
+   "hosts": {
+    "old": {
+     "docs": 41,
+     "ok": 41,
+     "multi": 23,
+     "multi_ok": 23
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": true,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "dev_second": {
+  "before": {
+   "pages": 95,
+   "packets": 12,
+   "docs": 41,
+   "exact_docs": 32,
+   "tp": 26,
+   "fp": 4,
+   "fn": 3,
+   "exact_packet": 7,
+   "review": 32,
+   "found": 4,
+   "multi": 7,
+   "multi_exact": 6,
+   "multi_uncut": 6,
+   "separate": 4,
+   "merged_terms": 0,
+   "attached": 1,
+   "cut_terms": 0,
+   "f1": 0.88136,
+   "hosts": {
+    "old": {
+     "docs": 41,
+     "ok": 32,
+     "multi": 7,
+     "multi_ok": 6
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "failed": [
+      "P6772",
+      "P7175"
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ]
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "failed": [
+      "P10250",
+      "P8110"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "failed": [
+      "P10248",
+      "P10249"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "failed": [
+      "H008",
+      "H009"
+     ],
+     "extra": [
+      2,
+      6,
+      8
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [
+      "C4"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 95,
+   "packets": 12,
+   "docs": 41,
+   "exact_docs": 38,
+   "tp": 28,
+   "fp": 1,
+   "fn": 1,
+   "exact_packet": 10,
+   "review": 28,
+   "found": 1,
+   "multi": 7,
+   "multi_exact": 6,
+   "multi_uncut": 6,
+   "separate": 4,
+   "merged_terms": 0,
+   "attached": 1,
+   "cut_terms": 0,
+   "f1": 0.96552,
+   "hosts": {
+    "old": {
+     "docs": 41,
+     "ok": 38,
+     "multi": 7,
+     "multi_ok": 6
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "failed": [
+      "P10250",
+      "P8110"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [
+      "C4"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "jpeg": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 18,
+   "multi": 15,
+   "multi_exact": 5,
+   "multi_uncut": 9,
+   "copies": 12,
+   "cut_copy": 4,
+   "linked": 7,
+   "copy_exact_packet_doc": 2,
+   "tp": 19,
+   "fp": 21,
+   "fn": 5,
+   "exact_packet": 2,
+   "review": 67,
+   "found": 23,
+   "attached": 9,
+   "cut_terms": 1,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 0.59375,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 12,
+     "multi": 15,
+     "multi_ok": 5
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 3
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43",
+      "G42"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      14
+     ],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      7,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "F25",
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "F28",
+      "F24"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "G24",
+      "F14",
+      "N21"
+     ],
+     "extra": [
+      11
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [
+      "G2"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      7
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 19,
+   "multi": 15,
+   "multi_exact": 5,
+   "multi_uncut": 9,
+   "copies": 12,
+   "cut_copy": 4,
+   "linked": 7,
+   "copy_exact_packet_doc": 2,
+   "tp": 19,
+   "fp": 20,
+   "fn": 5,
+   "exact_packet": 3,
+   "review": 67,
+   "found": 21,
+   "attached": 9,
+   "cut_terms": 1,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 0.60317,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 12,
+     "multi": 15,
+     "multi_ok": 5
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 4
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43",
+      "G42"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      14
+     ],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      7,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "F25",
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "F28",
+      "F24"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "G24",
+      "F14",
+      "N21"
+     ],
+     "extra": [
+      11
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      6
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [
+      "G2"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "marks": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 20,
+   "multi": 15,
+   "multi_exact": 6,
+   "multi_uncut": 9,
+   "copies": 12,
+   "cut_copy": 5,
+   "linked": 7,
+   "copy_exact_packet_doc": 3,
+   "tp": 20,
+   "fp": 25,
+   "fn": 4,
+   "exact_packet": 2,
+   "review": 70,
+   "found": 27,
+   "attached": 9,
+   "cut_terms": 2,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 0.57971,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 14,
+     "multi": 15,
+     "multi_ok": 6
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 3
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43",
+      "G42"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10"
+     ],
+     "extra": [
+      8,
+      10
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "F28",
+      "F24"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "G24",
+      "F14",
+      "N21"
+     ],
+     "extra": [
+      11
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      6,
+      7,
+      8
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [
+      "G2"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      7,
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 20,
+   "multi": 15,
+   "multi_exact": 6,
+   "multi_uncut": 9,
+   "copies": 12,
+   "cut_copy": 5,
+   "linked": 7,
+   "copy_exact_packet_doc": 3,
+   "tp": 20,
+   "fp": 24,
+   "fn": 4,
+   "exact_packet": 2,
+   "review": 67,
+   "found": 25,
+   "attached": 9,
+   "cut_terms": 2,
+   "separate": 6,
+   "merged_terms": 0,
+   "f1": 0.58824,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 14,
+     "multi": 15,
+     "multi_ok": 6
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 3
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "failed": [
+      "F46",
+      "F43",
+      "G42"
+     ],
+     "extra": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [
+      "F21"
+     ],
+     "extra": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "B10"
+     ],
+     "extra": [
+      8,
+      10
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       9
+      ]
+     ],
+     "failed": [
+      "F28",
+      "F24"
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "N42"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      11
+     ]
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "failed": [
+      "G24",
+      "F14",
+      "N21"
+     ],
+     "extra": [
+      11
+     ],
+     "missed": [
+      3
+     ]
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      6,
+      7,
+      8
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       11
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "failed": [
+      "G2"
+     ],
+     "extra": [
+      5,
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": true,
+   "fn": true
+  }
+ },
+ "revision_dev": {
+  "before": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 23,
+   "multi": 15,
+   "multi_exact": 12,
+   "multi_uncut": 12,
+   "copies": 12,
+   "cut_copy": 3,
+   "linked": 9,
+   "copy_exact_packet_doc": 8,
+   "tp": 22,
+   "fp": 17,
+   "fn": 2,
+   "exact_packet": 5,
+   "review": 78,
+   "found": 17,
+   "attached": 9,
+   "cut_terms": 4,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.69841,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 20,
+     "multi": 15,
+     "multi_ok": 12
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ],
+      [
+       14,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [
+      "F43"
+     ],
+     "extra": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      10,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [
+      "G31"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "N25",
+      "F5"
+     ],
+     "extra": [
+      2,
+      5,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "initial": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 24,
+   "multi": 15,
+   "multi_exact": 11,
+   "multi_uncut": 11,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 9,
+   "tp": 22,
+   "fp": 11,
+   "fn": 2,
+   "exact_packet": 6,
+   "review": 70,
+   "found": 11,
+   "attached": 9,
+   "cut_terms": 3,
+   "separate": 6,
+   "merged_terms": 1,
+   "f1": 0.77193,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 21,
+     "multi": 15,
+     "multi_ok": 11
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 0
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B10",
+      "B29"
+     ],
+     "extra": [
+      10,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      4,
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "G50"
+     ],
+     "extra": [
+      3
+     ],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "N25",
+      "F5"
+     ],
+     "extra": [
+      2,
+      5,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 167,
+   "packets": 13,
+   "docs": 37,
+   "exact_docs": 25,
+   "multi": 15,
+   "multi_exact": 12,
+   "multi_uncut": 13,
+   "copies": 12,
+   "cut_copy": 0,
+   "linked": 12,
+   "copy_exact_packet_doc": 11,
+   "tp": 21,
+   "fp": 6,
+   "fn": 3,
+   "exact_packet": 6,
+   "review": 70,
+   "found": 7,
+   "attached": 9,
+   "cut_terms": 0,
+   "separate": 6,
+   "merged_terms": 2,
+   "f1": 0.82353,
+   "hosts": {
+    "Shinhan": {
+     "docs": 28,
+     "ok": 21,
+     "multi": 15,
+     "multi_ok": 12
+    },
+    "KB": {
+     "docs": 5,
+     "ok": 1
+    },
+    "SC": {
+     "docs": 3,
+     "ok": 2
+    },
+    "MB": {
+     "docs": 1,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       16
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       17
+      ]
+     ],
+     "failed": [
+      "F21",
+      "F33"
+     ],
+     "extra": [],
+     "missed": [
+      8
+     ]
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "failed": [
+      "B29"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       7
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "failed": [
+      "F24",
+      "G34"
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ]
+    },
+    {
+     "packet": 6,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "failed": [
+      "F11",
+      "B24"
+     ],
+     "extra": [
+      9,
+      13
+     ],
+     "missed": []
+    },
+    {
+     "packet": 7,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 8,
+     "proposed": [
+      [
+       1,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 9,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 10,
+     "proposed": [
+      [
+       1,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       14
+      ]
+     ],
+     "failed": [
+      "G2",
+      "G15",
+      "G8"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [
+      12
+     ]
+    },
+    {
+     "packet": 11,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 12,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "failed": [
+      "F5"
+     ],
+     "extra": [
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 13,
+     "proposed": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       18
+      ]
+     ],
+     "failed": [
+      "G0"
+     ],
+     "extra": [
+      8
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "more_multi": false,
+   "cut_copy": true,
+   "cut_terms": true,
+   "merged_terms": false,
+   "fn": false
+  }
+ },
+ "local_counts_match": true,
+ "hold_original": {
+  "before": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 9,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 9,
+   "fp": 9,
+   "fn": 1,
+   "exact_packet": 0,
+   "review": 22,
+   "found": 9,
+   "separate": 4,
+   "merged_terms": 0,
+   "copies": 1,
+   "cut_copy": 1,
+   "linked": 0,
+   "copy_exact_packet_doc": 0,
+   "f1": 0.64286,
+   "hosts": {
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 2
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1"
+     ],
+     "extra": [],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "failed": [
+      "W0"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       17
+      ]
+     ],
+     "failed": [
+      "E11"
+     ],
+     "extra": [
+      6,
+      7,
+      11,
+      12
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      9,
+      10,
+      11
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "initial": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 11,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 9,
+   "fp": 4,
+   "fn": 1,
+   "exact_packet": 2,
+   "review": 23,
+   "found": 4,
+   "separate": 4,
+   "merged_terms": 0,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "f1": 0.78261,
+   "hosts": {
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 2,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1"
+     ],
+     "extra": [],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       13
+      ],
+      [
+       14,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      9,
+      10,
+      11
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 11,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "tp": 9,
+   "fp": 4,
+   "fn": 1,
+   "exact_packet": 2,
+   "review": 23,
+   "found": 4,
+   "separate": 4,
+   "merged_terms": 0,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "f1": 0.78261,
+   "hosts": {
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 2,
+     "multi": 1,
+     "multi_ok": 1
+    },
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1"
+     ],
+     "extra": [],
+     "missed": [
+      15
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      4
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       13
+      ],
+      [
+       14,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      9,
+      10,
+      11
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "multi_exact": true,
+   "exact_docs": true,
+   "linked": true,
+   "fp": true,
+   "fn": true
+  }
+ },
+ "hold_reordered": {
+  "before": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 8,
+   "multi": 3,
+   "multi_exact": 1,
+   "multi_uncut": 2,
+   "tp": 8,
+   "fp": 9,
+   "fn": 2,
+   "exact_packet": 0,
+   "review": 20,
+   "found": 9,
+   "copies": 1,
+   "cut_copy": 1,
+   "linked": 0,
+   "copy_exact_packet_doc": 0,
+   "separate": 2,
+   "merged_terms": 0,
+   "f1": 0.59259,
+   "hosts": {
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 0,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 2
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1",
+      "W4"
+     ],
+     "extra": [],
+     "missed": [
+      11,
+      13
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "failed": [
+      "W0"
+     ],
+     "extra": [
+      9
+     ],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       14
+      ],
+      [
+       15,
+       15
+      ],
+      [
+       16,
+       17
+      ]
+     ],
+     "failed": [
+      "E11"
+     ],
+     "extra": [
+      10,
+      11,
+      15,
+      16
+     ],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "initial": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 10,
+   "multi": 3,
+   "multi_exact": 1,
+   "multi_uncut": 2,
+   "tp": 8,
+   "fp": 4,
+   "fn": 2,
+   "exact_packet": 2,
+   "review": 21,
+   "found": 4,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "separate": 2,
+   "merged_terms": 0,
+   "f1": 0.72727,
+   "hosts": {
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1",
+      "W4"
+     ],
+     "extra": [],
+     "missed": [
+      11,
+      13
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "after": {
+   "pages": 69,
+   "packets": 5,
+   "docs": 15,
+   "exact_docs": 10,
+   "multi": 3,
+   "multi_exact": 1,
+   "multi_uncut": 2,
+   "tp": 8,
+   "fp": 4,
+   "fn": 2,
+   "exact_packet": 2,
+   "review": 21,
+   "found": 4,
+   "copies": 1,
+   "cut_copy": 0,
+   "linked": 1,
+   "copy_exact_packet_doc": 1,
+   "separate": 2,
+   "merged_terms": 0,
+   "f1": 0.72727,
+   "hosts": {
+    "lina.co.kr": {
+     "docs": 3,
+     "ok": 2
+    },
+    "m.lina.co.kr": {
+     "docs": 3,
+     "ok": 1,
+     "multi": 1,
+     "multi_ok": 0
+    },
+    "chubb.com": {
+     "docs": 2,
+     "ok": 1,
+     "multi": 2,
+     "multi_ok": 1
+    },
+    "cardif.co.kr": {
+     "docs": 1,
+     "ok": 1
+    },
+    "www.chubb.com": {
+     "docs": 1,
+     "ok": 1
+    },
+    "img2.kbstar.com": {
+     "docs": 3,
+     "ok": 3
+    },
+    "file.shinhansec.com": {
+     "docs": 2,
+     "ok": 1
+    }
+   },
+   "detail": [
+    {
+     "packet": 1,
+     "proposed": [
+      [
+       1,
+       16
+      ]
+     ],
+     "failed": [
+      "E3",
+      "W1",
+      "W4"
+     ],
+     "extra": [],
+     "missed": [
+      11,
+      13
+     ]
+    },
+    {
+     "packet": 2,
+     "proposed": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       13
+      ],
+      [
+       14,
+       15
+      ]
+     ],
+     "failed": [
+      "E24"
+     ],
+     "extra": [
+      2
+     ],
+     "missed": []
+    },
+    {
+     "packet": 3,
+     "proposed": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       10
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 4,
+     "proposed": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       17
+      ]
+     ],
+     "failed": [],
+     "extra": [],
+     "missed": []
+    },
+    {
+     "packet": 5,
+     "proposed": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "failed": [
+      "E51"
+     ],
+     "extra": [
+      5,
+      6,
+      7
+     ],
+     "missed": []
+    }
+   ]
+  },
+  "checks": {
+   "multi_exact": true,
+   "exact_docs": true,
+   "linked": true,
+   "fp": true,
+   "fn": true
+  }
+ }
+}
