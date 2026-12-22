@@ -1,0 +1,379 @@
+{
+  "dev": [
+    {
+      "kind": "contracts",
+      "index": "2-3",
+      "digest": "0524cd160bf70d5cf16b862025a3758488ab4b6c23d86d5e8f20d053611f4635",
+      "url": "https://og.kakaobank.io/download/821aae28-76db-4f4b-a8d1-7f404d4aa5b9",
+      "pages": 5,
+      "pixels": [
+        "a27d482edaf84bcefd44537b66e0e37162fc568e6838f563d35906b04af8cd49",
+        "d2f7da443c9f744e8893cb20422b175c7f83ad79f3a3ce71c8fcdbd05a0648cb",
+        "c25608c077a88fb3aed5df0426308d480c3230c9c91636f281bddee9da6479b0",
+        "1b18986f76f896e1778694114e314866d52e8795bb2378cfbee6da24c1d6848a",
+        "27fde883ba99a444928afddc1b32b7cda9002e74716bf7b681ca8593232b55f9"
+      ]
+    },
+    {
+      "kind": "contracts",
+      "index": "1-1",
+      "digest": "0eb4205253004ae7ecd0a3866d64a0aacaeda1a66bb5bde61b95d4a8fcd423b7",
+      "url": "https://og.kakaobank.io/download/1ad4559d-e87f-4505-814b-73dfcfd051ca",
+      "pages": 5,
+      "pixels": [
+        "b328201f5e29234f11c13dc8b6544cf938fd695b8ffb7ea850428d49375b8b80",
+        "ee7cffed7e334bcfd2129970501cbd5a8b7daa044ed666062178354fcf75b73e",
+        "a5de368b8d680d0f6a238928be23fd2e4a3a3c5055143c626caad53dfff96711",
+        "aeb9dd2fd96b81871fe37d307a8b14287b643cba1d5f124d69bd16051ed9df41",
+        "2d48ee5983987f4b10bc4933886de71b63e1bd54c9eb4a2e34db561dd352930f"
+      ]
+    },
+    {
+      "kind": "productmanuals",
+      "index": "2-0",
+      "digest": "0c7b43c524ce73c628726266cc847a40373c104008755f1d281adb6f27519e6a",
+      "url": "https://og.kakaobank.io/download/378f334b-0300-45ee-9673-4a83ded79f12",
+      "pages": 4,
+      "pixels": [
+        "a6a8d0d9358330f1acc467fb66d8ac063cff71f52e79f4492c542b22620cd634",
+        "918dab1879f79bc5ad615524d24eaadbbd2a2d968f8d4883ce00b0d5a8715c3c",
+        "6172a92a98fb9782458ab9531491b8ec4d67c2e353db8f44280c5ebcf82d3001",
+        "931c944c40d483f33560c8305ee1f9d3ca093c1c76523c3e4e34f13094e2ec01"
+      ]
+    },
+    {
+      "kind": "productmanuals",
+      "index": "3-3",
+      "digest": "0df0e662c83904e60b3bfa4fbd64d867b729b8cf46ec87504747c62e84e8c7fc",
+      "url": "https://og.kakaobank.io/download/e8aad123-483c-4422-b2c2-a128bb02bb54",
+      "pages": 5,
+      "pixels": [
+        "251e3e20f2b05cc9c4868c3bc222d1776aac129812dff518e427efb1b853471b",
+        "42f8904a10db1331d69f212fbe120fcd6cf2e5dda19145b36c70f04443e2f563",
+        "4536c257c70bdc308788daf4750e60c9465eb561a44b98dbd4a39ad48ccf1bf4",
+        "9a58667207e5d1a5c3e0811284bbba10899542c1cdf68885787676fe3de30b05",
+        "9e0f2629d17684a914d94922f96355161d3dde8016baa5a3301fbca2f9b1dc2c"
+      ]
+    }
+  ],
+  "groups": [
+    [
+      {
+        "kind": "contracts",
+        "index": "3-4",
+        "digest": "14fcd7b5f9c7d7d7180c6fb789a03402bc35e31548e5b6caa120be0878177b19",
+        "url": "https://og.kakaobank.io/download/7a6e62e9-ae05-4e50-aea3-c4b54ee76354",
+        "pages": 4,
+        "pixels": [
+          "4aed36c7037acdc75602d85240fd9ac18d5fde11a2af98603197f8224456e2a0",
+          "649d44ea4b86642de3f78a8405038b416d4b109cea49632f20712ecc464a09b0",
+          "60353ed930f2b33f6a5e470016140515f354f3523b9a54eef50d8290148016b0",
+          "6424656b031a4db12e54d0e463524fdd936c506e289197dec610662d0c9d9258"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "4-4",
+        "digest": "2008622db0a4f6f6f3c718e3a78fcf5820eed93d928a2d9139d6b584fc09898c",
+        "url": "https://og.kakaobank.io/download/6cafd339-6d5d-4f20-9498-fbc2d28f4524",
+        "pages": 2,
+        "pixels": [
+          "e8f17e4e4b972d2ac619364bcd487a6cd01d50e09ae759379c3dde8b55d12c6a",
+          "caf413ff3e7782d06ed0ef4e588b0c7b40ed56564280e0aa7099229a9a785649"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "3-8",
+        "digest": "205f37f76664e3182a8bccfe229b29ab2d00b1ee334ec89dff28f3269d321695",
+        "url": "https://og.kakaobank.io/download/1205494d-8839-45e1-ba4a-e79ad11dfaf8",
+        "pages": 3,
+        "pixels": [
+          "050e98b9de0f8be0c2aceb2cbf2600fec1fbe808c0e5881dd76b26dfece62550",
+          "429666e9c3facd904d0513bc973ebd9bfc8e60e3821d9a1ae6a22a3eb275b9ba",
+          "722a53980988038ca14b870e02e3004a55ad10d312059855f1bdc141693dd0ec"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "contracts",
+        "index": "4-2",
+        "digest": "460a7836567fb2be753c7f8cba0879fddbee5754a7a33eb5d9998485de7c3807",
+        "url": "https://og.kakaobank.io/download/eb4a1f73-d3d0-4c6e-928d-f7e9d95ed586",
+        "pages": 3,
+        "pixels": [
+          "c3e61b555d15de8340a85106981352a898f66cf955518d7663a4077ba0d09a2f",
+          "f743fe1ca9ce9cee3a5bcb8992d56858988da5210596f07717ffb653ee5e6acc",
+          "126fedd5d18c53f2546d94dddd5fe2ec7ddda7502d0e49829b32f8b3c6750321"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "4-5",
+        "digest": "4ddd5d7070b5114ff5d42a2b61084410576282bd763331b386754da352417fa6",
+        "url": "https://og.kakaobank.io/download/bc3675d6-5321-4024-81fa-136815899699",
+        "pages": 5,
+        "pixels": [
+          "ade5c5ff53312ef507ec818d14b39a23ee001576944ceea8508018703a225250",
+          "2cfc0d1c5e6d47062bef9a20432d951bf32e8f54ddf7397c353ee2f0ca6d0760",
+          "039cf9e1a258688998824bc829170a2f15f2a24d6b32c5ed3316f1e26f8d113e",
+          "ed72091097745c91a49fe4c01c067022ac3581186c4d6e810dadaea3dbb73a7d",
+          "d860f4caaa50c225d7c7813a56e1d125a0bf999100b7fd37df1f987f085a5ac1"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "2-8",
+        "digest": "527e574297104af0e6f92b1407b0eb34b655970547814f591e087321872501a8",
+        "url": "https://og.kakaobank.io/download/5907ce2b-0f8e-45b2-95f5-f664ee176987",
+        "pages": 6,
+        "pixels": [
+          "51b87ee2893d041cb1ba234a87cbe4b698f7f019cee2c04e6ae231e24d77315c",
+          "92da15b3bb2f4e4e68c361b951482bc1ab260c3cbe4b7bef1368d146528b4eb7",
+          "8d23a7d5db5462dd65c5976edc022ef9bb60125338838990e0fec5da159b5c7b",
+          "870031af8d856f7881fcfb58ee6083412c7aa9b54acb2247bc8a2ec7ffd8df0b",
+          "7eaabcce3866f8b8a28ebfdae5310c4ee47526c9a88d53b49f628ea496af5341",
+          "975f57fc191dad1b78140b96b175d9457b46aa9289cfee373183b21743f3d010"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "contracts",
+        "index": "4-8",
+        "digest": "584f34b7ec1fbf6afecffc48bc6260b68e642a76a841799ebb831a1e0588ae0d",
+        "url": "https://og.kakaobank.io/download/a07cd392-d376-4dea-9cab-68d232ad4f0a",
+        "pages": 3,
+        "pixels": [
+          "43cb51efb8d1ecd8691c62ce2421d61596591105c605314132d1adeb00041893",
+          "a1cb33119d3a8cff14692e752de259bd376d7c2b17a84e5b798d3371cb91f8ba",
+          "99849d7a0aae62d37fdda65f8d2934e134644e603c9b07b3371cbc8541d7a9d1"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "3-6",
+        "digest": "64b762a10705c35f6bbf89e7e338199533ebf2d28d073ee1263f846c52dd02ba",
+        "url": "https://og.kakaobank.io/download/07a17242-ba73-4904-9f38-1d3cf5e319c5",
+        "pages": 2,
+        "pixels": [
+          "a5864b70071a36b44564723010df751e3a2f8acbaa069d9f5036735a9270e4d5",
+          "61080d5e881be6a0922d82392fa0b365d5c86cd3a067ce3921f5c265a45e9ec8"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "2-5",
+        "digest": "78e3deb39190904290df3a77a428cfc19dfc390b7302078599f5baab7e1b0375",
+        "url": "https://og.kakaobank.io/download/cf111293-ace4-4d11-9a8f-10be6a0428b0",
+        "pages": 3,
+        "pixels": [
+          "4d8b861b505433efa1992ea99954e35d0f2625b2e687742fc5cb87554f3f52cd",
+          "a6b27369c445409318102b57dd6b817202a202919b07cd2f273433eeb7b2b251",
+          "49fefe630f7b4a3f2c63aef732cc87a8e700de795b235f36685cfd6a7f48e271"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "contracts",
+        "index": "2-6",
+        "digest": "7a63c2f5ece17f6862e9a041b0d63e23de6835ab3746b434729fc6495a74dcdb",
+        "url": "https://og.kakaobank.io/download/21bcb5b2-8fe0-46fd-8457-0b8e62c32727",
+        "pages": 3,
+        "pixels": [
+          "25bf2e33a953fdfec7110fc1817d6312a0732a94d9ef6ab67e6e09cb1007e3fd",
+          "4db046281f6350b1748ce3112473c246ab1d95347f011badc4fd4954971b6c43",
+          "ff237712ada90eb0c6ac34ab85f0187bf88e7e25c55094e560dbaae7327820a5"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "2-1",
+        "digest": "85ecdc811938091ffe7c54feba6698874bbda2e4a6cad865f9a9906665d3f71e",
+        "url": "https://og.kakaobank.io/download/82ae17a0-4e19-4d61-93cc-76fa76864289",
+        "pages": 3,
+        "pixels": [
+          "459cd20e77e6c80ee0d7d7f995f10212ac8d85e2e9c6625dcec612c3a014ada7",
+          "0a44b991976c6b0bc01b91ecf34471f4d1b590839fde62725d5c87ef33c3c806",
+          "b4bf4d9790ec5613c89c8d7753788ababfddaf9681ef8b027f568e7295d0f5e0"
+        ]
+      },
+      {
+        "kind": "contracts",
+        "index": "1-2",
+        "digest": "9087ecd30d2546619cc358499463ff416b497eb1a6fc91bda40169c0cd50f4f8",
+        "url": "https://og.kakaobank.io/download/c74d7b08-dfda-400c-b9e6-e9401fede2e7",
+        "pages": 4,
+        "pixels": [
+          "24a6efca6ce2e48b809a343ed3a6dd2b7304cf0cae09d67e00de4109d20f023f",
+          "04ede9ded4be2cd7963b6a665f997f0c91c5a8db8dc4ad0708a9bc3dc86c3cd2",
+          "2b6c1f9d7e5df1eff19322564659667218600caedaf80db08a1029dd2e6f70f0",
+          "c987170f614e8173f297a876ecc24b2bbf1d59d11e0f06472b331feff2dde6e1"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "productmanuals",
+        "index": "3-4",
+        "digest": "0f856627ccf7c8919347611c51f46e1a53b3aa01872664e3c378c68065e4abac",
+        "url": "https://og.kakaobank.io/download/ac18d74c-5b0e-4a08-8b65-206213e52abc",
+        "pages": 5,
+        "pixels": [
+          "88e734a677eb76eaf5d0142760dabadd031af5801954178ef216c35654042b7d",
+          "17a3db91a91058e67b57526cbd256b3e2eb74922c19a3dbdf868a83fa458cbcc",
+          "3eac33f45d9b2ecbb8e3cafbb6fb10dd0a8ce598179c1e302783ce78a793bc4d",
+          "bd7d6bf025b821ef339f7b574ef0c34181ecb0a0d21f1aa11b73c838856063b1",
+          "ef8a0e21f44821a1faaf0d2f63bbb035324e2ac14a94be48608bdb27ce48bd8c"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "2-8",
+        "digest": "36d1c78967284d84f53fe923be62169605814989cbb14e5597f2185decf588d3",
+        "url": "https://og.kakaobank.io/download/48933065-7d57-4e2d-9617-7cfd1346c761",
+        "pages": 2,
+        "pixels": [
+          "4595294785e9ad1a30be1017a14a2bb5cfc726579abf91d663bde08ab3467016",
+          "e8adb6b5d848e7ee478145bb6d02c634dc533e12bce987753a85db22054e1741"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "1-7",
+        "digest": "386bfab0b8efc6ddcf1e0e910a8514801a661618db12e805a80d6d3dfce0d197",
+        "url": "https://og.kakaobank.io/download/07dbb025-dc41-4ba6-9c82-0102447cfd6b",
+        "pages": 5,
+        "pixels": [
+          "1b0f474211ea402d2876903a632fec7de0a02ce4acbb186d93b860b139bb09d3",
+          "3f1ea7f60bd77949a9f584d6f7b8ba16d71dd9746a473900fee2c5cb72616dd7",
+          "6c61415641461c30b41bd78067a6ec622abcc6d9615445f0076dc1b4150add30",
+          "54acfbd9c9fed3f1503707867d0eacb1b1833a7e42944b3eba4b5a304df684e1",
+          "4f49aa50dc3216d19beb9d345ca4ac58d7c0875956939806bdd90f3cf10244c6"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "productmanuals",
+        "index": "3-5",
+        "digest": "3962122317a06ac3abf0c7802884f410c16f54c7cded4e4d22d32be0ccf28c5e",
+        "url": "https://og.kakaobank.io/download/852a7ee0-6eef-4be8-b4b2-1ef05507be1d",
+        "pages": 5,
+        "pixels": [
+          "022cfb56091f10f5ee8f3c7915a7fd7943d9d05bdaf172f4b55f8e5c762a4017",
+          "0840a2d6dc47c0580cbe52932f5fdaa81042de588c7d519ea7439145694e1c5e",
+          "29b70efb100faf029b71b900c17f112c03eadbcd75db81f1c45916305c7f85bb",
+          "a9d1b6cfce38dcfb2e3cfbc06366ea563f9a24ec787e99a79c9beeb3b241e13f",
+          "343bbf81e61a40767b20a326d37766c6ed878a83c7d8f9be7fe36ded81308c25"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "1-8",
+        "digest": "3e304b00bfb9114ef12e2ac57a9938b741e0c0b43eb72e90ee83bb52b949c1cc",
+        "url": "https://og.kakaobank.io/download/2c4cbc1f-8868-409f-99b8-d4319f1f99f3",
+        "pages": 5,
+        "pixels": [
+          "ed9256d6013f436a2edbf323bd8ad39288db9bf487019113282d4c923e667bd9",
+          "967956d4d5555dc0500c8697b914f92a108406478849c181660dfd16bfcb8248",
+          "8ffd42606bd9a051d720c3514458d33ed16e17921ce9ce33c1eeaf7a02f3c0a2",
+          "60dab0c05360a0a479d3fc4b23f212343e4f2890f72d4e0ac0e27f63ca065f5f",
+          "600057f21a38393f56f41f9f1e0615bcff1691c091a3684a2d7449ddb7d6971c"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "3-0",
+        "digest": "4ec50ae6e64fe75b4a83965e96ce9c5540227449997eec85bcc1678418bfb7f1",
+        "url": "https://og.kakaobank.io/download/64cd71c8-488b-4dfc-8156-f1f807c66600",
+        "pages": 2,
+        "pixels": [
+          "9c0b8614fdec6c21347b5716f2eb7f24d1cbfdfae7daaca94987e3046500f4aa",
+          "f7b620ab1d76f4d873150b2e9a06a7cbbaa01e6c978355a2db827ea018187c03"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "productmanuals",
+        "index": "4-1",
+        "digest": "59f4a4d04b5e3d6e51ce7f833a7d480792700999c52f8993810d4eee9ccbb263",
+        "url": "https://og.kakaobank.io/download/94b03b8f-caad-4097-841a-6bbf55d80c71",
+        "pages": 4,
+        "pixels": [
+          "d02a410a3bf747315791d4ce0905d6e393faccc05f90ac7a9ac8a89156e828a8",
+          "f8cd918cea02a94df4848c8ef27358f0b68ed7eff7dfe5e73060848e260e5d84",
+          "07b9687415bda1cf2b08442b965353815ad064f7c97ca38656f7e557e6cc8f4b",
+          "ab397e4c56fc54759bda01cd6275b4ed6adce490835256d81195295ff28d27a4"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "3-1",
+        "digest": "5f3c233eeda8820044f543f619cba4f9fe528c49386b7a45f51d09e980bc18ab",
+        "url": "https://og.kakaobank.io/download/9183e289-faad-4dd2-8383-cae31cab720e",
+        "pages": 2,
+        "pixels": [
+          "fbfcfbb226141430c525ea8f8ea48d91c7a5217456570b227300605c18d7cc4f",
+          "b99d7b23e9c0f19cd0e3bf8a69e94a8e36bcfcb99f38b15d3d1ebf849f1c532b"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "2-1",
+        "digest": "6c3e7fc45c426405db94ca923f55ecca2f27736a81096405b6d435547538cb11",
+        "url": "https://og.kakaobank.io/download/4732ca22-38d5-428e-8f02-70b7b92ac76a",
+        "pages": 2,
+        "pixels": [
+          "c67716b8ad9af19f9815a147c46b2b392217cd91fd2b870d29d0bc1a38eb1ba2",
+          "12e5055c30d1600a642f575bb738f209187b4f097e17ea472e00ed0a5f3142d4"
+        ]
+      }
+    ],
+    [
+      {
+        "kind": "productmanuals",
+        "index": "3-7",
+        "digest": "8a50e47b6ea60a05e23bd53a02d5fe5342420d07190c143b006ca4f5733e93ea",
+        "url": "https://og.kakaobank.io/download/357f109a-924f-4a66-a347-d9b17d03f116",
+        "pages": 6,
+        "pixels": [
+          "3c5ee8172e36698ddb4fdd757013521bfce5aa34f7b0319318fbc5a94c7d2c6e",
+          "987f46c966cb6e7ff96848748bbc8e1fb05365026d153ba0a59cab2e2c8bc6c0",
+          "d9556881b6c6a88c1d042b7dda3d0463eaf240a78c371465c4611e5a2b7336e7",
+          "9d06a4ff2ba5b9e3f519c5b8e2de4bd584593657a5536ccfac928d93a0a7dd0d",
+          "796ed4d3675219b2b9d6d14ac064b14b05b76aac23c5524cc5edad4072965276",
+          "c2cf5ffbd39e303d94cecbcc3c3229762574e19911366803ba12329990687c85"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "1-3",
+        "digest": "94e325e592d6a3c2b8440551899eedae14e09fc7d00634bfa11be50d4ee444b4",
+        "url": "https://og.kakaobank.io/download/2df8650e-3a81-40ea-a44a-9d2bb3f71a02",
+        "pages": 3,
+        "pixels": [
+          "338cc541e0fcc03d39881762c8ee6f6d823d354fc39a92862159c3b7acbcc7f0",
+          "3a99ce923bb9b8d787d9ae2a900974db671fb5662c87647636a67e6029ea8fe6",
+          "5c7e9705a089dd02e69c415f9ca5a674d3dd40fdd0bcbfa7a0466d4ac9851c9f"
+        ]
+      },
+      {
+        "kind": "productmanuals",
+        "index": "1-6",
+        "digest": "a4825a83c383616801c633801ae73c8b30081514fb03bdd9799e8241b1a569d9",
+        "url": "https://og.kakaobank.io/download/76a53351-3b73-46d3-bd3d-f466b7ab71dc",
+        "pages": 4,
+        "pixels": [
+          "4297eb971e3d24169ffaaf7077a7e31ff425e9c42517afbd20b5cda1bc43db4d",
+          "7214c32412ba1087b54ef49309d19dd5aa7fcfc8d0371ea73209c7ce42383959",
+          "11c15cfe10a2a8fae617a07d70aee901742e87a0f2dd320db12d687243159341",
+          "8148e16196a2a2e3f79d234ffad24dec4030545d9d843ae943c0f9be61c26735"
+        ]
+      }
+    ]
+  ]
+}
