@@ -10,18 +10,18 @@ import socket
 import sqlite3
 import threading
 
-from .pipeline import intake
+from .controls import safe_review
 
 def digest(b):
     return hashlib.sha256(b).hexdigest()
 
 def analyze(data):
     try:
-        result=intake(data)
+        result=safe_review(data)
     except (ValueError, RuntimeError):
         return None
     # Compare the result excluding run time. The client receives evidence transiently.
-    result.pop('ms')
+    result.pop('ms',None)
     return result
 
 class Ledger:

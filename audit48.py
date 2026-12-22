@@ -3,7 +3,6 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 from math import ceil
-import hashlib
 import json
 import sys
 
@@ -119,6 +118,19 @@ def trial(extra,folder):
                                   sum(f.get('vlm') is not None for f in fields)]
     return report
 
+def controls(data):
+    stats=Counter()
+    if len(data)!=6:
+        raise ValueError('missing control')
+    for d in data:
+        gold=set(d['truth'][1:])
+        pred=set(d['stage471'][1:])
+        stats.update(tp=len(gold&pred),fp=len(pred-gold),fn=len(gold-pred),exact=int(gold==pred),
+                     clean_flags=len(d['clean_flags']),
+                     held=int(d['guard']['state']=='review_packet' and
+                              d['guard']['check_pages']==[d['raster_page']]))
+    return dict(stats)
+
 def load_test(data):
     report={}
     for n in (1,2,4):
@@ -136,5 +148,6 @@ def load_test(data):
 if __name__=='__main__':
     folder=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT
     summary=dict(standard=trial(False,folder),stress=trial(True,folder),
+                 controls=controls(read(folder/'48/controls.json')),
                  service=load_test(read(folder/'50/service.json')))
     print(json.dumps(summary,indent=2))

@@ -87,3 +87,14 @@ def test_loopback(tmp_path):
         assert request(srv,'a',source)[0]==201
         assert request(srv,'a',source)[0]==200
         assert request(srv,'a',source+b' ')[0]==409
+
+def test_preflight_does_not_join_scans():
+    from stage48.controls import safe_review
+    r=safe_review(blank())
+    assert r['state']=='review_packet' and r['check_pages']==[1]
+    assert not r['documents'] and not r['registration']
+
+def test_service_preserves_guard():
+    from stage48.service import analyze
+    assert analyze(blank())['state']=='review_packet'
+    assert analyze(b'%PDF-invalid') is None

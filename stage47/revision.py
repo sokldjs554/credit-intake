@@ -5,7 +5,6 @@ import json
 import re
 import fitz
 
-from stage46.corpus import fetch,manifest
 from stage47.headers import combine,evidence
 
 def revised(signals):
@@ -33,6 +32,7 @@ def revised(signals):
     return out[1:]
 
 def run(folder,out):
+    from stage46.corpus import fetch,manifest
     folder.mkdir(parents=True,exist_ok=True)
     with out.open('x') as stream:
         for i,g in enumerate(manifest('47/extra.json'),1):

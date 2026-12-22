@@ -1,0 +1,139 @@
+[
+  {
+    "packet": 1,
+    "truth": [
+      1,
+      5,
+      17
+    ],
+    "stage471": [
+      1,
+      5,
+      6,
+      17
+    ],
+    "clean_flags": [],
+    "raster_page": 4,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        4
+      ]
+    }
+  },
+  {
+    "packet": 2,
+    "truth": [
+      1,
+      12,
+      15
+    ],
+    "stage471": [
+      1
+    ],
+    "clean_flags": [],
+    "raster_page": 11,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        11
+      ]
+    }
+  },
+  {
+    "packet": 3,
+    "truth": [
+      1,
+      13,
+      24
+    ],
+    "stage471": [
+      1,
+      2,
+      13
+    ],
+    "clean_flags": [],
+    "raster_page": 12,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        12
+      ]
+    }
+  },
+  {
+    "packet": 4,
+    "truth": [
+      1,
+      4,
+      8
+    ],
+    "stage471": [
+      1,
+      8
+    ],
+    "clean_flags": [],
+    "raster_page": 3,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        3
+      ]
+    }
+  },
+  {
+    "packet": 5,
+    "truth": [
+      1,
+      4
+    ],
+    "stage471": [
+      1,
+      4
+    ],
+    "clean_flags": [],
+    "raster_page": 3,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        3
+      ]
+    }
+  },
+  {
+    "packet": 6,
+    "truth": [
+      1,
+      12
+    ],
+    "stage471": [
+      1
+    ],
+    "clean_flags": [],
+    "raster_page": 11,
+    "guard": {
+      "state": "review_packet",
+      "registration": false,
+      "documents": [],
+      "reason": "insufficient_text_layer",
+      "check_pages": [
+        11
+      ]
+    }
+  }
+]
