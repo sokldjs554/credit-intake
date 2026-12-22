@@ -1,0 +1,12 @@
+140 passed, 1 warning, 6 subtests passed in 7.90s
+----------------------------------------------------------------------
+Ran 13 tests in 0.073s
+
+OK
+Synthetic launcher and reload OK. Changed model blocked.
+Synthetic runs 1 and 2 identical except timing and memory fields. Strict policy: 4/8 expected per backend per run.
+Isolated receiver control only, synthetic fixture and permissive test threshold. Excluded from performance results.
+H07 True 1 []
+H02 True 1 []
+H06 True 0 ['footer']
+N05 True 0 ['field:company', 'field:financial_id', 'field:account_id', 'numeric:1-1', 'numeric:4-1', 'numeric:5-1', 'numeric:10-1']

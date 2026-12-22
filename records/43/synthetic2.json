@@ -1,0 +1,1035 @@
+{
+  "synthetic": true,
+  "loss": [
+    [
+      0.5997156830210435,
+      1.416721080478869
+    ],
+    [
+      0.496515680300562,
+      0.7813463681622556
+    ],
+    [
+      0.4523662297349227,
+      0.6694620408509907
+    ],
+    [
+      0.3082565814256668,
+      0.5672204118025931
+    ]
+  ],
+  "info": {
+    "files": {
+      "torch": {
+        "bytes": 500061,
+        "sha256": "11c67f6325a02812d8bcecb30d79c4201004801cee860e88f20fc44692b7e8dc",
+        "memory_mib": {
+          "measured": true,
+          "before": {
+            "peak": 224.07421875,
+            "rss": 224.07421875
+          },
+          "after": {
+            "peak": 241.21875,
+            "rss": 241.21875
+          },
+          "rss_delta": 17.14453125
+        },
+        "rounds_ms": [
+          {
+            "n": 100,
+            "p50": 2.2234569914871827,
+            "p95": 2.5716271236888133
+          },
+          {
+            "n": 100,
+            "p50": 2.2089154954301193,
+            "p95": 2.679181822168175
+          },
+          {
+            "n": 100,
+            "p50": 2.1733679895987734,
+            "p95": 2.651164142298512
+          }
+        ]
+      },
+      "fp32": {
+        "bytes": 494892,
+        "sha256": "8d7be383811cb893a0e4e8a97d1f9df5f3e078379e580c23a8572ded15939e71",
+        "memory_mib": {
+          "measured": true,
+          "before": {
+            "peak": 36.1796875,
+            "rss": 36.1796875
+          },
+          "after": {
+            "peak": 49.47265625,
+            "rss": 49.47265625
+          },
+          "rss_delta": 13.29296875
+        },
+        "rounds_ms": [
+          {
+            "n": 100,
+            "p50": 0.4499535134527832,
+            "p95": 0.5835336894961073
+          },
+          {
+            "n": 100,
+            "p50": 0.4579055093927309,
+            "p95": 0.5705292511265725
+          },
+          {
+            "n": 100,
+            "p50": 0.45698898611590266,
+            "p95": 0.5952618390438147
+          }
+        ]
+      },
+      "int8": {
+        "bytes": 143352,
+        "sha256": "937ec9f14faf1046e959c721d40c6f74f1dbcd8ff998d887603a9fe618bc95f2",
+        "memory_mib": {
+          "measured": true,
+          "before": {
+            "peak": 36.23046875,
+            "rss": 36.23046875
+          },
+          "after": {
+            "peak": 49.578125,
+            "rss": 49.578125
+          },
+          "rss_delta": 13.34765625
+        },
+        "rounds_ms": [
+          {
+            "n": 100,
+            "p50": 0.4941134975524619,
+            "p95": 0.6420395933673716
+          },
+          {
+            "n": 100,
+            "p50": 0.4833734856219962,
+            "p95": 0.6006196170346811
+          },
+          {
+            "n": 100,
+            "p50": 0.4764030018122867,
+            "p95": 0.6262820068513973
+          }
+        ]
+      }
+    },
+    "state_sha256": "18789eef38e0c49e0fc538f2903be5828e606b0216ab42d9da042df96fec9927",
+    "reloaded": true,
+    "quantization": {
+      "gru_int8_storage": 2,
+      "qdq": 10,
+      "int8_tensors": 24,
+      "cal_n": 76,
+      "quantized_ops": {
+        "Conv": 4,
+        "MatMul": 1
+      }
+    },
+    "max_abs_logits": {
+      "fp32": 7.62939453125e-06,
+      "int8": 0.5512700080871582
+    },
+    "warmup_per_round": 10
+  },
+  "gate": {
+    "fit_n": 76,
+    "gate_n": 76,
+    "previous": {
+      "brier": 0.3119716858772291,
+      "ece": 0.3749377734206266
+    },
+    "trial": {
+      "brier": 0.13662096389105896,
+      "ece": 0.09070916233511556
+    },
+    "adopt_calibration": true,
+    "fixed": {
+      "n": 76,
+      "correct": 0,
+      "wrong": 0,
+      "hold": 76,
+      "risk": null,
+      "hold_rate": 1.0,
+      "limits_met": false
+    },
+    "old_fixed": {
+      "n": 76,
+      "correct": 19,
+      "wrong": 0,
+      "hold": 57,
+      "risk": 0.0,
+      "hold_rate": 0.75,
+      "limits_met": false
+    }
+  },
+  "cut": null,
+  "synthetic_test": {
+    "n": 72,
+    "pages": 18,
+    "engines": {
+      "torch": {
+        "raw": {
+          "correct": 58,
+          "wrong": 14,
+          "hold": 0,
+          "edits": 15,
+          "chars": 394,
+          "cer": 0.03807106598984772
+        },
+        "crop_ms": {
+          "n": 72,
+          "p50": 7.501946500269696,
+          "p95": 8.775010316458065
+        },
+        "previous": {
+          "brier": 0.3031720504298507,
+          "ece": 0.37995203579709347
+        },
+        "trial": {
+          "brier": 0.12745099613737312,
+          "ece": 0.1095435962448145
+        },
+        "calibrated": {
+          "brier": 0.12745099613737312,
+          "ece": 0.1095435962448145
+        },
+        "previous_fixed": {
+          "n": 72,
+          "correct": 18,
+          "wrong": 0,
+          "hold": 54,
+          "risk": 0.0,
+          "hold_rate": 0.75,
+          "limits_met": false
+        },
+        "previous_budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 0,
+          "wrong": 0,
+          "hold": 72,
+          "risk": null,
+          "hold_rate": 1.0,
+          "limits_met": false
+        }
+      },
+      "fp32": {
+        "raw": {
+          "correct": 58,
+          "wrong": 14,
+          "hold": 0,
+          "edits": 15,
+          "chars": 394,
+          "cer": 0.03807106598984772
+        },
+        "crop_ms": {
+          "n": 72,
+          "p50": 2.596911508589983,
+          "p95": 3.1027472025016327
+        },
+        "previous": {
+          "brier": 0.30317205101712497,
+          "ece": 0.37995203199443095
+        },
+        "trial": {
+          "brier": 0.12745100765402625,
+          "ece": 0.10954362082245457
+        },
+        "calibrated": {
+          "brier": 0.12745100765402625,
+          "ece": 0.10954362082245457
+        },
+        "previous_fixed": {
+          "n": 72,
+          "correct": 18,
+          "wrong": 0,
+          "hold": 54,
+          "risk": 0.0,
+          "hold_rate": 0.75,
+          "limits_met": false
+        },
+        "previous_budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 0,
+          "wrong": 0,
+          "hold": 72,
+          "risk": null,
+          "hold_rate": 1.0,
+          "limits_met": false
+        }
+      },
+      "int8": {
+        "raw": {
+          "correct": 59,
+          "wrong": 13,
+          "hold": 0,
+          "edits": 15,
+          "chars": 394,
+          "cer": 0.03807106598984772
+        },
+        "crop_ms": {
+          "n": 72,
+          "p50": 2.5322810106445104,
+          "p95": 3.2218340536928736
+        },
+        "previous": {
+          "brier": 0.3172922350715497,
+          "ece": 0.3984854091153403
+        },
+        "trial": {
+          "brier": 0.12000212893596839,
+          "ece": 0.09920274412088098
+        },
+        "calibrated": {
+          "brier": 0.12000212893596839,
+          "ece": 0.09920274412088098
+        },
+        "previous_fixed": {
+          "n": 72,
+          "correct": 18,
+          "wrong": 0,
+          "hold": 54,
+          "risk": 0.0,
+          "hold_rate": 0.75,
+          "limits_met": false
+        },
+        "previous_budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 0,
+          "wrong": 0,
+          "hold": 72,
+          "risk": null,
+          "hold_rate": 1.0,
+          "limits_met": false
+        }
+      }
+    },
+    "vs_torch": {
+      "fp32": {
+        "text_changes": 0,
+        "decision_changes": 0,
+        "wrong_entered": 0,
+        "wrong_removed": 0,
+        "correct_lost": 0,
+        "correct_gained": 0,
+        "accuracy_delta_ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "max_score_change": 6.015248263935291e-07
+      },
+      "int8": {
+        "text_changes": 3,
+        "decision_changes": 0,
+        "wrong_entered": 0,
+        "wrong_removed": 0,
+        "correct_lost": 1,
+        "correct_gained": 2,
+        "accuracy_delta_ci95_pp": [
+          -2.7777777777777777,
+          5.555555555555555
+        ],
+        "max_score_change": 0.5506674377033103
+      }
+    },
+    "fp32_same": true
+  },
+  "pdf": {
+    "synthetic_only": true,
+    "receiver": "loopback",
+    "tesseract": "tesseract 5.5.4",
+    "torch": {
+      "rows": [
+        {
+          "repeat": 1,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3336.8144819978625,
+          "total_ms": 3349.373745993944
+        },
+        {
+          "repeat": 1,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3795.9013399959076,
+          "total_ms": 3796.076920989435
+        },
+        {
+          "repeat": 1,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1486.6442919883411,
+          "total_ms": 1486.6703399748076
+        },
+        {
+          "repeat": 1,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3147.2632809891365,
+          "total_ms": 3147.2958690137602
+        },
+        {
+          "repeat": 2,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3626.2784199789166,
+          "total_ms": 3626.303687982727
+        },
+        {
+          "repeat": 2,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 4202.922678989125,
+          "total_ms": 4203.386927983956
+        },
+        {
+          "repeat": 2,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1510.832403000677,
+          "total_ms": 1510.858822002774
+        },
+        {
+          "repeat": 2,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3735.281486995518,
+          "total_ms": 3735.369186993921
+        }
+      ],
+      "passed": 4,
+      "total_ms": {
+        "n": 8,
+        "p50": 3487.8387169883354,
+        "p95": 4060.828425535874
+      },
+      "analysis_ms": {
+        "n": 8,
+        "p50": 3481.5464509883896,
+        "p95": 4060.465210341499
+      }
+    },
+    "fp32": {
+      "rows": [
+        {
+          "repeat": 1,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3526.7785000032745,
+          "total_ms": 3526.803106011357
+        },
+        {
+          "repeat": 1,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 4185.207417991478,
+          "total_ms": 4185.5502070102375
+        },
+        {
+          "repeat": 1,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1461.1113219871186,
+          "total_ms": 1461.1371099890675
+        },
+        {
+          "repeat": 1,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3372.0912580029108,
+          "total_ms": 3372.1228549838997
+        },
+        {
+          "repeat": 2,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3468.1424369919114,
+          "total_ms": 3468.167593993712
+        },
+        {
+          "repeat": 2,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 4129.612816992449,
+          "total_ms": 4129.862787987804
+        },
+        {
+          "repeat": 2,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1532.9592259950005,
+          "total_ms": 1532.985944999382
+        },
+        {
+          "repeat": 2,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3284.143334021792,
+          "total_ms": 3284.2894210189115
+        }
+      ],
+      "passed": 4,
+      "total_ms": {
+        "n": 8,
+        "p50": 3420.145224488806,
+        "p95": 4166.059610352386
+      },
+      "analysis_ms": {
+        "n": 8,
+        "p50": 3420.116847497411,
+        "p95": 4165.749307641818
+      }
+    },
+    "int8": {
+      "rows": [
+        {
+          "repeat": 1,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3517.7080380090047,
+          "total_ms": 3517.7331150043756
+        },
+        {
+          "repeat": 1,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3751.977213018108,
+          "total_ms": 3752.265440998599
+        },
+        {
+          "repeat": 1,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1537.9011309996713,
+          "total_ms": 1537.926818971755
+        },
+        {
+          "repeat": 1,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3224.598986998899,
+          "total_ms": 3224.71417800989
+        },
+        {
+          "repeat": 2,
+          "key": "H07",
+          "initial": "ready",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4
+          },
+          "confidence_held": 4,
+          "issues": [
+            "confidence:1-1",
+            "confidence:4-1",
+            "confidence:5-1",
+            "confidence:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 3329.226445988752,
+          "total_ms": 3329.2987929889932
+        },
+        {
+          "repeat": 2,
+          "key": "H02",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": true,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "agree": 4,
+            "missing_base": 1
+          },
+          "confidence_held": 4,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "field:numeric:1-1",
+            "field:numeric:6-1",
+            "field:numeric:7-1",
+            "field:numeric:12-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": false,
+          "analysis_ms": 4724.135583004681,
+          "total_ms": 4724.607993994141
+        },
+        {
+          "repeat": 2,
+          "key": "H06",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": false,
+          "before_gate": {},
+          "confidence_held": 0,
+          "issues": [
+            "footer"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 1579.5983540010639,
+          "total_ms": 1579.622149001807
+        },
+        {
+          "repeat": 2,
+          "key": "N05",
+          "initial": "needs_review",
+          "after": "needs_review",
+          "quarantined": false,
+          "split_match": true,
+          "classes_match": true,
+          "before_gate": {
+            "missing_base": 4
+          },
+          "confidence_held": 0,
+          "issues": [
+            "field:company",
+            "field:financial_id",
+            "field:account_id",
+            "numeric:1-1",
+            "numeric:4-1",
+            "numeric:5-1",
+            "numeric:10-1"
+          ],
+          "fields_match": null,
+          "rows": 0,
+          "passed": true,
+          "analysis_ms": 3317.689229006646,
+          "total_ms": 3317.7399139967747
+        }
+      ],
+      "passed": 4,
+      "total_ms": {
+        "n": 8,
+        "p50": 3323.519353492884,
+        "p95": 4384.2881004457
+      },
+      "analysis_ms": {
+        "n": 8,
+        "p50": 3323.457837497699,
+        "p95": 4383.88015350938
+      }
+    }
+  }
+}

@@ -8,6 +8,12 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 43 · 추가 학습 CNN의 경량화와 검수
+
+[실행 및 비교 기준](docs/review43.md) · [합성 시험 원시 집계](records/43/synthetic1.json) · [Windows 실행법](stage43/README.txt)
+
+합성 예비 시험에서 혼합 INT8 파일은 ONNX FP32보다 71% 작았지만 CPU 추론은 느렸다. 고정 검수 정책은 정상 문서까지 보류했다. 기존 개인 모델을 복원한 Windows 결과는 아직 미확인이다.
+
 ## 42 · 검수 예산과 추가 학습
 [42단계 사용자 집계 판정과 PDF 42.1 재검사](docs/replay421.md)
 
