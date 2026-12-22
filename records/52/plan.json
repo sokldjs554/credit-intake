@@ -1,0 +1,620 @@
+{
+ "packets": [
+  [
+   "K000",
+   "K001",
+   "K010"
+  ],
+  [
+   "K006",
+   "T006",
+   "K009"
+  ],
+  [
+   "K049",
+   "T046",
+   "K109"
+  ],
+  [
+   "K050",
+   "K051",
+   "K054"
+  ],
+  [
+   "K071",
+   "K052",
+   "K004"
+  ],
+  [
+   "K078",
+   "T067",
+   "K075"
+  ],
+  [
+   "K079",
+   "K080",
+   "K082",
+   "K083"
+  ],
+  [
+   "K084",
+   "K085",
+   "K086"
+  ],
+  [
+   "K087",
+   "K088",
+   "K089"
+  ],
+  [
+   "K093",
+   "T066",
+   "K094",
+   "T068"
+  ],
+  [
+   "K098",
+   "K099",
+   "K100"
+  ],
+  [
+   "K114",
+   "K115",
+   "K112"
+  ],
+  [
+   "T002",
+   "T005",
+   "T004"
+  ]
+ ],
+ "docs": {
+  "K000": {
+   "title": "KB국민카드 회원가입신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/kb_member_application_260108.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "196be8387cc231e2268c5ca029d1411274a9672c2d13e12890f44c6bbefee48e",
+   "pixels": [
+    "46320e67724ce454bdc12f99e79576efb5c7548ceddf99a89112d7a4bb02e28d",
+    "ca7591298e5936d52feaa67a9e201e6a4774b63fe25707ef4f23b33da10078a5"
+   ],
+   "roles": {}
+  },
+  "K001": {
+   "title": "개인(신용)정보 필수적 전체 동의서(카드발급 신청용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/consent_document_01_260715.pdf",
+   "pages": 8,
+   "kind": "consent",
+   "sha256": "09566f0f848c13a4d4f085fbb09bf935dde72ef9b6499fdba0dec956d5673000",
+   "pixels": [
+    "e12067c1a9e75e5bafd399a29fdd78aabcaa9c0ae85985a815f4a07222424233",
+    "45dca80e9462f4e8cf179b3ed0d5783990424ed1cd5190dc449d3fc9117cafa0",
+    "940805c565890c86c5ebcff07dc6ed158b0fef6fc4a5835612f921adbc76ee54",
+    "e718085e558beef6f6656441c66e37e8e8c3a95370ad53ad06fed66656092bd0",
+    "2e03c7d11f9f8541be691796919560f34902b42fa5228d66c97e1704190877e0",
+    "53b48065a69df6d880f4276b0a9720d875feddf0d58d653abff11c83aff5c0d8",
+    "732887fcd00d487c72b755a4e34ea99e8173c8ca3ab7be0b6b428af0079c78cc",
+    "2d57965a918f1af95b5fca6f05f5594e1a1f198e61b387f6e6472f0843750a2c"
+   ],
+   "roles": {}
+  },
+  "K010": {
+   "title": "KB국민 체크카드 회원가입 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/checkCard_signUp_260108.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "70201ff36510c05010ac862c810ef757f91f50c625014daa2cc172cfd4e07980",
+   "pixels": [
+    "dbb05d662cca0ac06c489535e4a86dbeb3805501f1f3dba9801a1bd2460c08d1",
+    "abef7d45df24be15d82d65f16891747b4bd728c298a1b6ab2faf7646b446a43e"
+   ],
+   "roles": {}
+  },
+  "K006": {
+   "title": "타인명의 계좌 자동이체 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/200518_transaction.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "ad3e0d98d552db7ac4eb0205be9db49c198844522cb80a4bf98965c31ec74a06",
+   "pixels": [
+    "b6a9dacee822682bd0858de4fb43894ce8d70bd611a49861584d2afec89a4ba1",
+    "f1d1227d820481814973cc79ad9bfdab0a8a883ef37520d882f12c420eed1c0d"
+   ],
+   "roles": {
+    "2": "terms"
+   }
+  },
+  "T006": {
+   "title": "CMS 출금이체, 자동이체 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/terms_cms_20180330.pdf",
+   "pages": 2,
+   "kind": "terms",
+   "sha256": "68067ae0e52bad532cccd9f961fc0e0b1638af45b2b06a6287fb87f9c41c22a6",
+   "pixels": [
+    "3dd7784b4b0a2022f5909116ee1cda1511e5a59dc99123bfeb03dded7a840b77",
+    "6469e00b156749b74ded2d1b931409f85f4d655ad3d529fd2eb0e536e9138eab"
+   ],
+   "roles": {}
+  },
+  "K009": {
+   "title": "가족카드 소유자별 결제계좌 자동이체 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/transaction(family)_250814.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "6d0759c138ac1fd207a8a08cf5c3b83a8af6cfa8999ae23c3d13d7ad77207d4b",
+   "pixels": [
+    "3788b3036f010b51b5e5ef2bf5dd0ba3472f190229084fa9794257d918321630",
+    "0e1d5c5236a7693d4d317ab5c8f8738074686b525cf6da461271b7a3ad96b387"
+   ],
+   "roles": {}
+  },
+  "K049": {
+   "title": "KB국민기업카드 회원가입 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcardbiz_member_260108.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "2cd396d51be38b9630440a646202cff83b3a96f8e70b199c878e34bbc97bd172",
+   "pixels": [
+    "eb72335d7cf0a33fb638a7a20c9700e781fe89c3d9f734e0a7c205c725525138",
+    "a9d884cd2bd616cabd1ba01650e5166f60f3507b659d063dd23d065294ad2266"
+   ],
+   "roles": {}
+  },
+  "T046": {
+   "title": "직불형 기업카드회원 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/biz20260223_2.pdf",
+   "pages": 4,
+   "kind": "terms",
+   "sha256": "f6e16618d589333a816215914b41df74c1bfd4685683da5c834beb57ccf3c073",
+   "pixels": [
+    "c58081d6f0110a5da739f22d60ffd8f122cb40ed6a9f490b193a5e7d73e6450e",
+    "92ed039bb16954521fc06a65fbbed675cd6069c017248e14f0766f412c3692ac",
+    "58c306370992e6a1698c9bbae24681f8385060dd8e966457cae6f9429361c8b3",
+    "961da6a942b09a7e4938e87d26a2be36b0b8d29e26f8d86273d29ea40e34616d"
+   ],
+   "roles": {}
+  },
+  "K109": {
+   "title": "KB국민 기업카드(부서별) 담당자 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcardbiz_document260610.pdf",
+   "pages": 1,
+   "kind": "application",
+   "sha256": "dbb1fbfc925890ed91937350019bd66f5b880097a67d5937c36460b65358f210",
+   "pixels": [
+    "d020cb5a75143d7ee5a346ecb3d0354a8b49816f2feeba4221cbc8f791e53065"
+   ],
+   "roles": {}
+  },
+  "K050": {
+   "title": "KB국민 일반 금융리스 약정서 및 신청서(법인)",
+   "url": "https://img2.kbcard.com/obj/contents/download/lease_cont02_211222.pdf",
+   "pages": 3,
+   "kind": "application",
+   "sha256": "efbdfbe1086b369945a2133c2dfbfbaf1870138052079649eb4abe32604b7f60",
+   "pixels": [
+    "8a0bb5ac154edef33d39f5a6807c2f710c0a35df58bfbc2030a7d2bcf928c028",
+    "b384a3323a0b7f47bfd97495f08e20e579e8041117b987fbf888e587e31c89a0",
+    "255b2375298d17ecfb1f4b1bc6037397562847bc9a6b0c96d2043a224b4728a3"
+   ],
+   "roles": {}
+  },
+  "K051": {
+   "title": "KB국민 일반 리스 채무 승계 신청서 및 금융리스약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/lease_cont03_251125.pdf",
+   "pages": 4,
+   "kind": "application",
+   "sha256": "1e22ffe47596ba02b4fc66127e6d92f85d1814a45590b43926f0f93a33ddfa2a",
+   "pixels": [
+    "5c47250592afaea4f749cefb5839a68814ea36572fa95586e1aa67a6f0a0d08f",
+    "92c095b041ebab31f7bf06a2b52fce89cc16ddea599a7fc6a86472334e448019",
+    "d1fc8f5f25e550677151d8e077d8f838dd236652093f2c7ce721ede479c62d4f",
+    "780fa5e37ba1b33288d3516d2559a52c98ccaca253bd88dab03838a8d83f31b9"
+   ],
+   "roles": {}
+  },
+  "K054": {
+   "title": "가맹점 정보변경신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/declaration_20260421.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "816f4104b43b1316f574e03756d5768b433712110dcccedfc16efd581f755ce0",
+   "pixels": [
+    "8c6c3e2aa8bc1c2e7aabc3c5d581e80f3690352352cdea4873b21340e5511bcf",
+    "40b719c6e7be1a1257dc38f86e44b2a6b21b14551107352c458520428843d522"
+   ],
+   "roles": {}
+  },
+  "K071": {
+   "title": "신용판매대금 지급신청(동의)서",
+   "url": "https://img2.kbcard.com/obj/contents/download/230418_apply_payment_agree.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "ac94ef79d314533c078c540102edf4e5588d302f2d107a1596596ba64e41e43f",
+   "pixels": [
+    "bf9abb98563c14b289f900c3d1acb124cea4367709a6f99269ad75285f51b3a5",
+    "ff61859a62f692dfaf1677b7f70f2522e680020fb3fa4227d2db1177538d7d25"
+   ],
+   "roles": {}
+  },
+  "K052": {
+   "title": "KB국민카드 가맹점 가입신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/membersapplication_20260421.pdf",
+   "pages": 13,
+   "kind": "application",
+   "sha256": "72bc7eae4dfbcdb6fe29a2ac04967460eb9b2bedceccf6604496348382904c92",
+   "pixels": [
+    "8b1ba879be095fc2d061dd605d87e87a9458794ec8aa41719720d4027072e0a9",
+    "347784ae80e7bea75fe7c5c769f6da0b4d7f6b079d35ec9c74c462145bad802c",
+    "c9b16498a094869e8df0eaa41c30f8263a4aa7d0b3fcb70f59948184d7e8c7af",
+    "eb12f6ce6ab16f20260fd6f8624cb1c80b4cf7656b5bdca68811a38e29e571e6",
+    "59a72da1e4e5ef84a3230fb67ab9ed7e570af3a0ab039fb89ca911dd00b5db69",
+    "56bf7b4fa0dba4d0c6000a6a4c7a3d3faba8317f4b85b256bf7d167d2189d66b",
+    "21fb08677afe3a3c9cb46ebaa9ec7c09068319f47359ed5b57a75ff865937509",
+    "c8b204f8a9e9990d05d729ab3f537e91eae8b1786b82a86a6be89a36dda5ebd3",
+    "5f9f2ca5ffee1d83c173b9dd6d4a16997e74b760a38ba85bd0e2b593649aab6d",
+    "8b5f19ade336d56cea9244857dbe84e72c0b98aa03fdf3fbec43ec3b10313fcf",
+    "69f224d7507ebe37d349b034ecab5d1ae7d1e6653ebc560047e57c300ed558f2",
+    "c311e7a4c351ced44e9955a52236c526430067ce9e39ae014a1ad45a334cfab8",
+    "515ce4055361c0250eeaeea26220e9a6230e028939f543ff6df2212b95d66c31"
+   ],
+   "roles": {
+    "10": "terms",
+    "13": "terms"
+   }
+  },
+  "K004": {
+   "title": "부채증명 발급 신청서(채무자 회생 및 파산용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/certificate_of_liabilities_250325.pdf",
+   "pages": 1,
+   "kind": "application",
+   "sha256": "f0120d9fd4960608dabb98d9f04345c29fe9b98b460cc95af7de3171226280f7",
+   "pixels": [
+    "0786f33e22160754f21550e3c27f18735014df615a7f249f08a035e31156a2e3"
+   ],
+   "roles": {}
+  },
+  "K078": {
+   "title": "신차금융(할부금융/오토론) 신청서 및 약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/newCarApplication_260213.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "5825dbdf8de7c770f4a2ecac0cf3d5a84802dafb43196a6680ceb1138cc8f88c",
+   "pixels": [
+    "3325160db8732e0c5394bf4b7e1bd12734316529e6d98971e1a3e205c03fe86e",
+    "41f7a979e7dcfce59934fb6acd346aecaeec9bcfc0a539ea98b76bad6e23163d"
+   ],
+   "roles": {}
+  },
+  "T067": {
+   "title": "신차 오토론 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/newcarfinancial_261029.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "sha256": "75173ccc6e30d475126143db1cca669a28e8b2ad0774ae0fc4d33d91e9c2ac5f",
+   "pixels": [
+    "a5e5121852911bbb1ffb0c4534a1d8b08b49c6f3bca4201cdc464ce50138bff5"
+   ],
+   "roles": {}
+  },
+  "K075": {
+   "title": "개인(신용)정보 수집·이용·조회·제공 필수 동의서(할부리스금융용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/consent_privacy_lease_260512.pdf",
+   "pages": 4,
+   "kind": "consent",
+   "sha256": "e474cdcdc2c8fe433e7437d5d7ab82b2b9e9af014f953d7205fe9797b1ecd930",
+   "pixels": [
+    "d785fe5a6926d15001f7889c0f9459c3e0c096db4bafbe0699df07efdc2c8895",
+    "5ec5f43d2a4275a59967ca9f9bedf594ebe819dc989caa1f030572e872364360",
+    "fce2b9d559c53c91780b8818a823475969ea595db5c058bb26f91358d7755eb2",
+    "0d832b7ee632e3f099a8e502ee9f0a03515c7da471367fc07f6b0eaf180edebc"
+   ],
+   "roles": {}
+  },
+  "K079": {
+   "title": "신차할부금융 신청서(법인용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/ncfnc_aplform_211109.pdf",
+   "pages": 1,
+   "kind": "application",
+   "sha256": "3cc6d5b775038c3e6d8522e2c004ea3cb1c7806e22595a05b58147249a5154b9",
+   "pixels": [
+    "a4fc8786957fe5aa8ba2e8432fa57aeb667cf2042b30d68820b5fa01dfe4bbf8"
+   ],
+   "roles": {}
+  },
+  "K080": {
+   "title": "신차할부금융 약정서(법인용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/ncfnc_contract_220426.pdf",
+   "pages": 1,
+   "kind": "agreement",
+   "sha256": "b981710dfce039992d132797dbfacfb2a6c123ad8fff97abd99a386100970a75",
+   "pixels": [
+    "1b1990767ec5ba81cec48dc399c3080bf8b7a54293b23e2146f0b1096e0cbb7d"
+   ],
+   "roles": {}
+  },
+  "K082": {
+   "title": "기업 오토론 신청서(법인용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/BusinessAutoLoan_Application_261030.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "ccaa2a84e553848b4bb02a52b46824dcd9fe76a1eac3bdc63fa8ab180d84e9b1",
+   "pixels": [
+    "76c12fa8a42c04f9b9749653f19a19579460cff8430b50047f916966e119b330",
+    "96962346579aabd4d53d4702dc2bc12bfd47dbc7a43b052f4a4ab44f902f1d28"
+   ],
+   "roles": {}
+  },
+  "K083": {
+   "title": "기업 오토론 약정서(법인용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/BusinessAutoLoan_Agreement_261029.pdf",
+   "pages": 1,
+   "kind": "agreement",
+   "sha256": "0fead048cc4f746bdc239298b4803b1156aba1eceadf39469d42f660ede390d1",
+   "pixels": [
+    "b9ac5bbf13ccae8e4bab598d411761e3b14171418f2d19ba929297cffc54838a"
+   ],
+   "roles": {}
+  },
+  "K084": {
+   "title": "기업여신 한도거래 기본약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/StandardCorporateCreditAgreement_261029.pdf",
+   "pages": 5,
+   "kind": "agreement",
+   "sha256": "87f997f47fad25f01c518cfe9b9cbbd21d475fab13d0da3b5fe12feb9221108e",
+   "pixels": [
+    "ac9e72777d514ae99463eca447744bdb26bd142351d4bdcff26448db3829f097",
+    "de923ab827ec64b767b6c001768c095c3525b24ab574e6891924cff4affcc95b",
+    "898045731857fbe940bc197b6ca327aecc3946029eda215d69e8cee3ce9a3526",
+    "e06bb2c12fd76a4ae40352cadaa0fca29b2e85a35a9cb1e747496e74141e31e8",
+    "3d997593b6a89b619437f601560b80b86b8d7f6a8ccf33eb73d8fcf931962ae1"
+   ],
+   "roles": {}
+  },
+  "K085": {
+   "title": "자동차리스 신청서 및 약정서(금융리스)",
+   "url": "https://img2.kbcard.com/obj/contents/download/carlease_cont01_251125.pdf",
+   "pages": 5,
+   "kind": "application",
+   "sha256": "67b05e0eba396c895e9d0833eeca7b574a78ddba2a75118de4900009e9e2193e",
+   "pixels": [
+    "4062c0498078ec74545d68e6ed50c833ca36a813002d01e8e7cef0d7604af74e",
+    "122e4a7124fac253030143c2701850845350d28d64069c1f0e7c121ae41ed9cb",
+    "3941918876c45fb6f43ee70bf2e20051cda8228867e2bcb3d2c9d77f7304543b",
+    "a62b54b4ba6e0edbf9de6e66df809e4c49b15e6b229e4786895d9e60a9253de8",
+    "70b0a95b59834b56b310f4ef79c444a84f3796753714568231d65d942eced923"
+   ],
+   "roles": {}
+  },
+  "K086": {
+   "title": "자동차리스 승계 신청서 및 약정서(금융리스)",
+   "url": "https://img2.kbcard.com/obj/contents/download/carleaseDept_cont01_251125.pdf",
+   "pages": 4,
+   "kind": "application",
+   "sha256": "125627e8281d030c15d515c7bf84af2dc2cd224839f980846d52d82598f3b3b8",
+   "pixels": [
+    "0e0add82d10274c41746e8902b3f792adca24fcff5b591933ad8f3dc689789f3",
+    "8c7fc811dc6227e4bd43d326efe5da900126677ee4479f2fbf4b9579ad8b0837",
+    "f47350179672662c6fb00b904f78358d361c86f483d6cdf7b574039645f0b644",
+    "4c4db1d5a4f69a96d5a5ecd9913b50e53d5f5cbb5804902a2eef9f22f7075be2"
+   ],
+   "roles": {}
+  },
+  "K087": {
+   "title": "중고차 할부금융 및 오토론 신청서/약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/usedCarApplication_251125.pdf",
+   "pages": 4,
+   "kind": "application",
+   "sha256": "2966fbfe73db759ccdfe874fb74dd1cf7436f42b9971ee7681214d1b790f30bc",
+   "pixels": [
+    "411e279ec8358b72ffd4aaea9b55d2ad058cb2fdf33651ef5bc00a2e90a3c708",
+    "b570c106c56e01b927cea025592660543bcafbac78fda4ed567a9a6cb1f80374",
+    "ddebd2427650ff9d04681251796f94c42cd9c1be4d480944966401b52f4bb148",
+    "594c271758f94e8a04cd6f21ff1ad295efbdad3bdde83f1e81389237fb41a597"
+   ],
+   "roles": {
+    "2": "copy",
+    "4": "copy"
+   }
+  },
+  "K088": {
+   "title": "대출[장기카드대출(카드론)포함] 신청 및 약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/loanApplicationAgreement_202506.pdf",
+   "pages": 8,
+   "kind": "application",
+   "sha256": "4bafe83cb1769080c00dde08e9db47f85cc2419ed8ca526ed4c3dcb99edc2712",
+   "pixels": [
+    "9cbe7a2f05d8740169219e05cb2a71d49a3c82f735e6950489d8036ccfb89db4",
+    "f35a0b2a30c2ae8c6d92b9d2643058c6949643face6528c550a6eec78c20343d",
+    "64a344ae9d3d29efb4198d3085b9e7a81e2fd238eca76bb5419588a322ef1550",
+    "a24aab1c8393fa50f8bd698b21eb2aa07c880daafc3d1874e5d265a875675f5f",
+    "b3dd18fa29d3206b7726407d9061f0ef2dc6415d6d8bd617537d1137b01759ec",
+    "60cbf69dbe1195dd03bb179eee835ece7bc83b9eabf079580ae4ceccf0bf470e",
+    "4cd63eb8d63b45792f8113f1e76382b0e6ecdb0999a3712a3eae2553f7dfd153",
+    "35e0d414894d159f129aacaafbbb058bb9a7a898224424595f5d949899c3cbc1"
+   ],
+   "roles": {
+    "3": "terms"
+   }
+  },
+  "K089": {
+   "title": "추가약정서(고액 신용대출의 사후 용도관리 강화 관련 추가약정용)",
+   "url": "https://img2.kbcard.com/obj/contents/download/terms_creditLoan_20220809.pdf",
+   "pages": 1,
+   "kind": "agreement",
+   "sha256": "5480b320a605e6da2ee2c725d934393c787fdda2af00e9520d5843b8b1cac3f5",
+   "pixels": [
+    "dd97c5fa8a275040efc934c542baf80d39e2ed7d810b4fec90eb2649c16667c5"
+   ],
+   "roles": {}
+  },
+  "K093": {
+   "title": "자동차담보대출 신청서 및 약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/mortgage_car_application_251125.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "027e635f60b9e1d33639050ebc49b1bffc5341d456cd08fbb73198b0e7c57594",
+   "pixels": [
+    "c80240e17312e07c6cac8e5375cb64e629c0b43d24070a6020e51dabc7715977",
+    "4d82bc1c3d028ba5dd5053bc6c21a09f60cd42a16f125fac47cc19ee67a4f99e"
+   ],
+   "roles": {}
+  },
+  "T066": {
+   "title": "자동차담보대출 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/mortgage_car_loan_241017.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "sha256": "e48e70ae21d684812ec3b86eec2d323c5aeeed1d9fc77231eb392c687ef0d841",
+   "pixels": [
+    "bd67dfb02e041637ec06b604b551b55534ff89c77d43c41b969d179092a05761"
+   ],
+   "roles": {}
+  },
+  "K094": {
+   "title": "내구재 할부금융 신청서 및 약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/Durables_Installment_Forms_260213.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "a636c4cf03d100faea38d3aefdac0347266f32de85433baa6bbbf26e02b7eb0d",
+   "pixels": [
+    "c24ee1a222238a462007757e37c9af95dcae934e762464ac6c5d35ac613ff042",
+    "aa59052bb2c8cc302a68fe41ee979feaf1e567715ac3387ca69ba6aa42ef681d"
+   ],
+   "roles": {}
+  },
+  "T068": {
+   "title": "내구재 할부금융 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/Durables_Installment_Terms_250131.pdf",
+   "pages": 1,
+   "kind": "terms",
+   "sha256": "788445b43aeafa91bfc8f5156b2d7330c0e2b9945f7f9c4eb5a02d708d4db8c4",
+   "pixels": [
+    "898ef5d168b7d4bcf03282d85af6f2c13b3da7ea90a903c8844d88f0cb071eb6"
+   ],
+   "roles": {}
+  },
+  "K098": {
+   "title": "보이스피싱 피해구제(민원) 신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/20230309_voice.pdf",
+   "pages": 3,
+   "kind": "application",
+   "sha256": "03e3ed3d0501e341531dbc76b254f2c9dc1709c8a2034c09e858e0b8c74aef6d",
+   "pixels": [
+    "65795a881e1ac8b024caf7100bc455cfa41a1645e949c36b4f04ad2af9ff4abd",
+    "469522bfb0de29897e70c532aee8897f4fe07e2ef515d9a473fa7ded475a482f",
+    "0be5726184df5f0d0be5b5019e18dfa86fafa87ec55e3d40c848165ef06f252e"
+   ],
+   "roles": {}
+  },
+  "K099": {
+   "title": "KB국민카드 부정사용대금 보상신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/20260209_unauthorize.pdf",
+   "pages": 5,
+   "kind": "application",
+   "sha256": "e3a566e95f166bbbc07fd667e47c3dbd60bb14147626ffae5f2093721b3c6c02",
+   "pixels": [
+    "a3b70921e66fda5245353ace124c5d37c296039630a63de01ec291ff7d62dc0f",
+    "95a29321e8bea53a524851bc97f38468622dd0d8fc26baaafe07a1e8ec231067",
+    "0dd7fc632766c3e6a66e55e99c2eb58abc8a14dd1083aa4f4bcaed95838e28bd",
+    "b5747e2a1e80de985ddf2036d024dce210b575a43036dadd3d39487fc887ed7e",
+    "dbe3fe3515b8cd61ef403a5d6306476c9902a6dd39a8f714576282afdec0f9e2"
+   ],
+   "roles": {}
+  },
+  "K100": {
+   "title": "자료열람신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/20260909_data_view.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "73e79fb702ee23dcd56a53d13c14abc2a9f8beb90eb99a870c76a2e5777c21e7",
+   "pixels": [
+    "36286ddb2beec883066a19cfcaafb8522af7be8ba61719b71c3a03310d04791a",
+    "7aea33f75575cd17ea2510210e67bd98cd93493e003e80d2c2c3966fe778cfcc"
+   ],
+   "roles": {}
+  },
+  "K114": {
+   "title": "항공 마일리지 멤버십 가입신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcardbiz_airMileage_250808.pdf",
+   "pages": 4,
+   "kind": "application",
+   "sha256": "ef241bb3417df7f5b324cf935bc38cba577d9684863d2c38ec0bea6d2debc9bb",
+   "pixels": [
+    "bf1c368b1099390810772c8187d784650af4d0fcb5ee9ae628b4a78f68f6bd8c",
+    "9fc3595cca7df7b59a0a18f0cffbef15ffb711f84c7f2d9601c2a79d02e80105",
+    "c41bab0a51d38dcb1d3381a0e5b26795aa173f1b9284c9ab316e5bd1be019209",
+    "38eaf554007c8e55ab0e7b88da1412c3b45ad63e70cdddab0aba0d5dccc1547e"
+   ],
+   "roles": {
+    "2": "terms",
+    "3": "terms"
+   }
+  },
+  "K115": {
+   "title": "대한항공 법인크레딧 가입신청서",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcardbiz_koreanair_corpCredit_250808.pdf",
+   "pages": 2,
+   "kind": "application",
+   "sha256": "170901fbb6841986311726acbc573f452218144db27004491954b3813f9c1baf",
+   "pixels": [
+    "af07674e842fa60e264a83d86db8dc3ddd75d75280de2421707e67e8017fe18a",
+    "8f171801b3c9a0a204a08581aa07d61cd0153f741f44b13a8ec3c8c40aea7658"
+   ],
+   "roles": {}
+  },
+  "K112": {
+   "title": "기업카드 이용한도 변경 추가약정서",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcardbiz_limit_20250221.pdf",
+   "pages": 1,
+   "kind": "agreement",
+   "sha256": "8b4834faaabdb171875b39bcebf903289db2d6754495f1fef0f901d646e78ed8",
+   "pixels": [
+    "c9d9ce847c736f6a21649d1cc44d92b8435842e7e6e54a5121cf4c771d588e4b"
+   ],
+   "roles": {}
+  },
+  "T002": {
+   "title": "체크카드회원 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/KBcheckcard_20230701.pdf",
+   "pages": 4,
+   "kind": "terms",
+   "sha256": "587b1a68a998b1451031010e76b94115fab7be6a9716434620591468f96a15fa",
+   "pixels": [
+    "d3fbd5fb1460c4353e41de913498d8a50ac1220b188dca803b6011af4c8cedfe",
+    "896c237119c451ff49c5bce059389b9bb9301730e53479e419fcfcd2e8d44f90",
+    "4b7b8c37f8e9adb55b119088a940e5ec11b04c3831b832211b3c5c56f350192c",
+    "dc3540ef7719c5fc8810c9b3eb83cc9786d70685715df557ea1bd39cbf0e17b2"
+   ],
+   "roles": {}
+  },
+  "T005": {
+   "title": "현금카드 회원 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/20150803_cashagree.pdf",
+   "pages": 4,
+   "kind": "terms",
+   "sha256": "534985a01c0034a2fe1758fdfc6ef9756dfad1fb9547b8e5652df3043b56905f",
+   "pixels": [
+    "907ae7059b2a31fffccc76002401216962c888a13032f11f34a27b9e40e61f1c",
+    "4d7cd28f59e65a354b79a2764d5d98bd364100afe5f25e95698f6e581cd23406",
+    "8291f98d91d7275cb36971670596ef8644c16e9f59bb4c99e55562f83ebb0261",
+    "27fd4674eecbfb9d7221e93a81d46b2b0787ece3b785a866d544024fac0b62ac"
+   ],
+   "roles": {}
+  },
+  "T004": {
+   "title": "직불카드 회원 약관",
+   "url": "https://img2.kbcard.com/obj/contents/download/debit_20100929.pdf",
+   "pages": 4,
+   "kind": "terms",
+   "sha256": "b8021b793c0cb3859691f1028359d5b475c0e8eb4979b56b65992d72624567cf",
+   "pixels": [
+    "5bfbaf505186b37b03d6a41ae5c612f26ee0c7a2735f552d1d0786a477baf01d",
+    "92d447f63c2551eba04c682f40a38c704551723c8b5e71fce74f129c1a45b841",
+    "3ac14fe0500cb4e87406cd9bd984b0b03df2324bf39667d4a8be054fee14dcb4",
+    "62599bc3ae64fc23acc430a303cb61d2afa3e03cf795d2a21002b7e5f67c394b"
+   ],
+   "roles": {}
+  }
+ }
+}
