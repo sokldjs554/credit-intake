@@ -1,0 +1,193 @@
+{
+  "completed": true,
+  "model": "synthetic",
+  "source": "synthetic PDFs",
+  "all_expected": false,
+  "tesseract": "tesseract 5.5.4",
+  "rows": [
+    {
+      "key": "H07",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 5,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "agree": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2336.13,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2349.1
+    },
+    {
+      "key": "H02",
+      "repeat": 1,
+      "pages": 15,
+      "docs": 6,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "agree": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2392.01,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2392.27
+    },
+    {
+      "key": "H06",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 903.99,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 904.05
+    },
+    {
+      "key": "N05",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 5,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "missing_base": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2099.87,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2099.91
+    },
+    {
+      "key": "H07",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 5,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "agree": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2041.79,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2041.84
+    },
+    {
+      "key": "H02",
+      "repeat": 2,
+      "pages": 15,
+      "docs": 6,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "agree": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2232.81,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2232.91
+    },
+    {
+      "key": "H06",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 888.24,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 888.3
+    },
+    {
+      "key": "N05",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 5,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {
+        "missing_base": 3
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "unknown",
+        "missing:application",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2110.6,
+      "rows": 0,
+      "expected_outcome": false,
+      "with_mock_ms": 2110.64
+    }
+  ]
+}

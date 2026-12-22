@@ -1,0 +1,709 @@
+{
+  "synthetic": true,
+  "sizes": [
+    76,
+    76,
+    76,
+    72
+  ],
+  "diagnostic": {
+    "first_reason": {
+      "tall": 38,
+      "eligible": 38
+    },
+    "overlapping": {
+      "tall": 38,
+      "left": 19,
+      "right": 19
+    },
+    "by_model": {
+      "vit": {
+        "pad_all": {
+          "n": 76,
+          "before": 31,
+          "after": 19,
+          "gain": 0,
+          "loss": 12
+        },
+        "pad_height_60to89": {
+          "n": 38,
+          "before": 23,
+          "after": 19,
+          "gain": 0,
+          "loss": 4
+        },
+        "pad_inside": {
+          "n": 57,
+          "before": 27,
+          "after": 19,
+          "gain": 0,
+          "loss": 8
+        },
+        "pad_no_ruling": {
+          "n": 57,
+          "before": 27,
+          "after": 19,
+          "gain": 0,
+          "loss": 8
+        },
+        "pad_fits": {
+          "n": 73,
+          "before": 28,
+          "after": 16,
+          "gain": 0,
+          "loss": 12
+        },
+        "pad_contrast": {
+          "n": 76,
+          "before": 31,
+          "after": 19,
+          "gain": 0,
+          "loss": 12
+        },
+        "tight_all": {
+          "n": 76,
+          "before": 31,
+          "after": 57,
+          "gain": 30,
+          "loss": 4
+        },
+        "tight_height_60to89": {
+          "n": 38,
+          "before": 23,
+          "after": 19,
+          "gain": 0,
+          "loss": 4
+        },
+        "tight_inside": {
+          "n": 57,
+          "before": 27,
+          "after": 57,
+          "gain": 30,
+          "loss": 0
+        },
+        "tight_no_ruling": {
+          "n": 57,
+          "before": 27,
+          "after": 57,
+          "gain": 30,
+          "loss": 0
+        },
+        "tight_fits": {
+          "n": 73,
+          "before": 28,
+          "after": 54,
+          "gain": 30,
+          "loss": 4
+        },
+        "tight_contrast": {
+          "n": 76,
+          "before": 31,
+          "after": 57,
+          "gain": 30,
+          "loss": 4
+        },
+        "original": {
+          "correct": 30,
+          "third": 57,
+          "wrong": 46
+        },
+        "pad_height_under60": {
+          "n": 38,
+          "before": 8,
+          "after": 0,
+          "gain": 0,
+          "loss": 8
+        },
+        "tight_height_under60": {
+          "n": 38,
+          "before": 8,
+          "after": 38,
+          "gain": 30,
+          "loss": 0
+        },
+        "pad_edge": {
+          "n": 19,
+          "before": 4,
+          "after": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "pad_ruling": {
+          "n": 19,
+          "before": 4,
+          "after": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "tight_edge": {
+          "n": 19,
+          "before": 4,
+          "after": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "tight_ruling": {
+          "n": 19,
+          "before": 4,
+          "after": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "pad_wide": {
+          "n": 3,
+          "before": 3,
+          "after": 3,
+          "gain": 0,
+          "loss": 0
+        },
+        "tight_wide": {
+          "n": 3,
+          "before": 3,
+          "after": 3,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "fp32": {
+        "pad_all": {
+          "n": 76,
+          "before": 39,
+          "after": 25,
+          "gain": 2,
+          "loss": 16
+        },
+        "pad_height_60to89": {
+          "n": 38,
+          "before": 27,
+          "after": 21,
+          "gain": 0,
+          "loss": 6
+        },
+        "pad_inside": {
+          "n": 57,
+          "before": 31,
+          "after": 23,
+          "gain": 2,
+          "loss": 10
+        },
+        "pad_no_ruling": {
+          "n": 57,
+          "before": 31,
+          "after": 23,
+          "gain": 2,
+          "loss": 10
+        },
+        "pad_fits": {
+          "n": 73,
+          "before": 36,
+          "after": 22,
+          "gain": 2,
+          "loss": 16
+        },
+        "pad_contrast": {
+          "n": 76,
+          "before": 39,
+          "after": 25,
+          "gain": 2,
+          "loss": 16
+        },
+        "tight_all": {
+          "n": 76,
+          "before": 39,
+          "after": 59,
+          "gain": 27,
+          "loss": 7
+        },
+        "tight_height_60to89": {
+          "n": 38,
+          "before": 27,
+          "after": 21,
+          "gain": 1,
+          "loss": 7
+        },
+        "tight_inside": {
+          "n": 57,
+          "before": 31,
+          "after": 57,
+          "gain": 26,
+          "loss": 0
+        },
+        "tight_no_ruling": {
+          "n": 57,
+          "before": 31,
+          "after": 57,
+          "gain": 26,
+          "loss": 0
+        },
+        "tight_fits": {
+          "n": 73,
+          "before": 36,
+          "after": 56,
+          "gain": 27,
+          "loss": 7
+        },
+        "tight_contrast": {
+          "n": 76,
+          "before": 39,
+          "after": 59,
+          "gain": 27,
+          "loss": 7
+        },
+        "original": {
+          "correct": 38,
+          "third": 50,
+          "wrong": 38
+        },
+        "pad_height_under60": {
+          "n": 38,
+          "before": 12,
+          "after": 4,
+          "gain": 2,
+          "loss": 10
+        },
+        "tight_height_under60": {
+          "n": 38,
+          "before": 12,
+          "after": 38,
+          "gain": 26,
+          "loss": 0
+        },
+        "pad_edge": {
+          "n": 19,
+          "before": 8,
+          "after": 2,
+          "gain": 0,
+          "loss": 6
+        },
+        "pad_ruling": {
+          "n": 19,
+          "before": 8,
+          "after": 2,
+          "gain": 0,
+          "loss": 6
+        },
+        "tight_edge": {
+          "n": 19,
+          "before": 8,
+          "after": 2,
+          "gain": 1,
+          "loss": 7
+        },
+        "tight_ruling": {
+          "n": 19,
+          "before": 8,
+          "after": 2,
+          "gain": 1,
+          "loss": 7
+        },
+        "pad_wide": {
+          "n": 3,
+          "before": 3,
+          "after": 3,
+          "gain": 0,
+          "loss": 0
+        },
+        "tight_wide": {
+          "n": 3,
+          "before": 3,
+          "after": 3,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    }
+  },
+  "loss": [
+    [
+      0.5997156830210435,
+      1.416721080478869
+    ],
+    [
+      0.496515680300562,
+      0.7813463681622556
+    ],
+    [
+      0.4523662297349227,
+      0.6694620408509907
+    ],
+    [
+      0.3082565814256668,
+      0.5672204118025931
+    ]
+  ],
+  "gate": {
+    "n": 76,
+    "correct": 0,
+    "wrong": 0,
+    "hold": 76,
+    "risk": null,
+    "hold_rate": 1.0,
+    "limits_met": false
+  },
+  "eval": {
+    "pages": 18,
+    "n": 72,
+    "raw": {
+      "fp32": {
+        "correct": 45,
+        "edits": 37,
+        "chars": 394,
+        "wrong": 27,
+        "hold": 0,
+        "cer": 0.09390862944162437,
+        "p50_p95_ms": [
+          2.6182825095020235,
+          3.1410804440383804
+        ]
+      },
+      "cnn_more": {
+        "correct": 58,
+        "edits": 15,
+        "chars": 394,
+        "wrong": 14,
+        "hold": 0,
+        "cer": 0.03807106598984772,
+        "p50_p95_ms": [
+          7.354564993875101,
+          8.874810545239598
+        ]
+      },
+      "vit_more": {
+        "correct": 47,
+        "edits": 33,
+        "chars": 394,
+        "wrong": 25,
+        "hold": 0,
+        "cer": 0.08375634517766498,
+        "p50_p95_ms": [
+          4.1152205085381866,
+          5.050257495895494
+        ]
+      },
+      "vit": {
+        "correct": 28,
+        "edits": 84,
+        "chars": 394,
+        "wrong": 44,
+        "hold": 0,
+        "cer": 0.2131979695431472,
+        "p50_p95_ms": [
+          4.106101012439467,
+          5.706160460249523
+        ]
+      },
+      "ranked": {
+        "correct": 58,
+        "edits": 16,
+        "chars": 394,
+        "wrong": 14,
+        "hold": 0,
+        "cer": 0.04060913705583756,
+        "p50_p95_ms": [
+          14.098673505941406,
+          16.699778665497433
+        ]
+      }
+    },
+    "review": {
+      "fp32": {
+        "budget": {
+          "n": 72,
+          "correct": 34,
+          "wrong": 19,
+          "hold": 19,
+          "risk": 0.3584905660377358,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 18,
+          "wrong": 0,
+          "hold": 54,
+          "risk": 0.0,
+          "hold_rate": 0.75,
+          "limits_met": false
+        },
+        "calibration": {
+          "brier": 0.27144318633359465,
+          "ece": 0.25413240285850536,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 20,
+              "score": 0.042033083196059154,
+              "observed": 0.55
+            },
+            {
+              "bin": 1,
+              "n": 16,
+              "score": 0.1469118611094925,
+              "observed": 0.375
+            },
+            {
+              "bin": 2,
+              "n": 6,
+              "score": 0.24687346602911486,
+              "observed": 0.5
+            },
+            {
+              "bin": 3,
+              "n": 4,
+              "score": 0.33610562569110625,
+              "observed": 0.5
+            },
+            {
+              "bin": 4,
+              "n": 2,
+              "score": 0.45625210777681446,
+              "observed": 0.5
+            },
+            {
+              "bin": 5,
+              "n": 1,
+              "score": 0.5022517451300933,
+              "observed": 1.0
+            },
+            {
+              "bin": 6,
+              "n": 2,
+              "score": 0.6480428544757861,
+              "observed": 0.5
+            },
+            {
+              "bin": 7,
+              "n": 2,
+              "score": 0.7540180270730087,
+              "observed": 1.0
+            },
+            {
+              "bin": 8,
+              "n": 1,
+              "score": 0.8469164311102702,
+              "observed": 0.0
+            },
+            {
+              "bin": 9,
+              "n": 18,
+              "score": 0.994764576600419,
+              "observed": 1.0
+            }
+          ]
+        },
+        "min_holds_oracle": 27
+      },
+      "cnn_more": {
+        "budget": {
+          "n": 72,
+          "correct": 49,
+          "wrong": 4,
+          "hold": 19,
+          "risk": 0.07547169811320754,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 18,
+          "wrong": 0,
+          "hold": 54,
+          "risk": 0.0,
+          "hold_rate": 0.75,
+          "limits_met": false
+        },
+        "calibration": {
+          "brier": 0.3031720504298507,
+          "ece": 0.37995203579709347,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 17,
+              "score": 0.050809239683778096,
+              "observed": 0.4117647058823529
+            },
+            {
+              "bin": 1,
+              "n": 11,
+              "score": 0.1353791205371596,
+              "observed": 0.9090909090909091
+            },
+            {
+              "bin": 2,
+              "n": 6,
+              "score": 0.2510112923682739,
+              "observed": 0.6666666666666666
+            },
+            {
+              "bin": 3,
+              "n": 7,
+              "score": 0.35166761559175125,
+              "observed": 1.0
+            },
+            {
+              "bin": 4,
+              "n": 2,
+              "score": 0.44971335973222304,
+              "observed": 1.0
+            },
+            {
+              "bin": 5,
+              "n": 3,
+              "score": 0.5412686213221697,
+              "observed": 1.0
+            },
+            {
+              "bin": 6,
+              "n": 5,
+              "score": 0.6529196632063045,
+              "observed": 1.0
+            },
+            {
+              "bin": 7,
+              "n": 2,
+              "score": 0.7501664048918781,
+              "observed": 1.0
+            },
+            {
+              "bin": 8,
+              "n": 1,
+              "score": 0.8502203841315253,
+              "observed": 0.0
+            },
+            {
+              "bin": 9,
+              "n": 18,
+              "score": 0.9936023129783155,
+              "observed": 1.0
+            }
+          ]
+        },
+        "min_holds_oracle": 14
+      },
+      "ranked": {
+        "budget": {
+          "n": 72,
+          "correct": 47,
+          "wrong": 6,
+          "hold": 19,
+          "risk": 0.11320754716981132,
+          "hold_rate": 0.2638888888888889,
+          "limits_met": false
+        },
+        "fixed": {
+          "n": 72,
+          "correct": 0,
+          "wrong": 0,
+          "hold": 72,
+          "risk": null,
+          "hold_rate": 1.0,
+          "limits_met": false
+        },
+        "calibration": {
+          "brier": 0.16362042948459965,
+          "ece": 0.11554230833464367,
+          "bins": [
+            {
+              "bin": 0,
+              "n": 4,
+              "score": 0.07386159074591626,
+              "observed": 0.75
+            },
+            {
+              "bin": 1,
+              "n": 1,
+              "score": 0.11495019062310986,
+              "observed": 1.0
+            },
+            {
+              "bin": 2,
+              "n": 7,
+              "score": 0.2551412435842259,
+              "observed": 0.5714285714285714
+            },
+            {
+              "bin": 3,
+              "n": 8,
+              "score": 0.3557959670987825,
+              "observed": 0.375
+            },
+            {
+              "bin": 4,
+              "n": 4,
+              "score": 0.4687884729992642,
+              "observed": 0.75
+            },
+            {
+              "bin": 5,
+              "n": 3,
+              "score": 0.5634480667427884,
+              "observed": 0.6666666666666666
+            },
+            {
+              "bin": 6,
+              "n": 4,
+              "score": 0.6518073972798641,
+              "observed": 0.75
+            },
+            {
+              "bin": 7,
+              "n": 1,
+              "score": 0.7175381239721561,
+              "observed": 1.0
+            },
+            {
+              "bin": 8,
+              "n": 6,
+              "score": 0.8704521231581753,
+              "observed": 0.8333333333333334
+            },
+            {
+              "bin": 9,
+              "n": 34,
+              "score": 0.9714515371161454,
+              "observed": 0.9705882352941176
+            }
+          ]
+        },
+        "min_holds_oracle": 14
+      }
+    },
+    "paired": {
+      "vit_more": {
+        "n": 72,
+        "before": 28,
+        "after": 47,
+        "gain": 22,
+        "loss": 3
+      },
+      "cnn_more": {
+        "n": 72,
+        "before": 45,
+        "after": 58,
+        "gain": 16,
+        "loss": 3
+      },
+      "ranked": {
+        "n": 72,
+        "before": 45,
+        "after": 58,
+        "gain": 15,
+        "loss": 2
+      }
+    },
+    "delta_pp_ci95": {
+      "vit_more": [
+        16.666666666666668,
+        37.5
+      ],
+      "cnn_more": [
+        8.333333333333334,
+        27.77777777777778
+      ],
+      "ranked": [
+        9.722222222222221,
+        26.38888888888889
+      ]
+    }
+  }
+}

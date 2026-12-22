@@ -1,0 +1,195 @@
+{
+  "completed": true,
+  "model": "synthetic",
+  "source": "synthetic PDFs",
+  "all_expected": true,
+  "tesseract": "tesseract 5.5.4",
+  "rows": [
+    {
+      "key": "H07",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4
+      },
+      "initial": "ready",
+      "quarantined": false,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 2716.48,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 2793.43
+    },
+    {
+      "key": "H02",
+      "repeat": 1,
+      "pages": 15,
+      "docs": 6,
+      "title_retries": 2,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4,
+        "missing_base": 1
+      },
+      "initial": "needs_review",
+      "quarantined": true,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 3267.25,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 3332.63
+    },
+    {
+      "key": "H06",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 0,
+      "title_retries": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 926.49,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 926.55
+    },
+    {
+      "key": "N05",
+      "repeat": 1,
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "missing_base": 4
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "field:company",
+        "field:financial_id",
+        "field:account_id",
+        "numeric:1-1",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2430.65,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 2430.7
+    },
+    {
+      "key": "H07",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4
+      },
+      "initial": "ready",
+      "quarantined": false,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 2594.98,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 2672.25
+    },
+    {
+      "key": "H02",
+      "repeat": 2,
+      "pages": 15,
+      "docs": 6,
+      "title_retries": 2,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "agree": 4,
+        "missing_base": 1
+      },
+      "initial": "needs_review",
+      "quarantined": true,
+      "after": "ready",
+      "issues": [],
+      "ready_fields_match": true,
+      "analysis_ms": 3301.37,
+      "rows": 1,
+      "expected_outcome": true,
+      "with_mock_ms": 3362.2
+    },
+    {
+      "key": "H06",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 0,
+      "title_retries": 0,
+      "spans_match": true,
+      "classes_match": false,
+      "evidence": {},
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "footer"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 919.5,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 919.55
+    },
+    {
+      "key": "N05",
+      "repeat": 2,
+      "pages": 13,
+      "docs": 5,
+      "title_retries": 1,
+      "spans_match": true,
+      "classes_match": true,
+      "evidence": {
+        "missing_base": 4
+      },
+      "initial": "needs_review",
+      "quarantined": false,
+      "after": "needs_review",
+      "issues": [
+        "field:company",
+        "field:financial_id",
+        "field:account_id",
+        "numeric:1-1",
+        "numeric:4-1",
+        "numeric:5-1",
+        "numeric:10-1"
+      ],
+      "ready_fields_match": null,
+      "analysis_ms": 2663.76,
+      "rows": 0,
+      "expected_outcome": true,
+      "with_mock_ms": 2663.8
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+8 OK
+Ran 10 tests in 0.038s
+OK
+Ran 4 tests in 0.011s
+OK
+Ran 10 tests in 0.051s
+OK
+Ran 4 tests in 0.011s
+OK
+134 passed, 1 warning, 6 subtests passed in 6.78s
+134 passed, 1 warning, 6 subtests passed in 7.60s
+SMOKE True False True
+SMOKE True True True
+SMOKE False True False

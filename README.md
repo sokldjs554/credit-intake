@@ -8,6 +8,12 @@
 
 ![원문과 기업번호 재판독 비교](records/22/desk-1320.png)
 
+## 42 · 검수 예산과 추가 학습
+
+[새 실험과 검증 범위](docs/review42.md) · [실행 방법](stage42/README.txt) · [코드](stage42/study.py)
+
+합성 숫자와 PDF에 대한 개발 검사까지 진행했다. 실제 금융 숫자에서 추가 학습과 검수 정책을 평가하는 단계는 사용자 PC의 새 집계가 필요하다.
+
 ## 41.1 사용자 재현 결과
 
 [사용자 실행 후 판정](docs/review41.md) · [집계 검산](tools/verify_diagnostic.py)
