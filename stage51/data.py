@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 from stage46.corpus import manifest,fetch,render,sha,signature
-from PIL import Image
+from urllib.parse import quote
 import numpy as np
 
 HERE=Path(__file__).resolve().parents[1]/'records/51'
@@ -44,7 +44,8 @@ def held(cache,history):
         pages=[]
         for k in group:
             d=spec['docs'][k]
-            data=fetch(cache/k,d['url'],2200000,d['sha256'])
+            url=quote(d['url'],safe=':/%?&=()_-.')
+            data=fetch(cache/k,url,2200000,d['sha256'])
             ims=render(data)
             hashes=[sha(im.tobytes()) for im in ims]
             if (hashes!=d['pixels'] or len(set(hashes))!=d['pages'] or seen.intersection(hashes)):

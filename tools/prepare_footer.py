@@ -16,12 +16,14 @@ from models.boundary import BoundaryNet
 ROOT=Path(__file__).resolve().parents[1]
 
 
-def ocr(image):
+def ocr(image, *, single_thread=False):
+    import os
     crop=image.crop((250,421,332,459)).convert('L').resize((328,152),Image.Resampling.LANCZOS)
     data=io.BytesIO()
     crop.save(data,format='PNG')
     p=subprocess.run(['tesseract','stdin','stdout','-l','eng','--psm','7','-c','tessedit_char_whitelist=0123456789/'],
-                     input=data.getvalue(),capture_output=True,check=True,timeout=20)
+                     input=data.getvalue(),capture_output=True,check=True,timeout=20,
+                     env=dict(os.environ,OMP_THREAD_LIMIT='1') if single_thread else None)
     return p.stdout.decode().strip()
 
 

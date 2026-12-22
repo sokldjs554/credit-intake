@@ -40,7 +40,7 @@ def predict(index,heads,images):
     return {k:[int(x>=.5) for x in v] for k,v in scores.items()},scores
 
 def previous_page(im):
-    return title_features(im),parse_footer(ocr(im))
+    return title_features(im),parse_footer(ocr(im,single_thread=True))
 
 def compare(pages,index,heads,cache):
     # Cache identical single-page OCR calls across permutations, not boundary decisions.
