@@ -8,15 +8,20 @@ ROOT=Path(__file__).resolve().parents[1]
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
-def plan():
+def plan(extra=False):
+    if extra:
+        raw=(ROOT/"records/49/extra.json").read_bytes()
+        if sha(raw)!="2ff04f0c47b710ad0aa6c248fa80620f29cd14a1c4a05aa31d2c069560fd8009":
+            raise ValueError("extra manifest changed")
+        return json.loads(raw)
     raw=(ROOT/'records/48/plan.json').read_bytes()
     if sha(raw)!='4ee0088a8ca2c690b3426f584ff9525956ff8ec681e437340e701324cebba14a':
         raise ValueError('manifest changed')
     return json.loads(raw)
 
-def packets(cache):
+def packets(cache,extra=False):
     cache.mkdir(exist_ok=True,parents=True)
-    spec=plan()
+    spec=plan(extra)
     for i,group in enumerate(spec['packets'],1):
         with fitz.open() as merged:
             for k in group:

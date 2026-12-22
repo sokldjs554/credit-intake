@@ -96,7 +96,7 @@ def stack(images):
     return canvas
 
 def route(mode,rows):
-    if mode not in ('ocr','select','all'):
+    if mode not in ('ocr','select','all','retry'):
         raise ValueError('unknown mode')
     return mode=='all' or (mode=='select' and any(
         r['ink'] and r['native']!=r['ocr'] for r in rows))
@@ -106,13 +106,15 @@ def decide(mode,r):
         return None,'no_visible_evidence'
     if mode!='all' and r['ocr']==r['native']:
         return r['ocr'],'ocr_matches_layer'
+    if mode=='retry':
+        return (r['retry'],'second_ocr_matches_layer') if r.get('retry')==r['native'] else (None,'second_ocr_disagrees')
     if mode=='ocr':
         return None,'ocr_disagrees_or_missing'
     if r.get('vlm')==r['native']:
         return r['vlm'],'vlm_matches_layer'
     return None,'vlm_disagrees_or_missing'
 
-def extract(pdf,start,end,headers,mode,reader,mask):
+def extract(pdf,start,end,headers,mode,reader,mask,scale):
     tags = [h for h in headers[start:end] if h and h[0] in FIELDS]
     kind = tags[0][0] if len(set(tags))==1 else None
     item = dict(start=start+1,end=end,kind=kind,fields=[],vlm_ms=None)
@@ -129,13 +131,17 @@ def extract(pdf,start,end,headers,mode,reader,mask):
     rows = item['fields']
     images = []
     for name,(b,s) in zip(FIELDS[kind],table,strict=True):
-        low, high = (patch(page,b,k) for k in (2,5))
+        low, high = (patch(page,b,k) for k in (scale,5))
         if mask:
             for im in (low,high):
                 im.paste(255,(0,0,*im.size))
         images.append(high)
         rows.append(dict(name=name,box=[round(x,2) for x in b],native=parse(s),
                          ink=sum(high.histogram()[:170])>=12,ocr=ocr(low)))
+    if mode=='retry':
+        for row,im in zip(rows,images,strict=True):
+            if row['ink'] and row['ocr']!=row['native']:
+                row['retry']=ocr(im)
     if route(mode,rows):
         result = reader.read(stack(images))
         item.update(vlm_ms=result['ms'],vlm_tokens=result['tokens'])
@@ -145,7 +151,7 @@ def extract(pdf,start,end,headers,mode,reader,mask):
         row['value'],row['reason']=decide(mode,row)
     return item
 
-def intake(data,mode='ocr',reader=None,mask=False):
+def intake(data,mode='ocr',reader=None,mask=False,scale=2):
     started=perf_counter()
     if not data.startswith(b'%PDF-') or len(data)>8_000_000:
         raise ValueError('invalid input')
@@ -156,7 +162,7 @@ def intake(data,mode='ocr',reader=None,mask=False):
         signals=[evidence(page) for page in doc]
         old,_=combine(signals,[0]*(len(doc)-1))
         starts=split(tags)
-        parts=[extract(doc,i,j,tags,mode,reader,mask)
+        parts=[extract(doc,i,j,tags,mode,reader,mask,scale)
                for i,j in zip(starts,starts[1:]+[len(doc)],strict=True)]
         return dict(state='review_only',registration=False,pages=len(doc),
                     title_starts=[1]+[i+2 for i,x in enumerate(old) if x],
