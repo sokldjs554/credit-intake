@@ -24,6 +24,13 @@ def title_features(im):
     continued=bool(re.search(r'\bpage\s*[2-9]\b',raw[:170],re.I))
     return int(traditional),int(extended),int(continued)
 
+def weighted_vote(labels,weights):
+    # Use one accumulator type for both sums. A unanimous vote cannot exceed one.
+    w=np.asarray(weights,dtype=np.float64)
+    if not np.isfinite(w).all() or (w<0).any() or (w.sum(1)<=0).any():
+        raise ValueError('invalid weights')
+    return ((labels*w).sum(1)/w.sum(1)).tolist()
+
 class Index:
     """Labeled reference retrieval with a frozen encoder. No updates or query insertion."""
     def __init__(self,cache,reference):
@@ -51,7 +58,7 @@ class Index:
         idx=np.argsort(-sim,axis=1,kind='stable')[:,:5]
         vals=np.take_along_axis(sim,idx,axis=1)
         weights=np.exp((vals-vals[:,:1])/.032)
-        return ((self.labels[idx]*weights).sum(1)/weights.sum(1)).tolist()
+        return weighted_vote(self.labels[idx],weights)
 
 def choose(score,features,left,right):
     if not 0<=score<=1:
