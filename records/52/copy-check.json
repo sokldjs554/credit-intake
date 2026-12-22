@@ -1,0 +1,93 @@
+{
+  "registration": false,
+  "status": "review",
+  "before": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "proposed_ranges": [
+    [
+      1,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "check_pages": [
+    2,
+    3,
+    4,
+    6,
+    9
+  ],
+  "decisions": [
+    {
+      "split": 0,
+      "reason": "attachment",
+      "review": true
+    },
+    {
+      "split": 0,
+      "reason": "matched_copy",
+      "review": true
+    },
+    {
+      "split": 0,
+      "reason": "matched_copy",
+      "review": true
+    },
+    {
+      "split": 1,
+      "reason": "distinct_title",
+      "review": false
+    },
+    {
+      "split": 1,
+      "reason": "changed_code",
+      "review": true
+    },
+    {
+      "split": 0,
+      "reason": "visual107",
+      "review": false
+    },
+    {
+      "split": 0,
+      "reason": "body",
+      "review": false
+    },
+    {
+      "split": 0,
+      "reason": "visual107",
+      "review": true
+    }
+  ]
+}

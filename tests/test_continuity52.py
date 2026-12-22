@@ -100,3 +100,41 @@ def test_gates():
     assert not do("점포 신청서", "※ 본 신청서를 받은 경우", 0.6)
     assert not do("임대차 신청서", "개인정보 수집 동의서 1/2", 0.6)
     assert do("대출신청서", "송금신청서", 0.1)
+
+
+def test_guard_conflict_and_invalid_length():
+    from stage52.guard import guard
+    import numpy as np
+
+    pages = [("당사용 환전신청서", ""), ("고객용 환전신청서", "")]
+    row = guard(pages, dict(pair107=[0.98], pair143=[0.71]), np.eye(2))[0]
+    assert row == dict(split=0, review=True, reason="matched_copy")
+    with pytest.raises(ValueError):
+        guard(pages, dict(pair107=[], pair143=[]), np.eye(2))
+
+
+def test_repeat_audit_rejects_mismatch():
+    from audit_guard52 import check
+
+    a = [dict(packet=1, shift=0, guarded=[], scores=dict(pair107=[]))]
+    b = [
+        dict(
+            packet=1,
+            registration=False,
+            status="review",
+            decisions=[],
+            proposed_ranges=[[1, 1]],
+            before=[[1, 1]],
+            check_pages=[],
+        )
+    ]
+    assert check(a, b, "guarded") == 1
+    b[0]["registration"] = True
+    with pytest.raises(ValueError):
+        check(a, b, "guarded")
+
+
+def test_archived_metrics(capsys):
+    from check52 import main
+    main()
+    assert "별도 실행 일치" in capsys.readouterr().out

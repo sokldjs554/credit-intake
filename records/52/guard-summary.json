@@ -1,0 +1,3379 @@
+{
+ "original": {
+  "pair107": {
+   "packets": 10,
+   "exact": 2,
+   "tp": 17,
+   "fp": 3,
+   "fn": 8,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 18,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 4,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 3,
+   "agreement_fn": 1,
+   "broad": 6,
+   "broad_hit": 2,
+   "multi": 3,
+   "multi_exact": 0,
+   "multi_uncut": 2,
+   "f1": 0.75556,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {
+      "P10544": true
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {
+      "P9601": false
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2,
+      4
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {
+      "P9990": false
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {
+      "P9566": false,
+      "P10248": true
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [
+      4
+     ],
+     "missed": [],
+     "multi_hits": {
+      "H005": false
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      6
+     ],
+     "missed": [
+      7
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "context": {
+   "packets": 10,
+   "exact": 1,
+   "tp": 18,
+   "fp": 6,
+   "fn": 7,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 14,
+   "flagged_errors": 6,
+   "ranges": 16,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 4,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 3,
+   "agreement_fn": 0,
+   "broad": 6,
+   "broad_hit": 0,
+   "multi": 3,
+   "multi_exact": 0,
+   "multi_uncut": 2,
+   "f1": 0.73469,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": [
+      5
+     ],
+     "multi_hits": {
+      "P10544": false
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {
+      "P9601": false
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {
+      "P9990": false
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2,
+      6
+     ],
+     "multi_hits": {
+      "P9566": false,
+      "P10248": false
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [
+      4
+     ],
+     "missed": [],
+     "multi_hits": {
+      "H005": false
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      6,
+      8
+     ],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       14
+      ],
+      [
+       15,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [
+      15
+     ],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "guarded": {
+   "packets": 10,
+   "exact": 6,
+   "tp": 22,
+   "fp": 3,
+   "fn": 3,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 20,
+   "flagged_errors": 4,
+   "ranges": 27,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 4,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 3,
+   "agreement_fn": 0,
+   "broad": 6,
+   "broad_hit": 5,
+   "multi": 3,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "f1": 0.88,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P10544": true
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9601": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9990": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      6
+     ],
+     "multi_hits": {
+      "P9566": true,
+      "P10248": false
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "H005": true
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      6,
+      8
+     ],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "checks": {
+   "more_broad": true,
+   "misses_not_increased": true,
+   "cuts_not_increased": true
+  }
+ },
+ "diagnostic_original": {
+  "pair107": {
+   "packets": 2,
+   "exact": 1,
+   "tp": 4,
+   "fp": 2,
+   "fn": 0,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 4,
+   "multi": 4,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "terms_n": 1,
+   "terms_fp": 1,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 2,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.8,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "extra": [
+      2,
+      6
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C4": false,
+      "C100": false,
+      "C101": true
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "C99": true
+     }
+    }
+   ]
+  },
+  "context": {
+   "packets": 2,
+   "exact": 0,
+   "tp": 4,
+   "fp": 3,
+   "fn": 0,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 5,
+   "flagged_errors": 2,
+   "ranges": 4,
+   "multi": 4,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "terms_n": 1,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 2,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 2,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.72727,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "extra": [
+      2
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C4": false,
+      "C100": true,
+      "C101": true
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [
+      3,
+      5
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C99": false
+     }
+    }
+   ]
+  },
+  "guarded": {
+   "packets": 2,
+   "exact": 1,
+   "tp": 4,
+   "fp": 1,
+   "fn": 0,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 12,
+   "flagged_errors": 0,
+   "ranges": 5,
+   "multi": 4,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "terms_n": 1,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 3,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.88889,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       9
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "extra": [
+      2
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C4": false,
+      "C100": true,
+      "C101": true
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "C99": true
+     }
+    }
+   ]
+  },
+  "checks": {
+   "more_broad": true,
+   "misses_not_increased": true,
+   "cuts_not_increased": true
+  }
+ },
+ "reordered": {
+  "pair107": {
+   "packets": 10,
+   "exact": 5,
+   "tp": 22,
+   "fp": 3,
+   "fn": 3,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 27,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 3,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 0,
+   "broad": 6,
+   "broad_hit": 5,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "f1": 0.88,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ],
+     "multi_hits": {
+      "P10544": true
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9601": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9990": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9566": true,
+      "P10248": true
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": [],
+     "multi_hits": {
+      "H005": false
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      8,
+      12
+     ],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       16
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "context": {
+   "packets": 10,
+   "exact": 4,
+   "tp": 22,
+   "fp": 6,
+   "fn": 3,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 14,
+   "flagged_errors": 6,
+   "ranges": 24,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 3,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 0,
+   "broad": 6,
+   "broad_hit": 3,
+   "multi": 3,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "f1": 0.83019,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [
+      2
+     ],
+     "missed": [
+      4
+     ],
+     "multi_hits": {
+      "P10544": false
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9601": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9990": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {
+      "P9566": true,
+      "P10248": false
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": [],
+     "multi_hits": {
+      "H005": false
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      8,
+      12
+     ],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       16
+      ]
+     ],
+     "extra": [
+      11
+     ],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "guarded": {
+   "packets": 10,
+   "exact": 7,
+   "tp": 23,
+   "fp": 3,
+   "fn": 2,
+   "pages": 71,
+   "docs": 35,
+   "flagged": 17,
+   "flagged_errors": 4,
+   "ranges": 29,
+   "terms_n": 0,
+   "terms_fp": 0,
+   "terms_separate": 3,
+   "terms_fn": 0,
+   "copy_n": 0,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 0,
+   "broad": 6,
+   "broad_hit": 5,
+   "multi": 3,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "f1": 0.90196,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P10544": true
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9601": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "P9990": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      4
+     ],
+     "multi_hits": {}
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      5
+     ],
+     "multi_hits": {
+      "P9566": true,
+      "P10248": false
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "H005": true
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      8,
+      12
+     ],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       16
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "checks": {
+   "more_broad": false,
+   "misses_not_increased": true,
+   "cuts_not_increased": true
+  }
+ },
+ "diagnostic_reordered": {
+  "pair107": {
+   "packets": 2,
+   "exact": 0,
+   "tp": 3,
+   "fp": 2,
+   "fn": 1,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 2,
+   "multi": 4,
+   "multi_exact": 1,
+   "multi_uncut": 2,
+   "terms_n": 1,
+   "terms_fp": 1,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 1,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.66667,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [
+      4,
+      13
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C100": false,
+      "C101": true,
+      "C4": false
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ],
+     "multi_hits": {
+      "C99": false
+     }
+    }
+   ]
+  },
+  "context": {
+   "packets": 2,
+   "exact": 0,
+   "tp": 4,
+   "fp": 3,
+   "fn": 0,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 5,
+   "flagged_errors": 2,
+   "ranges": 4,
+   "multi": 4,
+   "multi_exact": 2,
+   "multi_uncut": 2,
+   "terms_n": 1,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 2,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 2,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.72727,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [
+      13
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C100": true,
+      "C101": true,
+      "C4": false
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "extra": [
+      5,
+      7
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C99": false
+     }
+    }
+   ]
+  },
+  "guarded": {
+   "packets": 2,
+   "exact": 1,
+   "tp": 4,
+   "fp": 1,
+   "fn": 0,
+   "pages": 24,
+   "docs": 6,
+   "flagged": 13,
+   "flagged_errors": 0,
+   "ranges": 5,
+   "multi": 4,
+   "multi_exact": 3,
+   "multi_uncut": 3,
+   "terms_n": 1,
+   "terms_fp": 0,
+   "terms_separate": 0,
+   "terms_fn": 0,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 0,
+   "agreement_fn": 0,
+   "broad": 4,
+   "broad_hit": 3,
+   "riders": 4,
+   "rider_fp": 0,
+   "f1": 0.88889,
+   "detail": [
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [
+      13
+     ],
+     "missed": [],
+     "multi_hits": {
+      "C100": true,
+      "C101": true,
+      "C4": false
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "C99": true
+     }
+    }
+   ]
+  },
+  "checks": {
+   "more_broad": true,
+   "misses_not_increased": true,
+   "cuts_not_increased": true
+  }
+ },
+ "development": {
+  "pair107": {
+   "packets": 13,
+   "exact": 3,
+   "tp": 20,
+   "fp": 8,
+   "fn": 8,
+   "pages": 124,
+   "docs": 41,
+   "flagged": 0,
+   "flagged_errors": 0,
+   "ranges": 21,
+   "multi": 23,
+   "multi_exact": 10,
+   "multi_uncut": 15,
+   "terms_n": 6,
+   "terms_fp": 2,
+   "terms_separate": 7,
+   "terms_fn": 4,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 1,
+   "broad": 23,
+   "broad_hit": 10,
+   "f1": 0.71429,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       12
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      11
+     ],
+     "multi_hits": {
+      "K000": true,
+      "K010": false
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "extra": [
+      2
+     ],
+     "missed": [
+      3
+     ],
+     "multi_hits": {
+      "K006": false,
+      "K009": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K049": true
+     }
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K050": true,
+      "K051": true,
+      "K054": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [
+      2,
+      5
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K071": false,
+      "K052": false
+     }
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ],
+     "multi_hits": {
+      "K078": false
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      2,
+      3
+     ],
+     "multi_hits": {
+      "K082": false
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "extra": [
+      10
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K085": false,
+      "K086": true
+     }
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       7,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [
+      7
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K087": true,
+      "K088": false
+     }
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3,
+      4,
+      6
+     ],
+     "multi_hits": {
+      "K093": false,
+      "K094": false
+     }
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "extra": [
+      2,
+      6
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K098": false,
+      "K099": false,
+      "K100": true
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      6
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K114": true,
+      "K115": false
+     }
+    },
+    {
+     "packet": 13,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "context": {
+   "packets": 13,
+   "exact": 3,
+   "tp": 25,
+   "fp": 19,
+   "fn": 3,
+   "pages": 124,
+   "docs": 41,
+   "flagged": 44,
+   "flagged_errors": 18,
+   "ranges": 22,
+   "multi": 23,
+   "multi_exact": 8,
+   "multi_uncut": 11,
+   "terms_n": 6,
+   "terms_fp": 4,
+   "terms_separate": 7,
+   "terms_fn": 3,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 0,
+   "broad": 23,
+   "broad_hit": 8,
+   "f1": 0.69444,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      2,
+      12
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K000": false,
+      "K010": false
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K006": true,
+      "K009": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ],
+     "multi_hits": {
+      "K049": false
+     }
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [
+      3
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K050": false,
+      "K051": true,
+      "K054": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       15,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [
+      2,
+      4,
+      5,
+      9,
+      12,
+      15
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K071": false,
+      "K052": false
+     }
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K078": true
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K082": true
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "extra": [
+      9
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K085": false,
+      "K086": true
+     }
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [
+      6,
+      7,
+      12
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K087": true,
+      "K088": false
+     }
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3,
+      6
+     ],
+     "multi_hits": {
+      "K093": false,
+      "K094": false
+     }
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       9,
+       9
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "extra": [
+      2,
+      6,
+      10
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K098": false,
+      "K099": false,
+      "K100": false
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      3,
+      6
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K114": false,
+      "K115": false
+     }
+    },
+    {
+     "packet": 13,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      12
+     ],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "guarded": {
+   "packets": 13,
+   "exact": 8,
+   "tp": 24,
+   "fp": 3,
+   "fn": 4,
+   "pages": 124,
+   "docs": 41,
+   "flagged": 45,
+   "flagged_errors": 5,
+   "ranges": 32,
+   "multi": 23,
+   "multi_exact": 18,
+   "multi_uncut": 21,
+   "terms_n": 6,
+   "terms_fp": 0,
+   "terms_separate": 7,
+   "terms_fn": 3,
+   "copy_n": 2,
+   "copy_fp": 0,
+   "copy_separate": 0,
+   "copy_fn": 0,
+   "agreement_n": 0,
+   "agreement_fp": 0,
+   "agreement_separate": 4,
+   "agreement_fn": 0,
+   "broad": 23,
+   "broad_hit": 18,
+   "f1": 0.87273,
+   "detail": [
+    {
+     "packet": 1,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K000": true,
+      "K010": true
+     }
+    },
+    {
+     "packet": 2,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K006": true,
+      "K009": true
+     }
+    },
+    {
+     "packet": 3,
+     "ranges": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3
+     ],
+     "multi_hits": {
+      "K049": false
+     }
+    },
+    {
+     "packet": 4,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       7
+      ],
+      [
+       8,
+       9
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K050": true,
+      "K051": true,
+      "K054": true
+     }
+    },
+    {
+     "packet": 5,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       15
+      ],
+      [
+       16,
+       16
+      ]
+     ],
+     "extra": [
+      2
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K071": false,
+      "K052": true
+     }
+    },
+    {
+     "packet": 6,
+     "ranges": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       7
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K078": true
+     }
+    },
+    {
+     "packet": 7,
+     "ranges": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K082": true
+     }
+    },
+    {
+     "packet": 8,
+     "ranges": [
+      [
+       1,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       14
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K085": true,
+      "K086": true
+     }
+    },
+    {
+     "packet": 9,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       12
+      ],
+      [
+       13,
+       13
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K087": true,
+      "K088": true
+     }
+    },
+    {
+     "packet": 10,
+     "ranges": [
+      [
+       1,
+       6
+      ]
+     ],
+     "extra": [],
+     "missed": [
+      3,
+      4,
+      6
+     ],
+     "multi_hits": {
+      "K093": false,
+      "K094": false
+     }
+    },
+    {
+     "packet": 11,
+     "ranges": [
+      [
+       1,
+       3
+      ],
+      [
+       4,
+       8
+      ],
+      [
+       9,
+       10
+      ]
+     ],
+     "extra": [],
+     "missed": [],
+     "multi_hits": {
+      "K098": true,
+      "K099": true,
+      "K100": true
+     }
+    },
+    {
+     "packet": 12,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       6
+      ],
+      [
+       7,
+       7
+      ]
+     ],
+     "extra": [
+      6
+     ],
+     "missed": [],
+     "multi_hits": {
+      "K114": true,
+      "K115": false
+     }
+    },
+    {
+     "packet": 13,
+     "ranges": [
+      [
+       1,
+       4
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       12,
+       12
+      ]
+     ],
+     "extra": [
+      12
+     ],
+     "missed": [],
+     "multi_hits": {}
+    }
+   ]
+  },
+  "checks": {
+   "more_broad": true,
+   "misses_not_increased": true,
+   "cuts_not_increased": true
+  }
+ },
+ "repeat_identical": 12,
+ "first_identical": 13
+}
