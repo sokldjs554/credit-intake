@@ -1,0 +1,297 @@
+{
+ "packets": [
+  [
+   "W4",
+   "E3",
+   "W1"
+  ],
+  [
+   "E20",
+   "E24",
+   "E14",
+   "E22"
+  ],
+  [
+   "W0",
+   "E0",
+   "W6"
+  ],
+  [
+   "E11",
+   "D12"
+  ],
+  [
+   "D14",
+   "E48",
+   "E51"
+  ]
+ ],
+ "docs": {
+  "W4": {
+   "title": "자동이체납입신청서",
+   "host": "m.lina.co.kr",
+   "kind": "application",
+   "pages": 4,
+   "url": "https://m.lina.co.kr/upload/docs/pos/A0108.pdf",
+   "sha256": "ba4adf0d8e16be2da9334c60f9dce3990c1156f42d45cf7bc4bdbca7771e0936",
+   "pixels": [
+    "0699c60f9f1c07e08d6fac0dfe66fccb77b8ae77f8459f01e89cfb7c30339c32",
+    "e1dd1476e9cc606e9ec808cb710c157cef8fab6216663f02fee600499780b4c3",
+    "1f60a3d7c26a0ef87e2f15bf76a051d34ded073feffadce92fa75bf14ea99b37",
+    "ef1f19278b266646b93e3104b6b5cc518a90679a51d63946cc6cbc62466414d7"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.531093
+  },
+  "E3": {
+   "title": "계약자변경작성예시",
+   "host": "lina.co.kr",
+   "kind": "example",
+   "pages": 10,
+   "url": "https://lina.co.kr/upload/cms/wss/claim/pos/POSChange1.pdf",
+   "sha256": "9639e033082f4197db17ce54b9e5cb81b1cd825fb4426fbce89937f350515f52",
+   "pixels": [
+    "e387ec3ab24d515a09dc167b7882f40b14b36177b56996f2fd5b66db66041a1f",
+    "85c0ddba8f5ff55a2bad80285e4bdf45156c0f000a2a2856dc50c9d128b135ea",
+    "ea36bdd1ddd925e0c91eba3fb15022a2b72de97bb9806f2b299ea2e9d4fbb13f",
+    "add15830171b1d3f37d63ca3f15e08679fdd400526152d65902d6f137b876d28",
+    "449638b316a779d3d86f0edeb9fe020109b0a6aff8b2547c3967acfb67e869a7",
+    "2e8bc8b1a7ad9a97d0309628bdc6f79085bb60514254294003b68568997902bb",
+    "25477bc4f25cc854be7bed5cec6c9ca7ce9fa032402dc09f8d3830541d89e5a5",
+    "da924db7b8e27e8cb115d42c0002cfdd61644103ff07d4baa114a6599232e66a",
+    "f359dc53e902a04fea898f37ec192fb842d0c043aa80c38c5d89c7b0dc14e217",
+    "686b780857c8fa940a645fa3827f49f1b207571c98e8fb5e1f2a1c1b7756e085"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.729342
+  },
+  "W1": {
+   "title": "치과치료확인서",
+   "host": "m.lina.co.kr",
+   "kind": "other",
+   "pages": 2,
+   "url": "https://m.lina.co.kr/upload/cms/wss/claim/claim/A0294.pdf",
+   "sha256": "4669a33b9e9142444e4940b1f82c12fc3d261205aff3ac1cc2f5c7af9c2e71dc",
+   "pixels": [
+    "c5416047b140c19bc326b4c9dd27ea754513caed0f070b490f9a6cabc8529e9d",
+    "a47184c1e03f8a187fbf4f37ffaef57d48f082b8c4012fe4ca7e74c0e46f674a"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.639202
+  },
+  "E20": {
+   "title": "실손보험접수대행신청서",
+   "host": "chubb.com",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://chubb.com/content/dam/chubb-sites/chubb-com/kr-kr/claims/individual-insurance/documents/pdf/claim-form-actual-loss-medical-expenses-duputy-claim-june-2024_v2.pdf",
+   "sha256": "8ec98a3ad78fcb39746433f14e35a87e1d0625a5a862bd72d321dfaaf3ffdc06",
+   "pixels": [
+    "35170c705c9de7668623f933e29c066079c3c5e11ad150b736f7b58c9baa01af",
+    "b6bc9570ed53c8c1fd506471cc80dd1d5b836d4c69b6d2780909a482568754f8"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.396741
+  },
+  "E24": {
+   "title": "실손보험연대책임신청서",
+   "host": "chubb.com",
+   "kind": "application",
+   "pages": 2,
+   "url": "https://chubb.com/kr-kr/_assets/documents/claims_application_form_for_joint_liability.pdf",
+   "sha256": "c52634a646367a3d7be3a1ce10611000096249c9cc30bb135b2964480df3d943",
+   "pixels": [
+    "c05a0cedac7dce537ea314f59851c280bb3ae04902e85d3e131d3718d984063f",
+    "d6ea3b740514ee2a1a9805612dffd2a164765b88023a22e2de46d10370e4194e"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.506988
+  },
+  "E14": {
+   "title": "보험금청구서",
+   "host": "cardif.co.kr",
+   "kind": "other",
+   "pages": 4,
+   "url": "https://cardif.co.kr/cmsHtml/customer-center/HCWGI001M/(9-01)%20%EB%B3%B4%ED%97%98%EA%B8%88%20%EC%B2%AD%EA%B5%AC%EC%84%9C%20%EB%B0%8F%20%EC%83%81%EC%84%B8%20%EB%8F%99%EC%9D%98%EC%84%9C_v3.0.pdf",
+   "sha256": "9f7de417d1303ccf4c6111fb1b9be8aab70fc17a52faaa14efe045135526db9d",
+   "pixels": [
+    "38f4258d2ed839cbfc1fc6ff2453d0d06ccf5b70060229363c9495075f0b9205",
+    "0c0ef48defe954278956c0d899b1782f7512b48d82c4047d001786fa416b4a77",
+    "aa52a33f920d0506752f1e52b40fe09cd38109c6db841711fb5eb47d3200ffca",
+    "f0a2cf9a43db922779e074d0a8713a9a4a9a32e269e62c8f8c0d61b8d5145c80"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.377765
+  },
+  "E22": {
+   "title": "재물보험금청구서",
+   "host": "www.chubb.com",
+   "kind": "other",
+   "pages": 7,
+   "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/kr-kr/claims/individual-insurance/documents/pdf/claims-form-object-insurance-jul-2023.pdf",
+   "sha256": "c9acaeae71f8a22280b9b2391398f3eab295a7bb3e1764f351ecd82cf28387da",
+   "pixels": [
+    "b5771217180c77e57fcf5a7136c68a2017c4c84bc8804bc01083a1428b6f7ef8",
+    "34b02c8f65a47271ae40699b183ad5637450e7dc3863fcd24c5c92324c5c09dc",
+    "4c87016b30db117509216eb062ec7dbe14cb6d832fd04bd65abe177aa661c868",
+    "2c8488c4d96c1988f1dafc0bea954a0cb1b64c6481ac4933c6158bacb7cf799c",
+    "840f33fe706db0b749f2b5cb25278f99ac799eef736732b3210b45ec46265a72",
+    "39b7e46611f4d7b6dab4ee2b384574645f0012f6ba80696e5f4728621c47b88d",
+    "172ae1d840b73795fab325f926292fbb4a0c6b834d8cf834bc051e44ae4fb294"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.409925
+  },
+  "W0": {
+   "title": "보험금청구수령위임장",
+   "host": "m.lina.co.kr",
+   "kind": "other",
+   "pages": 3,
+   "url": "https://m.lina.co.kr/upload/cms/wss/claim/claim/A0132.pdf",
+   "sha256": "7dac0efcabe2c1cf33c18af972f77c02a535cb8f8b11ec4a0bfbd8debb88caa9",
+   "pixels": [
+    "3d502144bf3db5784ac7032137ff91282a386920136d84606e76f41eaa6f4239",
+    "6e6d73f8c2522b5d51ea96502cf7d81dbf317153d6d785bc9c3e383379e06c85",
+    "2d48e8fe3a8ee8188dd5e76d860d0f2f812c806be807490adb271a8485a025c5"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.577358
+  },
+  "E0": {
+   "title": "전자금융서비스약관",
+   "host": "lina.co.kr",
+   "kind": "terms",
+   "pages": 6,
+   "url": "https://lina.co.kr/upload/etc/terms_230612.pdf",
+   "sha256": "38f63e4c614e1fa8e41648cc5b6433089915e9874c0ac42a5ade6a4372854234",
+   "pixels": [
+    "52ea57cf300bad3965de38c24bd10c85150a6eccafa7e41e14a85ed188214279",
+    "de57ce1d160839ddd92ceb542f9a0ff690fcba57f861b5656ffa1acf1257f9e3",
+    "fa06eda1c8b3c951f7584c1e9da3844fb67bd7d266ef301e6a1a5fc8fcd20ec3",
+    "ef363ff276c68ddb38650590de509f159b8feb371cab6def76c0ba0787337911",
+    "9640d40564f4d5302120811fe16caaa2b589b5ecc1e3dc693028c3ac38675d14",
+    "1078278ff848fb6a24bdced76eab10c9eb45c1c47d80ea1f16fedb79e09402f9"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.433647
+  },
+  "W6": {
+   "title": "청구서류안내",
+   "host": "lina.co.kr",
+   "kind": "other",
+   "pages": 1,
+   "url": "https://lina.co.kr/upload/docs/claim/benefit_document.pdf",
+   "sha256": "343ce62838ab662558e400982b425d3c33ac41f81dc959db0a5c0c2c2f6c7d21",
+   "pixels": [
+    "459d60558ae11addeaad24c1b3c81af38e9fce92ec3b0355369329b7a7681f49"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.620692
+  },
+  "E11": {
+   "title": "대출약정서",
+   "host": "img2.kbstar.com",
+   "kind": "other",
+   "pages": 13,
+   "url": "https://img2.kbstar.com/obj/ocommon/241017_Contact_3.pdf",
+   "sha256": "fa111690ce26fbc7b0880efaeb68daedab6c8e01b94dc54e521460cbe0cef38a",
+   "pixels": [
+    "9df1288e52e07341293dca1a776708bce9fe6684d78ac494d8e76aa483f1065a",
+    "df1a7af8326afb3b9be66c4fd2f570ccf15ee76bb6a79476cac71f1822d001c9",
+    "abbe8ba5b4534bc8182d4e64a86beb3b7b91bad7ebd4feb712955030bae4d0ae",
+    "ccd76dcc01ee02fae02acb34f88505272349f952ff0898bfeee6efc7a90e1c35",
+    "f2a901e26a85b683a790b8b72c40bb99ca09b4a58ccf81c606030ee7642c2efb",
+    "3779cb05b0cd00cf43a556d1fb26a05211fc845c32644cf8ac8f0d6043771f19",
+    "527b7dd5f21a15f8267a3e50422f7794d1ce1d89fb43cd77c2f694b41a983ebb",
+    "77ab22ecb8123f636627862e6429813ba1de7c952acb92e6502e679988d84bd5",
+    "f85e42ea6fc9c2639a76a38dc1781a8acb337bcef9b1913e3c776c8c165bb6c8",
+    "be916d8467ec76b74667c4dd4ee13de265b9de0b04db371497bf3278ab25445c",
+    "c28d263c5023686deff132050afdeebfcd469c7b1debfeabd279c629a1414c0a",
+    "87a7882bbbe63ed0dec44062cd26c2ce94e462e79c0aea4a983fa669b8d46e91",
+    "fffdd4685ce563a7833ed5e5ab9bf88d7f31cab25cf5718d5c180788747d04cf"
+   ],
+   "copy": {
+    "7": 1
+   },
+   "terms": [],
+   "max_prior": 0.631977
+  },
+  "D12": {
+   "title": "CyberBranch-F약관",
+   "host": "img2.kbstar.com",
+   "kind": "terms",
+   "pages": 4,
+   "url": "http://img2.kbstar.com/obj/ocommon/220322_cyberbranchf.pdf",
+   "sha256": "4bda515562832a7c0bd0eaa06dcf3825159af9a343ca010a9e439d94b6fef0c0",
+   "pixels": [
+    "2727f195dd10e11db78a22b264c9e66381259adb66b73d0bf7ae8ea75564d43b",
+    "f42bfcab5a2ec39784b686877a7d0bab753b61b253286d02f283a0dc891b9b8f",
+    "09610e89bed0368c13464539eb3743669e712a8fb905e1039078b3082ed47671",
+    "00eb561f60a889e0a042ca666795bce853904e476025e564183a1283820434d4"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.419105
+  },
+  "D14": {
+   "title": "CyberBranch-S약관",
+   "host": "img2.kbstar.com",
+   "kind": "terms",
+   "pages": 4,
+   "url": "https://img2.kbstar.com/obj/ocommon/20230321_CBS_contract.pdf",
+   "sha256": "95b41459e8f4b31bb068cff58c626b62782e2e36f8cbc3daac7a998d8fb90775",
+   "pixels": [
+    "f945930eb22994705f605a1f00f943cc042de7c0a62b8d2c30437820c7f9f298",
+    "58e6cbc151e5f6aac485f746969119717aaff33c30d14f72a0b2584680efed94",
+    "21dc33a81e62ec501447d8bf40fc43739accec34f93dae4e1a42cca536ad0869",
+    "47da5661773eac02cc85a1686b3a346d6410f6dbd93d33538eadf939e28b9447"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.468372
+  },
+  "E48": {
+   "title": "출금이체약관",
+   "host": "file.shinhansec.com",
+   "kind": "terms",
+   "pages": 3,
+   "url": "http://file.shinhansec.com/filedoc/clause/y_85.pdf",
+   "sha256": "863571e657371c28cb377b3375a759fd8b7a8b09be22e4f5215df66137c4b156",
+   "pixels": [
+    "7ae0b049f4321c0a649a168d421a21ca5d1e54132271fe42fb5020ee3d5863d1",
+    "32ea1b66eb9e28f5bb64c4b9a18ccc88313ab5ee3cf8a60186d6bb2235ed1176",
+    "0ba25ef2f1b19aee2ece179921a328e72128b95f8952595dcd5826681e5bb596"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.442841
+  },
+  "E51": {
+   "title": "현금IC카드약관",
+   "host": "file.shinhansec.com",
+   "kind": "terms",
+   "pages": 4,
+   "url": "https://file.shinhansec.com/filedoc/clause/y_52.pdf",
+   "sha256": "160be5a17d876912ab41691eab9221e32975964b2d4af4bd63b0f69f20a0a152",
+   "pixels": [
+    "752f3382f18a3851cf86842b51104e1cc415f4c16653e6489ce38dde14f15c88",
+    "fb6c111ceab79cc33536c2c3cc135551e10f2ec6092215dfa3afdbe035b825b4",
+    "43facc5525a1651300acb91eaa84efe411bbe60dd1438144012329dee2673e07",
+    "4f7a077f781ef6c684a85983d2c16a655c14847fcfdd029fa8b8ee4ab51afc7f"
+   ],
+   "copy": {},
+   "terms": [],
+   "max_prior": 0.455039
+  }
+ }
+}
