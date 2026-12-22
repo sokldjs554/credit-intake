@@ -1,0 +1,25 @@
+{
+  "synthetic_cases": 1000,
+  "orders_per_case": 2,
+  "mismatches": 0,
+  "seed": 32001,
+  "calibration_n": 200,
+  "source_sha256": "ccb15a82dae42b2ff57f7e058834acb7269b7383b0dfc821117c38eaf4b54508",
+  "calibration_matches": true,
+  "0bps": {
+    "threshold": 0.4766170382499695,
+    "wrong": 0,
+    "correct": 142,
+    "min_capacity": 58
+  },
+  "100bps": {
+    "threshold": 0.4554518759250641,
+    "wrong": 1,
+    "correct": 144,
+    "min_capacity": 55
+  },
+  "additionally_retained": {
+    "correct": 2,
+    "wrong": 1
+  }
+}

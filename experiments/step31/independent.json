@@ -1,0 +1,13 @@
+{
+  "cases": 300,
+  "pages": 7845,
+  "groups": 3669,
+  "synthetic": true,
+  "seed_range": [
+    0,
+    299
+  ],
+  "orders": 2,
+  "source_sha256": "6200198799f96b49743e89e116da6cf8964e7b5bd742839d809c122d99ccfaac",
+  "mismatches": 0
+}

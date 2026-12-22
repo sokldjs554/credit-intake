@@ -11,8 +11,6 @@ from time import perf_counter
 import cv2
 import numpy as np
 from PIL import Image, ImageOps
-import pyarrow.parquet as pq
-import pytesseract
 
 from serving.form_rotation import straighten
 
@@ -50,6 +48,7 @@ def truth(d, field):
 
 
 def predict(page, angle):
+    import pytesseract
     scale = min(2., 1800/max(page.size))
     page2 = page.resize(tuple(max(1, round(n*scale)) for n in page.size), Image.Resampling.LANCZOS)
     t = pytesseract.image_to_data(ImageOps.autocontrast(page2), config='--psm 6',
@@ -80,6 +79,7 @@ def evaluate(path, output):
     with path.open('rb') as f:
         if sha256(f.read()).hexdigest() != CORD:
             raise ValueError('Unexpected test file')
+    import pyarrow.parquet as pq
     data = pq.read_table(path)
     seen = set()
     with output.open('x') as f:

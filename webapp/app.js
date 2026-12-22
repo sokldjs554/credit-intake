@@ -150,6 +150,12 @@ function turn(pageNo,index=0,jump=false){
   text('detail',digits?'1배 '+(digits[0]||'미인식')+' · 2배 '+(digits[1]||'미인식')+' · 잉크 구간 '+row.runs+'개'+(!row.value?' · 조건 미충족으로 보류':''):
     row?'원문 라벨 판독　'+row.label+(row.second?' · 선명화 판독　'+row.second:''):
     footer?'하단에서 쪽 번호를 읽지 못했습니다.':'아래 항목을 선택하면 해당 문서의 첫 쪽으로 이동합니다.');
+  if(row?.crosscheck){
+    const c=row.crosscheck;
+    const reason={empty:'잉크 없음',invalid:'여섯 자리 미확인',unstable:'판독 불일치',
+      missing_base:'기존 판독 보류',conflict:'기존 값과 충돌',agree:'두 방식 일치'};
+    el('detail').textContent+=' · '+c.model+' 후보 '+(c.candidate||'없음')+' · '+reason[c.status];
+  }
   el('list').hidden=!rows.length;
   el('rows').replaceChildren();
   rows.forEach((item,j)=>{

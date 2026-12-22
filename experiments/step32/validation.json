@@ -1,0 +1,81 @@
+{
+  "stage": 32,
+  "base": "9060f18",
+  "scope": "historical_calibration_only",
+  "calibration_n": 200,
+  "source_sha256": "ccb15a82dae42b2ff57f7e058834acb7269b7383b0dfc821117c38eaf4b54508",
+  "checker_sha256": "5d5010620d90f04e14e57010b3af6ee9e1f6f1f90c8f2dbd14af186915193bcc",
+  "checks": [
+    "A1 · 통과",
+    "A2 · 경계값은 보류",
+    "A3 · 불일치",
+    "A4 · 정책 없음",
+    "A5 · 0도 유효한 임계값",
+    "A6 · 잘못된 점수",
+    "A7 · 잘못된 기준·일치 표시",
+    "B1 · 보류 제외 분모",
+    "B2 · 동점 묶음",
+    "B3 · 전량 보류",
+    "B4 · 빈 입력",
+    "C1 · 0건 오기입",
+    "C2 · 검수 한도 초과",
+    "C3 · 정확히 25% 허용",
+    "C4 · 24.99%에서는 부족",
+    "C5 · 처리량 우선",
+    "C6 · 빈 입력",
+    "C7 · 확정 불가",
+    "C8 · 동점과 비단조 오기입률",
+    "C9 · 역순",
+    "C10 · 잘못된 한도 거부 및 입력 보존",
+    "보정 200칸 · 0 bp / 검수 60칸",
+    "보정 200칸 · 0 bp / 검수 55칸",
+    "보정 200칸 · 100 bp / 검수 55칸",
+    "보정 200칸 · 100 bp / 검수 50칸"
+  ],
+  "scenarios": [
+    {
+      "max_bps": 0,
+      "capacity": 60,
+      "threshold": 0.4766170382499695,
+      "feasible": true,
+      "overflow": 0,
+      "correct": 142,
+      "wrong": 0,
+      "hold": 58,
+      "risk": 0.0
+    },
+    {
+      "max_bps": 0,
+      "capacity": 55,
+      "threshold": null,
+      "feasible": false,
+      "overflow": 145,
+      "correct": 0,
+      "wrong": 0,
+      "hold": 200,
+      "risk": null
+    },
+    {
+      "max_bps": 100,
+      "capacity": 55,
+      "threshold": 0.4554518759250641,
+      "feasible": true,
+      "overflow": 0,
+      "correct": 144,
+      "wrong": 1,
+      "hold": 55,
+      "risk": 0.006896551724137931
+    },
+    {
+      "max_bps": 100,
+      "capacity": 50,
+      "threshold": null,
+      "feasible": false,
+      "overflow": 150,
+      "correct": 0,
+      "wrong": 0,
+      "hold": 200,
+      "risk": null
+    }
+  ]
+}

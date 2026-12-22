@@ -17,6 +17,7 @@ LOCK=threading.Lock()
 STATE={'status':'loading'}
 SAMPLES=None
 PL=None
+NUMBER_READER=None
 ACTIVE=None
 NAMES={'H07':'기업번호 오독','H02':'타사 신청서 혼입','H03':'만료된 증명서','H06':'쪽 번호 가림','N01':'숫자 재판독','N05':'타사 등록증','N08':'매출 단위 누락'}
 
@@ -59,10 +60,16 @@ def example(key,data):
     return dict(key=key,live=False,pages=pictures(data),result=r)
 
 
-def warmup(cache,lang):
-    global PL
+def warmup(cache,lang,ocr=None,demo=False):
+    global PL, NUMBER_READER
+    NUMBER_READER=None
+    PL=None
     try:
         from serving.intake import Pipeline
+        if ocr or demo:
+            from serving.digits41 import cpu_model
+            path=ROOT/'models/synthetic-digits.onnx' if demo else ocr
+            NUMBER_READER=(cpu_model(path,fixture=demo),'합성 CNN' if demo else '40 FP32')
         PL=Pipeline(cache,lang,REC/'heads.json')
         STATE.update(status='ready')
     except Exception as exc:
@@ -92,6 +99,8 @@ def validate_quarantine(result,page,reason):
         raise ValueError('remaining documents')
     kept=[d for d in items if d['disposition']=='included']
     errors,fields=inspect_fields(kept,datetime.fromisoformat(result['received_at']))
+    from serving.crosscheck import problems
+    errors.extend(problems(kept))
     key=result['adapted']['packet_id']
     state,issues=review(items,len(result['split']['raw']),key,2,dict(packet_id=key,revision=2,issues=errors))
     result['adapted']=dict(packet_id=key,revision=2,state=state,issues=issues,fields=fields)
@@ -119,6 +128,9 @@ def analyze(raw):
         return dict(key='external',live=True,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
     initial,_=PL.analyze(raw,STAMP)
     result=reread(raw,initial)
+    if NUMBER_READER is not None:
+        from serving.crosscheck import apply
+        apply(raw,result,NUMBER_READER)
     result['previous']=initial['adapted']
     return dict(key=key,live=True,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
 
@@ -269,12 +281,15 @@ if __name__=='__main__':
     p.add_argument('tessdata',type=Path)
     p.add_argument('samples',type=Path)
     p.add_argument('--port',type=int,default=8840)
+    mode=p.add_mutually_exclusive_group()
+    mode.add_argument('--ocr40',type=Path)
+    mode.add_argument('--synthetic-ocr',action='store_true')
     args=p.parse_args()
     SAMPLES=args.samples
     sample('H07')
     with tempfile.TemporaryDirectory() as tmp,ThreadingHTTPServer(('127.0.0.1',args.port),Handler) as http:
         LEDGER=Path(tmp)
-        threading.Thread(target=warmup,args=(args.cache,args.tessdata),daemon=True).start()
+        threading.Thread(target=warmup,args=(args.cache,args.tessdata,args.ocr40,args.synthetic_ocr),daemon=True).start()
         http.timeout=5
         print('http://127.0.0.1:'+str(http.server_port),flush=True)
         try:

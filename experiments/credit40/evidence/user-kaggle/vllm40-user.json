@@ -1,0 +1,70 @@
+{
+  "device": "Tesla T4",
+  "torch": "2.8.0+cu128",
+  "vllm": "0.10.2",
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "dtype": "float16",
+  "synthetic": true,
+  "init_s": 42.404491819000214,
+  "rows": [
+    {
+      "case": "H07",
+      "warmup": true,
+      "correct": true,
+      "tokens": 7,
+      "ms": 3981.964350999988
+    },
+    {
+      "case": "H07",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 288.24807000000874
+    },
+    {
+      "case": "N01",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 284.4349289998718
+    },
+    {
+      "case": "N05",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 284.5939950002503
+    },
+    {
+      "case": "H07",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 284.2286859995511
+    },
+    {
+      "case": "N01",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 294.1699359998893
+    },
+    {
+      "case": "N05",
+      "warmup": false,
+      "correct": true,
+      "tokens": 7,
+      "ms": 288.42560299926845
+    }
+  ],
+  "scope": "generate, no load or crop",
+  "correct": 6,
+  "n": 6,
+  "distinct": 3,
+  "p50_ms": 286.4210325001295,
+  "notebook": "40.2",
+  "kernel": "3.13.16",
+  "python": "Python 3.11.2",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "weights_verified": true
+}

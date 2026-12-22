@@ -1,0 +1,42 @@
+{
+  "stage": 31,
+  "base": "9060f18",
+  "synthetic": true,
+  "source_sha256": "6200198799f96b49743e89e116da6cf8964e7b5bd742839d809c122d99ccfaac",
+  "checks": [
+    "A1 · 전각·대소문자·공백",
+    "A2 · 결측·가짜 ID",
+    "B · 단일 연결 writer",
+    "B · 단일 연결 transaction",
+    "B · 단일 연결 template",
+    "B · 필드 간 동명 코드 및 동일 금액",
+    "B · A—B—C—D 연쇄와 단독 페이지",
+    "B · 미상끼리 연결 금지",
+    "C · 비어 있는 입력",
+    "C · 중복·누락 ID",
+    "C · 결측 그룹 격리",
+    "C · 간접 연결 전체의 격리·복구",
+    "C · 양식 하나에 연결된 1,200장",
+    "제공 코드 · 고정 배정 기준",
+    "통합 · 섞인 160묶음 복원",
+    "통합 · 640장 배정 및 원본 보존",
+    "통합 · 서로 다른 세 순서에서 같은 결과"
+  ],
+  "pages": 640,
+  "groups": 160,
+  "crossed_groups": 0,
+  "pages_by_split": {
+    "cal": 20,
+    "dev": 40,
+    "lock": 64,
+    "quarantine": 64,
+    "train": 452
+  },
+  "groups_by_split": {
+    "cal": 5,
+    "dev": 10,
+    "lock": 16,
+    "quarantine": 16,
+    "train": 113
+  }
+}

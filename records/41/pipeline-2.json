@@ -1,0 +1,48 @@
+{
+  "model": "합성 CNN",
+  "cases": {
+    "H07": {
+      "pages": 13,
+      "docs": 5,
+      "initial": "ready",
+      "evidence": {
+        "agree": 4
+      },
+      "ms": 4448,
+      "registration_rows": 1,
+      "after": "ready"
+    },
+    "H02": {
+      "pages": 15,
+      "docs": 6,
+      "initial": "needs_review",
+      "evidence": {
+        "agree": 4,
+        "missing_base": 1
+      },
+      "ms": 5156,
+      "registration_rows": 1,
+      "after": "ready"
+    },
+    "H06": {
+      "pages": 13,
+      "docs": 0,
+      "initial": "needs_review",
+      "evidence": {},
+      "ms": 1604,
+      "registration_rows": 0,
+      "after": "needs_review"
+    },
+    "N05": {
+      "pages": 13,
+      "docs": 5,
+      "initial": "needs_review",
+      "evidence": {
+        "missing_base": 4
+      },
+      "ms": 3877,
+      "registration_rows": 0,
+      "after": "needs_review"
+    }
+  }
+}

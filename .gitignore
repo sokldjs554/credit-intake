@@ -19,3 +19,7 @@ export_stage10.py
 packet-fp32*.onnx
 quant_stage11.py
 packet11-*.onnx
+private-40-*/
+credit33-results/
+diagnostic-41-*.json
+experiments/credit40/evidence/user-windows/

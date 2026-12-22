@@ -1,0 +1,75 @@
+{
+  "seed": 37191,
+  "tensor_version": "2.11.0+cpu",
+  "weights_sha": "299d2134ec4ad5269145f2140baadbfc52999953696627c2360fc42da8a4ea96",
+  "source_sha": "02d207d89b6512fd243f01fa58192734aa6209e120d8b0e97db70e236c65d0d6",
+  "steps": 480,
+  "batch": 32,
+  "synthetic_samples": 15360,
+  "unique_texts": 11293,
+  "last_batch_losses": [
+    [
+      1,
+      0.491893
+    ],
+    [
+      40,
+      0.106913
+    ],
+    [
+      80,
+      0.020645
+    ],
+    [
+      120,
+      0.006985
+    ],
+    [
+      160,
+      0.010073
+    ],
+    [
+      200,
+      0.026057
+    ],
+    [
+      240,
+      0.002104
+    ],
+    [
+      280,
+      0.015754
+    ],
+    [
+      320,
+      0.004383
+    ],
+    [
+      360,
+      0.002775
+    ],
+    [
+      400,
+      0.011116
+    ],
+    [
+      440,
+      0.011682
+    ],
+    [
+      480,
+      0.016117
+    ]
+  ],
+  "font_hashes": {
+    "DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "DejaVuSerif.ttf": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+    "DejaVuSansMono.ttf": "54bf827eb99404e8f430c330ad30f063334f637eba0109b6a18d4f566a8e9dd8",
+    "DejaVuSans-Bold.ttf": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+    "DejaVuSansCondensed.ttf": "6de96c09bf752e3774583eea6bc3fb0b60f1733c595f22a926c89219ba8ade43",
+    "LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "LiberationMono-Regular.ttf": "5883330d94debd992952cd8f0571b225f478c2d797d3f36c7521b0a5c9bde0f2",
+    "LiberationSerif-Regular.ttf": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+    "LiberationSans-Bold.ttf": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939"
+  }
+}

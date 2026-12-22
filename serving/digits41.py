@@ -45,3 +45,25 @@ def read(forward, gray):
         return raw, (raw, second)
     third = decode(np.pad(gray, max(b+1, round(len(gray)*.16)), constant_values=white))
     return (second if second == third else raw), (raw, second, third)
+
+
+def review_number(forward, gray, value):
+    """Crop only synthetic six-digit ID slots. Keep all dark components together."""
+    rect = cv2.boundingRect(np.uint8(gray < 128))
+    x, y, w, h = rect
+    if h < 6 or w < 6 or int(gray.max()) == int(gray.min()):
+        return dict(candidate='', status='empty', views=[])
+    roi = gray[y:y+h, x:x+w]
+    view = np.pad(roi, max(1,round(.12*h)),constant_values=int(np.percentile(gray,95)))
+    candidate, votes = read(forward, view)
+    if len(candidate) != 6:
+        status = 'invalid'
+    elif votes.count(candidate) < 2:
+        status = 'unstable'
+    elif not value:
+        status = 'missing_base'
+    elif candidate != value:
+        status = 'conflict'
+    else:
+        status = 'agree'
+    return dict(candidate=candidate, status=status, views=list(votes))
