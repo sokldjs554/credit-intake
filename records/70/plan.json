@@ -1,0 +1,1929 @@
+{
+  "docs": {
+    "C121_5": {
+      "issuer": "완주군",
+      "source": "C121",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "중소기업육성기금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "b6ed46dfc78840d9a14c13c7d96f93e46616c60fcc88f36f84f305c2fc7b3299"
+      ],
+      "max_prior": 0.428066
+    },
+    "C121_6": {
+      "issuer": "완주군",
+      "source": "C121",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "dc2ecce2fd41ebf351f2bebb27161dc1ced981f2b146552f4015c952802e8fb9"
+      ],
+      "max_prior": 0.412716
+    },
+    "C121_7": {
+      "issuer": "완주군",
+      "source": "C121",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "대출상담확인서",
+      "kind": "other",
+      "pixels": [
+        "fcdd978b8538ea97d311d199d8cb8a5bb6f5750afeff0c9386f7c8c2b1d3f888"
+      ],
+      "max_prior": 0.365896
+    },
+    "C122_20": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "농식품산업융자신청서",
+      "kind": "application",
+      "pixels": [
+        "c654e27a418202e62127324aae4b08f37b23e1c5111ed71b6afe10e655beb549"
+      ],
+      "max_prior": 0.507088
+    },
+    "C122_21": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "융자금지급요청서",
+      "kind": "other",
+      "pixels": [
+        "17274e65c1794c60ce50d66718d3bfcfb5dca102bba2f2ba7c36470f1f9b5aa7"
+      ],
+      "max_prior": 0.407867
+    },
+    "C122_22": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "융자금사용계획서",
+      "kind": "other",
+      "pixels": [
+        "08c9a51bdc569da221a577e0b8901d9feb6f62514db73b10cd9281bf651b50a2"
+      ],
+      "max_prior": 0.458799
+    },
+    "C122_23": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "이사회의사록",
+      "kind": "other",
+      "pixels": [
+        "d14eb3f30e7ba8207dfd5110d1e88e51d8f08136482b24fc6e9bfe393fca2563"
+      ],
+      "max_prior": 0.381526
+    },
+    "C122_24": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "담보제공확약서",
+      "kind": "other",
+      "pixels": [
+        "813efdcef34a3a314373c2f99871400a0916dfa40ed0af668d11a150a0c99b91"
+      ],
+      "max_prior": 0.440684
+    },
+    "C122_25": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 25,
+      "last": 37,
+      "pages": 13,
+      "title": "융자약정서",
+      "kind": "other",
+      "pixels": [
+        "147043e24492ce535c3f672b038c502433317b69536df80b7c3ac7687804e307",
+        "9126e21d001a0abe3617bd0b9a1785bc3abf1c015c2230f64f810a2ef833262e",
+        "c32dbb84b007f83518f4d4ac4c0dce92c52345f623b417b5724bc4086e3daaf2",
+        "50aeda68ea5291992d0b1be33e9a6ce3169ed8ef4379507d45c0a31dcdf50f76",
+        "a11a9d81e89e53c967eabfa15e048477615af70008b402917cc8707fb42df2cd",
+        "1fcac5bb464fc1d78be9c4c2a563a733e9e3a10533fcfad0bff1af46033acdd1",
+        "6cdbb414f63392dcf41531261382fc04b065c712fd4fc8c60bcead487a2c852d",
+        "9a978554d740564d0f81f7ce426d3190010665f493f5c9185fea7ff120a1a651",
+        "ef494806a63e3101fc95f697009e630e12d7c74007cce6e6246e2300fcbb59f1",
+        "be88ce794ac5f80db2734fd1c1c62996feddf43486dd02c51621605d50f73509",
+        "34e90df2bd9443d1b2366d3c1dfe75962cceb50ddbe9fcdb3d81ae036291588e",
+        "7aa27bc989130c8eb7e89d43dce8980b9925f8f8d5651c727a1ba386f43f0209",
+        "226d06b7a00bdbe488c88fec76775da9d261d59bbb05e4b290352c0b1b72219b"
+      ],
+      "max_prior": 0.496824
+    },
+    "C122_38": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 38,
+      "last": 38,
+      "pages": 1,
+      "title": "원리금상환통지서",
+      "kind": "other",
+      "pixels": [
+        "1b4499d6b27a009abb913ad5e1a737e648b70f2ce5d0cd15cfde275330ce72e3"
+      ],
+      "max_prior": 0.426294
+    },
+    "C122_39": {
+      "issuer": "한국농어촌공사",
+      "source": "C122",
+      "first": 39,
+      "last": 39,
+      "pages": 1,
+      "title": "상환독촉장",
+      "kind": "other",
+      "pixels": [
+        "9232981b7465d0ff9ba81de33060f8b6b4f260f9098fc6d388519de88838f19d"
+      ],
+      "max_prior": 0.446073
+    },
+    "C124_1": {
+      "issuer": "안산시",
+      "source": "C124",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "육성자금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "25a46006effbe55212ca84c6a1f715e9e9d0e99c9102755fca0857275a1ab99a"
+      ],
+      "max_prior": 0.480276
+    },
+    "C124_2": {
+      "issuer": "안산시",
+      "source": "C124",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "9fee8146f93ec6a8854141e470db04aef11d7ff90ba3882806203f12f94636c0"
+      ],
+      "max_prior": 0.405275
+    },
+    "C124_3": {
+      "issuer": "안산시",
+      "source": "C124",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "사후관리확약서",
+      "kind": "other",
+      "pixels": [
+        "d63c8ce2d8562782435d66e9ee5b80be69d14cb3121869f5a56de33ae4408078"
+      ],
+      "max_prior": 0.407855
+    },
+    "C124_4": {
+      "issuer": "안산시",
+      "source": "C124",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "3177ec60896f3e68041bc72b831f83bcf2accdc8cec9781f0d1096d0012246de",
+        "a0e99b9538e796db1199291370d8af77188efad62d7c90d2a9680834a86bd34e"
+      ],
+      "max_prior": 0.412139
+    },
+    "C124_6": {
+      "issuer": "안산시",
+      "source": "C124",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "은행평가",
+      "kind": "other",
+      "pixels": [
+        "b978d70bc72423c3a34635d7673f617f561379bb7ca37d2b61711944efcb3d4e"
+      ],
+      "max_prior": 0.41871
+    },
+    "B000_1": {
+      "issuer": "충북테크노파크",
+      "source": "B000",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "기술성평가지원신청서",
+      "kind": "application",
+      "pixels": [
+        "443645972af4a46612c0a0e966991325af7f2c130aff11cf6340301a15bfcaf0"
+      ],
+      "max_prior": 0.482078
+    },
+    "B000_2": {
+      "issuer": "충북테크노파크",
+      "source": "B000",
+      "first": 2,
+      "last": 4,
+      "pages": 3,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "ecb28983ef996a0a3a650d9ae7092af6da376cd984e02cddd7f280d544b744a1",
+        "deeb47ae2c34e723a7b2c6a1e8f003e2d0f96f5559458b07088a8438c1fa1492",
+        "8862ec8198e1644b70aee790828e6a63027deb802f6d6b5cef9ef1df8cdd780d"
+      ],
+      "max_prior": 0.43635
+    },
+    "B000_5": {
+      "issuer": "충북테크노파크",
+      "source": "B000",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "기관정보동의서",
+      "kind": "other",
+      "pixels": [
+        "6b307d5d76b8a4ef1e08c47e43948f324919811f2a343b210ffaf0e40561408c"
+      ],
+      "max_prior": 0.510951
+    },
+    "B000_6": {
+      "issuer": "충북테크노파크",
+      "source": "B000",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "중복지원금지확약서",
+      "kind": "other",
+      "pixels": [
+        "4326dd62f74a6735274034223d89b9595c38b2b254a623a0bad5cf5c9a520d4c"
+      ],
+      "max_prior": 0.500985
+    },
+    "B015_15": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "지원신청서",
+      "kind": "application",
+      "pixels": [
+        "96e46b86bcdf74e85aaa8c454e369188f4b2dbf1966d7a0e9921d46a3ac00d06"
+      ],
+      "max_prior": 0.496962
+    },
+    "B015_16": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 16,
+      "last": 20,
+      "pages": 5,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "2033b1d286758df4bf2afeca21496dba3dad12ae34a33c36f404e31fd8fb47a9",
+        "157661115b384d8f84b7b5c87720a68a8899efe876502a4f6e89b77eeed00183",
+        "c05c8b5700b81e4b7ec04163e2cd5c02e0c544b23c20a22ad08b0142c4d85b30",
+        "c822df8bd597b4316eec1228a42dd175a244b090f785cf5954c9a5677c6e8aa9",
+        "dc38e8d256db6a055506df9164daeda794a1df894ffafdb91179eb7ed4406c1e"
+      ],
+      "max_prior": 0.641263
+    },
+    "B015_21": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "f95e22be8831793b3d18050ebb1a5ba06d554513f76b8d263a43c27623f63b03"
+      ],
+      "max_prior": 0.466861
+    },
+    "B015_22": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "기술이전확약서",
+      "kind": "other",
+      "pixels": [
+        "d84401a655881ff20b8e762a2fc605ac507e8132de828b3adddd2abe2bd7cfd3"
+      ],
+      "max_prior": 0.430517
+    },
+    "B015_23": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "정보활용동의서",
+      "kind": "other",
+      "pixels": [
+        "9d4b08356274603be0fcb9a6659f301ec47ca8192aa8e234026c42549c28be0d"
+      ],
+      "max_prior": 0.435352
+    },
+    "B015_24": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "사용인감계",
+      "kind": "other",
+      "pixels": [
+        "e4e9d9d1a0cc4c8b2113ea5359b46797bb1a8ba7b78580a716a690108293d122"
+      ],
+      "max_prior": 0.329874
+    },
+    "B015_25": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 25,
+      "last": 25,
+      "pages": 1,
+      "title": "중복지원금지",
+      "kind": "other",
+      "pixels": [
+        "1a34c97de98f9115877ee34a9f4c08e0527d2537fd022a573ead53eba80d4d51"
+      ],
+      "max_prior": 0.471848
+    },
+    "B015_26": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 26,
+      "last": 26,
+      "pages": 1,
+      "title": "청렴서약서",
+      "kind": "other",
+      "pixels": [
+        "9d17b1bee481a48ede1e117a0a83cfff5d3c60bb6d95204cd2f9a954cf8011fe"
+      ],
+      "max_prior": 0.395434
+    },
+    "B015_27": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 27,
+      "last": 27,
+      "pages": 1,
+      "title": "반납확약서",
+      "kind": "other",
+      "pixels": [
+        "531516114d90fa18f167ff3ca4973bb824291e6850545e813d3fe7d2c03806b6"
+      ],
+      "max_prior": 0.423311
+    },
+    "B015_28": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 28,
+      "last": 28,
+      "pages": 1,
+      "title": "지원금신청서",
+      "kind": "application",
+      "pixels": [
+        "135bc7aeec573a5feef0361c3679d826b4b4f1c31c358094b52cc387cb158b7e"
+      ],
+      "max_prior": 0.398978
+    },
+    "B015_29": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 29,
+      "last": 31,
+      "pages": 3,
+      "title": "결과보고서",
+      "kind": "other",
+      "pixels": [
+        "9cb5939b582601eb4ef36751cf3e99e4d4e4807688521d37a2dd8304f97dece6",
+        "b30fd5ac3e970b346722f31599fd766c90383263821bfa37c477c8a3d674634d",
+        "13ffe32f8086018273fb312c46dec08611c78c4095e58c92deca7e329149d47b"
+      ],
+      "max_prior": 0.588709
+    },
+    "B015_32": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 32,
+      "last": 32,
+      "pages": 1,
+      "title": "정산보고서",
+      "kind": "other",
+      "pixels": [
+        "7c0a832088276b6006171c671e6ae3fbc6949f7d1eac22710d661d4a2d701a2d"
+      ],
+      "max_prior": 0.589815
+    },
+    "B015_33": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 33,
+      "last": 33,
+      "pages": 1,
+      "title": "변경신청서",
+      "kind": "application",
+      "pixels": [
+        "6875dc27d271eac3f251f63d50776c7bdbd0bfee612207f5f6a451ec9ee5e9d2"
+      ],
+      "max_prior": 0.45922
+    },
+    "B015_34": {
+      "issuer": "경기대진테크노파크",
+      "source": "B015",
+      "first": 34,
+      "last": 34,
+      "pages": 1,
+      "title": "포기서",
+      "kind": "other",
+      "pixels": [
+        "2699bde41d3d35388e809b129ee0a9f2959ef079f5f1c8643503c0a93f40fe6f"
+      ],
+      "max_prior": 0.440313
+    },
+    "B027_7": {
+      "issuer": "부산창조경제혁신센터",
+      "source": "B027",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "공모신청서",
+      "kind": "application",
+      "pixels": [
+        "d934624ca2901ab09996ef50c3b3cdb210c48cf4f3ff3d3741996c477aa89249"
+      ],
+      "max_prior": 0.507464
+    },
+    "B027_8": {
+      "issuer": "부산창조경제혁신센터",
+      "source": "B027",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "사업요약서",
+      "kind": "other",
+      "pixels": [
+        "5dcd11378dbb7c79dc99baa931baef06bc0eb6024b6e6b825d0bce1cb47c904e"
+      ],
+      "max_prior": 0.520905
+    },
+    "B027_9": {
+      "issuer": "부산창조경제혁신센터",
+      "source": "B027",
+      "first": 9,
+      "last": 14,
+      "pages": 6,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "e412da65146a7095d615a54068641a13b88762d2c21e90acee3312918427e79e",
+        "f71ffa0276090787efaa68a812da132890b9582ed2e45672fc183fb2aed74260",
+        "31ed1c99fa5b762e25acc8cb1609dd1d47b5a5baad27c5d1e0c69009d5c7d916",
+        "be6668b6301e3f90883e8b16078b46b10d110e577e3db316499b440ef3483d67",
+        "ef00f9cc183ef3093353ce927ceff2522d5da142937251e72be7887b9fcfbdb8",
+        "095b8cbd1232ce185c47d31dbb50da7040e6bb1ad3b3ab1b89d670c571e3f4ba"
+      ],
+      "max_prior": 0.530775
+    },
+    "B027_20": {
+      "issuer": "부산창조경제혁신센터",
+      "source": "B027",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "80306a78f9821cb18e901afb1cd5dd38e1e35cb12da22aa90674f85ed36d30e7"
+      ],
+      "max_prior": 0.490277
+    },
+    "B037_2": {
+      "issuer": "한국교통대학교창업보육센터",
+      "source": "B037",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "c79064f37969c076613daf3406e52c2aad4358039bb3f05d5d464cdc975a0c60"
+      ],
+      "max_prior": 0.454053
+    },
+    "B037_3": {
+      "issuer": "한국교통대학교창업보육센터",
+      "source": "B037",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "입주사업계획서",
+      "kind": "other",
+      "pixels": [
+        "13777f347a28d3098b81795698fcb59d02a7ccec5cffb0244d43afab18c57844"
+      ],
+      "max_prior": 0.461336
+    },
+    "B037_4": {
+      "issuer": "한국교통대학교창업보육센터",
+      "source": "B037",
+      "first": 4,
+      "last": 7,
+      "pages": 4,
+      "title": "별첨사업계획서",
+      "kind": "other",
+      "pixels": [
+        "bde19961f8475e60b425d8f7e0d4048f2ec5b2802209e2fb694b701a8b3e5801",
+        "cafc7bd5267938fdc24d401e2921c8a5522e9326bec445265a95a57ab05c7b19",
+        "3f1381fd48fb882da0545aa459925dbe039735b5387880ade826086e71f34c10",
+        "142b4270f4a7ec8650b40ed26fed74c86dc34202c9cacd06554d352f3d558650"
+      ],
+      "max_prior": 0.554502
+    },
+    "B063_9": {
+      "issuer": "한국청년기업가정신재단",
+      "source": "B063",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "경진대회참가신청서",
+      "kind": "application",
+      "pixels": [
+        "c733f06115f8d791000d7c23c10bdb489f55db5c64eadf9f0606d9aa6ae8dbc2"
+      ],
+      "max_prior": 0.390346
+    },
+    "B063_10": {
+      "issuer": "한국청년기업가정신재단",
+      "source": "B063",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "콘텐츠기술서",
+      "kind": "other",
+      "pixels": [
+        "caa06f91b527ba325ad6d1c6fdda63f5fb16013e996b362d522656ebe64fe652"
+      ],
+      "max_prior": 0.437422
+    },
+    "B063_11": {
+      "issuer": "한국청년기업가정신재단",
+      "source": "B063",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "8565a6b901a8f16962af35375cc5437feea00bce3ca25668160544eea72a5ac5"
+      ],
+      "max_prior": 0.392498
+    },
+    "B090_8": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "전통시장주차환경개선신청서",
+      "kind": "application",
+      "pixels": [
+        "f7b1d8729138578c0b4ce6506fa5ac7694e2083746756907668b3cbd3f2e91f8"
+      ],
+      "max_prior": 0.441196
+    },
+    "B090_9": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 9,
+      "last": 15,
+      "pages": 7,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "d9766ef2265b5c1093e02413eb0283cecc8be2bcb192e89144b28776c5f32c9a",
+        "c60b4f8439dffe8918d19a89e177e9c744735a0516c08deefcde308832fc5fdd",
+        "b98f612aef09ccf188092e04a9a9d83af0539a0486ecaec1c8dcef03c6febde9",
+        "a5362118f4a8d44b13b92b8670bd41988221aff034349ca421c8b37b9f8a45be",
+        "0425eefffd6076392fe6b68774177c698bbf5c4f8cde58976eeebd41034a1bbe",
+        "a0c71ece278176d708b7cb66d1224822a7d0f905aac65be8f6f13ddc2c90210d",
+        "07a272efc8586d811465fa1458fa00ded7851045de7669e6a8618e6b8d9ebcbe"
+      ],
+      "max_prior": 0.497339
+    },
+    "B090_16": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "매매사전동의서",
+      "kind": "other",
+      "pixels": [
+        "aadb4c75a4eef4a293be243eaad7cc886a6241ac07cc29cd79ba69b2ca040273"
+      ],
+      "max_prior": 0.522848
+    },
+    "B090_17": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "동의서",
+      "kind": "other",
+      "pixels": [
+        "1ed8d37b70a391f215901d88bcbd2ff4eef1e65d4ea864ee1adafbd972d7231a"
+      ],
+      "max_prior": 0.536897
+    },
+    "B090_18": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "동의서가",
+      "kind": "other",
+      "pixels": [
+        "0f35582ad0612ef1584a5168f2e5a7eeb4b1397b39b36111cf638ae795d0d7cc"
+      ],
+      "max_prior": 0.524374
+    },
+    "B090_19": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "동의서나",
+      "kind": "other",
+      "pixels": [
+        "eb8a31c2793620a70ef19e37149d7308b88b98f84fe3203b69eeb0d000d36ffc"
+      ],
+      "max_prior": 0.764026
+    },
+    "B090_20": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "동의서다",
+      "kind": "other",
+      "pixels": [
+        "94d487a29429dafeddc7384c4492fbcc7165e00e908b09657c36a6f81e1c8f59"
+      ],
+      "max_prior": 0.555444
+    },
+    "B090_21": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "민간화재보험확인서",
+      "kind": "other",
+      "pixels": [
+        "5493f1612b6ac383ef31a71f7de2cfd2f5c7cb4a56cc8f975eb1692e95e60aa1"
+      ],
+      "max_prior": 0.360098
+    },
+    "B090_22": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "가입점포현황",
+      "kind": "other",
+      "pixels": [
+        "f856c36f7fc9c2a73477c2ca90500b43f349851ae09c1be2f71be195e9797f1b"
+      ],
+      "max_prior": 0.560434
+    },
+    "B090_23": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "화재감지기현황",
+      "kind": "other",
+      "pixels": [
+        "eb21dd2028179acfdef7812a78c671d861f0a56baa33e44a0cdb43876916a1e4"
+      ],
+      "max_prior": 0.510102
+    },
+    "B090_24": {
+      "issuer": "제주특별자치도",
+      "source": "B090",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "50366c67e727909a16bc20db108f7d3fe8e27867f784e9ce0ca53c7ac05ef625"
+      ],
+      "max_prior": 0.427572
+    },
+    "B103_9": {
+      "issuer": "충남경제진흥원",
+      "source": "B103",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "재기지원신청서",
+      "kind": "application",
+      "pixels": [
+        "b404fb4c1c91938ed33ff866c1a77f1a10a8a98b755a8ccf4d7374dbe0acef14"
+      ],
+      "max_prior": 0.538872
+    },
+    "B103_10": {
+      "issuer": "충남경제진흥원",
+      "source": "B103",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "3cb6c6ad4ba9bf9eb8c650ca483f8bab695d33bcf37f84009d730e57602906b9"
+      ],
+      "max_prior": 0.460243
+    },
+    "B103_11": {
+      "issuer": "충남경제진흥원",
+      "source": "B103",
+      "first": 11,
+      "last": 13,
+      "pages": 3,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "df9de9018d0a10e4644aa0649d6744f98344f440fa8e850deffceaf77f55d532",
+        "2a1eb4efa74375b7f96165651ddc6b1ad00e1672a04b1f3ab3579830d5238806",
+        "4d65cb9cfa16f95519bda8638dd31904923e287b97425449c79ec9e0d48d4a7a"
+      ],
+      "max_prior": 0.611406
+    },
+    "B103_14": {
+      "issuer": "충남경제진흥원",
+      "source": "B103",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "자기역량기술서",
+      "kind": "other",
+      "pixels": [
+        "c03d129ba40a106023eb7f9b67b9d120e4c9ec1660d3ddc8317ab62a223d532a"
+      ],
+      "max_prior": 0.582354
+    },
+    "B114_5": {
+      "issuer": "강원관광재단",
+      "source": "B114",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "청구서",
+      "kind": "other",
+      "pixels": [
+        "d85578eb9b06854154dd6947697faecb1948a33f5002450f9ec76eb75a5f4fd6"
+      ],
+      "max_prior": 0.429703
+    },
+    "B114_6": {
+      "issuer": "강원관광재단",
+      "source": "B114",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "지원신청서",
+      "kind": "application",
+      "pixels": [
+        "5b566bc82676d87a2da343bcdfdc95c14478fc24bb0ad7d8ffdb6aeb57cf564f"
+      ],
+      "max_prior": 0.62211
+    },
+    "B114_7": {
+      "issuer": "강원관광재단",
+      "source": "B114",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "숙박확인서",
+      "kind": "other",
+      "pixels": [
+        "82a015861180ea50e88c8721294f015fdc389806ab1a3b4ffcc2c28adc463454"
+      ],
+      "max_prior": 0.570471
+    },
+    "B114_8": {
+      "issuer": "강원관광재단",
+      "source": "B114",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "edc93796b4743db78cf2bfb325f378838be68f0173c61621235d86b719fed664"
+      ],
+      "max_prior": 0.503341
+    },
+    "B115_6": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "방문계획서",
+      "kind": "other",
+      "pixels": [
+        "db0b0ae7514bee027157a631432c2f099d45e9af11c21d9fd9908030e33bc7e0"
+      ],
+      "max_prior": 0.373404
+    },
+    "B115_7": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "일정표",
+      "kind": "other",
+      "pixels": [
+        "39b51d8207741e53663266ebe874ad6c8f2de8b2b13e52a4cb17b51d23df3fb7"
+      ],
+      "max_prior": 0.427452
+    },
+    "B115_8": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "인센티브지원신청서",
+      "kind": "application",
+      "pixels": [
+        "fabe48248580e6020873574f168439d7ef7c9053532799a0615910027e7e07b0"
+      ],
+      "max_prior": 0.42756
+    },
+    "B115_9": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "방문결과",
+      "kind": "other",
+      "pixels": [
+        "f5b34354984ecdcf99342d5f080fbcdabc06408be22fcca93594e989484a1716"
+      ],
+      "max_prior": 0.426951
+    },
+    "B115_10": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "명단",
+      "kind": "other",
+      "pixels": [
+        "fef956ea77a03c028dff1f8aa07d368fce889f81bf83c506fdf675428cdb9dce"
+      ],
+      "max_prior": 0.419028
+    },
+    "B115_11": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "숙박확인서",
+      "kind": "other",
+      "pixels": [
+        "b5b4b5d03b978fca58902e9ea5241179470464c651524a7f2ecbf1b895e6ceed"
+      ],
+      "max_prior": 0.339338
+    },
+    "B115_12": {
+      "issuer": "고창군",
+      "source": "B115",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "음식점확인서",
+      "kind": "other",
+      "pixels": [
+        "07207b10d2a2163a71fbf002db768d20efe5af23194639c4dc45fe31ee9c9716"
+      ],
+      "max_prior": 0.399639
+    },
+    "B116_6": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "인센티브사전신청서",
+      "kind": "application",
+      "pixels": [
+        "2e8e341835fdcc66dec49b2f5347ec0eb065584302ab933b9f01cbd90a9543d3"
+      ],
+      "max_prior": 0.420881
+    },
+    "B116_7": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "일정표",
+      "kind": "other",
+      "pixels": [
+        "6bc7bb12ba60389754aa6786ed2710a67354825a19fb7e088525a5f9fe213b8a"
+      ],
+      "max_prior": 0.52272
+    },
+    "B116_8": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "인센티브지급신청서",
+      "kind": "application",
+      "pixels": [
+        "e57b602540bb7e3d405b1ba3d0568963caccc0334335380ce7f521cfd1b37afe"
+      ],
+      "max_prior": 0.392404
+    },
+    "B116_9": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "관광객명단",
+      "kind": "other",
+      "pixels": [
+        "7d544240704f243c30203545f744ebac0bbc6b28b187b1c7ef30e75cdc6e642f"
+      ],
+      "max_prior": 0.452712
+    },
+    "B116_10": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "숙박확인서",
+      "kind": "other",
+      "pixels": [
+        "cb846669a7b5d0218403e7d84089a622dd92989de3f00532ed6304ace3fc43dc"
+      ],
+      "max_prior": 0.336745
+    },
+    "B116_11": {
+      "issuer": "강진군",
+      "source": "B116",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "음식점확인서",
+      "kind": "other",
+      "pixels": [
+        "7a54d7f50edc996d2303c03d86ed3f809e67b74edc9cbbef7987e5b4b859c55a"
+      ],
+      "max_prior": 0.358408
+    },
+    "B118_8": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "유치지원신청서",
+      "kind": "application",
+      "pixels": [
+        "792a54b9f4c07522cc5ee97dcda99ac677db7dd1c175a6201dc3ce3b9934a56f"
+      ],
+      "max_prior": 0.513728
+    },
+    "B118_9": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "일정표",
+      "kind": "other",
+      "pixels": [
+        "861852c415d108b147202d595db26e486932cdabd7dbee82a111d71701af5456"
+      ],
+      "max_prior": 0.512592
+    },
+    "B118_10": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "개최결과보고서",
+      "kind": "other",
+      "pixels": [
+        "d61175ef4e2b96a20ef23c78f38a2a19b1c87e3d638b46550ec5b15ae099203f"
+      ],
+      "max_prior": 0.478342
+    },
+    "B118_11": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "참가자등록부",
+      "kind": "other",
+      "pixels": [
+        "3a3a7fb3d260c79115cbdb07dc7b37635735ceda8c1bf992b37352ff00bdd564"
+      ],
+      "max_prior": 0.583753
+    },
+    "B118_12": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "숙박확인서",
+      "kind": "other",
+      "pixels": [
+        "6bd177dd795214f31e20e6f78741eb05d1aaeecbcda6c51c8b3ee946fec8ea56"
+      ],
+      "max_prior": 0.466379
+    },
+    "B118_13": {
+      "issuer": "익산시",
+      "source": "B118",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "사진대장",
+      "kind": "other",
+      "pixels": [
+        "b1a27e660d65ebe1f2138ed46615df7aee0adef1db0114b936f59d814c39d554"
+      ],
+      "max_prior": 0.481065
+    },
+    "B119_2": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "국제회의유치지원신청서",
+      "kind": "application",
+      "pixels": [
+        "b431c4934daf7dba32f6be59b1d80e96c5ae78dc948ec9e3f5791edf6cce379f",
+        "4fce30575f47d25288a57c6823afccb38e72eec4a2536447b79cc6cc515640b0"
+      ],
+      "max_prior": 0.423644
+    },
+    "B119_4": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "홍보지원신청서",
+      "kind": "application",
+      "pixels": [
+        "843c9907970cd04f0460c7b634c055c76cf9ebd3982878fa200d16e6495e173b",
+        "0d40c69f5aae86d581a855e208a12e3aac1f6e11a119e78e378c6be1b4647671"
+      ],
+      "max_prior": 0.787856
+    },
+    "B119_6": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 6,
+      "last": 7,
+      "pages": 2,
+      "title": "회의개최지원신청서",
+      "kind": "application",
+      "pixels": [
+        "f4f3927cef2c942dee36ae7508eae5682a897564540ac4da8dfde3ad39c5f53d",
+        "366363311032276382405ada5a27fe15c8a5f7b5735e13208088de8a03527fd6"
+      ],
+      "max_prior": 0.454566
+    },
+    "B119_8": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "인센티브개최지원신청서",
+      "kind": "application",
+      "pixels": [
+        "e49167289897f359793f8a11bd498b860c9e69b7557625dd5802bd122b7be480",
+        "443262adf3be5a3f5c344ef5025cab040721524e88cbc7be24b758e5885f4336"
+      ],
+      "max_prior": 0.563672
+    },
+    "B119_10": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "유치지원결과보고서",
+      "kind": "other",
+      "pixels": [
+        "5379b225633cbd0c0a0fb630938c38aecf2b60967e30c19c7774c7a1ae0da023",
+        "63d4851e0d8448f5fb4a2e414b723839f994a5281e3286c87c1d6ee656690f5f"
+      ],
+      "max_prior": 0.436008
+    },
+    "B119_16": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 16,
+      "last": 17,
+      "pages": 2,
+      "title": "인센티브결과보고서",
+      "kind": "other",
+      "pixels": [
+        "61399df3ea865a214d9ff85d0512f092cf537ce18a204b33abc8cc1e28ab7b81",
+        "7f52e99f3b3b48797eb5186dd7be77a16c0b78132244d1dd2af0848f2366563f"
+      ],
+      "max_prior": 0.688143
+    },
+    "B119_18": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 18,
+      "last": 19,
+      "pages": 2,
+      "title": "설문",
+      "kind": "other",
+      "pixels": [
+        "790bec814b420563841d636eb8340cb1388f7fa1f5973c410e1bfd4febb2855c",
+        "5a8d207baf51f029e7bb5eee469ee3717a637970c146ca88d9c76a5416844059"
+      ],
+      "max_prior": 0.444827
+    },
+    "B119_20": {
+      "issuer": "울산문화관광재단",
+      "source": "B119",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "지원금청구서",
+      "kind": "other",
+      "pixels": [
+        "e4812afb02d69620ae8034b3da49aeccd87d4c6c358a0ec0c4f7bbaa8caf70bd"
+      ],
+      "max_prior": 0.437064
+    },
+    "C033_6": {
+      "issuer": "광주광역시북구",
+      "source": "C033",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "97b0ec49c73b20b9394b94d6eb8ef78c18bfe4fa9c0de73bb60a5f72d0296e59"
+      ],
+      "max_prior": 0.464006
+    },
+    "C033_7": {
+      "issuer": "광주광역시북구",
+      "source": "C033",
+      "first": 7,
+      "last": 10,
+      "pages": 4,
+      "title": "아이디어제안서",
+      "kind": "other",
+      "pixels": [
+        "c1bb70a4dc169aa50a27938732994527a022232430ea868fdfa75cf86bb851cd",
+        "08ef914dd2778c1bf2b50f34a0cac6b915fb8a09836fadba5cba79ed4b8dce9d",
+        "f2c092bfd8675cf6923118e94ff62b9f0f8c92c18d893de83eba2bf2dfc098ae",
+        "ea2f3767555825c4f457f023b3c249fc14d49e1d45b1144a520dbc17f4959b02"
+      ],
+      "max_prior": 0.617002
+    },
+    "C033_11": {
+      "issuer": "광주광역시북구",
+      "source": "C033",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "참가서약서",
+      "kind": "other",
+      "pixels": [
+        "e302e99e161f354e3c8cd02899266076da0e9cea45a63c300ef3943b56ed9662"
+      ],
+      "max_prior": 0.486043
+    },
+    "C033_12": {
+      "issuer": "광주광역시북구",
+      "source": "C033",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "dd17e52f5fcdc03731e2d36311e47b820ad55f968e4bba2ab19b4f05bc4736ce"
+      ],
+      "max_prior": 0.47636
+    },
+    "C039_1": {
+      "issuer": "도봉구청년창업센터",
+      "source": "C039",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "경진대회참가신청서",
+      "kind": "application",
+      "pixels": [
+        "47aa0e042ab8c561d9889785ce97d0a199b1971975058b16a079bc03f93b53e7",
+        "84f5a4b18f6afd1e233ae2020227793838835a4d1d871fb943e52832223f8bf3"
+      ],
+      "max_prior": 0.420494
+    },
+    "C039_3": {
+      "issuer": "도봉구청년창업센터",
+      "source": "C039",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "사업요약서",
+      "kind": "other",
+      "pixels": [
+        "2505fc83f0ca3a8a730ebe1d43ac48d7a7c849efb902e5d91491bfcd579d1ff6"
+      ],
+      "max_prior": 0.447269
+    },
+    "C039_4": {
+      "issuer": "도봉구청년창업센터",
+      "source": "C039",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "df4dae4049d1b6fa959f6eb1d59978ea3cb79bf55b4bc3d63e32b6bf075c3b62",
+        "1864cf9eb759ab36fde66136ca9f2d855c4d1c59311cc61dfe3faad29ad978d1"
+      ],
+      "max_prior": 0.448549
+    },
+    "C039_6": {
+      "issuer": "도봉구청년창업센터",
+      "source": "C039",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "16145198656a5ad345d496e7c4b72815a7a591d2e771ab5392dca806f938ded4"
+      ],
+      "max_prior": 0.386371
+    },
+    "C039_7": {
+      "issuer": "도봉구청년창업센터",
+      "source": "C039",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "be999d00b6d034ac4b86028164d4a57e9fdd9b7fcd5c3750404192ab20225333"
+      ],
+      "max_prior": 0.36029
+    },
+    "C042_1": {
+      "issuer": "서울대학교캠퍼스타운",
+      "source": "C042",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "입주신청서및사업계획서",
+      "kind": "application",
+      "pixels": [
+        "a291b9d64e8b1b1fdf2a99b38ed218cb432efcde399d3430915432366bc07009",
+        "123338d769da6c8a838ce70a5ee903eb279cadb03737ae4b51ce6c343a477db4",
+        "f4a823f0b5048ce72b5740293d31dee7448e6952027f7c3094b99d344d24c541",
+        "db6485e56cc0aeb7c78364c1acc29a20eb21be07a17b6c4f26fc1af5215e4414",
+        "24b7f142110b3312a887899ed14fa58b58a94e6aaa8b8aa9c64552038eba6afe",
+        "d95a7ee4d36634210059a9f072051d5d4aff1012a01eaa48e6ae62bb897f366d"
+      ],
+      "max_prior": 0.522066
+    },
+    "C042_19": {
+      "issuer": "서울대학교캠퍼스타운",
+      "source": "C042",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "c5e619738fde03541b08bf633166faa94a4559043a8be1f756fd6572dd392860"
+      ],
+      "max_prior": 0.427616
+    },
+    "C099_4": {
+      "issuer": "한국섬유개발연구원",
+      "source": "C099",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "지원신청서",
+      "kind": "application",
+      "pixels": [
+        "532120d0881adce2baa2685f55176e859b8905cc44576e45443b1f7314ea5de9"
+      ],
+      "max_prior": 0.543535
+    },
+    "C099_5": {
+      "issuer": "한국섬유개발연구원",
+      "source": "C099",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "bf68929a2c44d1b88030a43d4bc219ca8d1a22cf2624e0ae23881d9b0233c223",
+        "d871151d1872128960041235caf564f2c4f752dc9fee5ec639c5d0d2f07bfc81"
+      ],
+      "max_prior": 0.631142
+    },
+    "C123_1": {
+      "issuer": "한국여성벤처협회",
+      "source": "C123",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "창업사업계획서",
+      "kind": "other",
+      "pixels": [
+        "6f90f78dc893d2c22a505d2972db3b7e7aa3bc70f3cedd481d8d74c73276fdff",
+        "4f5f466cf780552a1769fd9af451494470a137b84db043956552a10ed63b0ca2",
+        "a69dd6078d4b450775fe4c824dd8bd46f36eca2081421a0097dabaae314968a5",
+        "4480f8094401b642f085e5915b6fd6cb22f4296ee771ee4bd4ca6c60519077df",
+        "ef506a38c3dde567033a4461a39ca9dce0ef2cf1f668560ad4e332a64048af3d",
+        "eca6e097fb80c3c1f26111492c24b9fa7d8eae278d1d6a49b3828d165d20b7c0"
+      ],
+      "max_prior": 0.697351
+    },
+    "D050_4": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "사업주확인서",
+      "kind": "other",
+      "pixels": [
+        "0e4afe6211ebda7418207c0534214d9a646dcf5888c1522d0ed790e9f60e6646"
+      ],
+      "max_prior": 0.53017
+    },
+    "D050_5": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "사업지원협약서",
+      "kind": "other",
+      "pixels": [
+        "d17075de028f0e9102e606ef633b0bf56522e8bfab9206b093846af7d9036d8e",
+        "a3d1e98f2c215da0bcfaad5dc5945ba2898e9e0385627484741c7c5eb629c7bd"
+      ],
+      "max_prior": 0.486154
+    },
+    "D050_7": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "사업주동의서",
+      "kind": "other",
+      "pixels": [
+        "686de6d036a3eb47ad4c77bb81ac8ac8c5739ce31afc760b68e79cfc573376cf"
+      ],
+      "max_prior": 0.466144
+    },
+    "D050_8": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보활용동의서",
+      "kind": "other",
+      "pixels": [
+        "6a9874664c57a33f54aabf817ac5e9e218bc26c966da481feee6f00818fe1c0e"
+      ],
+      "max_prior": 0.456953
+    },
+    "D050_10": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "명단제출확인서",
+      "kind": "other",
+      "pixels": [
+        "f9c9b19f59eeb4eaf83347690728e595af4897bd5a794126cf20cd91f179a306"
+      ],
+      "max_prior": 0.658642
+    },
+    "D050_11": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "학력확인서",
+      "kind": "other",
+      "pixels": [
+        "2dd90d4b91ecee714038878d32363bf761eee6e969a96d5d68d24669f550f971"
+      ],
+      "max_prior": 0.417038
+    },
+    "D050_12": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "d7bcf1554b58b07818c105fca83450d6753e8bfc70b0dcdced3df90cbae742c3"
+      ],
+      "max_prior": 0.47701
+    },
+    "D050_14": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "기업지급신청서",
+      "kind": "application",
+      "pixels": [
+        "9c9474c62ea433b0fdda737d6e758abd166fc5c6ac20a8e55adef9d46ccba83b"
+      ],
+      "max_prior": 0.458717
+    },
+    "D050_15": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "지원금확인서",
+      "kind": "other",
+      "pixels": [
+        "34e63cf25bf1f74e396b2052fbde1f456f10d14f9a109b440984929a02ca4eb8"
+      ],
+      "max_prior": 0.678195
+    },
+    "D050_17": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "청년지급신청서",
+      "kind": "application",
+      "pixels": [
+        "97bb37addc59cb4d2872f11c87fe23ea238c05e495b13549eb2c551701566cbc"
+      ],
+      "max_prior": 0.591339
+    },
+    "D050_18": {
+      "issuer": "청주상공회의소",
+      "source": "D050",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "청년확인서",
+      "kind": "other",
+      "pixels": [
+        "1787488e724f3a53d53eff26e9a7b45865dae26a0456a3b8b06f5cab924dce22"
+      ],
+      "max_prior": 0.482922
+    },
+    "D062_8": {
+      "issuer": "서울창조경제혁신센터",
+      "source": "D062",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "창업기업신청서및사업계획서",
+      "kind": "application",
+      "pixels": [
+        "27cf696f7a7edf3ba50caed443f1308951505643d8ee31e538f03b9b4983db2b",
+        "9c4946339f8efa932c2b096f9da340cded7a6ecd3068b95ff122f98d16f6b4c5"
+      ],
+      "max_prior": 0.573255
+    },
+    "D062_10": {
+      "issuer": "서울창조경제혁신센터",
+      "source": "D062",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "65ae6061f40d8decf7a517e9aa1cd6724c1ba3d5bef30afbb11d7c7962974ad7"
+      ],
+      "max_prior": 0.440971
+    },
+    "D062_11": {
+      "issuer": "서울창조경제혁신센터",
+      "source": "D062",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "기업추천서",
+      "kind": "other",
+      "pixels": [
+        "9fc8d38fc0b9a6bd1790a8f9d1f1ff4c06737e2d2809dc58514fef2f188d2808"
+      ],
+      "max_prior": 0.484727
+    },
+    "D076_5": {
+      "issuer": "울산광역시동구",
+      "source": "D076",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "창업참여신청서",
+      "kind": "application",
+      "pixels": [
+        "70cf1a117e39f43e12fe792e1492136b9405635c044de459d1b1da365eadea9e"
+      ],
+      "max_prior": 0.415944
+    },
+    "D076_6": {
+      "issuer": "울산광역시동구",
+      "source": "D076",
+      "first": 6,
+      "last": 8,
+      "pages": 3,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "28df7c7254b745e070e8ef8627a762377ba79fb7f7904e3ebe65a7509e1ddac7",
+        "16846e9e2f21bbc543c0ed77f46084478ef4a82c83524b8a649304a2dcee99ed",
+        "3b7480da574665d52088dde225256a7b2930233b0dad67a4b607dae444a24b8f"
+      ],
+      "max_prior": 0.387363
+    },
+    "D076_9": {
+      "issuer": "울산광역시동구",
+      "source": "D076",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "bf3ef3305256cfa7a00e146b85e9a7e7dd30475676d0bde9ae1cf5b762ec2811"
+      ],
+      "max_prior": 0.461078
+    }
+  },
+  "sources": {
+    "C121": {
+      "url": "https://grant-documents.thevc.kr/198097_2023%EB%85%84+%EC%99%84%EC%A3%BC%EA%B5%B0+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1%EA%B8%B0%EA%B8%88(%EB%8F%99%ED%96%89%EC%A7%80%EC%9B%90+%ED%98%91%EC%95%BD%EB%8C%80%EC%B6%9C)+%EC%A7%80%EC%9B%90%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "c4598ed5da65d5e4680ddbff9c6af6406569c026af0774252b1b6653c8e3acab"
+    },
+    "C122": {
+      "url": "https://grant-documents.thevc.kr/197196_%EB%86%8D%EC%8B%9D%ED%92%88%EC%82%B0%EC%97%85+%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%EC%A7%80%EC%9B%90%EC%9E%90%EA%B8%88+%EC%9C%B5%EC%9E%90+%EB%B0%8F+%EC%B1%84%EA%B6%8C%EA%B4%80%EB%A6%AC+%EC%A7%80%EC%B9%A8.pdf",
+      "sha256": "654f120a3fdb75a94262e7cf5397ae4db146b844ff702bcbb8ffb479fe0a52c9"
+    },
+    "C124": {
+      "url": "https://grant-documents.thevc.kr/200519_(%EB%B6%99%EC%9E%842)+2024%EB%85%84%EB%8F%84+%EC%95%88%EC%82%B0%EC%8B%9C+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%EC%9C%A1%EC%84%B1%EC%9E%90%EA%B8%88+%EC%9C%B5%EC%9E%90%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "0127eeccf665eb4e75bea5657cacbd7e34c4229f02eea37ca8e63a6dbe7fd45c"
+    },
+    "B000": {
+      "url": "https://grant-documents.thevc.kr/233569_%EB%B6%99%EC%9E%842.+%EC%84%A0%EB%8F%84%EA%B8%B0%EC%97%85+%EA%B8%B0%EC%88%A0%ED%8A%B9%EB%A1%80%EC%83%81%EC%9E%A5+%EA%B8%B0%EC%88%A0%EC%84%B1+%ED%8F%89%EA%B0%80+%EC%A7%80%EC%9B%90%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "a962926c3e2f2c9e6889d4cba8dd3ba6e99c269a267a2aae1c9a6c617d545d64"
+    },
+    "B015": {
+      "url": "https://grant-documents.thevc.kr/261000_%EA%B3%B5%EA%B3%A0_2025%EB%85%84_%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C_%EA%B5%AD%EA%B0%80%EA%B8%B0%EC%88%A0%EA%B1%B0%EB%9E%98%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%AC%EC%97%85_%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84_%EB%B0%8F_%EC%82%AC%EC%97%85%ED%99%94_%EC%A7%80%EC%9B%90_%EC%B0%B8%EC%97%AC%EA%B8%B0%EC%97%85_%EB%AA%A8%EC%A7%91_%EC%9E%AC%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "3e510e8f4c1fefe34345a26ea109586e623ef4211bc6f621c788b490dc08d150"
+    },
+    "B027": {
+      "url": "https://grant-documents.thevc.kr/229596_(240705)+%E3%80%8EB.Startup+PIE+%EB%B0%B0%EC%B9%98+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%E3%80%8F+4%EA%B8%B0+%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "a7a1475a44b6d7ea3580bb5de1336a88ac5ff83768e032dffe4c9ad5a3d11bd4"
+    },
+    "B037": {
+      "url": "https://grant-documents.thevc.kr/198964_2023%EB%85%84+%EC%B0%BD%EC%97%85%EB%B3%B4%EC%9C%A1%EC%84%BC%ED%84%B0+%EC%9E%85%EC%A3%BC%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EC%9E%AC%EA%B3%B5%EA%B3%A0_3%EC%B0%A8.pdf",
+      "sha256": "6e90b7f986bb18dcdfb4101b99376c75f5a4fcf43c0daf365143d18f4406bfdd"
+    },
+    "B063": {
+      "url": "https://grant-documents.thevc.kr/269572_%EA%B3%B5%EA%B3%A0%EB%AC%B8_%E3%80%8C%EC%A0%9C12%ED%9A%8C+%EA%B8%B0%EC%97%85%EA%B0%80%EC%A0%95%EC%8B%A0+%EA%B5%90%EC%9C%A1+%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80+%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%E3%80%8D.pdf",
+      "sha256": "d9017e6e09023f3c085b91088259c37e9ecb1b51dd688688e85aaee33b0f5252"
+    },
+    "B090": {
+      "url": "https://grant-documents.thevc.kr/200249_2025%EB%85%84%EB%8F%84+%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5+%EC%A3%BC%EC%B0%A8%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "4cffbb2b078a0df4b122b39c02131d8d37f8743b0e24d8114d7578ee23c1336d"
+    },
+    "B103": {
+      "url": "https://grant-documents.thevc.kr/256959_%5B%EB%B6%99%EC%9E%842%5D2025%EB%85%84+%EA%B2%BD%EC%98%81%EC%9C%84%EA%B8%B0+%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8+%EC%9E%AC%EA%B8%B0%EC%A7%80%EC%9B%90(%EA%B2%BD%EC%98%81%EA%B0%9C%EC%84%A0)+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "fea960982c3c1391b66d31b88cec5c7efe32cbc5290eede967bf5d85d2453404"
+    },
+    "B114": {
+      "url": "https://grant-documents.thevc.kr/204212__+(%EC%B5%9C%EC%A2%85)+(%EA%B3%B5%EA%B3%A0%EB%AC%B8)+2024+%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%ED%8A%B9%EB%B3%84%ED%85%8C%EB%A7%88(SIT)+%EA%B4%80%EA%B4%91%EC%83%81%ED%92%88+%EC%99%B8%EA%B5%AD%EC%9D%B8%EA%B4%80%EA%B4%91%EA%B0%9D+%EC%9C%A0%EC%B9%98+%EC%A7%80%EC%9B%90+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "8f9e08f57e781db888afec9efe322e03fd6ade4ffcead5fef215b6657d486a1f"
+    },
+    "B115": {
+      "url": "https://grant-documents.thevc.kr/202291_2024%EB%85%84_%EB%8B%A8%EC%B2%B4%EA%B4%80%EA%B4%91%EA%B0%9D_%EC%9C%A0%EC%B9%98_%EC%97%AC%ED%96%89%EC%82%AC_%EC%9D%B8%EC%84%BC%ED%8B%B0%EB%B8%8C_%EC%A7%80%EC%9B%90_%EA%B3%84%ED%9A%8D_%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "a0396e8482383ba6f0de87ed53921b2cdd7824c61541f6c06c24c94aba5e9f0b"
+    },
+    "B116": {
+      "url": "https://grant-documents.thevc.kr/203378_2024%EB%85%84+%EA%B0%95%EC%A7%84%EA%B5%B0+%EA%B4%80%EA%B4%91%EA%B0%9D+%EC%9C%A0%EC%B9%98+%EC%9D%B8%EC%84%BC%ED%8B%B0%EB%B8%8C+%EC%A7%80%EC%9B%90%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "85e2165d255b50ee2a25c5ca60dee674c5e6a4e2bd51715e1f36c4909754a709"
+    },
+    "B118": {
+      "url": "https://grant-documents.thevc.kr/284926_2025%EB%85%84+%EC%9D%B5%EC%82%B0%EC%8B%9C+MICE+%EB%B0%8F+%EA%B4%80%EA%B4%91%EA%B0%9D+%EC%9C%A0%EC%B9%98+%EC%A7%80%EC%9B%90%EC%A0%9C%EB%8F%84+%EC%B6%94%EA%B0%80+%EC%9A%B4%EC%98%81+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "e579c2d5699f8aa9a1fdbb5633b4511a8471616cf4f65247401b99dcb2b2b563"
+    },
+    "B119": {
+      "url": "https://grant-documents.thevc.kr/212981_%EC%8B%A0%EC%B2%AD%EC%84%9C+%EC%96%91%EC%8B%9D.pdf",
+      "sha256": "6d466db28d6fa3ef757d018d8f155d1636df61abeb777c9f5550d2c8611af3d6"
+    },
+    "C033": {
+      "url": "https://grant-documents.thevc.kr/271811__+%EC%A0%9C3%ED%9A%8C+%EC%B2%AD%EB%85%84%EC%B0%BD%EC%97%85+%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4+%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C+%EC%B0%B8%EC%97%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "cdb3c66dc9fe66177e0e184f202f3040653519b2e2d1f642964585b526439754"
+    },
+    "C039": {
+      "url": "https://grant-documents.thevc.kr/277775_2.+%EC%8B%A0%EC%B2%AD%EC%84%9C+%EB%B0%8F+%EC%96%91%EC%8B%9D.pdf",
+      "sha256": "07015983cb550a03b4e566d0d1db6ba5b7158ba4be59fe6dd3366ff3107f702c"
+    },
+    "C042": {
+      "url": "https://grant-documents.thevc.kr/241922_%5B%EB%B6%99%EC%9E%842%5D+%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "eda5a168053376d7622b4e360537c9741cd283e979a661b7941fbc5d59da6e56"
+    },
+    "C099": {
+      "url": "https://grant-documents.thevc.kr/254745_2025%EB%85%84+%EC%9C%B5%ED%95%A9%EC%A0%9C%ED%92%88%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%EA%B0%9C%EB%B0%9C+%EC%82%AC%EC%97%85+%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0(%EC%96%91%EC%8B%9D).pdf",
+      "sha256": "cd04b14b5b3005273c40563a1ea83ceda51470ef50c8c52a08f65189873d269e"
+    },
+    "C123": {
+      "url": "https://grant-documents.thevc.kr/292750_%5B%EB%B6%99%EC%9E%841%5D+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C+%EB%93%B1+%EA%B8%B0%ED%83%80+%EC%84%9C%EB%A5%98+%EC%96%91%EC%8B%9D.pdf",
+      "sha256": "f04c7d4401a80a49e4a2688f6b13e7c1113b8814bd716122728a45cf292cd934"
+    },
+    "D050": {
+      "url": "https://grant-documents.thevc.kr/288272_%EB%B6%99%EC%9E%843.+26%EB%85%84+%EC%B2%AD%EB%85%84%EC%9D%BC%EC%9E%90%EB%A6%AC%EB%8F%84%EC%95%BD%EC%9E%A5%EB%A0%A4%EA%B8%88+%ED%95%84%EC%88%98+%EC%A0%9C%EC%B6%9C+%EC%84%9C%EC%8B%9D_.pdf",
+      "sha256": "3c23aedd26d238f67d5035cc38cfda2a4d3ac813561d377755a57f85e80ea800"
+    },
+    "D062": {
+      "url": "https://grant-documents.thevc.kr/263465_%EC%A0%9C2%ED%9A%8C%E3%80%8CS.Challenge_IR%E3%80%8DAI%E2%80%A2%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%95%BC_%EC%B0%BD%EC%97%85%EA%B8%B0%EC%97%85_%EB%AA%A8%EC%A7%91_%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "cbaa6546dbbd7b3836146b739d16bee9cdb33185471452905ea305eb708cb507"
+    },
+    "D076": {
+      "url": "https://grant-documents.thevc.kr/264666_2025%EB%85%84+%EC%B2%AD%EB%85%84%EC%B0%BD%EC%97%85+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%E3%80%8CStart+UP%E3%80%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "297fb4f3171c99e45c4c0d940684dbe1ba1238da44a71c0fc6ceba99a6cf316a"
+    }
+  },
+  "packets": [
+    [
+      "C121_5",
+      "C121_6",
+      "C121_7"
+    ],
+    [
+      "C122_20",
+      "C122_21",
+      "C122_22",
+      "C122_23",
+      "C122_24",
+      "C122_25",
+      "C122_38",
+      "C122_39"
+    ],
+    [
+      "C124_1",
+      "C124_2",
+      "C124_3",
+      "C124_4",
+      "C124_6"
+    ],
+    [
+      "B000_1",
+      "B000_2",
+      "B000_5",
+      "B000_6"
+    ],
+    [
+      "B015_15",
+      "B015_16",
+      "B015_21",
+      "B015_22",
+      "B015_23",
+      "B015_24",
+      "B015_25",
+      "B015_26",
+      "B015_27",
+      "B015_28",
+      "B015_29",
+      "B015_32",
+      "B015_33",
+      "B015_34"
+    ],
+    [
+      "B027_7",
+      "B027_8",
+      "B027_9",
+      "B027_20"
+    ],
+    [
+      "B037_2",
+      "B037_3",
+      "B037_4"
+    ],
+    [
+      "B063_9",
+      "B063_10",
+      "B063_11"
+    ],
+    [
+      "B090_8",
+      "B090_9",
+      "B090_16",
+      "B090_17",
+      "B090_18",
+      "B090_19",
+      "B090_20",
+      "B090_21",
+      "B090_22",
+      "B090_23",
+      "B090_24"
+    ],
+    [
+      "B103_9",
+      "B103_10",
+      "B103_11",
+      "B103_14"
+    ],
+    [
+      "B114_5",
+      "B114_6",
+      "B114_7",
+      "B114_8"
+    ],
+    [
+      "B115_6",
+      "B115_7",
+      "B115_8",
+      "B115_9",
+      "B115_10",
+      "B115_11",
+      "B115_12"
+    ],
+    [
+      "B116_6",
+      "B116_7",
+      "B116_8",
+      "B116_9",
+      "B116_10",
+      "B116_11"
+    ],
+    [
+      "B118_8",
+      "B118_9",
+      "B118_10",
+      "B118_11",
+      "B118_12",
+      "B118_13"
+    ],
+    [
+      "B119_2",
+      "B119_4",
+      "B119_6",
+      "B119_8",
+      "B119_10",
+      "B119_16",
+      "B119_18",
+      "B119_20"
+    ],
+    [
+      "C033_6",
+      "C033_7",
+      "C033_11",
+      "C033_12"
+    ],
+    [
+      "C039_1",
+      "C039_3",
+      "C039_4",
+      "C039_6",
+      "C039_7"
+    ],
+    [
+      "C042_1",
+      "C042_19"
+    ],
+    [
+      "C099_4",
+      "C099_5"
+    ],
+    [
+      "C123_1"
+    ],
+    [
+      "D050_4",
+      "D050_5",
+      "D050_7",
+      "D050_8",
+      "D050_10",
+      "D050_11",
+      "D050_12",
+      "D050_14",
+      "D050_15",
+      "D050_17",
+      "D050_18"
+    ],
+    [
+      "D062_8",
+      "D062_10",
+      "D062_11"
+    ],
+    [
+      "D076_5",
+      "D076_6",
+      "D076_9"
+    ]
+  ],
+  "issuers": [
+    "완주군",
+    "한국농어촌공사",
+    "안산시",
+    "충북테크노파크",
+    "경기대진테크노파크",
+    "부산창조경제혁신센터",
+    "한국교통대학교창업보육센터",
+    "한국청년기업가정신재단",
+    "제주특별자치도",
+    "충남경제진흥원",
+    "강원관광재단",
+    "고창군",
+    "강진군",
+    "익산시",
+    "울산문화관광재단",
+    "광주광역시북구",
+    "도봉구청년창업센터",
+    "서울대학교캠퍼스타운",
+    "한국섬유개발연구원",
+    "한국여성벤처협회",
+    "청주상공회의소",
+    "서울창조경제혁신센터",
+    "울산광역시동구"
+  ]
+}
