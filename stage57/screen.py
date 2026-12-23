@@ -30,6 +30,7 @@ def run(c22, c25, weights, past, old52, old53, old54, old55, new, fresh, more):
             raise ValueError("wrong history count")
         h = check(s, cache, h)
         print(expected, len(h) - expected, flush=True)
+    return h
 
 
 if __name__ == "__main__":

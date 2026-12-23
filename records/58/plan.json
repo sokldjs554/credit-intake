@@ -1,0 +1,888 @@
+{
+  "docs": {
+    "K6_1": {
+      "source": "K6",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "대출 상담 및 신청",
+      "issuer": "새마을금고",
+      "track": "금융",
+      "category": "main",
+      "kind": "application",
+      "pixels": [
+        "917951fde6bdbf5c069ec62e0d619198f3382c74b03859075fc7c30865ee9930",
+        "7899668c9cfe9c9d6cfa99ea8ff7c90b49f43cc3f03abac66f2c05ff4096f55f"
+      ],
+      "max_prior": 0.330091,
+      "terms": [],
+      "copy": {}
+    },
+    "K6_3": {
+      "source": "K6",
+      "first": 3,
+      "last": 5,
+      "pages": 3,
+      "title": "여신 개인신용정보 수집 이용 제공 동의",
+      "issuer": "새마을금고",
+      "track": "금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "ad5dee6717e951603f014e71e32ad4a0a9f18a3087aa2a6e3233631d560362cf",
+        "f35b1bf43fb359b2ecc5c37d7ccbad5137c37f83caed58d10f330ecf267765fb",
+        "48f0ddb73426c448d79f32ea1e8594064303a67a0b1b81c9dee48fe47b675f2d"
+      ],
+      "max_prior": 0.44992,
+      "terms": [],
+      "copy": {}
+    },
+    "K6_6": {
+      "source": "K6",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "상품별 여신정보 동의",
+      "issuer": "새마을금고",
+      "track": "금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "7c822d09f9cec542838d6aea00e167bf1058d9dce32a2ca448d896baf4060c60"
+      ],
+      "max_prior": 0.599626,
+      "terms": [],
+      "copy": {}
+    },
+    "K6_7": {
+      "source": "K6",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "여신 개인신용정보 조회 동의",
+      "issuer": "새마을금고",
+      "track": "금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "48756ae3507660a8aa93c4cc8d9ba1f9c4f4ed1b8edcb52efd1396b8c5c9b2eb",
+        "d8b2cf09a6e5e538e29f84212fa6dc0e4e5da77bbb114dcba5e6831ad61517d9"
+      ],
+      "max_prior": 0.613739,
+      "terms": [],
+      "copy": {}
+    },
+    "A9_1": {
+      "source": "A9",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "재판매 수출보험 청약 및 보상한도 신청",
+      "issuer": "한국무역보험공사",
+      "track": "금융",
+      "category": "main",
+      "kind": "application",
+      "pixels": [
+        "3f4143f483f59f5e34876b3c2710edf3eef90563bac3d891a900d6fd87643729",
+        "785142e5f0062297b5285b6d2b91a10f6eada5851b44d283d344405618186c02"
+      ],
+      "max_prior": 0.39823,
+      "terms": [],
+      "copy": {}
+    },
+    "A10_1": {
+      "source": "A10",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "포괄보험 청약",
+      "issuer": "한국무역보험공사",
+      "track": "금융",
+      "category": "underwriting",
+      "kind": "other",
+      "pixels": [
+        "0f8ddf7e27b369bc10265f020cf1969ad7e03ed7cb16d38ef45b7d4576ad6f2d",
+        "e385e323fcfdf5707755b12993b32e164174db444d253da533b9b3727f101993",
+        "4b6fa5353ea3e2742a04fb8065123d8d2e17116851a4261b51f1877a734b57e8",
+        "217dfef2ed6d124a6f7dc9082c7f347712efac7a7f72f50621965da1c84889b2"
+      ],
+      "max_prior": 0.519976,
+      "terms": [],
+      "copy": {}
+    },
+    "A11_1": {
+      "source": "A11",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "중계무역 수출보험 청약 및 보상한도 신청",
+      "issuer": "한국무역보험공사",
+      "track": "금융",
+      "category": "main",
+      "kind": "application",
+      "pixels": [
+        "1c005060cb1a74a501aeba7eb6a428e74854d60f554527b0752134d93c6af6e0",
+        "db6fdf518063b353d0e98de389164e233cf8ee183cb9fdb3dc427132b0680221"
+      ],
+      "max_prior": 0.608052,
+      "terms": [],
+      "copy": {}
+    },
+    "D2_1": {
+      "source": "D2",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "포괄보험 수출통지",
+      "issuer": "한국무역보험공사",
+      "track": "금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "09e4f3ce16fdf11a78dbc7f6cf66ea3219fd36f041fd5b63f539ae79805ec60f",
+        "7805b9a1c67bb1e7342bd8f617a20fb33ea1edcfa6b32b95a94061b77f003fcb"
+      ],
+      "max_prior": 0.667682,
+      "terms": [],
+      "copy": {}
+    },
+    "K14_7": {
+      "source": "K14",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "중소기업운전자금 융자 신청",
+      "issuer": "칠곡군",
+      "track": "정책금융",
+      "category": "reverse",
+      "kind": "application",
+      "pixels": [
+        "f31e713303c776e8d83e827c7f799bb88cf2aa7146c187e8bd3101704ed87573",
+        "1f33911bc42f3d3f245f9fe8e38ce8c552cf2056b86b2db946b8d4e8219e3bf0"
+      ],
+      "max_prior": 0.437672,
+      "terms": [],
+      "copy": {}
+    },
+    "K14_9": {
+      "source": "K14",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "칠곡군",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "6e635e38c233a6a388773514612d5381e958ed3fe6c87d0a486a0ea30ca6a0d6"
+      ],
+      "max_prior": 0.363543,
+      "terms": [],
+      "copy": {}
+    },
+    "K14_10": {
+      "source": "K14",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "기업정보 동의",
+      "issuer": "칠곡군",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "b624644d55278736ad2cc6a214f87c3fd979925f9aa139630125cecb472a5b8e"
+      ],
+      "max_prior": 0.495498,
+      "terms": [],
+      "copy": {}
+    },
+    "K14_11": {
+      "source": "K14",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "대출상담 확인",
+      "issuer": "칠곡군",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "453cbce71cef261b31d319c72880496328670e0636a1e5d26b032342155170d8"
+      ],
+      "max_prior": 0.237964,
+      "terms": [],
+      "copy": {}
+    },
+    "K16_10": {
+      "source": "K16",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "중소기업발전자금 지원 신청",
+      "issuer": "여수시",
+      "track": "정책금융",
+      "category": "reverse",
+      "kind": "application",
+      "pixels": [
+        "bc0ecbba14b361e843062cc76c890d8a3aac36cb0eef32c24ae254d782d936a3",
+        "5fc5232b1d4ca485c36d1d1dcd084829cc150024b478a13fd3b7ff82c9bb24af"
+      ],
+      "max_prior": 0.473374,
+      "terms": [],
+      "copy": {}
+    },
+    "K16_12": {
+      "source": "K16",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "여수시",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "67c72796f903c28940a3132992a0be39dea654ad118939b3a41bc84a5bd3b53c"
+      ],
+      "max_prior": 0.265183,
+      "terms": [],
+      "copy": {}
+    },
+    "K16_13": {
+      "source": "K16",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "기업정보 동의",
+      "issuer": "여수시",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "cf7958ee66630aca159e2a579c97b590753adf46e3a847794e490c939528088f"
+      ],
+      "max_prior": 0.373836,
+      "terms": [],
+      "copy": {}
+    },
+    "K16_14": {
+      "source": "K16",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "발전자금 변경 신청",
+      "issuer": "여수시",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "6cc77daad648534d9cac0d4d4ad5b09dfac400f5cd4ba894659dcd990e6e83f0"
+      ],
+      "max_prior": 0.34829,
+      "terms": [],
+      "copy": {}
+    },
+    "K17_7": {
+      "source": "K17",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "상생협력기금 융자 신청",
+      "issuer": "경주시",
+      "track": "정책금융",
+      "category": "reverse",
+      "kind": "application",
+      "pixels": [
+        "2c74e74e2e87f124c8db126e79c19db20395580d834ecfd3cc724b2c29b00a8d",
+        "46a93284129dc71f1d438d5f58cb19f4ae4dd1326e72bdbbb08023159a45270a"
+      ],
+      "max_prior": 0.468876,
+      "terms": [],
+      "copy": {}
+    },
+    "K17_9": {
+      "source": "K17",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "경주시",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "96649704a20458744fd8cc38e9b935ff445987a37cb2016e416a21237ae71cce"
+      ],
+      "max_prior": 0.380087,
+      "terms": [],
+      "copy": {}
+    },
+    "K17_10": {
+      "source": "K17",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "기업정보 동의",
+      "issuer": "경주시",
+      "track": "정책금융",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "100fca396f45e04787929131e34fa1c9347d62f1558cbb363070ead188c63db5"
+      ],
+      "max_prior": 0.351409,
+      "terms": [],
+      "copy": {}
+    },
+    "D7_2": {
+      "source": "D7",
+      "first": 2,
+      "last": 4,
+      "pages": 3,
+      "title": "재난적의료비 지급 신청",
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "category": "main",
+      "kind": "application",
+      "pixels": [
+        "511b9374ce509cb1b7cb4675c172613bc2c0df023c08a855fbee58067554e3be",
+        "fbbc755ea4ef358955c196eb1a0ec71ef354b6b6f60921268ded51d3c5eb1aa8",
+        "1c65cc38be8de9733468bc82113b5040a4fdeedc063fdc2c30b1b6bcc0aa746f"
+      ],
+      "max_prior": 0.481655,
+      "terms": [],
+      "copy": {}
+    },
+    "D7_5": {
+      "source": "D7",
+      "first": 5,
+      "last": 7,
+      "pages": 3,
+      "title": "개인정보 동의",
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "57b41103f797b6946623b9c192c9a9329face636a6c35fa15e93c39a689af014",
+        "eef4262e2f545925217b9e8c41c9a0b7642138ba03fae60841a90d254f1401b7",
+        "79cd390845d18630c48ea2d4251bf0f3a9d9242ed00e85611f634fb56f4ca15c"
+      ],
+      "max_prior": 0.415642,
+      "terms": [],
+      "copy": {}
+    },
+    "D7_8": {
+      "source": "D7",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "타의료비 지원금 신고",
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "9519bf6e2fec18f1ff962981e1cd7c8fff8f5f42a992fdfba0aaab457ff3c546"
+      ],
+      "max_prior": 0.37219,
+      "terms": [],
+      "copy": {}
+    },
+    "D7_9": {
+      "source": "D7",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "위임",
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "7e79947e53d2c6f058d7741138038eca7adc3b6f1884c1bfd2978f8aabc2769a"
+      ],
+      "max_prior": 0.453597,
+      "terms": [],
+      "copy": {}
+    },
+    "D14_2": {
+      "source": "D14",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "의료기관 직접지급 및 지원대상 확인 신청",
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "category": "reverse",
+      "kind": "application",
+      "pixels": [
+        "13cfe480485752b9b47d4b054cb9c9219472b6368a582ef417bfd5dbbb29bd8e",
+        "f39a4941fd15b1b682f5a83127ec1745f06fca2f0aeeb7dc656631b081b791a3"
+      ],
+      "max_prior": 0.489046,
+      "terms": [],
+      "copy": {}
+    },
+    "K24_2": {
+      "source": "K24",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "소아암 환자 의료비 등록 신청",
+      "issuer": "김포시 보건소",
+      "track": "공적급여",
+      "category": "reverse",
+      "kind": "application",
+      "pixels": [
+        "ec7abdaa8ca296c380631dd91b4ab226d8332c15bf85bceae367e8068ee1b719",
+        "e94b0dedc35cef3fc9e0303e7b2c5b107a65050bcbcf4afeb9b5ef26fcd46286"
+      ],
+      "max_prior": 0.42924,
+      "terms": [],
+      "copy": {}
+    },
+    "K24_6": {
+      "source": "K24",
+      "first": 6,
+      "last": 7,
+      "pages": 2,
+      "title": "금융정보 제공 동의",
+      "issuer": "김포시 보건소",
+      "track": "공적급여",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "30ae98fac6f07e6d9c9d1b7f0b6d3c4468777819e01684ac34a03be6cf061ce4",
+        "adc6f4c97861aa0cbd4e26ea31323975480f24fe85fd5150aee16f818efef813"
+      ],
+      "max_prior": 0.414452,
+      "terms": [],
+      "copy": {}
+    },
+    "K24_8": {
+      "source": "K24",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "개인정보 동의",
+      "issuer": "김포시 보건소",
+      "track": "공적급여",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "688e28e15f3aed3a60cdf05bfabf0aa78f1ddd66e73504bd3dca778fd7a21af7",
+        "928be38c7538aa7743d0617f084b7d7e526f2f8ab8f352c27e8cd3e79ebaf62e"
+      ],
+      "max_prior": 0.428882,
+      "terms": [],
+      "copy": {}
+    },
+    "J15_1": {
+      "source": "J15",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "개인 인증서 발급 차단 신청",
+      "issuer": "한국전자인증",
+      "track": "인증",
+      "category": "bundle",
+      "kind": "other",
+      "pixels": [
+        "59b886786039eaf4046fbfb81bfa52de26e3e1f5dbe8a1475db46d23e0840e16",
+        "40d5334319721efa2e4950cdd31622a63dc6003a3db02bffdc64b6cef4ab3a96",
+        "39d58b4ea9455771adfad3223f1cfbc1d90937192bb330153870000277fbf16f"
+      ],
+      "max_prior": 0.420611,
+      "terms": [
+        3
+      ],
+      "copy": {}
+    },
+    "J17_1": {
+      "source": "J17",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "사업자 인증서 발급 차단 신청",
+      "issuer": "한국전자인증",
+      "track": "인증",
+      "category": "bundle",
+      "kind": "other",
+      "pixels": [
+        "d159a3923d5b942ab7ad666a138af5ad9fdcbfbe07b2edebe9653dd10d021c0f",
+        "1148601a3187dfdebafa5d9fc1b76b98cd44d787629ac86a4b2de7dc31e6e52a",
+        "a0ffb0f75e8c92347d0406e69aa1b142ee5103bd64d7e56f95df27422b15231c",
+        "f1965b84ce8dbc139268a5e42fff8add57affaa2fa0b7d30af4fb882bba557b1",
+        "f4b382957ed0273097fff71058c43a24f15b476a8b2a8a2a65a58c0a482d159d"
+      ],
+      "max_prior": 0.49787,
+      "terms": [
+        2
+      ],
+      "copy": {}
+    },
+    "J20_1": {
+      "source": "J20",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "미성년자 인증서 재발급 신청",
+      "issuer": "한국전자인증",
+      "track": "인증",
+      "category": "bundle",
+      "kind": "other",
+      "pixels": [
+        "449e91fc9bba0e12299670d0c1df1e0f6dd46527dbd33e74acd85e8b508ac795",
+        "9ecf1838841c0f49e6f36ea5a8e1a0135306f6f24d72a27cf292dc60c612c8c6",
+        "b7b3f4a5c8974b25df7548b72748b989466e84cf65c587dba292352ae8425aaa",
+        "88cc92139bd781d16bce4538bd6e25ebcd890613241d31a3fcc915471d587ac8"
+      ],
+      "max_prior": 0.438336,
+      "terms": [
+        4
+      ],
+      "copy": {}
+    },
+    "L28_1": {
+      "source": "L28",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "개인사업자 신용대출 이동 신청",
+      "issuer": "신한은행",
+      "track": "기존",
+      "category": "bundle",
+      "kind": "other",
+      "pixels": [
+        "3bb725d12a4a96ff6cce6261c19817d1d13087ff6accd5ae410417e32e5c1678",
+        "426e7025770ed9f6eed57dc67525e27ec0b860e75cc37311313b771c406b87cf",
+        "725db7552b6a077c6ca9cfccd29a40569e849129e8ac66f64a335ae041a9818c"
+      ],
+      "max_prior": 0.799514,
+      "terms": [
+        3
+      ],
+      "copy": {
+        "2": 1
+      }
+    },
+    "C75_1": {
+      "source": "C75",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "퇴직연금 가입자 변경 신청",
+      "issuer": "신한은행",
+      "track": "기존",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "99633993550fa27d759a23e409b4211e504118fbdd84cb642927ff5971cfb4e6"
+      ],
+      "max_prior": 0.270446,
+      "terms": [],
+      "copy": {}
+    },
+    "C51_1": {
+      "source": "C51",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "디딤돌 대출 약정",
+      "issuer": "신한은행",
+      "track": "기존",
+      "category": "other",
+      "kind": "other",
+      "pixels": [
+        "d8f10ff1a150aeda65ffb016753d5530e1496d71db0a5f367ff30518b385674a",
+        "05ae4a23d8813799db293e647a01a1e85d86ffd6cbeaeb8e76c5e49f9afa0322",
+        "62d3d4126bbcea6995261d512ba2973e3cefd647a50e9b42b02b4bcb7ec16685",
+        "415b5f27c06bfdea3c90c352c8a8a157ab7ddfb4058d27f15ee00ae6a6aae151",
+        "72ccbecc384fee623c05b732f745047db37ec689e51c86d200f5e1a5d0db12d1",
+        "74cceb63d721820a3f4b29de1b61aabd96224d55cdd5a257c1c0c3a3b1f840f0"
+      ],
+      "max_prior": 0.780341,
+      "terms": [],
+      "copy": {
+        "4": 1
+      }
+    },
+    "G16_1": {
+      "source": "G16",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "머니그램 해외송금 신청",
+      "issuer": "우리은행",
+      "track": "기존",
+      "category": "bundle",
+      "kind": "other",
+      "pixels": [
+        "58a63bc865cd2c45d116ad1d0dbe3fce4763165586427652e3ca32eb1268e14d",
+        "da0dd6ba56564889ad6424d72c2733aa5073431aea298a52032757491c9ef83f",
+        "9954b832555b6b9dabe5e0e5253bc2a6c8bb88599047cc82da3a5fbfbe68c483"
+      ],
+      "max_prior": 0.58654,
+      "terms": [
+        2
+      ],
+      "copy": {}
+    },
+    "L1_1": {
+      "source": "L1",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "해외송금 수취계좌 서비스 약관",
+      "issuer": "우리은행",
+      "track": "기존",
+      "category": "terms",
+      "kind": "terms",
+      "pixels": [
+        "3b466b310223e4333d01cdeda3e034d21a3e59ae661f02ed01d1766b8c92970c",
+        "1008e4fd87660afbfe9f2d9dd4d0f33eb038ce402d97164fae9d633edbbf50d2",
+        "8ba21003ddf68c9745b430719991f106df7d2eb6f35d80a225939d2371e87019"
+      ],
+      "max_prior": 0.413907,
+      "terms": [],
+      "copy": {}
+    },
+    "G0_1": {
+      "source": "G0",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "입출금예금 약관",
+      "issuer": "우체국예금",
+      "track": "기존",
+      "category": "terms",
+      "kind": "terms",
+      "pixels": [
+        "31806116c6acb5574286925947b12770daef307701f6882c935dbe457ac52600",
+        "730b97eddc220136917337d1454aff16447872f7c6eeb29e2dc544e93cade162"
+      ],
+      "max_prior": 0.412326,
+      "terms": [],
+      "copy": {}
+    },
+    "G1_1": {
+      "source": "G1",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "e-Postbank 예금 특약",
+      "issuer": "우체국예금",
+      "track": "기존",
+      "category": "terms",
+      "kind": "terms",
+      "pixels": [
+        "fa38f9c8fe330bc81a992312b6e2ef572979a05d98a629fa9fdbae1a23f9f404",
+        "b34bfe991f673d17a365de9f1e8615bdba60e676d108109159263ea4f1fe27c6",
+        "5dd3a52a68ebc281ebd62d0f2657e26929e0adcee92ed95b7904ab741be94fac"
+      ],
+      "max_prior": 0.466042,
+      "terms": [],
+      "copy": {}
+    },
+    "G3_1": {
+      "source": "G3",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "재형저축 특약",
+      "issuer": "우체국예금",
+      "track": "기존",
+      "category": "terms",
+      "kind": "terms",
+      "pixels": [
+        "c60d8fcfb1489b324159b05ef21eb70a86f974a3e74ab95a1c1b1c77c562b210",
+        "b444ffba0d9c080795066ad98776ab66dc0444f66d305e0fc40fe3286971c91c",
+        "5b52da7457f9aa7298ae24eebfa1465328f92762e479ae212cee26c3e667b2be"
+      ],
+      "max_prior": 0.569612,
+      "terms": [],
+      "copy": {}
+    }
+  },
+  "packets": [
+    [
+      "K6_1",
+      "K6_3",
+      "K6_6",
+      "K6_7"
+    ],
+    [
+      "A9_1",
+      "A10_1",
+      "A11_1",
+      "D2_1"
+    ],
+    [
+      "K14_7",
+      "K14_9",
+      "K14_10",
+      "K14_11"
+    ],
+    [
+      "K16_10",
+      "K16_12",
+      "K16_13",
+      "K16_14"
+    ],
+    [
+      "K17_7",
+      "K17_9",
+      "K17_10"
+    ],
+    [
+      "D7_2",
+      "D7_5",
+      "D7_8",
+      "D7_9",
+      "D14_2"
+    ],
+    [
+      "K24_2",
+      "K24_6",
+      "K24_8"
+    ],
+    [
+      "J15_1",
+      "J17_1",
+      "J20_1"
+    ],
+    [
+      "L28_1",
+      "C75_1",
+      "C51_1"
+    ],
+    [
+      "G16_1",
+      "L1_1"
+    ],
+    [
+      "G0_1",
+      "G1_1",
+      "G3_1"
+    ]
+  ],
+  "sources": {
+    "K6": {
+      "url": "https://dlcon-apt.co.kr/danji/91XAW4/static/media/91XAW4_notice_250228_02.59ac8f61.pdf",
+      "sha256": "34b01c51260fcad600a963f2b3e95b8aeae5ac867e781c8c7f229a317d9cd259"
+    },
+    "A9": {
+      "url": "https://ksure.or.kr/webDownFile.do?dn=621.pdf&fn=%EB%8B%A8%EA%B8%B0%EC%88%98%EC%B6%9C%EB%B3%B4%ED%97%98(%EC%84%A0%EC%A0%81%ED%9B%84%EA%B0%9C%EB%B3%84)_%EC%B2%AD%EC%95%BD%EC%84%9C(%EC%9E%AC%ED%8C%90%EB%A7%A4).pdf",
+      "sha256": "748c4946a0effee9c571ac4bdd684394073f2eaefdc7a3539bb28679bf444a44"
+    },
+    "A10": {
+      "url": "https://ksure.or.kr/webDownFile.do?dn=622.pdf&fn=%ED%8F%AC%EA%B4%84%EB%B3%B4%ED%97%98%ED%8A%B9%EC%95%BD_%EA%B0%80%EC%9E%85%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "ff1388c0a81dbb3944a6bb88df64d96e6ee0a5458b7359a12d33df4728cc8b66"
+    },
+    "A11": {
+      "url": "https://ksure.or.kr/webDownFile.do?dn=110.pdf&fn=%EB%8B%A8%EA%B8%B0%EC%88%98%EC%B6%9C%EB%B3%B4%ED%97%98(%EC%84%A0%EC%A0%81%ED%9B%84%EA%B0%9C%EB%B3%84)_%EC%B2%AD%EC%95%BD%EC%84%9C(%EC%A4%91%EA%B3%84%EB%AC%B4%EC%97%AD).pdf",
+      "sha256": "fad92176c9e899a25d2197f95791b60733135beb25f6bfde5f4d0538e63d2095"
+    },
+    "D2": {
+      "url": "https://ksure.or.kr/webDownFile.do?dn=632.pdf&fn=%EC%88%98%EC%B6%9C%ED%86%B5%EC%A7%80%EC%84%9C(%ED%8F%AC%EA%B4%84).pdf",
+      "sha256": "cda36c65d750c0965bca4a1f168824e23873f9e39ad4309e18937f3b9284bb26"
+    },
+    "K14": {
+      "url": "https://chilgokcci.korcham.net/file/dext5uploaddata/2026/2026%EB%85%84%EB%8F%84%20%EC%B6%94%EC%84%9D%EB%8C%80%EB%B9%84%20%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%20%EC%9A%B4%EC%A0%84%EC%9E%90%EA%B8%88%20%EC%A7%80%EC%9B%90%20%EA%B3%84%ED%9A%8D.pdf",
+      "sha256": "ff8652cbe353d3ad226fd4b094fcc7e81b053f61b77f3182bec855660c083749"
+    },
+    "K16": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/13da01d7-7386-4b73-a572-87f463670bbc-2026.pdf",
+      "sha256": "459e27d6eeba2c4dd1571e57fd17ae4aa0c515d7a45a652930927d351291aaaa"
+    },
+    "K17": {
+      "url": "https://gyeongju.go.kr/design/downfiles/area/plan_gj_03.pdf",
+      "sha256": "1872cdddf1d765511b4a0a445ea9595aa5b10e1c31afd236f35fc3e23df4683e"
+    },
+    "D7": {
+      "url": "https://www.nhis.or.kr/static/html/wbma/c/wbhada14400_1.pdf",
+      "sha256": "213ba233601707f4aec2b68e2ac8e3d46b491e10897c90f7a30af510377cec87"
+    },
+    "D14": {
+      "url": "https://www.nhis.or.kr/static/html/wbma/c/wbhada14400_2.pdf",
+      "sha256": "8c749d4de6953d5d53ca05ca436fcf4a9916744a168acc71a4dd67f573ec4632"
+    },
+    "K24": {
+      "url": "https://m1.gimpo.go.kr/site/health/down/cts8057_file01_221128.pdf",
+      "sha256": "ebbc6753cfdae8919b5fc947f3040e440b8361eaf8eee841b3a816831f98be08"
+    },
+    "J15": {
+      "url": "https://crosscert.com/download/crosscert_ca_individual_disuse/crosscert_ca_individual_disuse.pdf",
+      "sha256": "a97e0a2310952e3cef7701f6532441cf9ce30645e00e5f103cf15e0c115d4daa"
+    },
+    "J17": {
+      "url": "https://crosscert.com/download/crosscert_ca_corp_disuse/crosscert_ca_corp_disuse.pdf",
+      "sha256": "dce76fef1d41bb78e459834ec3ccbef481689cc8bac3ae7ab22e1b288c86befe"
+    },
+    "J20": {
+      "url": "https://crosscert.com/download/crosscert_infant_re/crosscert_infant_re.pdf",
+      "sha256": "e2dd6b69f1effbc11d343502877446929421e61a0189283a59245c8a47f45f32"
+    },
+    "L28": {
+      "url": "https://img.shinhan.com/sbank2016/form/20251218000000440002WF00001000000001.PDF?1772032948937",
+      "sha256": "24ce8957c1c335f4c21f5cabb5644139797af2650d5630fa45ab9feda1d91d6d"
+    },
+    "C75": {
+      "url": "https://img.shinhan.com/sbank2016/form/20150413581700010005WF00003000000006.PDF?1724944883617",
+      "sha256": "87c992389542584e5a184ce8000fdb1196932ebc4e9932ced54585a18bfc27c5"
+    },
+    "C51": {
+      "url": "https://img.shinhan.com/sbank2016/yak/20211105000000190025LC00003000000169.PDF?1792336811570=",
+      "sha256": "e2ee95ccd04a5f19ffe6d2bdae4cf9204495d3db0e23fc1a86c5d2cd62120c97"
+    },
+    "G16": {
+      "url": "https://spot.wooribank.com/pot/jcc?withyou=FXFCR0017&__ID=c007279&sdiv=SD_POT&fileName=mgeasysend_20171025.pdf&returnFileName=MoneyGram%EA%B0%84%ED%8E%B8%ED%95%B4%EC%99%B8%EC%86%A1%EA%B8%88%EC%9D%B4%EC%9A%A9%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf&filePath=/",
+      "sha256": "c6326516257ecc01f082ac3683cc66192c35c1681f0a6038d1324a1e7578a478"
+    },
+    "L1": {
+      "url": "https://spot.wooribank.com/pot/pib/dream/termsGuide/download.jsp?PLM_BIZ_DSCD=03&PLM_ANX_SAVE_FILE_NM=PLM_P030000080_DF003_20200909094742000441.pdf&PLM_PDCD=P030000080&PLM_PAPS_CD=DF003&PLM_BIZ_DSCD=03&VIEW_SUM=9&VIEW_SUM=9&PLM_ATFL_NM=%EC%83%81%ED%92%88%EC%95%BD%EA%B4%80_%ED%95%B4%EC%99%B8%EC%86%A1%EA%B8%88%20%EC%88%98%EC%B7%A8%EA%B3%84%EC%A2%8C%20%20%EC%82%AC%EC%A0%84%EB%93%B1%EB%A1%9D%20%EC%84%9C%EB%B9%84%EC%8A%A4",
+      "sha256": "5cb051d0dbae4492176472094f986830e2e88224f4485775e52558b2b8b7abc9"
+    },
+    "G0": {
+      "url": "https://epostbank.go.kr/cms/docimg/i-board/terms/2026/02/%EC%9E%85%EC%B6%9C%EA%B8%88%EC%9D%B4_%EC%9E%90%EC%9C%A0%EB%A1%9C%EC%9A%B4_%EC%98%88%EA%B8%88_%EC%95%BD%EA%B4%80_240828.pdf",
+      "sha256": "a369f151b6c71bc69572ef18c4d00c525d54dc0969198946a7548e014ca5e755"
+    },
+    "G1": {
+      "url": "https://epostbank.go.kr/cms/docimg/i-board/terms/2025/05/e-postbank_%EC%98%88%EA%B8%88_%ED%8A%B9%EC%95%BD(%EC%95%88).pdf",
+      "sha256": "ac1be5318b8a08a494078adb7270d867a81ae67d51561b13b0f39fcaf8ccee5c"
+    },
+    "G3": {
+      "url": "https://epostbank.go.kr/cms/docimg/i-board/terms/2022/12/%EC%9A%B0%EC%B2%B4%EA%B5%AD_%EC%9E%AC%ED%98%95%EC%A0%80%EC%B6%95_%ED%8A%B9%EC%95%BD.pdf",
+      "sha256": "ae2fa34cef71273ca3a06d703835b64af566600bb41990b36c6fa758e3b88c1f"
+    }
+  },
+  "issuers": [
+    "새마을금고",
+    "한국무역보험공사",
+    "칠곡군",
+    "여수시",
+    "경주시",
+    "국민건강보험공단",
+    "김포시 보건소",
+    "한국전자인증",
+    "신한은행",
+    "우리은행",
+    "우체국예금"
+  ],
+  "tracks": [
+    "금융",
+    "금융",
+    "정책금융",
+    "정책금융",
+    "정책금융",
+    "공적급여",
+    "공적급여",
+    "인증",
+    "기존",
+    "기존",
+    "기존"
+  ]
+}

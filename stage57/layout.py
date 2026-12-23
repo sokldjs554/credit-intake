@@ -19,8 +19,8 @@ class Layout:
     first: str
 
 
-def layout(page, im):
-    base = describe(im, page.get_text(sort=True))
+def layout(page, im, text=None):
+    base = describe(im, page.get_text(sort=True) if text is None else text)
     w, h = page.rect.width, page.rect.height
     hist = [Counter() for _ in range(6)]
     positions = []
