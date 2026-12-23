@@ -13,18 +13,25 @@ from stage68.review import queue
 CONFIG=json.loads((R.parent/'67/policy.json').read_bytes())
 
 
-def proposals(r):
+def proposals(r,follow=False):
     z=r['z']
     w=[b if uncertain(a,h) else a for a,b,h in zip(z,r['order'],r['h'],strict=True)]
     old=previous(dict(r,w=w),CONFIG)
     new=decide(r)
+    initial={}
+    if follow:
+        from stage68b.policy import decide as confirm
+        if new!=r['initial']:
+            raise ValueError('68A policy drift')
+        initial['initial']=new
+        new=confirm(r)
     if old!=r['previous'] or new!=r['candidate']:
         raise ValueError('policy drift')
     for e in old+new+r['legacy']:
         if e['decision']!=(None if e['review'] else e['split']):
             raise ValueError('review bypass')
     return dict(legacy=r['legacy'],raw=[dict(split=int(v>=0),review=False) for v in z],
-                prior=old,candidate=new)
+                prior=old,candidate=new,**initial)
 
 
 def budget(stream):
@@ -45,7 +52,7 @@ def flip(raw,e,y):
     return 'lost' if raw==y else 'fixed'
 
 
-def analyze(stream,plans):
+def analyze(stream,plans,follow=False):
     matching=budget(stream)
     stats=defaultdict(Counter)
     base={}
@@ -60,7 +67,7 @@ def analyze(stream,plans):
             raise ValueError('unexpected development label')
         if v in ('jpeg','low','skew') and r['ocr']!=len(truth)+1:
             raise ValueError('text layer in scan')
-        methods=proposals(r)
+        methods=proposals(r,follow)
         if v=='original':
             base[i]=methods.copy()
         if v=='repeat' and base[i]!=methods:
@@ -82,10 +89,14 @@ def analyze(stream,plans):
         for d in spans:
             docs.append(dict(group=v,packet=i,issuer=issuer,key=d['key'],title=d['title'],
                              pages=d['pages'],multi_app=int(d['pages']>1 and d['kind']=='application'),
-                             **{k:int(d['key'] not in failures[k]) for k in ('raw','legacy','prior','candidate')}))
+                             **{k:int(d['key'] not in failures[k]) for k in ('raw','legacy','prior','candidate','initial') if k in methods}))
         for j,(y,e,f) in enumerate(zip(truth,r['previous'],r['candidate'],strict=True)):
             raw=f['raw']
-            edges.append(dict(group=v,packet=i,issuer=issuer,right=j+2,truth=y,raw=raw,
+            initial={}
+            if follow:
+                a=r['initial'][j]
+                initial=dict(initial=a['split'],initial_review=int(a['review']))
+            edges.append(dict(group=v,packet=i,issuer=issuer,right=j+2,truth=y,raw=raw,**initial,
                               legacy=r['legacy'][j]['split'],legacy_review=int(r['legacy'][j]['review']),
                               prior=e['split'],prior_review=int(e['review']),prior_flip=flip(raw,e,y),
                               prior_reason=e['reason'],candidate=f['split'],review=int(f['review']),
