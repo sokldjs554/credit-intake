@@ -1,0 +1,133 @@
+[
+  {
+    "variant": "original",
+    "packet": 11,
+    "right": 3,
+    "fixed": false,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "ambiguous_heading",
+      "cue_disagreement",
+      "risk"
+    ]
+  },
+  {
+    "variant": "original",
+    "packet": 14,
+    "right": 11,
+    "fixed": true,
+    "review": true,
+    "reason": "standalone_heading",
+    "flags": [
+      "suppressed_heading",
+      "cue_disagreement",
+      "probability_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "original",
+    "packet": 17,
+    "right": 3,
+    "fixed": false,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "ambiguous_heading",
+      "cue_disagreement",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 6,
+    "right": 2,
+    "fixed": false,
+    "review": true,
+    "reason": "sparse_long",
+    "flags": [
+      "suppressed_heading",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 7,
+    "right": 2,
+    "fixed": false,
+    "review": false,
+    "reason": "model",
+    "flags": []
+  },
+  {
+    "variant": "jpeg",
+    "packet": 8,
+    "right": 9,
+    "fixed": true,
+    "review": true,
+    "reason": "model",
+    "flags": [
+      "cue_disagreement",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 11,
+    "right": 3,
+    "fixed": false,
+    "review": false,
+    "reason": "unnumbered",
+    "flags": []
+  },
+  {
+    "variant": "jpeg",
+    "packet": 13,
+    "right": 4,
+    "fixed": false,
+    "review": true,
+    "reason": "model",
+    "flags": [
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 14,
+    "right": 11,
+    "fixed": true,
+    "review": true,
+    "reason": "standalone_heading",
+    "flags": [
+      "suppressed_heading",
+      "cue_disagreement",
+      "probability_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 15,
+    "right": 3,
+    "fixed": false,
+    "review": true,
+    "reason": "model",
+    "flags": [
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 16,
+    "right": 3,
+    "fixed": false,
+    "review": true,
+    "reason": "model",
+    "flags": [
+      "risk"
+    ]
+  }
+]
