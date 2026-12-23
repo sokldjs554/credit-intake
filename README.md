@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 64단계 · 한 쪽짜리에서 7부를 더 맞히고 다쪽에서 3부를 잃었다
+
+[결과와 한계](docs/domestic64.md) · [검산과 재학습](docs/replay64.md) · [사전 기준](records/64/protocol.md) · [기관별 변화](records/64/slices.csv) · [학습 코드](stage64/train.py)
+
+공개 서식 369부로 경계 모델 7개를 학습했다. 별도 10개 기관 원본에서 63 연구판과 비교해 정확 복원 28→32/49부, 다쪽 5→2/10부, 미표시 오류 0→6곳이었다. 처리 중앙값은 738.638→142.049ms였다. 자동 등록과 기준 경로 교체는 하지 않았다. 저장 기록은 `python3 -B -S check64.py`로 검산한다.
+
 ## 63단계 · 본문에 반복되는 계약명과 연속 동의서
 
 [결과와 한계](docs/domestic63.md) · [재현](docs/replay63.md) · [평가 기준](records/63/protocol.md) · [문서별 결과](records/63/documents.csv) · [검수 목록](records/63/review.csv)
