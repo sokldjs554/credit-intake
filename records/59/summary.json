@@ -1,0 +1,5901 @@
+{
+  "passes": true,
+  "groups": {
+    "dev_original": {
+      "before": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 23,
+        "multi": 9,
+        "multi_exact": 6,
+        "multi_uncut": 9,
+        "tp": 19,
+        "fp": 2,
+        "fn": 8,
+        "exact_packet": 6,
+        "review": 34,
+        "found": 6,
+        "edges": 73,
+        "silent": 4,
+        "all_review": 1,
+        "review_no_split": 13,
+        "multi_doc": 26,
+        "multi_hit": 17,
+        "attached": 5,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1
+      },
+      "after": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 34,
+        "multi": 9,
+        "multi_exact": 9,
+        "multi_uncut": 9,
+        "tp": 26,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 9,
+        "review": 39,
+        "found": 3,
+        "edges": 73,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 11,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached": 5,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1
+      }
+    },
+    "dev_original_금융": {
+      "before": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 0,
+        "edges": 16,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 7,
+        "multi_hit": 6
+      },
+      "after": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 8,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 9,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 7,
+        "multi_hit": 7
+      }
+    },
+    "dev_original_issuer_새마을금고": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 2,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 0,
+        "edges": 7,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 3,
+        "multi_hit": 3
+      }
+    },
+    "dev_original_issuer_한국무역보험공사": {
+      "before": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 6,
+        "found": 0,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 4,
+        "multi_hit": 4
+      },
+      "after": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 6,
+        "found": 0,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 4,
+        "multi_hit": 4
+      }
+    },
+    "dev_original_정책금융": {
+      "before": {
+        "pages": 14,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 7,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 2,
+        "review": 6,
+        "found": 0,
+        "edges": 11,
+        "silent": 3,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 14,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 11,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 3,
+        "review": 9,
+        "found": 0,
+        "edges": 11,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 3,
+        "multi_hit": 3
+      }
+    },
+    "dev_original_issuer_칠곡군": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 0,
+        "multi": 1,
+        "multi_exact": 0,
+        "multi_uncut": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 4,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      }
+    },
+    "dev_original_issuer_여수시": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "edges": 4,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "edges": 4,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 1
+      }
+    },
+    "dev_original_issuer_경주시": {
+      "before": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      }
+    },
+    "dev_original_공적급여": {
+      "before": {
+        "pages": 16,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 3,
+        "multi": 3,
+        "multi_exact": 1,
+        "multi_uncut": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 3,
+        "edges": 14,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 5,
+        "multi_doc": 6,
+        "multi_hit": 3
+      },
+      "after": {
+        "pages": 16,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 8,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 8,
+        "found": 0,
+        "edges": 14,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 6,
+        "multi_hit": 6
+      }
+    },
+    "dev_original_issuer_국민건강보험공단": {
+      "before": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 0,
+        "multi": 2,
+        "multi_exact": 0,
+        "multi_uncut": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 6,
+        "found": 3,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 5,
+        "multi_doc": 3,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 5,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 6,
+        "found": 0,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 3,
+        "multi_hit": 3
+      }
+    },
+    "dev_original_issuer_김포시 보건소": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 3,
+        "multi_hit": 3
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 3,
+        "multi_hit": 3
+      }
+    },
+    "dev_original_인증": {
+      "before": {
+        "pages": 12,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 7,
+        "found": 2,
+        "edges": 11,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 3,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 12,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 2,
+        "edges": 11,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 4,
+        "multi_doc": 3,
+        "multi_hit": 1
+      }
+    },
+    "dev_original_issuer_한국전자인증": {
+      "before": {
+        "pages": 12,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 7,
+        "found": 2,
+        "edges": 11,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 3,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 12,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 2,
+        "edges": 11,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 4,
+        "multi_doc": 3,
+        "multi_hit": 1
+      }
+    },
+    "dev_original_기존": {
+      "before": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "edges": 21,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 7,
+        "multi_hit": 5,
+        "separate": 3,
+        "merged_terms": 1
+      },
+      "after": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "edges": 21,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 7,
+        "multi_hit": 5,
+        "separate": 3,
+        "merged_terms": 1
+      }
+    },
+    "dev_original_issuer_신한은행": {
+      "before": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "attached": 1,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 10,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "attached": 1,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 9,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      }
+    },
+    "dev_original_issuer_우리은행": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "attached": 1,
+        "cut_terms": 0,
+        "separate": 1,
+        "merged_terms": 0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "attached": 1,
+        "cut_terms": 0,
+        "separate": 1,
+        "merged_terms": 0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      }
+    },
+    "dev_original_issuer_우체국예금": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "separate": 2,
+        "merged_terms": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 3,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "separate": 2,
+        "merged_terms": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 3,
+        "multi_hit": 1
+      }
+    },
+    "test_original": {
+      "before": {
+        "pages": 84,
+        "packets": 14,
+        "docs": 58,
+        "exact_docs": 21,
+        "tp": 20,
+        "fp": 2,
+        "fn": 24,
+        "exact_packet": 2,
+        "review": 32,
+        "found": 7,
+        "edges": 70,
+        "silent": 19,
+        "all_review": 4,
+        "review_no_split": 10,
+        "multi_doc": 13,
+        "multi_hit": 3,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 84,
+        "packets": 14,
+        "docs": 58,
+        "exact_docs": 32,
+        "tp": 27,
+        "fp": 2,
+        "fn": 17,
+        "exact_packet": 6,
+        "review": 44,
+        "found": 10,
+        "edges": 70,
+        "silent": 9,
+        "all_review": 8,
+        "review_no_split": 15,
+        "multi_doc": 13,
+        "multi_hit": 5,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "test_original_policy": {
+      "before": {
+        "pages": 41,
+        "packets": 8,
+        "docs": 31,
+        "exact_docs": 15,
+        "tp": 14,
+        "fp": 2,
+        "fn": 9,
+        "exact_packet": 1,
+        "review": 22,
+        "found": 6,
+        "edges": 33,
+        "silent": 5,
+        "all_review": 4,
+        "review_no_split": 6,
+        "multi_doc": 5,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 41,
+        "packets": 8,
+        "docs": 31,
+        "exact_docs": 24,
+        "tp": 20,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 4,
+        "review": 26,
+        "found": 4,
+        "edges": 33,
+        "silent": 1,
+        "all_review": 6,
+        "review_no_split": 4,
+        "multi_doc": 5,
+        "multi_hit": 3
+      }
+    },
+    "test_original_issuer_합천군": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 0,
+        "edges": 4,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "edges": 4,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_화성시": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_전북특별자치도": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_순천시": {
+      "before": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 2,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 2,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_괴산군": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_경남지방중소벤처기업청": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 2,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_한국디자인진흥원": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 6,
+        "silent": 2,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 3,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 1,
+        "edges": 6,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 3,
+        "multi_hit": 2
+      }
+    },
+    "test_original_issuer_한국광해광업공단": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      }
+    },
+    "test_original_benefits": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 2,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_파주시 보건소": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 2,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_scan": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 1,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 1,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_군산시": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 1,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 1,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_mixed": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 0,
+        "edges": 6,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_issuer_창원시": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 0,
+        "edges": 6,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_original_financial": {
+      "before": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 12,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 25,
+        "silent": 7,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 8,
+        "multi_hit": 2,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 12,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 7,
+        "exact_packet": 1,
+        "review": 10,
+        "found": 3,
+        "edges": 25,
+        "silent": 4,
+        "all_review": 1,
+        "review_no_split": 8,
+        "multi_doc": 8,
+        "multi_hit": 2,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "test_original_issuer_유니온저축은행": {
+      "before": {
+        "pages": 20,
+        "packets": 2,
+        "docs": 10,
+        "exact_docs": 0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 7,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 0,
+        "edges": 18,
+        "silent": 7,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 6,
+        "multi_hit": 0,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0
+      },
+      "after": {
+        "pages": 20,
+        "packets": 2,
+        "docs": 10,
+        "exact_docs": 0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 7,
+        "exact_packet": 0,
+        "review": 7,
+        "found": 3,
+        "edges": 18,
+        "silent": 4,
+        "all_review": 1,
+        "review_no_split": 6,
+        "multi_doc": 6,
+        "multi_hit": 0,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 0
+      }
+    },
+    "test_original_issuer_현대해상": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "test_reordered": {
+      "before": {
+        "pages": 84,
+        "packets": 14,
+        "docs": 58,
+        "exact_docs": 29,
+        "tp": 26,
+        "fp": 2,
+        "fn": 18,
+        "exact_packet": 5,
+        "review": 38,
+        "found": 7,
+        "edges": 70,
+        "silent": 13,
+        "all_review": 6,
+        "review_no_split": 10,
+        "multi_doc": 13,
+        "multi_hit": 5,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 84,
+        "packets": 14,
+        "docs": 58,
+        "exact_docs": 34,
+        "tp": 29,
+        "fp": 2,
+        "fn": 15,
+        "exact_packet": 7,
+        "review": 46,
+        "found": 10,
+        "edges": 70,
+        "silent": 7,
+        "all_review": 8,
+        "review_no_split": 15,
+        "multi_doc": 13,
+        "multi_hit": 6,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "test_reordered_policy": {
+      "before": {
+        "pages": 41,
+        "packets": 8,
+        "docs": 31,
+        "exact_docs": 21,
+        "tp": 18,
+        "fp": 2,
+        "fn": 5,
+        "exact_packet": 3,
+        "review": 25,
+        "found": 5,
+        "edges": 33,
+        "silent": 2,
+        "all_review": 5,
+        "review_no_split": 5,
+        "multi_doc": 5,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 41,
+        "packets": 8,
+        "docs": 31,
+        "exact_docs": 26,
+        "tp": 21,
+        "fp": 2,
+        "fn": 2,
+        "exact_packet": 5,
+        "review": 27,
+        "found": 4,
+        "edges": 33,
+        "silent": 0,
+        "all_review": 6,
+        "review_no_split": 4,
+        "multi_doc": 5,
+        "multi_hit": 3
+      }
+    },
+    "test_reordered_issuer_합천군": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 0,
+        "edges": 4,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "edges": 4,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_화성시": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 1,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_전북특별자치도": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 2,
+        "found": 1,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_순천시": {
+      "before": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 3,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_괴산군": {
+      "before": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 6,
+        "packets": 1,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 5,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_경남지방중소벤처기업청": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_한국디자인진흥원": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 3,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 4,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 1,
+        "edges": 6,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 3,
+        "multi_hit": 2
+      }
+    },
+    "test_reordered_issuer_한국광해광업공단": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 6,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 6,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 1,
+        "multi_hit": 1
+      }
+    },
+    "test_reordered_benefits": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_파주시 보건소": {
+      "before": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 3,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "edges": 2,
+        "silent": 0,
+        "all_review": 1,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_scan": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_군산시": {
+      "before": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 5,
+        "packets": 1,
+        "docs": 5,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "edges": 4,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_mixed": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 6,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 3,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_issuer_창원시": {
+      "before": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 6,
+        "silent": 3,
+        "all_review": 0,
+        "review_no_split": 1,
+        "multi_doc": 0,
+        "multi_hit": 0
+      },
+      "after": {
+        "pages": 7,
+        "packets": 1,
+        "docs": 7,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 3,
+        "edges": 6,
+        "silent": 1,
+        "all_review": 0,
+        "review_no_split": 3,
+        "multi_doc": 0,
+        "multi_hit": 0
+      }
+    },
+    "test_reordered_financial": {
+      "before": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 12,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 6,
+        "exact_packet": 1,
+        "review": 7,
+        "found": 1,
+        "edges": 25,
+        "silent": 5,
+        "all_review": 0,
+        "review_no_split": 4,
+        "multi_doc": 8,
+        "multi_hit": 3,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 12,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 6,
+        "exact_packet": 1,
+        "review": 11,
+        "found": 3,
+        "edges": 25,
+        "silent": 3,
+        "all_review": 1,
+        "review_no_split": 8,
+        "multi_doc": 8,
+        "multi_hit": 3,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "test_reordered_issuer_유니온저축은행": {
+      "before": {
+        "pages": 20,
+        "packets": 2,
+        "docs": 10,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 6,
+        "exact_packet": 0,
+        "review": 6,
+        "found": 1,
+        "edges": 18,
+        "silent": 5,
+        "all_review": 0,
+        "review_no_split": 4,
+        "multi_doc": 6,
+        "multi_hit": 1,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1
+      },
+      "after": {
+        "pages": 20,
+        "packets": 2,
+        "docs": 10,
+        "exact_docs": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 6,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 3,
+        "edges": 18,
+        "silent": 3,
+        "all_review": 1,
+        "review_no_split": 6,
+        "multi_doc": 6,
+        "multi_hit": 1,
+        "copies": 3,
+        "cut_copy": 0,
+        "linked": 3,
+        "copy_exact_packet_doc": 1
+      }
+    },
+    "test_reordered_issuer_현대해상": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "all_review": 0,
+        "review_no_split": 2,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    }
+  },
+  "timing": {
+    "shared_ms": {
+      "n": 28,
+      "median": 809.589,
+      "p95": 2938.53,
+      "sum": 28469.316
+    },
+    "extra_ms": {
+      "n": 28,
+      "median": 0.397,
+      "p95": 6.369,
+      "sum": 24.061
+    },
+    "total_ms": {
+      "n": 28,
+      "median": 809.878,
+      "p95": 2945.506,
+      "sum": 28493.377
+    }
+  },
+  "packets": [
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 1,
+      "issuer": "새마을금고",
+      "track": "금융",
+      "before": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 0,
+          "edges": 7,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 3,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 3,
+          "multi_hit": 3
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 2,
+      "issuer": "한국무역보험공사",
+      "track": "금융",
+      "before": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 4,
+          "multi_hit": 4
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 4,
+          "multi_hit": 4
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 3,
+      "issuer": "칠곡군",
+      "track": "정책금융",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "edges": 4,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_7",
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 4,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 4,
+      "issuer": "여수시",
+      "track": "정책금융",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "edges": 4,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "edges": 4,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 5,
+      "issuer": "경주시",
+      "track": "정책금융",
+      "before": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 6,
+      "issuer": "국민건강보험공단",
+      "track": "공적급여",
+      "before": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 3,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 5,
+          "multi_doc": 3,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_2",
+          "D7_5",
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          8,
+          9
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 5,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 3,
+          "multi_hit": 3
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 7,
+      "issuer": "김포시 보건소",
+      "track": "공적급여",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 3,
+          "multi_hit": 3
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 3,
+          "multi_hit": 3
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 8,
+      "issuer": "한국전자인증",
+      "track": "인증",
+      "before": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "edges": 11,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 3,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 8,
+          "found": 2,
+          "edges": 11,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 4,
+          "multi_doc": 3,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 9,
+      "issuer": "신한은행",
+      "track": "기존",
+      "before": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 9,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 10,
+      "issuer": "우리은행",
+      "track": "기존",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "dev",
+      "variant": "original",
+      "packet": 11,
+      "issuer": "우체국예금",
+      "track": "기존",
+      "before": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 3,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 3,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 1,
+      "issuer": "합천군",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 0,
+          "edges": 4,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "M1_7",
+          "M1_8"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 5,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "edges": 4,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 2,
+      "issuer": "화성시",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 2,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [
+          "M22_8"
+        ],
+        "extra": [
+          2,
+          3
+        ],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 2,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [
+          "M22_8"
+        ],
+        "extra": [
+          2,
+          3
+        ],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 3,
+      "issuer": "전북특별자치도",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [
+          "Q7_5",
+          "Q7_6"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 4,
+      "issuer": "순천시",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 2,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 2,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [
+          "Q31_7",
+          "Q31_8",
+          "Q31_9"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 5,
+      "issuer": "괴산군",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 6,
+          "exact_docs": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 5,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 6,
+          "exact_docs": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 5,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 6,
+      "issuer": "경남지방중소벤처기업청",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 2,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [
+          "Q35_5",
+          "Q35_6"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [
+          "Q35_5",
+          "Q35_6"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 7,
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 6,
+          "silent": 2,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 3,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            7
+          ]
+        ],
+        "failed": [
+          "S16_7",
+          "S16_9",
+          "S16_10",
+          "S16_12"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 4,
+          "found": 1,
+          "edges": 6,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 3,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "failed": [
+          "S16_9",
+          "S16_10"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 8,
+      "issuer": "한국광해광업공단",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 6,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "failed": [
+          "Q26_1",
+          "Q26_2"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 6,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "failed": [
+          "Q26_1",
+          "Q26_2"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 9,
+      "issuer": "파주시 보건소",
+      "track": "benefits",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 2,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [
+          "N5_1",
+          "N5_2"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 10,
+      "issuer": "군산시",
+      "track": "scan",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 1,
+          "edges": 4,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "N31_1",
+          "N31_2",
+          "N31_3",
+          "N31_4",
+          "N31_5"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 1,
+          "edges": 4,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "N31_1",
+          "N31_2",
+          "N31_3",
+          "N31_4",
+          "N31_5"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 11,
+      "issuer": "창원시",
+      "track": "mixed",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 0,
+          "edges": 6,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "failed": [
+          "Q9_13",
+          "Q9_14",
+          "Q9_15",
+          "Q9_16"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 2,
+          "edges": 6,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "failed": [
+          "Q9_13",
+          "Q9_14",
+          "Q9_15",
+          "Q9_16"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 12,
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "edges": 2,
+          "silent": 2,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ]
+        ],
+        "failed": [
+          "S35_1",
+          "S35_2",
+          "S35_3"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 2,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ]
+        ],
+        "failed": [
+          "S35_1",
+          "S35_2",
+          "S35_3"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 13,
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 17,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 0,
+          "copies": 3,
+          "cut_copy": 0,
+          "linked": 3,
+          "copy_exact_packet_doc": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 5,
+          "exact_packet": 0,
+          "review": 4,
+          "found": 0,
+          "edges": 16,
+          "silent": 5,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 6,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            11
+          ],
+          [
+            12,
+            17
+          ]
+        ],
+        "failed": [
+          "T6_1",
+          "T6_5",
+          "T6_7",
+          "T6_9",
+          "T6_11",
+          "T6_12",
+          "T6_14"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          7,
+          9,
+          11,
+          14
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 17,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 0,
+          "copies": 3,
+          "cut_copy": 0,
+          "linked": 3,
+          "copy_exact_packet_doc": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 5,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 1,
+          "edges": 16,
+          "silent": 4,
+          "all_review": 0,
+          "review_no_split": 4,
+          "multi_doc": 6,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            11
+          ],
+          [
+            12,
+            17
+          ]
+        ],
+        "failed": [
+          "T6_1",
+          "T6_5",
+          "T6_7",
+          "T6_9",
+          "T6_11",
+          "T6_12",
+          "T6_14"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          7,
+          9,
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "original",
+      "packet": 14,
+      "issuer": "현대해상",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2,
+          "attached_consent": 2,
+          "cut_consent": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 2,
+          "multi_hit": 2,
+          "attached_consent": 2,
+          "cut_consent": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 1,
+      "issuer": "합천군",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 3,
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 0,
+          "edges": 4,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "M1_7",
+          "M1_8"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 5,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "edges": 4,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 2,
+      "issuer": "화성시",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 2,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [
+          "M22_8"
+        ],
+        "extra": [
+          4,
+          5
+        ],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 2,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 1,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [
+          "M22_8"
+        ],
+        "extra": [
+          4,
+          5
+        ],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 3,
+      "issuer": "전북특별자치도",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "failed": [
+          "Q7_7",
+          "Q7_5"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "failed": [
+          "Q7_7",
+          "Q7_5"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 4,
+      "issuer": "순천시",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 1,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [
+          "Q31_8",
+          "Q31_9"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 3,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 5,
+      "issuer": "괴산군",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 6,
+          "exact_docs": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 5,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 6,
+          "exact_docs": 6,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 5,
+          "found": 0,
+          "edges": 5,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 6,
+      "issuer": "경남지방중소벤처기업청",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 7,
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 1,
+          "edges": 6,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 3,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "failed": [
+          "S16_9",
+          "S16_10",
+          "S16_12"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          4
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 4,
+          "found": 1,
+          "edges": 6,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 3,
+          "multi_hit": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "failed": [
+          "S16_9",
+          "S16_10"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 8,
+      "issuer": "한국광해광업공단",
+      "track": "policy",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 6,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 6,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 1,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 9,
+      "issuer": "파주시 보건소",
+      "track": "benefits",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 10,
+      "issuer": "군산시",
+      "track": "scan",
+      "before": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 4,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "N31_2",
+          "N31_3",
+          "N31_4",
+          "N31_5"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "edges": 4,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "N31_2",
+          "N31_3",
+          "N31_4",
+          "N31_5"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 11,
+      "issuer": "창원시",
+      "track": "mixed",
+      "before": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 3,
+          "found": 1,
+          "edges": 6,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "failed": [
+          "Q9_13",
+          "Q9_14",
+          "Q9_15",
+          "Q9_16",
+          "Q9_18",
+          "Q9_12"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 7,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 3,
+          "edges": 6,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "failed": [
+          "Q9_13",
+          "Q9_14",
+          "Q9_15",
+          "Q9_16",
+          "Q9_18",
+          "Q9_12"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 12,
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 1,
+          "edges": 2,
+          "silent": 1,
+          "all_review": 0,
+          "review_no_split": 1,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ]
+        ],
+        "failed": [
+          "S35_2",
+          "S35_3",
+          "S35_1"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 3,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "edges": 2,
+          "silent": 0,
+          "all_review": 1,
+          "review_no_split": 2,
+          "multi_doc": 0,
+          "multi_hit": 0
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ]
+        ],
+        "failed": [
+          "S35_2",
+          "S35_3",
+          "S35_1"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 13,
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 17,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 1,
+          "copies": 3,
+          "cut_copy": 0,
+          "linked": 3,
+          "copy_exact_packet_doc": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 5,
+          "found": 0,
+          "edges": 16,
+          "silent": 4,
+          "all_review": 0,
+          "review_no_split": 3,
+          "multi_doc": 6,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            7
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "failed": [
+          "T6_5",
+          "T6_7",
+          "T6_9",
+          "T6_11",
+          "T6_12",
+          "T6_14"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          5,
+          7,
+          10
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 17,
+          "packets": 1,
+          "docs": 7,
+          "exact_docs": 1,
+          "copies": 3,
+          "cut_copy": 0,
+          "linked": 3,
+          "copy_exact_packet_doc": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 4,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 1,
+          "edges": 16,
+          "silent": 3,
+          "all_review": 0,
+          "review_no_split": 4,
+          "multi_doc": 6,
+          "multi_hit": 1
+        },
+        "proposed": [
+          [
+            1,
+            7
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            14,
+            17
+          ]
+        ],
+        "failed": [
+          "T6_5",
+          "T6_7",
+          "T6_9",
+          "T6_11",
+          "T6_12",
+          "T6_14"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          5,
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "dataset": "test",
+      "variant": "reordered",
+      "packet": 14,
+      "issuer": "현대해상",
+      "track": "financial",
+      "before": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 0,
+          "multi_doc": 2,
+          "multi_hit": 2,
+          "attached_consent": 2,
+          "cut_consent": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 3,
+          "found": 0,
+          "edges": 7,
+          "silent": 0,
+          "all_review": 0,
+          "review_no_split": 2,
+          "multi_doc": 2,
+          "multi_hit": 2,
+          "attached_consent": 2,
+          "cut_consent": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    }
+  ],
+  "repeat_equal": true
+}

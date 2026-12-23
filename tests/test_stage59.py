@@ -82,3 +82,60 @@ def test_duplicate_cross_document():
     docs[-1]["pixels"][0] = docs[0]["pixels"][0]
     with pytest.raises(ValueError):
         validate(s)
+
+
+def test_real_failures():
+    from audit59 import R as root
+
+    log = rows(root / "dev.jsonl")
+    expected = {1: [6], 3: [3, 4, 5], 6: [4, 8, 9]}
+    for n, pages in expected.items():
+        rec = log[n - 1]
+        for page in pages:
+            k = page - 2
+            assert rec["base"]["after"][k]["split"] == 0
+            assert rec["base"]["after"][k]["review"] == (n == 6)
+            assert rec["after"][k]["review"] and rec["after"][k]["split"] == 1
+    assert all(log[5]["base"]["fast"][p - 2]["reason"] == "low_score" for p in (8, 9))
+
+
+def test_audit_and_controls():
+    from check59 import check
+
+    result = check()
+    g = result["groups"]
+    assert result["passes"]
+    assert g["dev_original"]["after"]["silent"] == 0
+    assert (
+        g["test_original"]["after"]["fn"],
+        g["test_original"]["after"]["silent"],
+    ) == (17, 9)
+    assert g["test_original"]["after"]["exact_docs"] == 32
+    assert g["test_original"]["after"]["review"] == 44
+    f = g["test_original_financial"]["after"]
+    assert f["cut_copy"] == f["cut_consent"] == 0
+    assert f["exact_docs"] == 2 and f["silent"] == 4
+    assert g["test_reordered"]["after"]["exact_docs"] == 34
+
+
+@pytest.mark.parametrize("error", ["changed", "repeat", "order", "duration"])
+def test_bad_records(tmp_path, error):
+    import json
+    from audit59 import R as root, process
+
+    for name in ["dev", "dev-ms", "test", "test-ms"]:
+        data = rows(root / (name + ".jsonl"))
+        if name == "test":
+            if error == "changed":
+                data[0]["after"][0]["split"] ^= 1
+            if error == "repeat":
+                data[14]["obs"][0]["marker"] = not data[14]["obs"][0]["marker"]
+            if error == "order":
+                data.reverse()
+        if error == "duration" and name == "test-ms":
+            data[0]["total_ms"] += 1
+        (tmp_path / (name + ".jsonl")).write_bytes(
+            "".join(json.dumps(d) + "\n" for d in data).encode()
+        )
+    with pytest.raises(ValueError):
+        process(tmp_path)
