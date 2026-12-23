@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 70단계 · 원본과 스캔 문서의 경계 검증
+
+[실험과 실패 사례](docs/domestic70.md) · [실행](docs/replay70.md) · [복원 결과](records/70/comparison.csv) · [검수 대기](stage70/queue.py)
+
+새 발행처 23곳, 원본 121부에서 31곳 검수 시 복원은 104→106부, 미표시 오류는 0→0건이다. JPEG 검수를 20%로 줄이면 미표시가 2→4건으로 늘어 기존 운영 경로를 유지한다. 검산은 `python3 -BS check70.py`로 실행한다.
+
 ## 69단계 · 검수할 수 있는 경계가 21곳이라면
 
 [실험과 판단](docs/domestic69.md) · [재현](docs/replay69.md) · [검수량별 비교](records/69/budgets.csv) · [처리 시간](records/69/shared.csv)
