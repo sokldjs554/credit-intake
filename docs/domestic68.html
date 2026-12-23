@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 68</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 68</header><h1>맞게 읽은 세부내역서를 왜 둘로 잘랐을까</h1>
+<p>제주특별자치도관광협회 서식의 2쪽과 3쪽은 같은 제목을 반복하는 세부내역서다. 3쪽의 (2/2)가 그 근거다. 주 모델은 두 쪽을 연결했다. 67단계에서 보정 점수를 적용하며 분할로 바꿨고, 68B는 제목만으로 기존 연결을 뒤집지 않아 원래 제안을 살렸다. 두 정책 모두 이 경계를 검수로 보냈다. 이 사례는 후처리 오류 회복에 해당한다.</p>
+<p><strong>두 번째 평가의 원본에서 잘못 뒤집은 경계는 1→0곳, 검수 없이 통과한 오류는 5→3곳이었다.</strong> 검수를 21곳으로 맞춘 분석에서는 두 방식 모두 5곳을 놓쳤다. 순서를 바꿨을 때 정확 복원은 59→55부로 줄었다. 기존 경로를 유지했고 자동 등록은 꺼 두었다.</p>
+<h2>어떤 결과를 채점했나</h2>
+<p>경계는 서로 이웃한 두 쪽 사이를 뜻한다. 앞 문서와 연결할지 새 문서를 시작할지 제안하고, 판단 근거가 충돌하면 최종 결정은 비워 둔다. 검수 대기 중인 제안도 그대로 채점한다. 한 문서를 정확히 복원하려면 양 끝이 맞고 내부가 잘리지 않아야 한다.</p>
+<ul>
+<li><strong>후처리 손실</strong>은 같은 주 모델의 원래 정답을 후처리가 오답으로 바꾼 횟수다. 반대로 오답을 정답으로 고친 수도 기록했다.</li>
+<li><strong>미표시 오류</strong>는 최종 제안이 틀렸는데 검수 요청도 없는 경우다. 후처리 손실과 별개다. 68B는 원래 방향을 뒤집으면 검수를 강제하지만, 주 모델이 확신하며 틀리고 정책까지 동의하면 여전히 놓칠 수 있다.</li>
+<li><strong>동일 검수량</strong>은 각 조건에서 67과 같은 개수만 검수하는 사후 계산이다. 경고 여부, 경고 수, 주 모델의 작은 절대 로짓 순으로 우선했다. 실제 검수 대상을 해제하지 않았다.</li>
+</ul>
+<h2>68A에서 잘못된 수정과 유용한 수정을 함께 막았다</h2>
+<p>67 원본 116부에서 주 모델 정답 5곳을 잃고 오답 4곳을 고쳤다. 서명 뒤 독립 제목처럼 보이는 계획서, 서식 번호 없는 인력 현황 등이 문제였다. 68A는 새 서식의 시작 근거가 강할 때만 주 모델의 연결을 분할로 바꾸도록 제한했다.</p>
+<p>평가 전 fe44e98에서 고정한 신규 28개 발행처 28묶음 147부 295쪽을 처음 평가했다. 원본에서 미표시는 4→2곳, 후처리 손실은 2→0곳이었다. 반면 오답을 고친 수가 17→9곳으로 줄어 정확 복원이 131→123부로 떨어졌다. JPEG에서도 115→94부로 악화됐다. 이 결과를 5119246에 보존했다. 이후 이 28곳은 개발용으로만 사용했다.</p>
+<h2>68B에서 분할과 연결의 근거를 구분했다</h2>
+<p>기존 모델의 가중치를 그대로 사용했다. 페이지 이미지는 합성곱으로 패치를 만드는 ViT에서 처리하고, 텍스트 특징과 합쳐 양방향 GRU로 앞뒤 쪽을 판단한다. 68단계에서는 입력 처리와 후처리·검수 정책을 바꿨다.</p>
+<ol>
+<li>67이 보정한 제안에서 출발해 독립 서식 번호, 법정 서식 첫 쪽, 서명 뒤 새 표지와 뒷면 단서를 구분했다. 목차나 계획서 소제목에 의한 강제 분할은 제한했다.</li>
+<li>주 모델과 보조 모델을 모두 실행한다. 제안이 주 모델이나 67과 다르면 결정값을 비우고 원인을 기록한다. 번호 없는 독립 제목, 이어지는 계획서, 서명 뒤 새 항목도 검수 단서다.</li>
+<li>개발용 67의 원본에서 미표시 오류는 10→0곳, 검수는 28→55곳이었다. 정확 복원은 92→96부, 다쪽 신청서는 20→24부였다. 68A 원본을 다시 채점한 68B 결과는 134/147부와 미표시 0곳이다. 두 수치는 규칙을 만드는 데 쓴 자료의 회귀 결과다.</li>
+</ol>
+<h2>최종 확인에 사용한 새 발행처 17곳</h2>
+<p>747bf20에서 기준·코드·정답표를 고정했다. 새 기관 17곳의 공개 서식 72부 158쪽을 18묶음으로 구성했다. 원본부터 시작해 첫 문서 전체를 끝으로 옮긴 조건과 화질 변형을 같은 문서끼리 대조했다. 아래 숫자는 67→68B다. 마지막 열만 68B에서 검수량을 67에 맞춘 미표시 건수다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">미표시</th>
+<th style="text-align: right;">후처리 손실</th>
+<th style="text-align: right;">오답 회복</th>
+<th style="text-align: right;">정확 복원 /72</th>
+<th style="text-align: right;">검수 /140</th>
+<th style="text-align: right;">동일 검수량 미표시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">5→3</td>
+<td style="text-align: right;">1→0</td>
+<td style="text-align: right;">8→8</td>
+<td style="text-align: right;">57→58</td>
+<td style="text-align: right;">21→33</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>순서 변경</td>
+<td style="text-align: right;">4→3</td>
+<td style="text-align: right;">1→0</td>
+<td style="text-align: right;">8→5</td>
+<td style="text-align: right;">59→55</td>
+<td style="text-align: right;">19→32</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">7→6</td>
+<td style="text-align: right;">1→1</td>
+<td style="text-align: right;">4→4</td>
+<td style="text-align: right;">44→44</td>
+<td style="text-align: right;">37→51</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">7→6</td>
+<td style="text-align: right;">3→3</td>
+<td style="text-align: right;">8→8</td>
+<td style="text-align: right;">47→47</td>
+<td style="text-align: right;">38→51</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">4→3</td>
+<td style="text-align: right;">3→3</td>
+<td style="text-align: right;">6→6</td>
+<td style="text-align: right;">45→45</td>
+<td style="text-align: right;">37→53</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본의 미표시 오류율은 검수를 면한 경계 기준 5/119(4.20%)에서 3/107(2.80%)로 낮아졌다. 원본 전체 누락은 8→8곳, 과분할은 2→1곳이었다. 제안을 바꿔 고친 한 곳은 원래 검수 대상이었다. 따라서 원본에서 미표시 오류가 두 곳 줄어든 이유는 검수로 넘긴 범위가 달라졌기 때문이다. 기존 66B는 같은 원본에서 복원 54부, 미표시 4곳, 검수 33곳이다.</p>
+<p>원본 정확 복원율 차이는 +1.39%p였다. 같은 기관의 묶음을 함께 뽑아 5,000회 재표집한 95% 구간은 0.00~4.76%p였다. 개선이 한 기관에 집중됐다. 다쪽 신청서는 2부 중 1부만 양쪽 모두 맞혔다. 다쪽 문서 전체 25부 중에는 14→15부였다. 원본을 두 번 처리한 판정은 일치했다.</p>
+<h2>남아 있는 오류</h2>
+<section><table>
+<thead>
+<tr>
+<th>묶음</th>
+<th style="text-align: right;">오른쪽 쪽수</th>
+<th>놓친 경계</th>
+<th>관찰한 단서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 전주비전대학교창업보육센터</td>
+<td style="text-align: right;">8</td>
+<td>사업계획서 → 인력사항</td>
+<td>별도 서식 번호 없이 인력사항으로 시작</td>
+</tr>
+<tr>
+<td>10 부산가톨릭대학교창업보육센터</td>
+<td style="text-align: right;">12</td>
+<td>사업계획서 → 입주협약 주요사항</td>
+<td>신청서·동의서 형태가 아닌 협약 안내 제목</td>
+</tr>
+<tr>
+<td>14 부산경제진흥원</td>
+<td style="text-align: right;">4</td>
+<td>전시지원 신청서 → 계획</td>
+<td>반복 머리말 뒤에 붙임 번호 등장</td>
+</tr>
+</tbody>
+</table></section>
+<p>세 곳 모두 주 모델의 잘못된 연결을 그대로 통과시켰다. 순서 변경에서 원본 첫 문서를 맨 뒤로 옮겼을 때는 전주비전대·부산가톨릭대·부산경제진흥원의 새 경계를 67이 고쳤지만 68B가 놓쳤다. JPEG에서는 제주 사례도 다시 오답이 됐고 검수율은 36.4%로 목표 30%를 넘었다. 후처리로 새로 생긴 오답은 전부 검수로 보냈다. 기존 67도 이번 최종 표본에서는 이 유형을 모두 검수했다.</p>
+<h2>적용 범위</h2>
+<p>발행처는 이름과 기존 목록을 대조했고, 이전 실험에 포함하지 않은 후보와 추가 검색으로 확보한 신청·융자·입주·기업지원 공개 서식을 사용했다. 두 회차에서 각각 과거 2,600쪽과 2,895쪽을 포함해 페이지 유사도 0.94 이상을 제외했다. 자료 출처는 공개 사업공고 첨부 PDF를 제공하는 grant-documents.thevc.kr이며 각 파일의 URL과 지문은 plan.json에 있다. 동일 법인 내 조직 관계까지 독립성을 확인하지는 못했다.</p>
+<p>한 판독자가 서식 번호 및 독립 제출 단위를 기준으로 범위를 정했다. 번호가 없는 부속 서류에는 다른 해석도 가능하다. JPEG 품질 65, 해상도 0.65배, ±1.5도 회전은 공개 PDF에서 만든 변형이다. 실제 고객 접수 서류·현장 스캔·금융기관 전산 운영에 대한 평가로 확대할 수 없다. 단계별 시간은 공통 판독을 공유해 측정했으므로 독립 시스템의 전체 처리 속도를 비교하지 않았다.</p>
+<p>공개 원본을 이용한 사용자 검산과 GPU 실행은 별도 활동이다. 이번 68단계 정책 구현과 CPU 평가, 회귀 검증은 Codex가 수행했다. GPU 실측 결과는 이 표에 포함하지 않았다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>검산과 재현</h1>
+<h2>설치 없이 기록 확인</h2>
+<p>전달 ZIP의 credit68 폴더에서 Python 3.10 이상으로 실행한다. 아래 과정에서는 PDF를 읽거나 모델을 호출하지 않는다. 표준 라이브러리로 기록 지문, 두 단계의 저장 로짓에서 복원한 67·68 판정, 검수 결정, 원본 2회 일치, 문서 범위, 기관별 재표집과 표를 대조한다. 66B는 저장 판정을 다시 채점한다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit68
+python3 -B -S check68.py
+</code></pre>
+<p>Windows에서는 CHECK-68.cmd를 실행한다. 검산 일치와 교체 기준 통과 여부는 별개다. 68b original candidate에서 미표시 3, 정답→오답 0, 오답→정답 8, 검수 33, 복원 58이 나온다.</p>
+<h2>공개 서식 한 건을 직접 판독하려면</h2>
+<p>CPU에서 실행한다. Linux와 Python 3.12.14, PyMuPDF 1.26.6, PyTorch 2.11.0, Tesseract 5.5.0의 kor+eng 조합으로 확인했다. Mac과 Windows의 전체 모델 실행은 검증하지 않았다. GPU 측정용 gpu67.ipynb와는 독립적이다. 전달 ZIP에는 재학습 없이 실행할 가중치가 있다. Git만 사용하는 경우 docs/replay65.md와 docs/replay67.md에 따라 모델을 먼저 준비한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+tesseract --list-langs
+python -B -c &quot;from stage68b.plan import spec,Path;from stage59.data import packet;s=spec();Path('local/example.pdf').write_bytes(packet(s,s['packets'][15],Path('local/68b')))&quot;
+python -B -m stage68b.engine local/example.pdf &gt; local/result68.json
+</code></pre>
+<p>공개 원본은 처음에만 받는다. URL 또는 파일이 변경되면 중단할 수 있다. 개인 서식이나 고객 자료를 올릴 필요가 없다. local/example.pdf에서 2쪽과 3쪽을 대조하고 local/result68.json의 각 pairs에서 right가 3인 행을 찾는다. split 1은 새 문서, 0은 연결이다. previous는 67, initial은 68A, candidate는 68B, legacy는 66B다. 67은 분할, 68B는 연결을 제안한다. 두 경우 모두 decision이 null이면 검수 대기다.</p>
+<h2>전체 자료로 실제 추론 재실행</h2>
+<p>공개 원본 다운로드와 한국어·영어 Tesseract 언어팩이 필요하다. 파일 생성은 기존 결과를 덮어쓰지 않도록 새 경로만 허용한다. 원본의 공개 여부와 재배포 허용은 다를 수 있어 원본은 제공하지 않는다.</p>
+<pre><code class="language-bash">set -e
+trial=$(mktemp -d local/trial.XXXXXX)
+mkdir &quot;$trial/a&quot; &quot;$trial/b&quot;
+python -Bu -m stage68.bench local &quot;$trial/a/output.jsonl&quot;
+python -Bu -m stage68b.bench local &quot;$trial/b/output.jsonl&quot;
+python -BS audit68.py &quot;$trial/a&quot; --write
+python -BS audit68b.py &quot;$trial/b&quot; --write
+diff records/68/comparison.csv &quot;$trial/a/comparison.csv&quot;
+diff records/68b/comparison.csv &quot;$trial/b/comparison.csv&quot;
+python -B -m pytest tests/test_stage68.py -q
+</code></pre>
+<p>전체 평가는 두 번의 별도 실험이다. 68B 회귀표는 저장된 67·68A 점수와 구조 단서로 만든다. 구조 단서까지 다시 만들려면 같은 환경에서 아래를 실행한다.</p>
+<pre><code class="language-bash">python -B -m stage68b.regress local &gt; &quot;$trial/context.jsonl&quot;
+python -BS -c &quot;import sys,json;from pathlib import Path;from audit68b import regression;assert regression(Path(sys.argv[1]))==regression()&quot; &quot;$trial/context.jsonl&quot;
+</code></pre>
+<p>과거 전체 서식의 중복 검사는 docs/replay67.md의 stage67.screen 대신 stage68b.screen을 사용하고 마지막에 local/68 local/68b를 추가한다. 이번 실행은 이전 단계의 누적 서명과 공개 원본 캐시를 사용했다. 이전 모든 원천 URL을 새로 내려받는 과정은 검증하지 않았다. 언어팩·PDF 엔진·CPU에 따라 인식과 시간이 달라질 수 있다.</p>
+<h2>파일 안내</h2>
+<ul>
+<li>records/68과 records/68b 각각의 protocol.md와 plan.json에 평가 조건, 최초 수집 경로, SHA-256, 페이지 범위와 픽셀 지문이 있다. ranges.txt는 사람이 읽을 수 있는 범위표다.</li>
+<li>output.jsonl은 실제 모델 출력과 구조 단서, comparison.csv는 조건별 집계다. boundaries.csv는 경계별, documents.csv는 문서별 대조표다. review.csv에는 정답을 제외했다. regressions.csv는 개발 자료로 되돌린 경계의 반복 검사다.</li>
+<li>matched는 67과 동일한 수만 검수한다고 가정한 사후 분석이다. 이 행은 실제 대기열에 쓰지 않는다. raw는 후처리 전, prior는 67, candidate는 해당 단계다. lost는 정답→오답, fixed는 오답→정답이다. unmarked는 틀린 채 검수에서 빠진 수다.</li>
+<li>stage68b/engine.py와 policy.py가 최종 실험 경로다. 기존 자동 접수·등록 경로에 연결하지 않았다.</li>
+</ul></details></html>

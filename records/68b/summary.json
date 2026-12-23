@@ -1,0 +1,27 @@
+{
+  "gate": {
+    "original": {
+      "unmarked": false,
+      "budget": true,
+      "no_more_losses": true,
+      "docs": true,
+      "apps": true
+    },
+    "reordered": {
+      "unmarked": false,
+      "budget": true,
+      "no_more_losses": true,
+      "docs": false,
+      "apps": true
+    },
+    "jpeg": {
+      "unmarked": false,
+      "budget": false,
+      "no_more_losses": true,
+      "docs": true,
+      "apps": true
+    }
+  },
+  "eligible": false,
+  "automatic_registration": false
+}

@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 68단계 · 맞힌 경계를 후처리가 바꿀 때
+
+[두 차례 평가와 실패 사례](docs/domestic68.md) · [재현 방법](docs/replay68.md) · [최종 조건별 결과](records/68b/comparison.csv) · [검수 정책](stage68b/policy.py)
+
+첫 평가 28곳은 후속 개발에 사용했다. 별도 17곳의 원본 72부에서 67 대비 후처리 손실 1→0곳, 오답 회복 8→8곳, 미표시 5→3곳, 검수 21→33곳이었다. 같은 검수량에서는 미표시가 5곳으로 같았다. 순서 변경 시 복원 수가 감소해 기존 경로를 유지한다. 저장 결과는 `python3 -BS check68.py`로 검산한다.
+
 ## 67단계 · 미학습 기관에서 검수를 줄였을 때
 
 [신규 기관 비교](docs/domestic67.md) · [검산과 GPU 실행](docs/replay67.md) · [평가 기준](records/67/protocol.md) · [실행 결과](records/67/comparison.csv)
