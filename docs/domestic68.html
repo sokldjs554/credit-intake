@@ -118,7 +118,51 @@
 <h2>적용 범위</h2>
 <p>발행처는 이름과 기존 목록을 대조했고, 이전 실험에 포함하지 않은 후보와 추가 검색으로 확보한 신청·융자·입주·기업지원 공개 서식을 사용했다. 두 회차에서 각각 과거 2,600쪽과 2,895쪽을 포함해 페이지 유사도 0.94 이상을 제외했다. 자료 출처는 공개 사업공고 첨부 PDF를 제공하는 grant-documents.thevc.kr이며 각 파일의 URL과 지문은 plan.json에 있다. 동일 법인 내 조직 관계까지 독립성을 확인하지는 못했다.</p>
 <p>한 판독자가 서식 번호 및 독립 제출 단위를 기준으로 범위를 정했다. 번호가 없는 부속 서류에는 다른 해석도 가능하다. JPEG 품질 65, 해상도 0.65배, ±1.5도 회전은 공개 PDF에서 만든 변형이다. 실제 고객 접수 서류·현장 스캔·금융기관 전산 운영에 대한 평가로 확대할 수 없다. 단계별 시간은 공통 판독을 공유해 측정했으므로 독립 시스템의 전체 처리 속도를 비교하지 않았다.</p>
-<p>공개 원본을 이용한 사용자 검산과 GPU 실행은 별도 활동이다. 이번 68단계 정책 구현과 CPU 평가, 회귀 검증은 Codex가 수행했다. GPU 실측 결과는 이 표에 포함하지 않았다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>검산과 재현</h1>
+<p>공개 원본을 이용한 사용자 검산과 GPU 실행은 별도 활동이다. 이번 68단계 정책 구현과 CPU 평가, 회귀 검증은 Codex가 수행했다. GPU 실측 결과는 이 표에 포함하지 않았다.</p>
+<h2>Tesla T4에서 두 번째 모델을 실행하는 비용</h2>
+<p>지원자가 gpu67.ipynb를 실행해 제출한 결과다. 67단계에서 학습한 focus와 order가 68단계 비교에도 쓰였다. 실제 가중치에 3·8·14쪽 모양의 합성 텐서를 넣어 focus 단독 실행과 focus 후 order 순차 실행을 비교했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>쪽 수</th>
+<th style="text-align: right;">단독 p50</th>
+<th style="text-align: right;">순차 p50</th>
+<th style="text-align: right;">단독 p95</th>
+<th style="text-align: right;">순차 p95</th>
+<th style="text-align: right;">중앙값 차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td style="text-align: right;">0.994ms</td>
+<td style="text-align: right;">1.967ms</td>
+<td style="text-align: right;">1.173ms</td>
+<td style="text-align: right;">2.198ms</td>
+<td style="text-align: right;">+0.973ms</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align: right;">0.993ms</td>
+<td style="text-align: right;">2.086ms</td>
+<td style="text-align: right;">1.108ms</td>
+<td style="text-align: right;">2.339ms</td>
+<td style="text-align: right;">+1.093ms</td>
+</tr>
+<tr>
+<td>14</td>
+<td style="text-align: right;">1.045ms</td>
+<td style="text-align: right;">1.983ms</td>
+<td style="text-align: right;">1.154ms</td>
+<td style="text-align: right;">2.331ms</td>
+<td style="text-align: right;">+0.938ms</td>
+</tr>
+</tbody>
+</table></section>
+<p>8쪽 입력의 중앙값은 두 모델을 순서대로 실행할 때 약 2.10배였다. 이 차이는 추가 모델을 호출하는 비용을 가늠하는 수치다. 입력 쪽수에 따른 일정한 증가 추세는 관찰되지 않았다.</p>
+<p>PyTorch 2.11.0+cu130, CUDA 13.0, seed 670으로 조건별 15회 준비 후 100회씩 측정했다. GPU에 입력과 두 모델을 올린 상태에서 한 번 또는 두 번 추론하고 CUDA 동기화가 끝날 때까지의 시간이다. PyTorch 최대 할당량은 25.69~25.94MiB였다. CUDA 컨텍스트와 예약 메모리를 포함한 전체 GPU 사용량은 측정하지 않았다.</p>
+<p>제출한 600개 시간에서 중앙값과 오름차순 95번째 값을 다시 계산했다. 여섯 조건 모두 기록과 일치했고 가중치 두 파일의 SHA-256도 노트북과 전달 ZIP에서 일치했다. 기록된 CPU·GPU 최대 출력 차이는 약 0.00003742로 허용치 0.01 이내였다. 출력 텐서 전체가 없어 이 차이와 메모리는 보고값의 범위만 검사했다.</p>
+<p>PDF 읽기, OCR, 후처리, 검수, 모델 초기화, CPU에서 GPU로 입력을 옮기는 시간은 제외했다. CPU의 실제 문서 평가와 입력이 달라 GPU 가속 배수나 문서 정확도를 추정하지 않았다. 68단계의 모델 교체 판정은 그대로 유지했다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>검산과 재현</h1>
 <h2>설치 없이 기록 확인</h2>
 <p>전달 ZIP의 credit68 폴더에서 Python 3.10 이상으로 실행한다. 아래 과정에서는 PDF를 읽거나 모델을 호출하지 않는다. 표준 라이브러리로 기록 지문, 두 단계의 저장 로짓에서 복원한 67·68 판정, 검수 결정, 원본 2회 일치, 문서 범위, 기관별 재표집과 표를 대조한다. 66B는 저장 판정을 다시 채점한다.</p>
 <pre><code class="language-bash">cd ~/Downloads/credit68
@@ -160,4 +204,9 @@ python -BS -c &quot;import sys,json;from pathlib import Path;from audit68b impor
 <li>output.jsonl은 실제 모델 출력과 구조 단서, comparison.csv는 조건별 집계다. boundaries.csv는 경계별, documents.csv는 문서별 대조표다. review.csv에는 정답을 제외했다. regressions.csv는 개발 자료로 되돌린 경계의 반복 검사다.</li>
 <li>matched는 67과 동일한 수만 검수한다고 가정한 사후 분석이다. 이 행은 실제 대기열에 쓰지 않는다. raw는 후처리 전, prior는 67, candidate는 해당 단계다. lost는 정답→오답, fixed는 오답→정답이다. unmarked는 틀린 채 검수에서 빠진 수다.</li>
 <li>stage68b/engine.py와 policy.py가 최종 실험 경로다. 기존 자동 접수·등록 경로에 연결하지 않았다.</li>
-</ul></details></html>
+</ul>
+<h2>Tesla T4 기록 검산</h2>
+<p>전달 ZIP을 푼 폴더에서 다음 명령으로 제출 기록의 지문, 가중치, 여섯 조건, 600개 지연시간의 중앙값과 p95, 집계표를 확인한다. Python 표준 라이브러리만 사용한다.</p>
+<pre><code class="language-bash">python3 -BS check_gpu67.py --models local/models67
+</code></pre>
+<p>새로 실행한 JSON을 비교할 때는 원본을 덮어쓰지 않고 같은 명령 뒤에 <code>--replay 새파일.json</code>을 붙인다. 이때 같은 프로토콜과 가중치를 검사하며 실행 시간이 이전과 일치할 필요는 없다. 가중치가 없는 Git 작업 트리에서는 <code>python3 -BS check_gpu67.py</code>로 저장 기록을 검산할 수 있다. GPU 실행은 지원자가 담당했고 Codex는 제출 파일과 노트북, 가중치, 집계표를 대조했다.</p></details></html>

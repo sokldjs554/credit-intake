@@ -128,7 +128,51 @@
 <h2>평가 범위와 검산</h2>
 <p>공개 기업지원·입주·융자 등 미작성 서식을 사용했다. 신규 발행 주체 26곳 117부 251쪽 중 25곳 30묶음 116부 240쪽이 주 평가다. 별도 한림대학교창업보육센터 신청서 11쪽은 과분할 대조군으로 모든 적용 조건에서 두 방법 모두 온전히 유지했다. 다쪽 신청서는 주 평가 33부와 대조군 1부다.</p>
 <p>기존 2,349쪽 및 먼저 포함한 서식과 유사도 0.94 이상인 쪽을 걸렀다. 기관명은 공백을 제거해 대조했다. 법인 관계까지 독립성을 확인하지는 못했다. 한 번호에 속한 신청서와 계획서는 한 부로 정했다. 단일 판독자의 기준이라 복합 서식은 재검토 여지가 있다. JPEG는 회색조 품질 65, 최대 960×1400, 저해상도는 배율 0.65, 기울임은 ±1.5도다. 변형은 같은 문서에서 만들었고 표본 수에 더하지 않았다. 실제 고객 접수 자료나 현장 스캔 성능은 확인하지 않았다.</p>
-<p>평가 전 고정 커밋은 2b20c9e다. ZIP의 records/67 아래 protocol.md, plan.json, policy.json에 사전 조건·범위·정책을, prior.jsonl과 new.jsonl에 실행별 출력을 보관했다. 문서 범위는 ranges.txt, 기관별 불확실성은 paired.csv, 실행 시간은 timing.csv와 models.csv에서 확인할 수 있다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>67단계 검산과 재실행</h1>
+<p>평가 전 고정 커밋은 2b20c9e다. ZIP의 records/67 아래 protocol.md, plan.json, policy.json에 사전 조건·범위·정책을, prior.jsonl과 new.jsonl에 실행별 출력을 보관했다. 문서 범위는 ranges.txt, 기관별 불확실성은 paired.csv, 실행 시간은 timing.csv와 models.csv에서 확인할 수 있다.</p>
+<h2>Tesla T4에서 두 번째 모델을 실행하는 비용</h2>
+<p>지원자가 gpu67.ipynb를 실행해 제출한 결과다. 67단계에서 학습한 focus와 order가 68단계 비교에도 쓰였다. 실제 가중치에 3·8·14쪽 모양의 합성 텐서를 넣어 focus 단독 실행과 focus 후 order 순차 실행을 비교했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>쪽 수</th>
+<th style="text-align: right;">단독 p50</th>
+<th style="text-align: right;">순차 p50</th>
+<th style="text-align: right;">단독 p95</th>
+<th style="text-align: right;">순차 p95</th>
+<th style="text-align: right;">중앙값 차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td style="text-align: right;">0.994ms</td>
+<td style="text-align: right;">1.967ms</td>
+<td style="text-align: right;">1.173ms</td>
+<td style="text-align: right;">2.198ms</td>
+<td style="text-align: right;">+0.973ms</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align: right;">0.993ms</td>
+<td style="text-align: right;">2.086ms</td>
+<td style="text-align: right;">1.108ms</td>
+<td style="text-align: right;">2.339ms</td>
+<td style="text-align: right;">+1.093ms</td>
+</tr>
+<tr>
+<td>14</td>
+<td style="text-align: right;">1.045ms</td>
+<td style="text-align: right;">1.983ms</td>
+<td style="text-align: right;">1.154ms</td>
+<td style="text-align: right;">2.331ms</td>
+<td style="text-align: right;">+0.938ms</td>
+</tr>
+</tbody>
+</table></section>
+<p>8쪽 입력의 중앙값은 두 모델을 순서대로 실행할 때 약 2.10배였다. 이 차이는 추가 모델을 호출하는 비용을 가늠하는 수치다. 입력 쪽수에 따른 일정한 증가 추세는 관찰되지 않았다.</p>
+<p>PyTorch 2.11.0+cu130, CUDA 13.0, seed 670으로 조건별 15회 준비 후 100회씩 측정했다. GPU에 입력과 두 모델을 올린 상태에서 한 번 또는 두 번 추론하고 CUDA 동기화가 끝날 때까지의 시간이다. PyTorch 최대 할당량은 25.69~25.94MiB였다. CUDA 컨텍스트와 예약 메모리를 포함한 전체 GPU 사용량은 측정하지 않았다.</p>
+<p>제출한 600개 시간에서 중앙값과 오름차순 95번째 값을 다시 계산했다. 여섯 조건 모두 기록과 일치했고 가중치 두 파일의 SHA-256도 노트북과 전달 ZIP에서 일치했다. 기록된 CPU·GPU 최대 출력 차이는 약 0.00003742로 허용치 0.01 이내였다. 출력 텐서 전체가 없어 이 차이와 메모리는 보고값의 범위만 검사했다.</p>
+<p>PDF 읽기, OCR, 후처리, 검수, 모델 초기화, CPU에서 GPU로 입력을 옮기는 시간은 제외했다. CPU의 실제 문서 평가와 입력이 달라 GPU 가속 배수나 문서 정확도를 추정하지 않았다. 68단계의 모델 교체 판정은 그대로 유지했다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>67단계 검산과 재실행</h1>
 <h2>저장 결과부터 확인</h2>
 <p>압축을 푼 후 Python 3.10 이상에서 실행한다. Windows는 CHECK-67.cmd를 실행한다. 네트워크와 GPU 없이 집계와 지문을 검산한다.</p>
 <pre><code class="language-bash">cd ~/Downloads/credit67
@@ -138,7 +182,7 @@ python3 -B -S -m stage67.review &gt; queue67.csv
 <p>original candidate 복원 92, 다쪽 신청서 20, 미표시 10, 검수 28이 기준이다. queue67.csv에는 정답이 없는 검수 대상만 있다. 미표시 오류는 records/67/boundaries.csv에서 review=0이고 truth와 candidate가 다른 행이다. 단독 문서와 반복은 group으로 구분한다. 정답과 정책을 보고 새 문서 성능을 추정하지 않는다.</p>
 <h2>선택 사항 · Kaggle GPU 모델 시간</h2>
 <p>gpu67.ipynb를 Kaggle Notebook의 Import Notebook에서 불러오고 GPU T4를 선택해 Run All을 실행한다. 첫 번째 GPU만 사용한다. 데이터셋을 연결하거나 패키지를 설치하지 않는다. 가중치는 노트북 안에 들어 있고 로드 전에 지문을 검사한다.</p>
-<p>완료 시 /kaggle/working/gpu67-result.json 파일이 생성된다. device=cuda, GPU 이름, rows 6개, 각 ms 100개, CPU와의 최대 출력 차이 0.01 이하를 확인한다. 전송할 경우 이 JSON 하나만 필요하다. 측정에는 3·8·14쪽 모양의 합성 입력을 쓰며, 모델 2개를 동시에 올려 둔 상태에서 하나와 둘의 순차 실행을 비교한다. PDF 처리 시간이나 실제 문서 정확도를 측정하지 않는다. 전달 전 CPU로 실행 흐름만 확인했다.</p>
+<p>완료 시 /kaggle/working/gpu67-result.json 파일이 생성된다. device=cuda, GPU 이름, rows 6개, 각 ms 100개, CPU와의 최대 출력 차이 0.01 이하를 확인한다. 전송할 경우 이 JSON 하나만 필요하다. 측정에는 3·8·14쪽 모양의 합성 입력을 쓰며, 모델 2개를 동시에 올려 둔 상태에서 하나와 둘의 순차 실행을 비교한다. PDF 처리 시간이나 실제 문서 정확도를 측정하지 않는다. 초기 CPU 동작 확인 후 지원자가 Tesla T4로 직접 실행했다.</p>
 <h2>실제 공개 PDF 한 건</h2>
 <p>아래는 Linux CPU, Python 3.12.14, PyTorch 2.11.0, PyMuPDF 1.26.6, ONNX Runtime 1.23.2 기준이다. 캐시가 없으면 최초 실행에서 공개 PDF를 받는다. 발행처가 원본을 변경하면 지문 검사에서 중단된다. Mac과 Windows의 모델 실행 환경은 확인하지 않았다. Git만 사용할 경우 65단계 모델과 67단계 재학습이 먼저 필요하다.</p>
 <pre><code class="language-bash">python3.12 -m venv .cpu
@@ -174,4 +218,9 @@ python -B -m stage67.dev local &quot;$trial/dev.jsonl&quot;
 python -B -c &quot;from stage67.calibrate import tune,R,json;from audit60 import rows;from pathlib import Path;import sys;assert tune(rows(Path(sys.argv[1])))==json.loads((R/'policy.json').read_bytes())&quot; &quot;$trial/dev.jsonl&quot;
 python -B -m pytest tests/test_stage67.py -q
 </code></pre>
-<p>재학습 비교는 모델 파라미터 지문과 epoch별 손실을 사용한다. 위 실제 추론과 dev 명령은 local/models67에 있는 모델을 사용한다. 새 가중치를 쓰려면 검산 후 별도 복사본에서 해당 폴더를 refit 결과로 교체한다. 67단계 검수 정책과 평가 범위의 고정 커밋은 2b20c9e다.</p></details></html>
+<p>재학습 비교는 모델 파라미터 지문과 epoch별 손실을 사용한다. 위 실제 추론과 dev 명령은 local/models67에 있는 모델을 사용한다. 새 가중치를 쓰려면 검산 후 별도 복사본에서 해당 폴더를 refit 결과로 교체한다. 67단계 검수 정책과 평가 범위의 고정 커밋은 2b20c9e다.</p>
+<h2>Tesla T4 기록 검산</h2>
+<p>전달 ZIP을 푼 폴더에서 다음 명령으로 제출 기록의 지문, 가중치, 여섯 조건, 600개 지연시간의 중앙값과 p95, 집계표를 확인한다. Python 표준 라이브러리만 사용한다.</p>
+<pre><code class="language-bash">python3 -BS check_gpu67.py --models local/models67
+</code></pre>
+<p>새로 실행한 JSON을 비교할 때는 원본을 덮어쓰지 않고 같은 명령 뒤에 <code>--replay 새파일.json</code>을 붙인다. 이때 같은 프로토콜과 가중치를 검사하며 실행 시간이 이전과 일치할 필요는 없다. 가중치가 없는 Git 작업 트리에서는 <code>python3 -BS check_gpu67.py</code>로 저장 기록을 검산할 수 있다. GPU 실행은 지원자가 담당했고 Codex는 제출 파일과 노트북, 가중치, 집계표를 대조했다.</p></details></html>

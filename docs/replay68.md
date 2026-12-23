@@ -59,3 +59,13 @@ python -BS -c "import sys,json;from pathlib import Path;from audit68b import reg
 - output.jsonl은 실제 모델 출력과 구조 단서, comparison.csv는 조건별 집계다. boundaries.csv는 경계별, documents.csv는 문서별 대조표다. review.csv에는 정답을 제외했다. regressions.csv는 개발 자료로 되돌린 경계의 반복 검사다.
 - matched는 67과 동일한 수만 검수한다고 가정한 사후 분석이다. 이 행은 실제 대기열에 쓰지 않는다. raw는 후처리 전, prior는 67, candidate는 해당 단계다. lost는 정답→오답, fixed는 오답→정답이다. unmarked는 틀린 채 검수에서 빠진 수다.
 - stage68b/engine.py와 policy.py가 최종 실험 경로다. 기존 자동 접수·등록 경로에 연결하지 않았다.
+
+## Tesla T4 기록 검산
+
+전달 ZIP을 푼 폴더에서 다음 명령으로 제출 기록의 지문, 가중치, 여섯 조건, 600개 지연시간의 중앙값과 p95, 집계표를 확인한다. Python 표준 라이브러리만 사용한다.
+
+```bash
+python3 -BS check_gpu67.py --models local/models67
+```
+
+새로 실행한 JSON을 비교할 때는 원본을 덮어쓰지 않고 같은 명령 뒤에 `--replay 새파일.json`을 붙인다. 이때 같은 프로토콜과 가중치를 검사하며 실행 시간이 이전과 일치할 필요는 없다. 가중치가 없는 Git 작업 트리에서는 `python3 -BS check_gpu67.py`로 저장 기록을 검산할 수 있다. GPU 실행은 지원자가 담당했고 Codex는 제출 파일과 노트북, 가중치, 집계표를 대조했다.
