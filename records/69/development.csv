@@ -1,0 +1,16 @@
+group,method,unmarked,lost,fixed,review,edges,silent,silent_fp,fn,fp,exact_docs,docs,multi_exact,multi,multi_hit,multi_doc,exact_packet,packets
+original,raw,17,0,0,0,140,16,1,16,1,44,72,1,2,10,25,8,18
+original,prior,5,1,8,21,140,5,0,8,2,57,72,1,2,14,25,11,18
+original,candidate,3,0,8,33,140,3,0,8,1,58,72,1,2,15,25,12,18
+original,no_geometry,0,0,10,42,140,0,0,6,1,61,72,2,2,18,25,13,18
+original,layout,0,0,10,43,140,0,0,6,1,61,72,2,2,18,25,13,18
+reordered,raw,15,0,0,0,140,14,1,14,1,48,72,1,2,12,25,10,18
+reordered,prior,4,1,8,19,140,4,0,6,2,59,72,1,2,14,25,11,18
+reordered,candidate,3,0,5,32,140,3,0,9,1,55,72,1,2,15,25,12,18
+reordered,no_geometry,0,0,8,41,140,0,0,6,1,60,72,2,2,18,25,13,18
+reordered,layout,0,0,9,41,140,0,0,5,1,61,72,2,2,18,25,13,18
+jpeg,raw,21,0,0,0,140,19,2,19,2,39,72,1,2,7,25,4,18
+jpeg,prior,7,1,4,37,140,7,0,16,2,44,72,1,2,9,25,6,18
+jpeg,candidate,6,1,4,51,140,6,0,16,2,44,72,1,2,9,25,6,18
+jpeg,no_geometry,5,1,4,53,140,5,0,16,2,44,72,1,2,9,25,6,18
+jpeg,layout,4,1,4,58,140,4,0,16,2,44,72,1,2,9,25,6,18
