@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 65단계 · 신청서 뒷면과 다음 동의서 구분
+
+[평가와 실패 사례](docs/domestic65.md) · [검산과 실제 추론](docs/replay65.md) · [고정 기준](records/65/protocol.md) · [기관별 결과](records/65/slices.csv) · [모델](stage65/model.py)
+
+새 기관 15곳의 공개 원본에서 64단계 결합 경로와 비교해 정확 복원 39→52/63부, 다쪽 7→16/19부였다. 다쪽 신청서 7부를 모두 복원했지만 순서 변경 시 6부였다. 미표시 누락이 5곳 남아 교체하지 않았다. 별도 20쪽 장문은 원본과 JPEG를 따로 보고했다. 저장 결과 검산은 `python3 -B -S check65.py`로 실행한다.
+
 ## 64단계 · 한 쪽짜리에서 7부를 더 맞히고 다쪽에서 3부를 잃었다
 
 [결과와 한계](docs/domestic64.md) · [검산과 재학습](docs/replay64.md) · [사전 기준](records/64/protocol.md) · [기관별 변화](records/64/slices.csv) · [학습 코드](stage64/train.py)

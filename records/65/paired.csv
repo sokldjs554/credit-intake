@@ -1,0 +1,10 @@
+group,subset,issuers,gain_pp,lower_pp,upper_pp,improved,worse
+original,all,15,20.635,2.74,39.286,9,1
+original,multi,14,47.368,15.789,77.273,8,1
+original,application_multi,7,71.429,42.857,100.0,5,0
+reordered,all,15,19.048,1.471,37.288,9,1
+reordered,multi,14,36.842,5.263,68.421,8,2
+reordered,application_multi,7,57.143,0.0,100.0,5,1
+jpeg,all,15,7.937,-7.273,22.059,6,2
+jpeg,multi,14,36.842,14.286,64.706,6,0
+jpeg,application_multi,7,57.143,14.286,85.714,4,0
