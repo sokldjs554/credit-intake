@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 67</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 67</header><h1>검수를 줄였을 때 어떤 경계 오류가 통과했나</h1>
+<p><strong>기존 66B 경로를 유지한다.</strong> 새 기관의 병합 PDF에서 원본 116부 중 92부를 두 방식 모두 정확히 복원했다. 검수는 51곳에서 28곳으로 줄었지만 검수 표시 없이 통과한 오류는 5곳에서 10곳으로 늘었다. 전체 문서 복원 수만 보면 놓치는 차이다. 자동 등록은 꺼 두었다.</p>
+<h2>두 기관에 미표시 오류 10곳 중 7곳이 몰렸다</h2>
+<ul>
+<li>청주시문화산업진흥재단 18번 묶음의 4·6·7·8쪽에서 새 서식을 앞 문서에 붙였다. 분할 확률은 1.9~7.0%였다. 네 곳 모두 보조 모델 호출 조건을 벗어났다. 첫 모델이 확신하며 틀릴 때가 사각지대다.</li>
+<li>강릉과학산업진흥원 30번 묶음의 5·9·12쪽에서는 한 서식 안의 계획서를 새 문서로 잘랐다. 세 곳 모두 보조 모델을 호출했지만 독립 제목 규칙이 분할을 선택했다. 서명 뒤에 제목이 다시 등장해도 같은 번호 아래 이어지는 계획서일 수 있다.</li>
+<li>남은 세 곳은 전남테크노파크와 제주테크노파크의 누락 각 1곳, 대구기계부품연구원의 과분할 1곳이다. 경계별 판정 표에서 original, review=0, truth와 candidate 불일치 조건으로 찾을 수 있다. right는 경계 오른쪽 쪽수다.</li>
+</ul>
+<h2>같은 문서를 두 방법으로 판독한 결과</h2>
+<p>왼쪽은 66B, 오른쪽은 67이다. 정확 복원은 양 끝과 내부 경계가 모두 맞은 문서 수다. 검수로 보낸 경계도 원래 제안으로 채점했다. 미표시는 검수 대상에서 빠진 누락과 과분할의 합이다. 묶음마다 첫 쪽은 판단에서 제외했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">정확 복원 /116</th>
+<th style="text-align: right;">다쪽 신청서 /33</th>
+<th style="text-align: right;">누락</th>
+<th style="text-align: right;">과분할</th>
+<th style="text-align: right;">미표시</th>
+<th style="text-align: right;">검수 /210</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">92→92</td>
+<td style="text-align: right;">21→20</td>
+<td style="text-align: right;">9→8</td>
+<td style="text-align: right;">10→12</td>
+<td style="text-align: right;">5→10</td>
+<td style="text-align: right;">51→28</td>
+</tr>
+<tr>
+<td>첫 문서를 맨 뒤로</td>
+<td style="text-align: right;">95→95</td>
+<td style="text-align: right;">23→22</td>
+<td style="text-align: right;">8→6</td>
+<td style="text-align: right;">10→12</td>
+<td style="text-align: right;">5→7</td>
+<td style="text-align: right;">51→28</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">82→91</td>
+<td style="text-align: right;">19→19</td>
+<td style="text-align: right;">17→9</td>
+<td style="text-align: right;">8→14</td>
+<td style="text-align: right;">5→6</td>
+<td style="text-align: right;">66→70</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">85→91</td>
+<td style="text-align: right;">17→20</td>
+<td style="text-align: right;">14→10</td>
+<td style="text-align: right;">10→11</td>
+<td style="text-align: right;">7→7</td>
+<td style="text-align: right;">60→74</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">80→87</td>
+<td style="text-align: right;">17→18</td>
+<td style="text-align: right;">16→11</td>
+<td style="text-align: right;">10→14</td>
+<td style="text-align: right;">5→6</td>
+<td style="text-align: right;">68→70</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본에서 미표시 오류율은 검수를 면한 경계 기준 5/159(3.14%)에서 10/182(5.49%)로 올랐다. 완전히 맞힌 묶음도 17/30에서 16/30으로 줄었다. JPEG 전체 정확 복원율은 7.76%p 올랐으나 기관별로 묶어 5,000회 재표집한 95% 구간은 −0.82~17.09%p다. 새 기관 전반의 개선을 확정할 수 없다.</p>
+<p><strong>같은 검수량으로 맞춘 사후 분석</strong>에서는 51곳 검수 시 원본 미표시 오류가 4곳, 순서 변경은 3곳이었다. JPEG는 66곳 검수 시 6곳이었다. 더 엄격한 보조 규칙은 JPEG 오류를 모두 표시했지만 113곳을 검수해야 했고 원본은 98곳 검수 후에도 4곳이 남았다. 이 비교는 적용 기준을 바꾸지 않는다.</p>
+<h2>무엇을 학습했고 어디서 효과가 사라졌나</h2>
+<ol>
+<li>기존 학습 자료에 65·66A 자료를 더해 162묶음 551부 1,637쪽으로 CNN과 양방향 GRU 기반 경계 모델 세 개를 각각 16 epoch 학습했다. 인접 쪽 1,475쌍, 다쪽 신청서 96부다. 문서 내 순서는 보존하고 문서 단위로 원순서·역순·순환을 2대1대1로 섞었다. focus는 신청서 내부와 예측 오차가 큰 쌍에 가중치를 더 줬다. 재학습에서 손실 기록과 파라미터 지문이 일치했다.</li>
+<li>순서를 바꾼 평가에서 보정 전 다쪽 신청서 복원은 기본 학습 23부, 순서 증강 27부, 가중 학습 28부였다. 원본은 각각 21·23·22부였다. 순서 변경에서 최종 정책을 거치자 28부가 22부로 줄었다. 후속 검증은 제목과 번호 규칙이 맞는 예측을 뒤집는 경우를 우선한다.</li>
+<li>주 모델이 불확실하거나 제목과 충돌하면 두 번째 모델을 묶음 전체에 실행하고 해당 쌍만 반영했다. 원본 30묶음 중 20묶음에서 실행해 210쌍 중 29쌍에 반영했다. 항상 두 모델을 실행해도 원본 복원 92부와 미표시 10곳이 같았다.</li>
+<li>스캔 형태에서 상단 단서가 약하면 상단 24%를 최대 폭 1,650픽셀로 다시 렌더링해 OCR을 실행했다. JPEG·저해상도·기울임에서 각각 41·42·48쪽을 재판독했다. 추가 판독 단서를 빼도 복원 수와 미표시 오류 수는 같았다. 기존 66A JPEG 오류 두 곳은 모두 검수로 보냈으나 최초 제안은 여전히 틀렸다. JPEG 개선을 추가 OCR 효과로 볼 근거는 없다.</li>
+<li>66B의 16개 기관에서 기관 단위 교차 예측으로 위험 기준 0.133을 정했다. 개발 236쌍 중 35곳을 검수해 오류 7곳을 모두 표시했지만 새 기관에서는 재현되지 않았다. 원본·순서 변경·JPEG에서 각각 복원 수 비감소, 미표시 0, 검수 30% 이하라는 사전 조건을 충족하지 못했다.</li>
+</ol>
+<h2>처리 비용과 양자화</h2>
+<p>Linux CPU에서 원본 30묶음을 두 번 처리했다. 파일 읽기, 변환, 모델 초기화와 채점을 제외한 PDF 바이트 입력부터 제안까지의 중앙값은 159.65→158.33ms, p95는 391.74→438.66ms였다. 그중 모델 구간 중앙값은 3.77→2.68ms였다. 별도 프로세스의 최대 RSS는 754.35→766.28MiB였다. JPEG 전체 중앙값은 851→1,161ms, 저해상도 913→1,193ms, 기울임 1,017→1,436ms였다.</p>
+<p>같은 원본 특징으로 묶음별 준비 2회 후 10회씩 총 300회 측정했다. 항상 두 모델을 실행한 중앙값은 1.583ms, 선택 호출은 1.379ms였다. 아래 표는 주 모델 단독으로 측정했다. 최대 RSS는 별도 프로세스에서 12쪽 모양의 영 입력으로 측정해 라이브러리 비용도 포함한다.</p>
+<section><table>
+<thead>
+<tr>
+<th>주 모델</th>
+<th style="text-align: right;">파일 바이트</th>
+<th style="text-align: right;">중앙값 ms</th>
+<th style="text-align: right;">p95 ms</th>
+<th style="text-align: right;">최대 RSS KiB</th>
+<th style="text-align: right;">원본 복원</th>
+<th style="text-align: right;">순서 변경 복원</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PyTorch</td>
+<td style="text-align: right;">240754</td>
+<td style="text-align: right;">0.774</td>
+<td style="text-align: right;">1.504</td>
+<td style="text-align: right;">373364</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">97</td>
+</tr>
+<tr>
+<td>ONNX FP32</td>
+<td style="text-align: right;">264621</td>
+<td style="text-align: right;">0.408</td>
+<td style="text-align: right;">0.898</td>
+<td style="text-align: right;">48088</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">97</td>
+</tr>
+<tr>
+<td>ONNX 부분 INT8</td>
+<td style="text-align: right;">179002</td>
+<td style="text-align: right;">0.368</td>
+<td style="text-align: right;">0.790</td>
+<td style="text-align: right;">48400</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">96</td>
+</tr>
+</tbody>
+</table></section>
+<p>선형 연산 일부를 동적 양자화해 FP32 파일이 32.35% 작아졌다. 메모리 절감은 보이지 않았다. 순서 변경에서 INT8은 한 경계가 바뀌어 다쪽 신청서 복원도 28→27부였다. 이번 비교로 전체 경로의 INT8 적용을 권하지 않는다.</p>
+<h2>평가 범위와 검산</h2>
+<p>공개 기업지원·입주·융자 등 미작성 서식을 사용했다. 신규 발행 주체 26곳 117부 251쪽 중 25곳 30묶음 116부 240쪽이 주 평가다. 별도 한림대학교창업보육센터 신청서 11쪽은 과분할 대조군으로 모든 적용 조건에서 두 방법 모두 온전히 유지했다. 다쪽 신청서는 주 평가 33부와 대조군 1부다.</p>
+<p>기존 2,349쪽 및 먼저 포함한 서식과 유사도 0.94 이상인 쪽을 걸렀다. 기관명은 공백을 제거해 대조했다. 법인 관계까지 독립성을 확인하지는 못했다. 한 번호에 속한 신청서와 계획서는 한 부로 정했다. 단일 판독자의 기준이라 복합 서식은 재검토 여지가 있다. JPEG는 회색조 품질 65, 최대 960×1400, 저해상도는 배율 0.65, 기울임은 ±1.5도다. 변형은 같은 문서에서 만들었고 표본 수에 더하지 않았다. 실제 고객 접수 자료나 현장 스캔 성능은 확인하지 않았다.</p>
+<p>평가 전 고정 커밋은 2b20c9e다. ZIP의 records/67 아래 protocol.md, plan.json, policy.json에 사전 조건·범위·정책을, prior.jsonl과 new.jsonl에 실행별 출력을 보관했다. 문서 범위는 ranges.txt, 기관별 불확실성은 paired.csv, 실행 시간은 timing.csv와 models.csv에서 확인할 수 있다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>67단계 검산과 재실행</h1>
+<h2>저장 결과부터 확인</h2>
+<p>압축을 푼 후 Python 3.10 이상에서 실행한다. Windows는 CHECK-67.cmd를 실행한다. 네트워크와 GPU 없이 집계와 지문을 검산한다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit67
+python3 -B -S check67.py
+python3 -B -S -m stage67.review &gt; queue67.csv
+</code></pre>
+<p>original candidate 복원 92, 다쪽 신청서 20, 미표시 10, 검수 28이 기준이다. queue67.csv에는 정답이 없는 검수 대상만 있다. 미표시 오류는 records/67/boundaries.csv에서 review=0이고 truth와 candidate가 다른 행이다. 단독 문서와 반복은 group으로 구분한다. 정답과 정책을 보고 새 문서 성능을 추정하지 않는다.</p>
+<h2>선택 사항 · Kaggle GPU 모델 시간</h2>
+<p>gpu67.ipynb를 Kaggle Notebook의 Import Notebook에서 불러오고 GPU T4를 선택해 Run All을 실행한다. 첫 번째 GPU만 사용한다. 데이터셋을 연결하거나 패키지를 설치하지 않는다. 가중치는 노트북 안에 들어 있고 로드 전에 지문을 검사한다.</p>
+<p>완료 시 /kaggle/working/gpu67-result.json 파일이 생성된다. device=cuda, GPU 이름, rows 6개, 각 ms 100개, CPU와의 최대 출력 차이 0.01 이하를 확인한다. 전송할 경우 이 JSON 하나만 필요하다. 측정에는 3·8·14쪽 모양의 합성 입력을 쓰며, 모델 2개를 동시에 올려 둔 상태에서 하나와 둘의 순차 실행을 비교한다. PDF 처리 시간이나 실제 문서 정확도를 측정하지 않는다. 전달 전 CPU로 실행 흐름만 확인했다.</p>
+<h2>실제 공개 PDF 한 건</h2>
+<p>아래는 Linux CPU, Python 3.12.14, PyTorch 2.11.0, PyMuPDF 1.26.6, ONNX Runtime 1.23.2 기준이다. 캐시가 없으면 최초 실행에서 공개 PDF를 받는다. 발행처가 원본을 변경하면 지문 검사에서 중단된다. Mac과 Windows의 모델 실행 환경은 확인하지 않았다. Git만 사용할 경우 65단계 모델과 67단계 재학습이 먼저 필요하다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python -c &quot;from stage67.plan import spec,Path;from stage59.data import packet;s=spec();Path('local/demo.pdf').write_bytes(packet(s,s['packets'][0],Path('local/67')))&quot;
+python -B -m stage67.infer local/demo.pdf &gt; local/result67.json
+</code></pre>
+<p>PDF를 먼저 보고 문서별 시작 쪽을 기록한 후 결과의 prior와 candidate를 비교한다. split=1은 새 문서, 0은 연결 제안이다. decision=null은 검수 대기다. retry_pages는 상단 OCR을 추가 실행한 쪽 번호다. 단일 PDF는 최대 20쪽·25 MiB다. 실제 고객 문서를 전달하지 않는다.</p>
+<h2>전체 실험</h2>
+<p>이전 ZIP과 동일하게 Tesseract 5.5.0과 kor+eng 언어팩, curl이 필요하다. 과거 캐시를 사용했으며 모든 원천 URL의 신규 다운로드는 다시 검증하지 않았다. 데이터 수집 시간과 모델 설치는 아래 지연시간에 포함하지 않는다.</p>
+<pre><code class="language-bash">set -e
+mkdir -p local/tess
+export TESSDATA_PREFIX=&quot;$PWD/local/tess&quot;
+for lang in eng kor; do curl -fL &quot;https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/$lang.traineddata&quot; -o &quot;$TESSDATA_PREFIX/$lang.traineddata&quot;; done
+tesseract --list-langs
+trial=$(mktemp -d local/attempt.XXXXXX)
+for m in prior new; do python -Bu -m stage67.bench local &quot;$trial&quot; &quot;$m&quot;; done
+for m in focus fp32 int8; do python -B -m stage67.memory local/models67 &quot;$m&quot;; done &gt; &quot;$trial/memory.jsonl&quot;
+python -B -m stage67.controls local &quot;$trial/controls.jsonl&quot;
+python -BS audit67.py &quot;$trial&quot; --write &gt; &quot;$trial/report.json&quot;
+echo &quot;$trial&quot;
+</code></pre>
+<p>baseline과 candidate의 PDF 원본·재실행·순서 변경·JPEG·저해상도·기울임 결과는 prior.jsonl, new.jsonl에 기록된다. controls.jsonl은 원본과 순서 변경 입력의 보조 실험이다. comparison.csv, models.csv, timing.csv, paired.csv와 summary.json을 비교한다. Linux 프로세스별 최고 RSS는 memory.jsonl에 KiB 단위로 기록된다.</p>
+<h2>학습부터 재현</h2>
+<p>docs/replay65.md의 과거 캐시 준비와 stage64.data, stage65.data 단계로 features64와 features65를 만든다. 과거 전체 페이지 중복 검사 명령은 같은 문서의 stage65.screen을 stage67.screen으로 바꾸고 뒤에 local/66 local/66b local/67을 붙인다. 이번에는 누적 서명 캐시를 사용해 1,875쪽 이후 자료를 재검사했다.</p>
+<pre><code class="language-bash">python -Bu -m stage67.data local
+python -Bu -m stage67.train local &quot;$trial/refit&quot;
+cmp &quot;$trial/refit/training.json&quot; records/67/training.json
+python -B -m stage67.export &quot;$trial/refit&quot;
+python -B -m stage67.dev local &quot;$trial/dev.jsonl&quot;
+python -B -c &quot;from stage67.calibrate import tune,R,json;from audit60 import rows;from pathlib import Path;import sys;assert tune(rows(Path(sys.argv[1])))==json.loads((R/'policy.json').read_bytes())&quot; &quot;$trial/dev.jsonl&quot;
+python -B -m pytest tests/test_stage67.py -q
+</code></pre>
+<p>재학습 비교는 모델 파라미터 지문과 epoch별 손실을 사용한다. 위 실제 추론과 dev 명령은 local/models67에 있는 모델을 사용한다. 새 가중치를 쓰려면 검산 후 별도 복사본에서 해당 폴더를 refit 결과로 교체한다. 67단계 검수 정책과 평가 범위의 고정 커밋은 2b20c9e다.</p></details></html>

@@ -1,0 +1,3 @@
+{"name": "focus", "before_kib": 352572, "peak_kib": 373364}
+{"name": "fp32", "before_kib": 39200, "peak_kib": 48088}
+{"name": "int8", "before_kib": 39168, "peak_kib": 48400}

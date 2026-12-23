@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 67단계 · 미학습 기관에서 검수를 줄였을 때
+
+[신규 기관 비교](docs/domestic67.md) · [검산과 GPU 실행](docs/replay67.md) · [평가 기준](records/67/protocol.md) · [실행 결과](records/67/comparison.csv)
+
+원본 116부 중 정확 복원은 92부로 같았다. 검수 51→28곳, 미표시 오류 5→10곳으로 교체 조건을 충족하지 못했다. JPEG는 82→91부였지만 추가 상단 OCR을 생략해도 복원 수가 같았다. 기존 접수 경로를 유지했다.
+
 ## 66단계 · 검수 없이 통과한 경계 오류
 
 [두 차례 평가와 실패 사례](docs/domestic66.md) · [재현](docs/replay66.md) · [사전 기준](records/66b/protocol.md) · [경계별 결과](records/66b/boundaries.csv) · [검수 정책](stage66b/policy.py)

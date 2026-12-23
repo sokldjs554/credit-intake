@@ -1,0 +1,240 @@
+{
+  "gate": {
+    "original": false,
+    "jpeg": false,
+    "reordered": false,
+    "long": true,
+    "cpu": true,
+    "memory": true
+  },
+  "eligible": false,
+  "peak_kib": {
+    "prior": 772456,
+    "candidate": 784668
+  },
+  "automatic_registration": false,
+  "routes": {
+    "original": {
+      "calls": 20,
+      "n": 30,
+      "fused": 29,
+      "retries": 1,
+      "edges": 210,
+      "changed": 0
+    },
+    "long_original": {
+      "calls": 0,
+      "n": 1,
+      "fused": 0,
+      "retries": 0,
+      "edges": 10,
+      "changed": 0
+    },
+    "repeat": {
+      "calls": 20,
+      "n": 30,
+      "fused": 29,
+      "retries": 1,
+      "edges": 210,
+      "changed": 0
+    },
+    "long_repeat": {
+      "calls": 0,
+      "n": 1,
+      "fused": 0,
+      "retries": 0,
+      "edges": 10,
+      "changed": 0
+    },
+    "reordered": {
+      "calls": 16,
+      "n": 30,
+      "fused": 26,
+      "retries": 1,
+      "edges": 210,
+      "changed": 0
+    },
+    "jpeg": {
+      "calls": 19,
+      "n": 30,
+      "fused": 30,
+      "retries": 41,
+      "edges": 210,
+      "changed": 8
+    },
+    "long_jpeg": {
+      "calls": 0,
+      "n": 1,
+      "fused": 0,
+      "retries": 0,
+      "edges": 10,
+      "changed": 0
+    },
+    "low": {
+      "calls": 18,
+      "n": 30,
+      "fused": 29,
+      "retries": 42,
+      "edges": 210,
+      "changed": 16
+    },
+    "long_low": {
+      "calls": 0,
+      "n": 1,
+      "fused": 0,
+      "retries": 0,
+      "edges": 10,
+      "changed": 0
+    },
+    "skew": {
+      "calls": 20,
+      "n": 30,
+      "fused": 35,
+      "retries": 48,
+      "edges": 210,
+      "changed": 14
+    },
+    "long_skew": {
+      "calls": 1,
+      "n": 1,
+      "fused": 2,
+      "retries": 2,
+      "edges": 10,
+      "changed": 2
+    }
+  },
+  "calibration": [
+    {
+      "group": "original",
+      "method": "prior",
+      "brier": 0.080163,
+      "ece": 0.039019
+    },
+    {
+      "group": "original",
+      "method": "candidate",
+      "brier": 0.07525,
+      "ece": 0.056574
+    },
+    {
+      "group": "long_original",
+      "method": "prior",
+      "brier": 0.00016,
+      "ece": 0.01251
+    },
+    {
+      "group": "long_original",
+      "method": "candidate",
+      "brier": 3.1e-05,
+      "ece": 0.005444
+    },
+    {
+      "group": "repeat",
+      "method": "prior",
+      "brier": 0.080163,
+      "ece": 0.039019
+    },
+    {
+      "group": "repeat",
+      "method": "candidate",
+      "brier": 0.07525,
+      "ece": 0.056574
+    },
+    {
+      "group": "long_repeat",
+      "method": "prior",
+      "brier": 0.00016,
+      "ece": 0.01251
+    },
+    {
+      "group": "long_repeat",
+      "method": "candidate",
+      "brier": 3.1e-05,
+      "ece": 0.005444
+    },
+    {
+      "group": "reordered",
+      "method": "prior",
+      "brier": 0.075846,
+      "ece": 0.045331
+    },
+    {
+      "group": "reordered",
+      "method": "candidate",
+      "brier": 0.063513,
+      "ece": 0.045585
+    },
+    {
+      "group": "jpeg",
+      "method": "prior",
+      "brier": 0.09794,
+      "ece": 0.041591
+    },
+    {
+      "group": "jpeg",
+      "method": "candidate",
+      "brier": 0.084673,
+      "ece": 0.06226
+    },
+    {
+      "group": "long_jpeg",
+      "method": "prior",
+      "brier": 0.001892,
+      "ece": 0.027937
+    },
+    {
+      "group": "long_jpeg",
+      "method": "candidate",
+      "brier": 0.000334,
+      "ece": 0.010829
+    },
+    {
+      "group": "low",
+      "method": "prior",
+      "brier": 0.0984,
+      "ece": 0.054231
+    },
+    {
+      "group": "low",
+      "method": "candidate",
+      "brier": 0.084255,
+      "ece": 0.057949
+    },
+    {
+      "group": "long_low",
+      "method": "prior",
+      "brier": 0.000331,
+      "ece": 0.017597
+    },
+    {
+      "group": "long_low",
+      "method": "candidate",
+      "brier": 3.4e-05,
+      "ece": 0.005643
+    },
+    {
+      "group": "skew",
+      "method": "prior",
+      "brier": 0.100856,
+      "ece": 0.061285
+    },
+    {
+      "group": "skew",
+      "method": "candidate",
+      "brier": 0.088597,
+      "ece": 0.060364
+    },
+    {
+      "group": "long_skew",
+      "method": "prior",
+      "brier": 0.000567,
+      "ece": 0.021757
+    },
+    {
+      "group": "long_skew",
+      "method": "candidate",
+      "brier": 0.000138,
+      "ece": 0.009531
+    }
+  ]
+}
