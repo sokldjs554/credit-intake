@@ -39,7 +39,7 @@ def read_missing(pdf, headers):
         return dict(zip(bands, pool.map(ocr, bands.values()), strict=True))
 
 
-def run(pdf, index, heads, models):
+def run(pdf, index, heads, models, *, observe_text=None):
     if not pdf.startswith(b"%PDF-") or len(pdf) > 25 * 1024**2:
         raise ValueError("unsupported input")
     ims = render(pdf)
@@ -55,6 +55,8 @@ def run(pdf, index, heads, models):
     headers = [x.page.header for x in pp]
     top = read_missing(pdf, headers)
     text = [(n, top.get(i, "")) for i, n in enumerate(native)]
+    if observe_text is not None:
+        observe_text(tuple(text))
     bottom = footers(pdf, text)
     f = features(index, ims)
     scores = {k: heads[k].predict(f) for k in ("pair107", "pair143")}

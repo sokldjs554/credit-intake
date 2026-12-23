@@ -7,7 +7,7 @@ from stage52.data import fetch, sha, render, signature
 from audit58 import spec
 
 
-def packet(s, g, cache):
+def assemble(s, g, cache):
     cache.mkdir(exist_ok=True, parents=True)
     with fitz.open() as joined:
         for key in g:
@@ -22,6 +22,11 @@ def packet(s, g, cache):
             with fitz.open(stream=b, filetype="pdf") as src:
                 joined.insert_pdf(src, from_page=d["first"] - 1, to_page=d["last"] - 1)
         pdf = joined.tobytes()
+    return pdf
+
+
+def packet(s, g, cache):
+    pdf = assemble(s, g, cache)
     pixels = [sha(im.tobytes()) for im in render(pdf)]
     if pixels != [h for key in g for h in s["docs"][key]["pixels"]] or len(
         set(pixels)
@@ -56,6 +61,7 @@ def verify(history, cache):
             raise ValueError("supplement similarity")
         history = np.vstack([history, x])
     print("checked", len(history))
+    return history
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1095 @@
+{
+  "docs": {
+    "M1_6": {
+      "source": "M1",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "육성기금 융자 신청",
+      "issuer": "합천군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e021ef466378473f19e86fd08eb3439c058bd9afb3d0783b91c09f40af99fb16"
+      ],
+      "max_prior": 0.451416
+    },
+    "M1_7": {
+      "source": "M1",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "경영안정 사업계획",
+      "issuer": "합천군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b7f8afa955b08732cc21267d515c13cb70b069ad7e751df71d22568119c91af8"
+      ],
+      "max_prior": 0.362643
+    },
+    "M1_8": {
+      "source": "M1",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "시설설비 사업계획",
+      "issuer": "합천군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "415e2c9628ea9b1d2ae80f67d2182eddfec309d6400822c8721bcad753338808"
+      ],
+      "max_prior": 0.834502
+    },
+    "M1_11": {
+      "source": "M1",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "동의 및 확약",
+      "issuer": "합천군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "0e72f9d85774f2bfc1b2f71185536bf8eb9d164c9a2dce4c73a24c648a03a53d"
+      ],
+      "max_prior": 0.430628
+    },
+    "M1_12": {
+      "source": "M1",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "행정정보 동의",
+      "issuer": "합천군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "49b8817373b60bda2f01236c1dc4fbe6dfcc2333db4c83181fd4ed7015755caa"
+      ],
+      "max_prior": 0.364104
+    },
+    "M22_8": {
+      "source": "M22",
+      "first": 8,
+      "last": 11,
+      "pages": 4,
+      "title": "동반성장 협력사업 신청과 붙임1 부속 내역",
+      "issuer": "화성시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a7fd05c43f385cecef974e8578a9de12f22ff31e5caa73bd2b9d2979c9bde953",
+        "5755418d30c4155d7d613aaf8b17ef62c1e24579880bb9f3c50db3ae7f85248f",
+        "e71765bcc8275f849df8f790d6cc85f59aabfdc57e8af8ff6cc3b2b62e1e5568",
+        "f97bccc172aea55bab16f6361101c3b2a0c1fc7ade6e7562bb85d7598a268d6d"
+      ],
+      "max_prior": 0.407988
+    },
+    "M22_12": {
+      "source": "M22",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "사후관리 확약",
+      "issuer": "화성시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "41d5c405d5ef5aa2c2332f85a902db508221f9fa90358f9dd827e017ebd0fe5b"
+      ],
+      "max_prior": 0.333369
+    },
+    "M22_13": {
+      "source": "M22",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "기업정보 동의",
+      "issuer": "화성시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "02df9582938eb71b5a4c2953f21d665269baab1a34e3aa98fefb5ecddd3eebf3"
+      ],
+      "max_prior": 0.382453
+    },
+    "Q7_5": {
+      "source": "Q7",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "긴급 경영안정자금 신청",
+      "issuer": "전북특별자치도",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "1179706f326ff241733fe870df66367430e1cd4105b4ecb14c00028d6122bbdb"
+      ],
+      "max_prior": 0.409255
+    },
+    "Q7_6": {
+      "source": "Q7",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "전북특별자치도",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6bb4a71226fe2f69a0399012d36ebae826022ba1f7f35ed89abd7edcc47e7b8e"
+      ],
+      "max_prior": 0.240235
+    },
+    "Q7_7": {
+      "source": "Q7",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "기업정보 동의",
+      "issuer": "전북특별자치도",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c357454c6eff0b25c624065136e9cd37802cde267f1b6888f0a7e4f03af07301"
+      ],
+      "max_prior": 0.48835
+    },
+    "Q31_7": {
+      "source": "Q31",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "이차보전 신청",
+      "issuer": "순천시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c84dbc11d5ee6f0ce4fd702e7e26dd5a4ffd1c73973735eeb07952e3d5131f9e"
+      ],
+      "max_prior": 0.352604
+    },
+    "Q31_8": {
+      "source": "Q31",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보제공 동의",
+      "issuer": "순천시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c73085df474a399e8db0d599cbc5f152ca8ba9b2713c65d6218202d9e9834ff0"
+      ],
+      "max_prior": 0.35267
+    },
+    "Q31_9": {
+      "source": "Q31",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "순천시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "2d0ec68679f1141accfe95a9e93ef1beb4988839a5533213a44cdc18e8798428"
+      ],
+      "max_prior": 0.480325
+    },
+    "Q31_10": {
+      "source": "Q31",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "변경 신고",
+      "issuer": "순천시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "4a6a931799ec914bff4fe30b8d1b9401b1d491558b67a7623591ce27a68145a1"
+      ],
+      "max_prior": 0.464395
+    },
+    "Q34_4": {
+      "source": "Q34",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "융자 추천 신청",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "aef1c3f2fc2424dad8a06dd2324cc253fec8d1dad05423e303c74d82c8ec0a68"
+      ],
+      "max_prior": 0.386341
+    },
+    "Q34_5": {
+      "source": "Q34",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a293639c2a362a341b795fc11c0fe83831fcbd2beb63c1240041ba5852b118fd"
+      ],
+      "max_prior": 0.34689
+    },
+    "Q34_6": {
+      "source": "Q34",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "대출상담 확인",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "44fffd2131cdbbcb258c8a32e206d217a3fd5d00f286b72a58b0ababa44615b1"
+      ],
+      "max_prior": 0.2782
+    },
+    "Q34_7": {
+      "source": "Q34",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "통합관리 동의",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "003bbf7c3492738ada89d9304c3a97593015e4c896058eace7b1fcd70340d308"
+      ],
+      "max_prior": 0.440375
+    },
+    "Q34_8": {
+      "source": "Q34",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "회원 추천",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "fb8a7d02707cb262d4bcba558ed4f408e0d726e2029e54ca30adfccd4db58841"
+      ],
+      "max_prior": 0.510579
+    },
+    "Q34_9": {
+      "source": "Q34",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "기업체 평가",
+      "issuer": "괴산군",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "8571d2a9cd32a3c9b2f5a0ca4cde4c9c26063a4c626b0c090e30b290683bf23f"
+      ],
+      "max_prior": 0.337795
+    },
+    "Q35_5": {
+      "source": "Q35",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "대출 추천 신청",
+      "issuer": "경남지방중소벤처기업청",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "efa6f217ed1b1dc62bc1b3fa608716248e6bdebd83a93f5167aa9ee16a65738a"
+      ],
+      "max_prior": 0.435584
+    },
+    "Q35_6": {
+      "source": "Q35",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "대출 추천",
+      "issuer": "경남지방중소벤처기업청",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "2b2c6be4f5a1fe454fb21084501e0c2b4ba1fec81bb70b1f0318829278ab0684"
+      ],
+      "max_prior": 0.542038
+    },
+    "Q35_7": {
+      "source": "Q35",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "경남지방중소벤처기업청",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a3c77aa691eb17ccb0d29d2c3788c5ded1cf7ee8d9161111318cd538877813c5"
+      ],
+      "max_prior": 0.337285
+    },
+    "S16_7": {
+      "source": "S16",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "금융지원 신청",
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d304b4a31af005d4e8a430b586729ca39b351419cfd8ce42a00611dc14d4c71a",
+        "a3b7e5c6689a48a2cad51d472766237fa94a6de2b74c35b8eb2eb82b2c15fb0b"
+      ],
+      "max_prior": 0.384332
+    },
+    "S16_9": {
+      "source": "S16",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "수출마케팅 사업계획",
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "86e3c3881ac6631d3785b0db0538f252883ef7dd983b12f1b49d1f2a2df0c5d4"
+      ],
+      "max_prior": 0.502987
+    },
+    "S16_10": {
+      "source": "S16",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "보증신청 안내 및 점검",
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "428e170873c666b3709d9c488d5f112521ccf7e13e5d9ad47906c1f3330b6e9c",
+        "1554182248f865416bf42481aa2ea9ced13b3f7149ee05a2ce60bb445e485a76"
+      ],
+      "max_prior": 0.499776
+    },
+    "S16_12": {
+      "source": "S16",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "개인정보 동의",
+      "issuer": "한국디자인진흥원",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "81c5f66155871836df4e35930537b3fbeaa21d743fbc40988ba53fb153ef4cfa",
+        "23e706fffee3908f8c3900882a73761404a831a1ec33229642ff28ca6f122f03"
+      ],
+      "max_prior": 0.467384
+    },
+    "Q26_1": {
+      "source": "Q26",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "대체산업 융자금 신청",
+      "issuer": "한국광해광업공단",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "5d5657f3c1b01b02ccb3d6e026b38605ad0d629aacff5675ae6c75cfdaa6b28f"
+      ],
+      "max_prior": 0.410805
+    },
+    "Q26_2": {
+      "source": "Q26",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "윤리경영 약속",
+      "issuer": "한국광해광업공단",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6a9a55b59c5afb26622a102bba35e9226c606438e75d0eb1bbfedaef2d0c5681"
+      ],
+      "max_prior": 0.466103
+    },
+    "Q26_3": {
+      "source": "Q26",
+      "first": 3,
+      "last": 7,
+      "pages": 5,
+      "title": "기업현황 및 사업계획",
+      "issuer": "한국광해광업공단",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "fe2f4cdd45a6593a0f00ba3048433f22796e0ecd86c32fff34fc5921266a5bb9",
+        "b99ab6544dd1e1d84602adcf889970812e96ee97a2eae81bde83f4deba783fde",
+        "2513395d66600010c8bcca8d4595a4d3a4b00944b9d5a6a8b431fc2beda87fcf",
+        "35396793a8943fcfc9c29c669f94c6d7f16bf9ee5ac35a2e799c0bbc8cb23ef6",
+        "1a9cf7b91149b8b29f894c60a8c7e34798592a169f22a779ea218cb698d9de26"
+      ],
+      "max_prior": 0.417683
+    },
+    "N5_1": {
+      "source": "N5",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "의료비 지원 신청",
+      "issuer": "파주시 보건소",
+      "track": "benefits",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b8e400993735917d8608d5fa07201266030088783d07f482a954ae33f87033f6"
+      ],
+      "max_prior": 0.404578
+    },
+    "N5_2": {
+      "source": "N5",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "파주시 보건소",
+      "track": "benefits",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "7480424b9820e2ed5365d419044d8f044b173fcbe96349d4f2a2fbe45d121d87"
+      ],
+      "max_prior": 0.408608
+    },
+    "N5_3": {
+      "source": "N5",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "의료비 지급 신청",
+      "issuer": "파주시 보건소",
+      "track": "benefits",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "f13f2248b12e64bd6bb140a28d84bb702c2f339b9537bc15a5157dd9b80e235c"
+      ],
+      "max_prior": 0.315664
+    },
+    "N31_1": {
+      "source": "N31",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "대출이자 신청",
+      "issuer": "군산시",
+      "track": "scan",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "85346da07e0256a7e0318e87457112b9747f002c90f086ca93375122466da9e7"
+      ],
+      "max_prior": 0.325286
+    },
+    "N31_2": {
+      "source": "N31",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "서약",
+      "issuer": "군산시",
+      "track": "scan",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "33f0fc4b7e8683f6e969de5a716d3ef44c1e8761567285fdb1be949320ee6351"
+      ],
+      "max_prior": 0.342879
+    },
+    "N31_3": {
+      "source": "N31",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "정보 동의",
+      "issuer": "군산시",
+      "track": "scan",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "3dd29a14aca7787d8553fe6eaeea41301be7c16ac165d3369d70486a748baf42"
+      ],
+      "max_prior": 0.47736
+    },
+    "N31_4": {
+      "source": "N31",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "위임",
+      "issuer": "군산시",
+      "track": "scan",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b98e41584263a99716c57d39a467773bc481ef970112a914be4be15ca6ead824"
+      ],
+      "max_prior": 0.367
+    },
+    "N31_5": {
+      "source": "N31",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "설문",
+      "issuer": "군산시",
+      "track": "scan",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "daf9b3087e7fe3991303f8c30747972fbd1a6835ae175e2e8d4247557bf080e9"
+      ],
+      "max_prior": 0.440063
+    },
+    "Q9_12": {
+      "source": "Q9",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "중복지원 확인",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "ead815ebdfd78e8c6bd7631cf8d0a29c0373aa0f8fecb55d035e26cc0feac5c3"
+      ],
+      "max_prior": 0.354197
+    },
+    "Q9_13": {
+      "source": "Q9",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "환수 동의",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a470476102ec89b922bc93cb852dcaedc151abbec592bf54d2c153cbf4619eb3"
+      ],
+      "max_prior": 0.38472
+    },
+    "Q9_14": {
+      "source": "Q9",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "경영안정 사업계획",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "23f87b9e5a651694a079f99920a1be25da530c769a559f2aa64ada3f23ed0863"
+      ],
+      "max_prior": 0.306812
+    },
+    "Q9_15": {
+      "source": "Q9",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "시설투자 계획",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "2ec1a022aaa91dc6d485003a800a3fac897d1d78417b1b5111bccac60b2874e1"
+      ],
+      "max_prior": 0.434103
+    },
+    "Q9_16": {
+      "source": "Q9",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "경영안정 결과보고",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "bfe58a75382c48d37d6382375b41a9143e6f051ba13c8d47a4dae63278322b57"
+      ],
+      "max_prior": 0.478983
+    },
+    "Q9_17": {
+      "source": "Q9",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "시설자금 결과보고",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "1885bd967169476b20b975bdfa148f711e81d83dc5b8aec7fdbce7301af958cd"
+      ],
+      "max_prior": 0.398343
+    },
+    "Q9_18": {
+      "source": "Q9",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "변경 신고",
+      "issuer": "창원시",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "dcf3d0885ec4bf9bbb1294c8c1c0fab9011b2196894e7583a79d68e15c1cbc8c"
+      ],
+      "max_prior": 0.44431
+    },
+    "S35_1": {
+      "source": "S35",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "실명거래 설명 확인",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "7a31294db5ed5d4c82af0743e0772cde5c359df0e60b012f8cbc547fce9e633f"
+      ],
+      "max_prior": 0.475609
+    },
+    "S35_2": {
+      "source": "S35",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "필수 정보 동의",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "fb49a3ee67317e175a3ffb75adf65d742decab961db72408ca7a2454c05e62e5"
+      ],
+      "max_prior": 0.47677
+    },
+    "S35_3": {
+      "source": "S35",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "상품 안내 동의",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "74597a0c12b2bea1099638a38287d6081314c29fa309c28532af03539a3a64bf"
+      ],
+      "max_prior": 0.726325
+    },
+    "T6_1": {
+      "source": "T6",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "여신거래 약정 및 고객용",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "5f2b94d83bb8993c00990172f377f1cca07b253fad13e7080a131b104b5bd4f9",
+        "17d95672a9fc1f5e562f70de4da52f02064b20bcb92ef4a7b3c2f3be390582e8",
+        "d7d7a6911589bd58a2e2d26f342f2a65a44b2090d5b021e0b1f4b4f4c9ea0e65",
+        "17d95672a9fc1f5e562f70de4da52f02064b20bcb92ef4a7b3c2f3be390582e8"
+      ],
+      "max_prior": 0.665241,
+      "copy": {
+        "3": 1
+      }
+    },
+    "T6_5": {
+      "source": "T6",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "여신거래 기본약관",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "00f142ca848da6b2a582fb081b7bd082db82360887c4e3fb3f8a4b393fc97cf3",
+        "e90f59ce4d7a9f53f7438b1e857151df2128aa88ec63ae7ec1370b621716fb1f"
+      ],
+      "max_prior": 0.509915
+    },
+    "T6_7": {
+      "source": "T6",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "여신 정보동의",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "1958c894304ffde88d85b102159d630385174e6da99187f9a4d4a53a4c0d23bf",
+        "9d5ce68cbac97dac804eec908500ddfa50c242d47eaa540ab37d3d1c56e6d143"
+      ],
+      "max_prior": 0.357669
+    },
+    "T6_9": {
+      "source": "T6",
+      "first": 9,
+      "last": 10,
+      "pages": 2,
+      "title": "제3자 제공동의",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "9b8d587c541d0b2ea8bb9850b0a3dd975e8beaa0e1898e5a9b3963db0cb38787",
+        "a97417f3b23f74ed43f9c3412d11e23032d8f7767f8889a9c90a70b1ce2c9de9"
+      ],
+      "max_prior": 0.446102
+    },
+    "T6_11": {
+      "source": "T6",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "상품 안내 동의",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "4aed102b00732fe16c08a2b4ba210f69701b2dfc3962a2f6939c5436dd7a989a"
+      ],
+      "max_prior": 0.484216
+    },
+    "T6_12": {
+      "source": "T6",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "CMS 이체 신청 양측 사본",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b003d070d22852e0fbdbee5dcf71313b6c454b4a47941dcc38f2f89715c6f0ea",
+        "51e7f5381a7293eac95a5cd84ddb52b9c1c4f6cf652abde8afbf543e5743b7f7"
+      ],
+      "max_prior": 0.808343,
+      "copy": {
+        "2": 1
+      }
+    },
+    "T6_14": {
+      "source": "T6",
+      "first": 14,
+      "last": 17,
+      "pages": 4,
+      "title": "대출상품설명서 양측 사본",
+      "issuer": "유니온저축은행",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "15bf598a23dbc57e95df14cca36096a4e8d39a58c669dc1847811a7c68a48eef",
+        "c064ca0e3e341526a1f99c7e855176304437dbe291bd0f8cdc7238908db2f548",
+        "45bd9b2d49e8f4f0f987ad12c4f675283e46f59b5cd5526f938c3fd27ccebd23",
+        "c064ca0e3e341526a1f99c7e855176304437dbe291bd0f8cdc7238908db2f548"
+      ],
+      "max_prior": 0.731931,
+      "copy": {
+        "3": 1
+      }
+    },
+    "P33_1": {
+      "source": "P33",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "배상책임 보험금 청구와 부속 동의",
+      "issuer": "현대해상",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "d575bda265b968a2bdb55eef9828b5a59ce7fa3631cf3f4c702571c4303e547d",
+        "60b3a45394286996e173838c25f25dbec42fd559b47ce82fdd2aaf8556a4615a",
+        "7814326cee2dc0ac67ff779dca99fbdf8787802e35bd5e4ddbba98dbfec91f83",
+        "2ce85e4c8c208d8055f33b5ecbc89de14ec4ff1f0d719b9350733141cc339983"
+      ],
+      "max_prior": 0.424044
+    },
+    "P37_1": {
+      "source": "P37",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "반려동물 보험금 청구와 부속 동의",
+      "issuer": "현대해상",
+      "track": "financial",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "cca6a997a657e3039d611ed0964048b8936df640b0462ab06a891e5bd42a6e97",
+        "f07fa6910a68e726046d7611c7ff3896394dced71e39d8e2a803cd4e0058216d",
+        "21c5bf8085c5d3c33aa22766346d9274da98b02c3a5e8ae134a606933017ca8a",
+        "ada30be83d2ceb4e8987d0192c11cbdc06eff8ffbd2aef0d94dadedee357548d"
+      ],
+      "max_prior": 0.459865
+    }
+  },
+  "packets": [
+    [
+      "M1_6",
+      "M1_7",
+      "M1_8",
+      "M1_11",
+      "M1_12"
+    ],
+    [
+      "M22_8",
+      "M22_12",
+      "M22_13"
+    ],
+    [
+      "Q7_5",
+      "Q7_6",
+      "Q7_7"
+    ],
+    [
+      "Q31_7",
+      "Q31_8",
+      "Q31_9",
+      "Q31_10"
+    ],
+    [
+      "Q34_4",
+      "Q34_5",
+      "Q34_6",
+      "Q34_7",
+      "Q34_8",
+      "Q34_9"
+    ],
+    [
+      "Q35_5",
+      "Q35_6",
+      "Q35_7"
+    ],
+    [
+      "S16_7",
+      "S16_9",
+      "S16_10",
+      "S16_12"
+    ],
+    [
+      "Q26_1",
+      "Q26_2",
+      "Q26_3"
+    ],
+    [
+      "N5_1",
+      "N5_2",
+      "N5_3"
+    ],
+    [
+      "N31_1",
+      "N31_2",
+      "N31_3",
+      "N31_4",
+      "N31_5"
+    ],
+    [
+      "Q9_12",
+      "Q9_13",
+      "Q9_14",
+      "Q9_15",
+      "Q9_16",
+      "Q9_17",
+      "Q9_18"
+    ],
+    [
+      "S35_1",
+      "S35_2",
+      "S35_3"
+    ],
+    [
+      "T6_1",
+      "T6_5",
+      "T6_7",
+      "T6_9",
+      "T6_11",
+      "T6_12",
+      "T6_14"
+    ],
+    [
+      "P33_1",
+      "P37_1"
+    ]
+  ],
+  "sources": {
+    "M1": {
+      "url": "https://api.catchreal.ai/api/bizinfo/files/2026/09/bc6f76c5-a18d-46c5-b71c-651aa5c4c254-2026-4.pdf",
+      "sha256": "028b67c3141586383403dccced1344d62a89823d04c2a777f4bdaa1a4c09e86c"
+    },
+    "M22": {
+      "url": "https://hwaseongcci.korcham.net/file/dext5uploaddata/2026/(%EA%B3%B5%EA%B3%A020261128)2026%EB%85%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EB%8F%99%EB%B0%98%EC%84%B1%EC%9E%A5%20%ED%98%91%EB%A0%A5%EC%82%AC%EC%97%85%20%EC%A7%80%EC%9B%90%EA%B3%84%ED%9A%8D%20%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "149f16fa8b99ed95c1f7c247972e4706a3670c2c9f73f462c3405c23ded0b11b"
+    },
+    "Q7": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/0f6ba738-8cfa-4f37-b0a3-f1a1533b7cf0-bizinfo-file.pdf",
+      "sha256": "e9503ad0e86c207cc02402739791ee392e68f7fc41f0c526eceb4d12542b1900"
+    },
+    "Q31": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/09/20094037-e380-4345-8f42-bf725020acd2-2026-4.pdf",
+      "sha256": "95e0bef29837afe20d09ac6ad0e87eb230cd28c88a67fdaeef9ebe8dfc708891"
+    },
+    "Q34": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/1c636c9a-b59e-46fe-ad26-9268eb4c944e-2026.pdf",
+      "sha256": "947eccc459a970ca45a9f55ae3b75d83399dfa14a17c24ca95dd6214a889a2fb"
+    },
+    "Q35": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/60355453-db89-426f-a70b-7b2d096aa42a-_-_-_-_-_-_.pdf",
+      "sha256": "d0c1f94e34a5cdbf287c2975585a7b6884ca25bdbcd702ffa3d2843aefdcfad7"
+    },
+    "S16": {
+      "url": "https://kidp.or.kr/usr/upload/board/zboardcommon333/20261001041026781_5376.0.pdf",
+      "sha256": "e2ed41529329e56126f08cdef9236c3def84bdaa830eabd5b287fd2e381d6d52"
+    },
+    "Q26": {
+      "url": "https://grant-documents.thevc.kr/228933_1.+%EB%8C%80%EC%B2%B4%EC%82%B0%EC%97%85%EC%9C%B5%EC%9E%90%EA%B8%88+%EC%A7%80%EC%9B%90%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "5de7cf08783ec0f7deb6eaa95bb1613df55b14ba1f4c7aee5599ba9f91c9d01a"
+    },
+    "N5": {
+      "url": "https://clinic.paju.go.kr/webcontent/ckeditor/2023/7/25/13d96e9a-6545-4f61-9dbd-f56e433218b2.pdf",
+      "sha256": "0dff7dd7a5cba3bd1657c9ff2edc59fb86c28bc033186efa640a671e4a998400"
+    },
+    "N31": {
+      "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/95/9835304/b5ac8f96c18a173ce8185b3533630cde",
+      "sha256": "b0ede6ab1d219fba884629d873d6e92d9624a6f3c6050411e710043ba707a6d1"
+    },
+    "Q9": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/4367b7ef-d0d2-4a46-97ed-5b4acefdb12f-2026.pdf",
+      "sha256": "6a9e830e153dfd6d37307b44b85f1047e606ffac6a77ab7eb9703ed7a1cecf36"
+    },
+    "S35": {
+      "url": "https://www.kusb.co.kr/file_down/confirmation_consent_form.pdf",
+      "sha256": "8b8e6ae73c015ddb5679f222eb6f7a85a9cd6c34783433a1241d86f768770aeb"
+    },
+    "T6": {
+      "url": "https://www.kusb.co.kr/contents/customer/file/format_3.pdf",
+      "sha256": "72a4f309ce22b52fc00ced8e2d2312caf0f727c115e20bd3917c531570b988f4"
+    },
+    "P33": {
+      "url": "https://hi.co.kr/FileActionServlet/preview/1/data/202207/a00f7a7893db6abf2a5d26c617671cf1.pdf/%EB%B0%B0%EC%83%81%EC%B1%85%EC%9E%84_%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C_Tmp.pdf",
+      "sha256": "9083fb79e8d3bfb49cc2a2c49716b30885555706e25665d17ee4734bfb6d009f"
+    },
+    "P37": {
+      "url": "https://hi.co.kr/FileActionServlet/preview/1/data/202210/13cfefe783ad9c1c669a6008969b8dec.pdf/%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C(%EC%9D%98%EB%A3%8C%EB%B9%84,%EC%9E%A5%EB%A1%80%EB%B9%84).pdf",
+      "sha256": "b74ec36faf7080797596316649e82b8a763088c32fc0d1504ef940a676d990e9"
+    }
+  },
+  "issuers": [
+    "합천군",
+    "화성시",
+    "전북특별자치도",
+    "순천시",
+    "괴산군",
+    "경남지방중소벤처기업청",
+    "한국디자인진흥원",
+    "한국광해광업공단",
+    "파주시 보건소",
+    "군산시",
+    "창원시",
+    "유니온저축은행",
+    "유니온저축은행",
+    "현대해상"
+  ],
+  "tracks": [
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "benefits",
+    "scan",
+    "mixed",
+    "financial",
+    "financial",
+    "financial"
+  ]
+}
