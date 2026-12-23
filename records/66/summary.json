@@ -1,0 +1,1202 @@
+{
+  "counts": {
+    "original": {
+      "prior": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 54,
+        "tp": 42,
+        "fp": 3,
+        "fn": 6,
+        "exact_packet": 12,
+        "review": 22,
+        "found": 6,
+        "edges": 105,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 7
+      },
+      "uniform": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 46,
+        "tp": 38,
+        "fp": 4,
+        "fn": 10,
+        "exact_packet": 9,
+        "review": 31,
+        "found": 10,
+        "edges": 105,
+        "silent": 4,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 7,
+        "multi": 8,
+        "multi_exact": 4,
+        "multi_uncut": 6
+      },
+      "guard65": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 52,
+        "tp": 42,
+        "fp": 4,
+        "fn": 6,
+        "exact_packet": 10,
+        "review": 22,
+        "found": 8,
+        "edges": 105,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 8,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "no_review": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 0,
+        "found": 0,
+        "edges": 105,
+        "silent": 2,
+        "silent_fp": 5,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "matched": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 22,
+        "found": 5,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "candidate": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 17,
+        "found": 4,
+        "edges": 105,
+        "silent": 1,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      }
+    },
+    "long_original": {
+      "prior": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "uniform": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "guard65": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "no_review": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "matched": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "candidate": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      }
+    },
+    "repeat": {
+      "prior": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 54,
+        "tp": 42,
+        "fp": 3,
+        "fn": 6,
+        "exact_packet": 12,
+        "review": 22,
+        "found": 6,
+        "edges": 105,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 7
+      },
+      "uniform": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 46,
+        "tp": 38,
+        "fp": 4,
+        "fn": 10,
+        "exact_packet": 9,
+        "review": 31,
+        "found": 10,
+        "edges": 105,
+        "silent": 4,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 7,
+        "multi": 8,
+        "multi_exact": 4,
+        "multi_uncut": 6
+      },
+      "guard65": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 52,
+        "tp": 42,
+        "fp": 4,
+        "fn": 6,
+        "exact_packet": 10,
+        "review": 22,
+        "found": 8,
+        "edges": 105,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 8,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "no_review": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 0,
+        "found": 0,
+        "edges": 105,
+        "silent": 2,
+        "silent_fp": 5,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "matched": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 22,
+        "found": 5,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      },
+      "candidate": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 46,
+        "fp": 5,
+        "fn": 2,
+        "exact_packet": 12,
+        "review": 17,
+        "found": 4,
+        "edges": 105,
+        "silent": 1,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 6
+      }
+    },
+    "long_repeat": {
+      "prior": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "uniform": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "guard65": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "no_review": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "matched": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "candidate": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 1,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 1
+      }
+    },
+    "reordered": {
+      "prior": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 58,
+        "tp": 45,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 13,
+        "review": 21,
+        "found": 4,
+        "edges": 105,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 12,
+        "multi": 8,
+        "multi_exact": 7,
+        "multi_uncut": 7
+      },
+      "uniform": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 52,
+        "tp": 41,
+        "fp": 4,
+        "fn": 7,
+        "exact_packet": 11,
+        "review": 32,
+        "found": 8,
+        "edges": 105,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 6
+      },
+      "guard65": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 56,
+        "tp": 45,
+        "fp": 4,
+        "fn": 3,
+        "exact_packet": 11,
+        "review": 23,
+        "found": 6,
+        "edges": 105,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 16,
+        "multi_hit": 10,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 6
+      },
+      "no_review": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 61,
+        "tp": 48,
+        "fp": 5,
+        "fn": 0,
+        "exact_packet": 13,
+        "review": 0,
+        "found": 0,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 5,
+        "multi_doc": 16,
+        "multi_hit": 11,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 6
+      },
+      "matched": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 61,
+        "tp": 48,
+        "fp": 5,
+        "fn": 0,
+        "exact_packet": 13,
+        "review": 21,
+        "found": 3,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 11,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 6
+      },
+      "candidate": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 61,
+        "tp": 48,
+        "fp": 5,
+        "fn": 0,
+        "exact_packet": 13,
+        "review": 14,
+        "found": 3,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 2,
+        "multi_doc": 16,
+        "multi_hit": 11,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 6
+      }
+    },
+    "jpeg": {
+      "prior": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 35,
+        "tp": 32,
+        "fp": 9,
+        "fn": 16,
+        "exact_packet": 3,
+        "review": 27,
+        "found": 13,
+        "edges": 105,
+        "silent": 9,
+        "silent_fp": 3,
+        "multi_doc": 16,
+        "multi_hit": 2,
+        "multi": 8,
+        "multi_exact": 0,
+        "multi_uncut": 4
+      },
+      "uniform": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 39,
+        "tp": 34,
+        "fp": 8,
+        "fn": 14,
+        "exact_packet": 5,
+        "review": 31,
+        "found": 11,
+        "edges": 105,
+        "silent": 8,
+        "silent_fp": 3,
+        "multi_doc": 16,
+        "multi_hit": 3,
+        "multi": 8,
+        "multi_exact": 1,
+        "multi_uncut": 5
+      },
+      "guard65": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 39,
+        "tp": 34,
+        "fp": 8,
+        "fn": 14,
+        "exact_packet": 5,
+        "review": 27,
+        "found": 11,
+        "edges": 105,
+        "silent": 8,
+        "silent_fp": 3,
+        "multi_doc": 16,
+        "multi_hit": 3,
+        "multi": 8,
+        "multi_exact": 1,
+        "multi_uncut": 5
+      },
+      "no_review": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 48,
+        "tp": 40,
+        "fp": 6,
+        "fn": 8,
+        "exact_packet": 8,
+        "review": 0,
+        "found": 0,
+        "edges": 105,
+        "silent": 8,
+        "silent_fp": 6,
+        "multi_doc": 16,
+        "multi_hit": 6,
+        "multi": 8,
+        "multi_exact": 2,
+        "multi_uncut": 5
+      },
+      "matched": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 48,
+        "tp": 40,
+        "fp": 6,
+        "fn": 8,
+        "exact_packet": 8,
+        "review": 27,
+        "found": 6,
+        "edges": 105,
+        "silent": 5,
+        "silent_fp": 3,
+        "multi_doc": 16,
+        "multi_hit": 6,
+        "multi": 8,
+        "multi_exact": 2,
+        "multi_uncut": 5
+      },
+      "candidate": {
+        "pages": 123,
+        "packets": 18,
+        "docs": 66,
+        "exact_docs": 48,
+        "tp": 40,
+        "fp": 6,
+        "fn": 8,
+        "exact_packet": 8,
+        "review": 25,
+        "found": 6,
+        "edges": 105,
+        "silent": 5,
+        "silent_fp": 3,
+        "multi_doc": 16,
+        "multi_hit": 6,
+        "multi": 8,
+        "multi_exact": 2,
+        "multi_uncut": 5
+      }
+    },
+    "long_jpeg": {
+      "prior": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 2,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "uniform": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "guard65": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 1,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 1,
+        "multi_doc": 2,
+        "multi_hit": 1
+      },
+      "no_review": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 0,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "matched": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 2,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      },
+      "candidate": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 2,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2
+      }
+    }
+  },
+  "changes": {
+    "original": {
+      "correct_pass_to_correct_pass": 75,
+      "correct_held_to_correct_pass": 9,
+      "correct_pass_to_correct_held": 3,
+      "wrong_pass_to_correct_held": 2,
+      "correct_held_to_correct_held": 5,
+      "wrong_pass_to_wrong_held": 1,
+      "correct_pass_to_wrong_held": 2,
+      "wrong_held_to_correct_held": 3,
+      "wrong_held_to_correct_pass": 1,
+      "correct_held_to_wrong_pass": 2,
+      "wrong_held_to_wrong_held": 1,
+      "wrong_held_to_wrong_pass": 1
+    },
+    "long_original": {
+      "correct_pass_to_wrong_held": 1,
+      "correct_pass_to_correct_pass": 15
+    },
+    "repeat": {
+      "correct_pass_to_correct_pass": 75,
+      "correct_held_to_correct_pass": 9,
+      "correct_pass_to_correct_held": 3,
+      "wrong_pass_to_correct_held": 2,
+      "correct_held_to_correct_held": 5,
+      "wrong_pass_to_wrong_held": 1,
+      "correct_pass_to_wrong_held": 2,
+      "wrong_held_to_correct_held": 3,
+      "wrong_held_to_correct_pass": 1,
+      "correct_held_to_wrong_pass": 2,
+      "wrong_held_to_wrong_held": 1,
+      "wrong_held_to_wrong_pass": 1
+    },
+    "long_repeat": {
+      "correct_pass_to_wrong_held": 1,
+      "correct_pass_to_correct_pass": 15
+    },
+    "reordered": {
+      "correct_held_to_correct_pass": 11,
+      "correct_pass_to_correct_pass": 78,
+      "correct_held_to_correct_held": 4,
+      "wrong_pass_to_correct_held": 1,
+      "correct_pass_to_wrong_held": 2,
+      "wrong_held_to_correct_held": 3,
+      "correct_pass_to_correct_held": 3,
+      "correct_held_to_wrong_pass": 2,
+      "wrong_held_to_wrong_held": 1
+    },
+    "jpeg": {
+      "correct_pass_to_correct_pass": 60,
+      "correct_pass_to_correct_held": 5,
+      "wrong_held_to_correct_pass": 4,
+      "correct_held_to_correct_held": 4,
+      "correct_held_to_correct_pass": 8,
+      "wrong_pass_to_correct_held": 8,
+      "wrong_held_to_correct_held": 2,
+      "wrong_pass_to_wrong_pass": 3,
+      "correct_held_to_wrong_held": 2,
+      "wrong_held_to_wrong_pass": 5,
+      "wrong_pass_to_wrong_held": 1,
+      "wrong_held_to_wrong_held": 2,
+      "correct_pass_to_wrong_held": 1
+    },
+    "long_jpeg": {
+      "correct_pass_to_correct_held": 1,
+      "correct_pass_to_correct_pass": 13,
+      "correct_held_to_correct_pass": 1,
+      "correct_held_to_correct_held": 1
+    }
+  },
+  "latency": {
+    "original": {
+      "prior_read_ms": {
+        "n": 18,
+        "median": 108.686,
+        "p95": 242.521,
+        "sum": 2283.613
+      },
+      "prior_model_ms": {
+        "n": 18,
+        "median": 2.754,
+        "p95": 11.519,
+        "sum": 69.833
+      },
+      "prior_total_ms": {
+        "n": 18,
+        "median": 113.154,
+        "p95": 245.24,
+        "sum": 2354.25
+      },
+      "candidate_read_ms": {
+        "n": 18,
+        "median": 114.292,
+        "p95": 321.841,
+        "sum": 2257.307
+      },
+      "candidate_model_ms": {
+        "n": 18,
+        "median": 2.219,
+        "p95": 7.473,
+        "sum": 48.532
+      },
+      "candidate_total_ms": {
+        "n": 18,
+        "median": 117.019,
+        "p95": 329.504,
+        "sum": 2309.552
+      }
+    },
+    "paired": {
+      "prior_read_ms": {
+        "n": 36,
+        "median": 112.276,
+        "p95": 266.259,
+        "sum": 4737.725
+      },
+      "prior_model_ms": {
+        "n": 36,
+        "median": 2.207,
+        "p95": 9.465,
+        "sum": 116.131
+      },
+      "prior_total_ms": {
+        "n": 36,
+        "median": 115.009,
+        "p95": 270.022,
+        "sum": 4855.338
+      },
+      "candidate_read_ms": {
+        "n": 36,
+        "median": 113.15,
+        "p95": 244.785,
+        "sum": 4530.561
+      },
+      "candidate_model_ms": {
+        "n": 36,
+        "median": 2.159,
+        "p95": 7.473,
+        "sum": 104.796
+      },
+      "candidate_total_ms": {
+        "n": 36,
+        "median": 115.569,
+        "p95": 247.004,
+        "sum": 4648.662
+      }
+    },
+    "long_original": {
+      "prior_read_ms": {
+        "n": 2,
+        "median": 84.974,
+        "p95": 125.223,
+        "sum": 169.947
+      },
+      "prior_model_ms": {
+        "n": 2,
+        "median": 2.348,
+        "p95": 2.89,
+        "sum": 4.696
+      },
+      "prior_total_ms": {
+        "n": 2,
+        "median": 87.376,
+        "p95": 128.185,
+        "sum": 174.752
+      },
+      "candidate_read_ms": {
+        "n": 2,
+        "median": 66.071,
+        "p95": 91.708,
+        "sum": 132.142
+      },
+      "candidate_model_ms": {
+        "n": 2,
+        "median": 2.1,
+        "p95": 2.472,
+        "sum": 4.199
+      },
+      "candidate_total_ms": {
+        "n": 2,
+        "median": 68.326,
+        "p95": 94.361,
+        "sum": 136.653
+      }
+    },
+    "repeat": {
+      "prior_read_ms": {
+        "n": 18,
+        "median": 115.477,
+        "p95": 285.69,
+        "sum": 2454.112
+      },
+      "prior_model_ms": {
+        "n": 18,
+        "median": 1.957,
+        "p95": 9.465,
+        "sum": 46.298
+      },
+      "prior_total_ms": {
+        "n": 18,
+        "median": 117.338,
+        "p95": 295.217,
+        "sum": 2501.088
+      },
+      "candidate_read_ms": {
+        "n": 18,
+        "median": 113.15,
+        "p95": 244.785,
+        "sum": 2273.254
+      },
+      "candidate_model_ms": {
+        "n": 18,
+        "median": 2.094,
+        "p95": 12.659,
+        "sum": 56.264
+      },
+      "candidate_total_ms": {
+        "n": 18,
+        "median": 115.569,
+        "p95": 247.004,
+        "sum": 2339.11
+      }
+    },
+    "long_repeat": {
+      "prior_read_ms": {
+        "n": 2,
+        "median": 76.639,
+        "p95": 103.121,
+        "sum": 153.277
+      },
+      "prior_model_ms": {
+        "n": 2,
+        "median": 2.042,
+        "p95": 2.108,
+        "sum": 4.084
+      },
+      "prior_total_ms": {
+        "n": 2,
+        "median": 78.718,
+        "p95": 105.135,
+        "sum": 157.436
+      },
+      "candidate_read_ms": {
+        "n": 2,
+        "median": 75.38,
+        "p95": 106.601,
+        "sum": 150.76
+      },
+      "candidate_model_ms": {
+        "n": 2,
+        "median": 1.868,
+        "p95": 1.911,
+        "sum": 3.735
+      },
+      "candidate_total_ms": {
+        "n": 2,
+        "median": 77.421,
+        "p95": 108.634,
+        "sum": 154.842
+      }
+    },
+    "reordered": {
+      "prior_read_ms": {
+        "n": 18,
+        "median": 121.065,
+        "p95": 315.96,
+        "sum": 2458.536
+      },
+      "prior_model_ms": {
+        "n": 18,
+        "median": 2.007,
+        "p95": 10.724,
+        "sum": 47.595
+      },
+      "prior_total_ms": {
+        "n": 18,
+        "median": 123.595,
+        "p95": 326.74,
+        "sum": 2506.915
+      },
+      "candidate_read_ms": {
+        "n": 18,
+        "median": 106.053,
+        "p95": 274.006,
+        "sum": 2185.719
+      },
+      "candidate_model_ms": {
+        "n": 18,
+        "median": 2.007,
+        "p95": 6.924,
+        "sum": 45.403
+      },
+      "candidate_total_ms": {
+        "n": 18,
+        "median": 111.897,
+        "p95": 276.526,
+        "sum": 2237.442
+      }
+    },
+    "jpeg": {
+      "prior_read_ms": {
+        "n": 18,
+        "median": 790.348,
+        "p95": 1710.29,
+        "sum": 15245.103
+      },
+      "prior_model_ms": {
+        "n": 18,
+        "median": 2.367,
+        "p95": 15.67,
+        "sum": 68.023
+      },
+      "prior_total_ms": {
+        "n": 18,
+        "median": 799.248,
+        "p95": 1713.755,
+        "sum": 15314.03
+      },
+      "candidate_read_ms": {
+        "n": 18,
+        "median": 784.598,
+        "p95": 1572.188,
+        "sum": 14714.077
+      },
+      "candidate_model_ms": {
+        "n": 18,
+        "median": 2.234,
+        "p95": 9.965,
+        "sum": 53.751
+      },
+      "candidate_total_ms": {
+        "n": 18,
+        "median": 790.836,
+        "p95": 1576.592,
+        "sum": 14771.112
+      }
+    },
+    "long_jpeg": {
+      "prior_read_ms": {
+        "n": 2,
+        "median": 721.06,
+        "p95": 765.163,
+        "sum": 1442.119
+      },
+      "prior_model_ms": {
+        "n": 2,
+        "median": 3.596,
+        "p95": 4.641,
+        "sum": 7.193
+      },
+      "prior_total_ms": {
+        "n": 2,
+        "median": 724.727,
+        "p95": 767.756,
+        "sum": 1449.455
+      },
+      "candidate_read_ms": {
+        "n": 2,
+        "median": 656.623,
+        "p95": 689.27,
+        "sum": 1313.246
+      },
+      "candidate_model_ms": {
+        "n": 2,
+        "median": 11.271,
+        "p95": 20.346,
+        "sum": 22.543
+      },
+      "candidate_total_ms": {
+        "n": 2,
+        "median": 668.297,
+        "p95": 710.264,
+        "sum": 1336.594
+      }
+    }
+  },
+  "peak": {
+    "prior": {
+      "self_kib": 493368,
+      "child_kib": 493368
+    },
+    "candidate": {
+      "self_kib": 493336,
+      "child_kib": 493336
+    }
+  },
+  "gate": {
+    "original": false,
+    "jpeg": false,
+    "long": false,
+    "calibration": false
+  },
+  "budget": {
+    "time": true,
+    "rss": true
+  },
+  "eligible": false,
+  "automatic_registration": false
+}

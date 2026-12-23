@@ -1,0 +1,64 @@
+group,subset,docs,prior,candidate,recovered,lost
+original,application_multi,8,6,5,1,2
+original,other_multi,8,4,5,2,1
+original,single,50,44,48,4,0
+original,경기도사회적경제원,4,4,3,0,1
+original,경북도립대학교 창업보육센터,3,3,2,0,1
+original,경상남도,4,4,3,0,1
+original,경상북도경제진흥원,4,4,4,0,0
+original,고양산업진흥원,2,2,2,0,0
+original,공주시,5,5,5,0,0
+original,국립군산대학교 창업보육센터,3,0,3,3,0
+original,국민대학교 캠퍼스타운사업단,4,4,4,0,0
+original,노원사회적경제지원센터,4,3,3,0,0
+original,논산시,4,4,4,0,0
+original,서울시동부여성발전센터,2,0,0,0,0
+original,여성기업종합지원센터,4,1,2,1,0
+original,영월군,4,4,4,0,0
+original,울산경제일자리진흥원,2,2,2,0,0
+original,인천창조경제혁신센터,4,2,4,2,0
+original,인천테크노파크,4,4,4,0,0
+original,제주시,5,5,5,0,0
+original,충청남도,4,3,4,1,0
+reordered,application_multi,8,7,6,1,2
+reordered,other_multi,8,5,5,1,1
+reordered,single,50,46,50,4,0
+reordered,경기도사회적경제원,4,4,3,0,1
+reordered,경북도립대학교 창업보육센터,3,3,2,0,1
+reordered,경상남도,4,4,3,0,1
+reordered,경상북도경제진흥원,4,4,4,0,0
+reordered,고양산업진흥원,2,2,2,0,0
+reordered,공주시,5,5,5,0,0
+reordered,국립군산대학교 창업보육센터,3,1,3,2,0
+reordered,국민대학교 캠퍼스타운사업단,4,4,4,0,0
+reordered,노원사회적경제지원센터,4,3,3,0,0
+reordered,논산시,4,4,4,0,0
+reordered,서울시동부여성발전센터,2,2,2,0,0
+reordered,여성기업종합지원센터,4,2,3,1,0
+reordered,영월군,4,4,4,0,0
+reordered,울산경제일자리진흥원,2,2,2,0,0
+reordered,인천창조경제혁신센터,4,2,4,2,0
+reordered,인천테크노파크,4,4,4,0,0
+reordered,제주시,5,5,5,0,0
+reordered,충청남도,4,3,4,1,0
+jpeg,application_multi,8,0,2,2,0
+jpeg,other_multi,8,2,4,2,0
+jpeg,single,50,33,42,11,2
+jpeg,경기도사회적경제원,4,3,3,0,0
+jpeg,경북도립대학교 창업보육센터,3,0,1,1,0
+jpeg,경상남도,4,3,3,0,0
+jpeg,경상북도경제진흥원,4,0,4,4,0
+jpeg,고양산업진흥원,2,0,2,2,0
+jpeg,공주시,5,3,5,2,0
+jpeg,국립군산대학교 창업보육센터,3,1,3,2,0
+jpeg,국민대학교 캠퍼스타운사업단,4,2,2,0,0
+jpeg,노원사회적경제지원센터,4,3,3,0,0
+jpeg,논산시,4,4,4,0,0
+jpeg,서울시동부여성발전센터,2,0,0,0,0
+jpeg,여성기업종합지원센터,4,2,0,0,2
+jpeg,영월군,4,4,4,0,0
+jpeg,울산경제일자리진흥원,2,0,0,0,0
+jpeg,인천창조경제혁신센터,4,0,4,4,0
+jpeg,인천테크노파크,4,3,3,0,0
+jpeg,제주시,5,5,5,0,0
+jpeg,충청남도,4,2,2,0,0
