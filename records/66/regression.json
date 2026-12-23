@@ -1,0 +1,95 @@
+[
+  {
+    "variant": "original",
+    "packet": 3,
+    "right": 2,
+    "fixed": true,
+    "review": false,
+    "reason": "unnumbered",
+    "flags": []
+  },
+  {
+    "variant": "original",
+    "packet": 3,
+    "right": 4,
+    "fixed": true,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "original",
+    "packet": 3,
+    "right": 6,
+    "fixed": true,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "original",
+    "packet": 3,
+    "right": 7,
+    "fixed": true,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "original",
+    "packet": 14,
+    "right": 4,
+    "fixed": true,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "probability_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 2,
+    "right": 3,
+    "fixed": true,
+    "review": true,
+    "reason": "plan_continuation",
+    "flags": [
+      "model_conflict",
+      "probability_conflict",
+      "risk"
+    ]
+  },
+  {
+    "variant": "jpeg",
+    "packet": 3,
+    "right": 4,
+    "fixed": true,
+    "review": false,
+    "reason": "unnumbered",
+    "flags": []
+  },
+  {
+    "variant": "jpeg",
+    "packet": 14,
+    "right": 4,
+    "fixed": true,
+    "review": true,
+    "reason": "unnumbered",
+    "flags": [
+      "model_conflict",
+      "probability_conflict",
+      "risk"
+    ]
+  }
+]
