@@ -118,6 +118,7 @@ def process(folder=R):
         if mode == "repeat":
             continue
         packet_score = dict(**meta)
+        r = r.copy()
         r["no_expansion"] = decide(dict(r, expanded=r["scores"]))
         for method in ("prior", "fast", "no_expansion", "after"):
             c, d = count(s, r, g, method)
@@ -184,23 +185,14 @@ def process(folder=R):
         ocr_top=sum(t["header_ocr"] for t in latency[:n]),
         ocr_bottom=sum(t["footer_ocr"] for t in latency[:n]),
     )
+    result["additional"], extra = additional(folder)
     return {
+        "additional.csv": extra,
         "summary.json": json.dumps(result, ensure_ascii=False, indent=2) + "\n",
         "boundaries.csv": table(edges),
         "documents.csv": table(docs),
         "timing.csv": table(latency),
     }
-
-
-if __name__ == "__main__":
-    root = Path(sys.argv[1]) if len(sys.argv) > 1 else R
-    files = process(root)
-    if "--write" in sys.argv[2:]:
-        for name, data in files.items():
-            with (root / name).open("x", encoding="utf8", newline="") as f:
-                f.write(data)
-    else:
-        sys.stdout.buffer.write(files["summary.json"].encode())
 
 
 def challenge():
@@ -218,3 +210,60 @@ def challenge():
         s[key].update(x[key])
     s.update(packets=x["packets"], focus=x["focus"])
     return s
+
+
+def additional(folder):
+    s = challenge()
+    group = Counter()
+    cards = []
+    for i, (focus, g, r) in enumerate(
+        zip(s["focus"], s["packets"], rows(folder / "challenge.jsonl"), strict=True), 1
+    ):
+        if (
+            r["packet"] != i
+            or r["after"] != decide(r)
+            or r["fast"] != revise(r, r["tags"])
+        ):
+            raise ValueError("challenge drift")
+        if focus and (len(g) < 3 or g[1] != focus):
+            raise ValueError("middle")
+        fresh = i > 9
+        start = 1
+        counts = {m: count(s, r, g, m)[1] for m in ("prior", "after")}
+        for k in g:
+            d = s["docs"][k]
+            end = start + d["pages"] - 1
+            if fresh or focus == k:
+                row = dict(
+                    sample="new" if fresh else "middle",
+                    packet=i,
+                    issuer=d["issuer"],
+                    key=k,
+                    title=d["title"],
+                    start=start,
+                    end=end,
+                )
+                for m, detail in counts.items():
+                    hit = int(k not in detail["failed"])
+                    row[m] = hit
+                    row[m + "_start"] = int(start not in detail["missed"])
+                    row[m + "_end"] = int(end + 1 not in detail["missed"])
+                    row[m + "_uncut"] = int(
+                        not any(start < x <= end for x in detail["extra"])
+                    )
+                    group[row["sample"] + "_" + m] += hit
+                group[row["sample"] + "_n"] += 1
+                cards.append(row)
+            start = end + 1
+    return group, table(cards)
+
+
+if __name__ == "__main__":
+    root = Path(sys.argv[1]) if len(sys.argv) > 1 else R
+    files = process(root)
+    if "--write" in sys.argv[2:]:
+        for name, data in files.items():
+            with (root / name).open("x", encoding="utf8", newline="") as f:
+                f.write(data)
+    else:
+        sys.stdout.buffer.write(files["summary.json"].encode())

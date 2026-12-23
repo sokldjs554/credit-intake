@@ -1,0 +1,5448 @@
+{
+  "groups": {
+    "original_all": {
+      "prior": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 10,
+        "multi": 9,
+        "multi_exact": 1,
+        "multi_uncut": 9,
+        "tp": 11,
+        "fp": 2,
+        "fn": 16,
+        "exact_packet": 2,
+        "review": 33,
+        "found": 13,
+        "unmarked": 5,
+        "missed_unmarked": 5,
+        "main_n": 4,
+        "main_exact": 0,
+        "other_n": 19,
+        "other_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 0,
+        "reverse_n": 5,
+        "reverse_exact": 1,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "fast": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 10,
+        "multi": 9,
+        "multi_exact": 1,
+        "multi_uncut": 9,
+        "tp": 11,
+        "fp": 2,
+        "fn": 16,
+        "exact_packet": 2,
+        "review": 33,
+        "found": 13,
+        "unmarked": 5,
+        "missed_unmarked": 5,
+        "main_n": 4,
+        "main_exact": 0,
+        "other_n": 19,
+        "other_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 0,
+        "reverse_n": 5,
+        "reverse_exact": 1,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "no_expansion": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 21,
+        "multi": 9,
+        "multi_exact": 6,
+        "multi_uncut": 9,
+        "tp": 18,
+        "fp": 2,
+        "fn": 9,
+        "exact_packet": 5,
+        "review": 33,
+        "found": 6,
+        "unmarked": 5,
+        "missed_unmarked": 5,
+        "main_n": 4,
+        "main_exact": 3,
+        "other_n": 19,
+        "other_exact": 9,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 3,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "after": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 23,
+        "multi": 9,
+        "multi_exact": 6,
+        "multi_uncut": 9,
+        "tp": 19,
+        "fp": 2,
+        "fn": 8,
+        "exact_packet": 6,
+        "review": 34,
+        "found": 6,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "main_n": 4,
+        "main_exact": 3,
+        "other_n": 19,
+        "other_exact": 11,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 3,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      }
+    },
+    "original_finance": {
+      "prior": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 0,
+        "multi": 3,
+        "multi_exact": 0,
+        "multi_uncut": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 4,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "main_n": 3,
+        "main_exact": 0,
+        "other_n": 4,
+        "other_exact": 0,
+        "underwriting_n": 1,
+        "underwriting_exact": 0
+      },
+      "fast": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 0,
+        "multi": 3,
+        "multi_exact": 0,
+        "multi_uncut": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 4,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "main_n": 3,
+        "main_exact": 0,
+        "other_n": 4,
+        "other_exact": 0,
+        "underwriting_n": 1,
+        "underwriting_exact": 0
+      },
+      "no_expansion": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "main_n": 3,
+        "main_exact": 3,
+        "other_n": 4,
+        "other_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      },
+      "after": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "main_n": 3,
+        "main_exact": 3,
+        "other_n": 4,
+        "other_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      }
+    },
+    "original_unseen": {
+      "prior": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 3,
+        "multi": 8,
+        "multi_exact": 0,
+        "multi_uncut": 8,
+        "tp": 6,
+        "fp": 2,
+        "fn": 14,
+        "exact_packet": 0,
+        "review": 27,
+        "found": 12,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "main_n": 4,
+        "main_exact": 0,
+        "other_n": 15,
+        "other_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 0,
+        "reverse_n": 4,
+        "reverse_exact": 0,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "fast": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 3,
+        "multi": 8,
+        "multi_exact": 0,
+        "multi_uncut": 8,
+        "tp": 6,
+        "fp": 2,
+        "fn": 14,
+        "exact_packet": 0,
+        "review": 27,
+        "found": 12,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "main_n": 4,
+        "main_exact": 0,
+        "other_n": 15,
+        "other_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 0,
+        "reverse_n": 4,
+        "reverse_exact": 0,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "no_expansion": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 14,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 8,
+        "tp": 13,
+        "fp": 2,
+        "fn": 7,
+        "exact_packet": 3,
+        "review": 27,
+        "found": 5,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "main_n": 4,
+        "main_exact": 3,
+        "other_n": 15,
+        "other_exact": 7,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 2,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "after": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 14,
+        "multi": 8,
+        "multi_exact": 5,
+        "multi_uncut": 8,
+        "tp": 13,
+        "fp": 2,
+        "fn": 7,
+        "exact_packet": 3,
+        "review": 27,
+        "found": 5,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "main_n": 4,
+        "main_exact": 3,
+        "other_n": 15,
+        "other_exact": 7,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 2,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      }
+    },
+    "original_public_finance": {
+      "prior": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 2,
+        "multi": 2,
+        "multi_exact": 0,
+        "multi_uncut": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 1,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "reverse_n": 2,
+        "reverse_exact": 0,
+        "other_n": 6,
+        "other_exact": 2
+      },
+      "fast": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 2,
+        "multi": 2,
+        "multi_exact": 0,
+        "multi_uncut": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 1,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "reverse_n": 2,
+        "reverse_exact": 0,
+        "other_n": 6,
+        "other_exact": 2
+      },
+      "no_expansion": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 4,
+        "multi": 2,
+        "multi_exact": 1,
+        "multi_uncut": 2,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "other_n": 6,
+        "other_exact": 3
+      },
+      "after": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 4,
+        "multi": 2,
+        "multi_exact": 1,
+        "multi_uncut": 2,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 0,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "other_n": 6,
+        "other_exact": 3
+      }
+    },
+    "original_mixed": {
+      "prior": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "reverse_n": 1,
+        "reverse_exact": 1,
+        "other_n": 2,
+        "other_exact": 0
+      },
+      "fast": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "reverse_n": 1,
+        "reverse_exact": 1,
+        "other_n": 2,
+        "other_exact": 0
+      },
+      "no_expansion": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "reverse_n": 1,
+        "reverse_exact": 1,
+        "other_n": 2,
+        "other_exact": 0
+      },
+      "after": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "reverse_n": 1,
+        "reverse_exact": 1,
+        "other_n": 2,
+        "other_exact": 2
+      }
+    },
+    "original_adjacent": {
+      "prior": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 1,
+        "multi": 3,
+        "multi_exact": 0,
+        "multi_uncut": 3,
+        "tp": 3,
+        "fp": 2,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 15,
+        "found": 7,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "main_n": 1,
+        "main_exact": 0,
+        "other_n": 5,
+        "other_exact": 0,
+        "reverse_n": 2,
+        "reverse_exact": 0,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "fast": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 1,
+        "multi": 3,
+        "multi_exact": 0,
+        "multi_uncut": 3,
+        "tp": 3,
+        "fp": 2,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 15,
+        "found": 7,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "main_n": 1,
+        "main_exact": 0,
+        "other_n": 5,
+        "other_exact": 0,
+        "reverse_n": 2,
+        "reverse_exact": 0,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "no_expansion": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 4,
+        "multi": 3,
+        "multi_exact": 1,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 15,
+        "found": 5,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "main_n": 1,
+        "main_exact": 0,
+        "other_n": 5,
+        "other_exact": 2,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 4,
+        "multi": 3,
+        "multi_exact": 1,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 15,
+        "found": 5,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "main_n": 1,
+        "main_exact": 0,
+        "other_n": 5,
+        "other_exact": 2,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      }
+    },
+    "original_known": {
+      "prior": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "other_n": 2,
+        "other_exact": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "fast": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "other_n": 2,
+        "other_exact": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "no_expansion": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "other_n": 2,
+        "other_exact": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      },
+      "after": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "attached": 2,
+        "cut_terms": 0,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "other_n": 2,
+        "other_exact": 2,
+        "separate": 3,
+        "merged_terms": 1,
+        "terms_n": 4,
+        "terms_exact": 2
+      }
+    },
+    "reordered_all": {
+      "prior": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 19,
+        "multi": 9,
+        "multi_exact": 7,
+        "multi_uncut": 9,
+        "tp": 17,
+        "fp": 2,
+        "fn": 10,
+        "exact_packet": 3,
+        "review": 34,
+        "found": 8,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "other_n": 19,
+        "other_exact": 6,
+        "main_n": 4,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 4,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "fast": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 19,
+        "multi": 9,
+        "multi_exact": 7,
+        "multi_uncut": 9,
+        "tp": 17,
+        "fp": 2,
+        "fn": 10,
+        "exact_packet": 3,
+        "review": 34,
+        "found": 8,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "other_n": 19,
+        "other_exact": 6,
+        "main_n": 4,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 4,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "no_expansion": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 24,
+        "multi": 9,
+        "multi_exact": 8,
+        "multi_uncut": 9,
+        "tp": 20,
+        "fp": 2,
+        "fn": 7,
+        "exact_packet": 5,
+        "review": 34,
+        "found": 5,
+        "unmarked": 4,
+        "missed_unmarked": 4,
+        "other_n": 19,
+        "other_exact": 10,
+        "main_n": 4,
+        "main_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 4,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "after": {
+        "pages": 84,
+        "packets": 11,
+        "docs": 38,
+        "exact_docs": 26,
+        "multi": 9,
+        "multi_exact": 8,
+        "multi_uncut": 9,
+        "tp": 21,
+        "fp": 2,
+        "fn": 6,
+        "exact_packet": 6,
+        "review": 35,
+        "found": 5,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "other_n": 19,
+        "other_exact": 12,
+        "main_n": 4,
+        "main_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 5,
+        "reverse_exact": 4,
+        "attached": 5,
+        "cut_terms": 0,
+        "bundle_n": 5,
+        "bundle_exact": 3,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      }
+    },
+    "reordered_finance": {
+      "prior": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 3,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 2,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 4,
+        "other_exact": 0,
+        "main_n": 3,
+        "main_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      },
+      "fast": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 3,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 8,
+        "found": 2,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 4,
+        "other_exact": 0,
+        "main_n": 3,
+        "main_exact": 2,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      },
+      "no_expansion": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 4,
+        "other_exact": 2,
+        "main_n": 3,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      },
+      "after": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 3,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 4,
+        "other_exact": 2,
+        "main_n": 3,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1
+      }
+    },
+    "reordered_unseen": {
+      "prior": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 12,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 8,
+        "tp": 12,
+        "fp": 2,
+        "fn": 8,
+        "exact_packet": 1,
+        "review": 28,
+        "found": 7,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "other_n": 15,
+        "other_exact": 4,
+        "main_n": 4,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 3,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "fast": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 12,
+        "multi": 8,
+        "multi_exact": 6,
+        "multi_uncut": 8,
+        "tp": 12,
+        "fp": 2,
+        "fn": 8,
+        "exact_packet": 1,
+        "review": 28,
+        "found": 7,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "other_n": 15,
+        "other_exact": 4,
+        "main_n": 4,
+        "main_exact": 3,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 3,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "no_expansion": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 17,
+        "multi": 8,
+        "multi_exact": 7,
+        "multi_uncut": 8,
+        "tp": 15,
+        "fp": 2,
+        "fn": 5,
+        "exact_packet": 3,
+        "review": 28,
+        "found": 4,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "other_n": 15,
+        "other_exact": 8,
+        "main_n": 4,
+        "main_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 3,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "after": {
+        "pages": 56,
+        "packets": 7,
+        "docs": 27,
+        "exact_docs": 17,
+        "multi": 8,
+        "multi_exact": 7,
+        "multi_uncut": 8,
+        "tp": 15,
+        "fp": 2,
+        "fn": 5,
+        "exact_packet": 3,
+        "review": 28,
+        "found": 4,
+        "unmarked": 3,
+        "missed_unmarked": 3,
+        "other_n": 15,
+        "other_exact": 8,
+        "main_n": 4,
+        "main_exact": 4,
+        "underwriting_n": 1,
+        "underwriting_exact": 1,
+        "reverse_n": 4,
+        "reverse_exact": 3,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      }
+    },
+    "reordered_public_finance": {
+      "prior": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 5,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "unmarked": 2,
+        "missed_unmarked": 2,
+        "other_n": 6,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 2
+      },
+      "fast": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 5,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "unmarked": 2,
+        "missed_unmarked": 2,
+        "other_n": 6,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 2
+      },
+      "no_expansion": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 5,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "unmarked": 2,
+        "missed_unmarked": 2,
+        "other_n": 6,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 2
+      },
+      "after": {
+        "pages": 10,
+        "packets": 2,
+        "docs": 8,
+        "exact_docs": 5,
+        "multi": 2,
+        "multi_exact": 2,
+        "multi_uncut": 2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "unmarked": 2,
+        "missed_unmarked": 2,
+        "other_n": 6,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 2
+      }
+    },
+    "reordered_mixed": {
+      "prior": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 2,
+        "other_exact": 0,
+        "reverse_n": 1,
+        "reverse_exact": 1
+      },
+      "fast": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 2,
+        "other_exact": 0,
+        "reverse_n": 1,
+        "reverse_exact": 1
+      },
+      "no_expansion": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 1,
+        "found": 0,
+        "unmarked": 1,
+        "missed_unmarked": 1,
+        "other_n": 2,
+        "other_exact": 0,
+        "reverse_n": 1,
+        "reverse_exact": 1
+      },
+      "after": {
+        "pages": 4,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "multi": 1,
+        "multi_exact": 1,
+        "multi_uncut": 1,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 2,
+        "found": 0,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 2,
+        "other_exact": 2,
+        "reverse_n": 1,
+        "reverse_exact": 1
+      }
+    },
+    "reordered_adjacent": {
+      "prior": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 4,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 15,
+        "found": 5,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 5,
+        "other_exact": 1,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "main_n": 1,
+        "main_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "fast": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 4,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 5,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 0,
+        "review": 15,
+        "found": 5,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 5,
+        "other_exact": 1,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "main_n": 1,
+        "main_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "no_expansion": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 6,
+        "fp": 2,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 15,
+        "found": 4,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 5,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "main_n": 1,
+        "main_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 11,
+        "exact_docs": 6,
+        "multi": 3,
+        "multi_exact": 2,
+        "multi_uncut": 3,
+        "tp": 6,
+        "fp": 2,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 15,
+        "found": 4,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 5,
+        "other_exact": 3,
+        "reverse_n": 2,
+        "reverse_exact": 1,
+        "main_n": 1,
+        "main_exact": 1,
+        "attached": 3,
+        "cut_terms": 0,
+        "bundle_n": 3,
+        "bundle_exact": 1
+      }
+    },
+    "reordered_known": {
+      "prior": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "attached": 2,
+        "cut_terms": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 2,
+        "other_exact": 2,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "fast": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "attached": 2,
+        "cut_terms": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 2,
+        "other_exact": 2,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "no_expansion": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "attached": 2,
+        "cut_terms": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 2,
+        "other_exact": 2,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      },
+      "after": {
+        "pages": 24,
+        "packets": 3,
+        "docs": 8,
+        "exact_docs": 6,
+        "copies": 2,
+        "cut_copy": 0,
+        "linked": 2,
+        "copy_exact_packet_doc": 2,
+        "attached": 2,
+        "cut_terms": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 5,
+        "found": 1,
+        "unmarked": 0,
+        "missed_unmarked": 0,
+        "other_n": 2,
+        "other_exact": 2,
+        "bundle_n": 2,
+        "bundle_exact": 2,
+        "terms_n": 4,
+        "terms_exact": 2,
+        "separate": 2,
+        "merged_terms": 1
+      }
+    }
+  },
+  "packets": [
+    {
+      "variant": "original",
+      "packet": 1,
+      "issuer": "새마을금고",
+      "prior": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_1",
+          "K6_3",
+          "K6_6",
+          "K6_7"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          6,
+          7
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_1",
+          "K6_3",
+          "K6_6",
+          "K6_7"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          6,
+          7
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "main_n": 1,
+          "main_exact": 1,
+          "other_n": 3,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "main_n": 1,
+          "main_exact": 1,
+          "other_n": 3,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 2,
+      "issuer": "한국무역보험공사",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 2,
+          "main_exact": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 0,
+          "other_n": 1,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "A9_1",
+          "A10_1",
+          "A11_1",
+          "D2_1"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          9
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 2,
+          "main_exact": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 0,
+          "other_n": 1,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "A9_1",
+          "A10_1",
+          "A11_1",
+          "D2_1"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          9
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 2,
+          "main_exact": 2,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "other_n": 1,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 2,
+          "main_exact": 2,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "other_n": 1,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 3,
+      "issuer": "칠곡군",
+      "prior": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "unmarked": 3,
+          "missed_unmarked": 3,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_7",
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "unmarked": 3,
+          "missed_unmarked": 3,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_7",
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "unmarked": 3,
+          "missed_unmarked": 3,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_7",
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 0,
+          "found": 0,
+          "unmarked": 3,
+          "missed_unmarked": 3,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_7",
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 4,
+      "issuer": "여수시",
+      "prior": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 4,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "K16_10",
+          "K16_12"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 4,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 3,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [
+          "K16_10",
+          "K16_12"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 3,
+          "other_exact": 3
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 3,
+          "other_exact": 3
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 5,
+      "issuer": "경주시",
+      "prior": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 6,
+      "issuer": "국민건강보험공단",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 3,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_2",
+          "D7_5",
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          8,
+          9
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 3,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_2",
+          "D7_5",
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          8,
+          9
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 3,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_2",
+          "D7_5",
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          8,
+          9
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 0,
+          "multi": 2,
+          "multi_exact": 0,
+          "multi_uncut": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 3,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 3,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "main_n": 1,
+          "main_exact": 0,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_2",
+          "D7_5",
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 7,
+      "issuer": "김포시 보건소",
+      "prior": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 2,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ]
+        ],
+        "failed": [
+          "K24_2",
+          "K24_6",
+          "K24_8"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          5
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 0,
+          "multi": 1,
+          "multi_exact": 0,
+          "multi_uncut": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "other_n": 2,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ]
+        ],
+        "failed": [
+          "K24_2",
+          "K24_6",
+          "K24_8"
+        ],
+        "extra": [],
+        "missed": [
+          3,
+          5
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 8,
+      "issuer": "한국전자인증",
+      "prior": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            12
+          ]
+        ],
+        "failed": [
+          "J15_1",
+          "J17_1"
+        ],
+        "extra": [
+          2,
+          8
+        ],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 9,
+      "issuer": "신한은행",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "attached": 1,
+          "cut_terms": 0,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "other_n": 2,
+          "other_exact": 2
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 10,
+      "issuer": "우리은행",
+      "prior": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "terms_n": 1,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "terms_n": 1,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "terms_n": 1,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "separate": 1,
+          "merged_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 1,
+          "bundle_exact": 1,
+          "terms_n": 1,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "original",
+      "packet": 11,
+      "issuer": "우체국예금",
+      "prior": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          6
+        ]
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 1,
+      "issuer": "새마을금고",
+      "prior": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 3,
+          "other_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6",
+          "K6_7"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          5
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 3,
+          "other_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6",
+          "K6_7"
+        ],
+        "extra": [],
+        "missed": [
+          4,
+          5
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 3,
+          "other_exact": 1,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 3,
+          "other_exact": 1,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "K6_3",
+          "K6_6"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 2,
+      "issuer": "한국무역보험공사",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "main_n": 2,
+          "main_exact": 1,
+          "other_n": 1,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [
+          "A11_1",
+          "D2_1"
+        ],
+        "extra": [],
+        "missed": [
+          7
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "main_n": 2,
+          "main_exact": 1,
+          "other_n": 1,
+          "other_exact": 0
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [
+          "A11_1",
+          "D2_1"
+        ],
+        "extra": [],
+        "missed": [
+          7
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "main_n": 2,
+          "main_exact": 2,
+          "other_n": 1,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 2,
+          "multi_exact": 2,
+          "multi_uncut": 2,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 6,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "underwriting_n": 1,
+          "underwriting_exact": 1,
+          "main_n": 2,
+          "main_exact": 2,
+          "other_n": 1,
+          "other_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 3,
+      "issuer": "칠곡군",
+      "prior": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 2,
+          "missed_unmarked": 2,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 2,
+          "missed_unmarked": 2,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 2,
+          "missed_unmarked": 2,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 2,
+          "missed_unmarked": 2,
+          "other_n": 3,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [
+          "K14_9",
+          "K14_10",
+          "K14_11"
+        ],
+        "extra": [],
+        "missed": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 4,
+      "issuer": "여수시",
+      "prior": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 3,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 3,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 3,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 5,
+          "packets": 1,
+          "docs": 4,
+          "exact_docs": 4,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 4,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 3,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 5,
+      "issuer": "경주시",
+      "prior": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 2,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 2,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 1,
+          "found": 0,
+          "unmarked": 1,
+          "missed_unmarked": 1,
+          "other_n": 2,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [
+          "K17_9",
+          "K17_10"
+        ],
+        "extra": [],
+        "missed": [
+          2
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 4,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 6,
+      "issuer": "국민건강보험공단",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 1,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          6
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 1,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          6
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 1,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          6
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 5,
+          "exact_docs": 2,
+          "multi": 2,
+          "multi_exact": 1,
+          "multi_uncut": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "exact_packet": 0,
+          "review": 6,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 3,
+          "other_exact": 1,
+          "reverse_n": 1,
+          "reverse_exact": 0,
+          "main_n": 1,
+          "main_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [
+          "D7_8",
+          "D7_9",
+          "D14_2"
+        ],
+        "extra": [],
+        "missed": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 7,
+      "issuer": "김포시 보건소",
+      "prior": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [
+          "K24_6",
+          "K24_8"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 0,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [
+          "K24_6",
+          "K24_8"
+        ],
+        "extra": [],
+        "missed": [
+          3
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "multi": 1,
+          "multi_exact": 1,
+          "multi_uncut": 1,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "reverse_n": 1,
+          "reverse_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 8,
+      "issuer": "한국전자인증",
+      "prior": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "failed": [
+          "J17_1",
+          "J15_1"
+        ],
+        "extra": [
+          5,
+          11
+        ],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "failed": [
+          "J17_1",
+          "J15_1"
+        ],
+        "extra": [
+          5,
+          11
+        ],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "failed": [
+          "J17_1",
+          "J15_1"
+        ],
+        "extra": [
+          5,
+          11
+        ],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 12,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "attached": 3,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "exact_packet": 0,
+          "review": 7,
+          "found": 2,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "bundle_n": 3,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            12
+          ]
+        ],
+        "failed": [
+          "J17_1",
+          "J15_1"
+        ],
+        "extra": [
+          5,
+          11
+        ],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 9,
+      "issuer": "신한은행",
+      "prior": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 10,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 3,
+          "copies": 2,
+          "cut_copy": 0,
+          "linked": 2,
+          "copy_exact_packet_doc": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 2,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "other_n": 2,
+          "other_exact": 2,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 10,
+      "issuer": "우리은행",
+      "prior": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 1,
+          "terms_exact": 1,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "fast": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 1,
+          "terms_exact": 1,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 1,
+          "terms_exact": 1,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      },
+      "after": {
+        "counts": {
+          "pages": 6,
+          "packets": 1,
+          "docs": 2,
+          "exact_docs": 2,
+          "attached": 1,
+          "cut_terms": 0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact_packet": 1,
+          "review": 1,
+          "found": 0,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 1,
+          "terms_exact": 1,
+          "bundle_n": 1,
+          "bundle_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "failed": [],
+        "extra": [],
+        "missed": []
+      }
+    },
+    {
+      "variant": "reordered",
+      "packet": 11,
+      "issuer": "우체국예금",
+      "prior": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "fast": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "no_expansion": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      },
+      "after": {
+        "counts": {
+          "pages": 8,
+          "packets": 1,
+          "docs": 3,
+          "exact_docs": 1,
+          "separate": 2,
+          "merged_terms": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "exact_packet": 0,
+          "review": 2,
+          "found": 1,
+          "unmarked": 0,
+          "missed_unmarked": 0,
+          "terms_n": 3,
+          "terms_exact": 1
+        },
+        "proposed": [
+          [
+            1,
+            6
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "failed": [
+          "G1_1",
+          "G3_1"
+        ],
+        "extra": [],
+        "missed": [
+          4
+        ]
+      }
+    }
+  ],
+  "speed_ms": {
+    "prior": {
+      "n": 22,
+      "median": 3204.405,
+      "p95": 9178.847,
+      "sum": 81496.824
+    },
+    "after": {
+      "n": 22,
+      "median": 1429.041,
+      "p95": 2909.371,
+      "sum": 33896.58
+    },
+    "wins": 21,
+    "passes": true
+  },
+  "repeat_equal": true,
+  "finance_gain": 6,
+  "multi_gain": 5,
+  "unseen_gain": 11,
+  "ocr_top": 3,
+  "ocr_bottom": 3,
+  "additional": {
+    "middle_prior": 1,
+    "middle_after": 6,
+    "middle_n": 9,
+    "new_prior": 4,
+    "new_after": 4,
+    "new_n": 8
+  }
+}

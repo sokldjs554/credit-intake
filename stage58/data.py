@@ -44,6 +44,17 @@ def verify(history, cache):
             if not v < 0.94 or abs(v - doc["max_prior"]) > 1e-5:
                 raise ValueError("similarity")
             history = np.vstack([history, x])
+    from audit58 import challenge
+
+    additional = challenge()
+    for k, doc in additional["docs"].items():
+        if k in s["docs"]:
+            continue
+        x = np.stack([signature(im) for im in render(packet(additional, [k], cache))])
+        v = float((x @ history.T).max())
+        if not v < 0.94 or abs(v - doc["max_prior"]) > 1e-5:
+            raise ValueError("supplement similarity")
+        history = np.vstack([history, x])
     print("checked", len(history))
 
 
