@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 62단계 · 청구서 제목과 계약서 본문 구별
+
+[평가 결과](docs/domestic62.md) · [실행 방법](docs/replay62.md) · [2차 고정 기준](records/62b/protocol.md) · [분할 오류](records/62b/boundaries.csv) · [검수 목록](records/62b/review.csv)
+
+기존 원본은 32→38/38부로 복원했다. 별도 공개 서식 19부에서는 13→13부, 검수 표시 33→25곳, 누락 3→2곳, 과분할 1→6곳이었다. 기준 방식은 유지하고 충돌 6곳을 우선 검수로 보냈다. 저장 기록은 `python3 -B -S check62.py`로 검산한다.
+
 ## 61단계 · 청구서 첨부 동의서와 독립 제공요구서 구분
 
 [결과 보고서](docs/domestic61.md) · [재현과 실제 추론](docs/replay61.md) · [평가 명세](records/61/protocol.md) · [문서별 결과](records/61/documents.csv) · [경계별 결과](records/61/boundaries.csv)

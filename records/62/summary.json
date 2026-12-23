@@ -1,0 +1,1926 @@
+{
+  "groups": {
+    "dev": {
+      "before": {
+        "pages": 115,
+        "packets": 10,
+        "docs": 38,
+        "exact_docs": 32,
+        "tp": 26,
+        "fp": 2,
+        "fn": 2,
+        "exact_packet": 6,
+        "review": 53,
+        "found": 4,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 24,
+        "multi_hit": 18,
+        "attached_consent": 15,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 115,
+        "packets": 10,
+        "docs": 38,
+        "exact_docs": 38,
+        "tp": 28,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 10,
+        "review": 28,
+        "found": 0,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 24,
+        "multi_hit": 24,
+        "attached_consent": 15,
+        "cut_consent": 0
+      }
+    },
+    "dev_insurance": {
+      "before": {
+        "pages": 69,
+        "packets": 5,
+        "docs": 15,
+        "exact_docs": 12,
+        "tp": 9,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 45,
+        "found": 2,
+        "edges": 64,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 12,
+        "attached_consent": 15,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 69,
+        "packets": 5,
+        "docs": 15,
+        "exact_docs": 15,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 5,
+        "review": 20,
+        "found": 0,
+        "edges": 64,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 15,
+        "attached_consent": 15,
+        "cut_consent": 0
+      }
+    },
+    "dev_policy": {
+      "before": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 18,
+        "exact_docs": 17,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 4,
+        "found": 1,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 4
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 18,
+        "exact_docs": 18,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 3,
+        "review": 4,
+        "found": 0,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 5
+      }
+    },
+    "dev_known": {
+      "before": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 5,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 4,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 4,
+        "multi_hit": 2
+      },
+      "after": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 5,
+        "exact_docs": 5,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 4,
+        "found": 0,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 4,
+        "multi_hit": 4
+      }
+    },
+    "original": {
+      "before": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 46,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 43,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "original_bank": {
+      "before": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 14,
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 3,
+        "review": 24,
+        "found": 1,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 14
+      },
+      "after": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 13,
+        "tp": 11,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 24,
+        "found": 2,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 13
+      }
+    },
+    "original_claim": {
+      "before": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 5,
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 14,
+        "found": 1,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 5,
+        "attached_consent": 6,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 11,
+        "found": 0,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 6,
+        "attached_consent": 6,
+        "cut_consent": 0
+      }
+    },
+    "original_insurance": {
+      "before": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 8,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 22,
+        "found": 2,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 8,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 9,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 19,
+        "found": 1,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 9,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "original_image": {
+      "before": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 1,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 1,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 3,
+        "attached_consent": 3,
+        "cut_consent": 0
+      }
+    },
+    "original_mixed": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "repeat": {
+      "before": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 46,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 43,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "repeat_bank": {
+      "before": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 14,
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 3,
+        "review": 24,
+        "found": 1,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 14
+      },
+      "after": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 13,
+        "tp": 11,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 24,
+        "found": 2,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 13
+      }
+    },
+    "repeat_claim": {
+      "before": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 5,
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 14,
+        "found": 1,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 5,
+        "attached_consent": 6,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 11,
+        "found": 0,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 6,
+        "attached_consent": 6,
+        "cut_consent": 0
+      }
+    },
+    "repeat_insurance": {
+      "before": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 8,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 22,
+        "found": 2,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 8,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 9,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 19,
+        "found": 1,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 9,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "repeat_image": {
+      "before": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 1,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 1,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 3,
+        "attached_consent": 3,
+        "cut_consent": 0
+      }
+    },
+    "repeat_mixed": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 3,
+        "found": 1,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 0,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "reordered": {
+      "before": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 46,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 22,
+        "tp": 17,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 5,
+        "review": 42,
+        "found": 3,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 22,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "reordered_bank": {
+      "before": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 14,
+        "tp": 11,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 3,
+        "review": 24,
+        "found": 1,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 14
+      },
+      "after": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 13,
+        "tp": 11,
+        "fp": 2,
+        "fn": 0,
+        "exact_packet": 2,
+        "review": 24,
+        "found": 2,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 13
+      }
+    },
+    "reordered_claim": {
+      "before": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 3,
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 14,
+        "found": 2,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 3,
+        "attached_consent": 6,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 10,
+        "found": 1,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 4,
+        "attached_consent": 6,
+        "cut_consent": 0
+      }
+    },
+    "reordered_insurance": {
+      "before": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 8,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 22,
+        "found": 2,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 8,
+        "attached_consent": 11,
+        "cut_consent": 1
+      },
+      "after": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 9,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 18,
+        "found": 1,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 9,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "reordered_image": {
+      "before": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 3,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 3,
+        "attached_consent": 3,
+        "cut_consent": 0
+      }
+    },
+    "reordered_mixed": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 3,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "jpeg": {
+      "before": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 19,
+        "tp": 14,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 5,
+        "review": 41,
+        "found": 3,
+        "edges": 99,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 19,
+        "attached_consent": 11,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 107,
+        "packets": 8,
+        "docs": 26,
+        "exact_docs": 21,
+        "tp": 16,
+        "fp": 2,
+        "fn": 2,
+        "exact_packet": 5,
+        "review": 40,
+        "found": 4,
+        "edges": 99,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 26,
+        "multi_hit": 21,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "jpeg_bank": {
+      "before": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 12,
+        "tp": 9,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 22,
+        "found": 2,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 12
+      },
+      "after": {
+        "pages": 62,
+        "packets": 4,
+        "docs": 15,
+        "exact_docs": 12,
+        "tp": 10,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 22,
+        "found": 3,
+        "edges": 58,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 12
+      }
+    },
+    "jpeg_claim": {
+      "before": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 10,
+        "found": 1,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 4,
+        "attached_consent": 6,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 24,
+        "packets": 2,
+        "docs": 6,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 1,
+        "review": 8,
+        "found": 1,
+        "edges": 22,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 6,
+        "multi_hit": 4,
+        "attached_consent": 6,
+        "cut_consent": 0
+      }
+    },
+    "jpeg_insurance": {
+      "before": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 7,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 2,
+        "review": 19,
+        "found": 1,
+        "edges": 41,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 7,
+        "attached_consent": 11,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 45,
+        "packets": 4,
+        "docs": 11,
+        "exact_docs": 9,
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 18,
+        "found": 1,
+        "edges": 41,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 11,
+        "multi_hit": 9,
+        "attached_consent": 11,
+        "cut_consent": 0
+      }
+    },
+    "jpeg_image": {
+      "before": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 4,
+        "found": 0,
+        "edges": 12,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 1,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 13,
+        "packets": 1,
+        "docs": 3,
+        "exact_docs": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 12,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 3,
+        "attached_consent": 3,
+        "cut_consent": 0
+      }
+    },
+    "jpeg_mixed": {
+      "before": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      },
+      "after": {
+        "pages": 8,
+        "packets": 1,
+        "docs": 2,
+        "exact_docs": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 0,
+        "edges": 7,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 2,
+        "multi_hit": 2,
+        "attached_consent": 2,
+        "cut_consent": 0
+      }
+    },
+    "dev_jpeg": {
+      "before": {
+        "pages": 115,
+        "packets": 10,
+        "docs": 38,
+        "exact_docs": 27,
+        "tp": 25,
+        "fp": 5,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 52,
+        "found": 8,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 24,
+        "multi_hit": 15,
+        "attached_consent": 15,
+        "cut_consent": 2
+      },
+      "after": {
+        "pages": 115,
+        "packets": 10,
+        "docs": 38,
+        "exact_docs": 35,
+        "tp": 27,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 8,
+        "review": 47,
+        "found": 2,
+        "edges": 105,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 24,
+        "multi_hit": 23,
+        "attached_consent": 15,
+        "cut_consent": 0
+      }
+    },
+    "dev_jpeg_insurance": {
+      "before": {
+        "pages": 69,
+        "packets": 5,
+        "docs": 15,
+        "exact_docs": 11,
+        "tp": 9,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 3,
+        "review": 28,
+        "found": 3,
+        "edges": 64,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 11,
+        "attached_consent": 15,
+        "cut_consent": 2
+      },
+      "after": {
+        "pages": 69,
+        "packets": 5,
+        "docs": 15,
+        "exact_docs": 15,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 5,
+        "review": 23,
+        "found": 0,
+        "edges": 64,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 15,
+        "multi_hit": 15,
+        "attached_consent": 15,
+        "cut_consent": 0
+      }
+    },
+    "dev_jpeg_policy": {
+      "before": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 18,
+        "exact_docs": 14,
+        "tp": 14,
+        "fp": 2,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 19,
+        "found": 3,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "after": {
+        "pages": 28,
+        "packets": 3,
+        "docs": 18,
+        "exact_docs": 16,
+        "tp": 14,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 19,
+        "found": 1,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 5
+      }
+    },
+    "dev_jpeg_known": {
+      "before": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 5,
+        "exact_docs": 2,
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "exact_packet": 0,
+        "review": 5,
+        "found": 2,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 4,
+        "multi_hit": 1
+      },
+      "after": {
+        "pages": 18,
+        "packets": 2,
+        "docs": 5,
+        "exact_docs": 4,
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "exact_packet": 1,
+        "review": 5,
+        "found": 1,
+        "edges": 16,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 4,
+        "multi_hit": 3
+      }
+    }
+  },
+  "latency": {
+    "dev": {
+      "before_ms": {
+        "n": 10,
+        "median": 1443.671,
+        "p95": 2117.292,
+        "sum": 13858.799
+      },
+      "extra_ms": {
+        "n": 10,
+        "median": 1.877,
+        "p95": 3.911,
+        "sum": 19.026
+      },
+      "after_ms": {
+        "n": 10,
+        "median": 1445.322,
+        "p95": 2121.203,
+        "sum": 13877.825
+      },
+      "wide_pages": 0
+    },
+    "dev_insurance": {
+      "before_ms": {
+        "n": 5,
+        "median": 1695.84,
+        "p95": 2117.292,
+        "sum": 8452.711
+      },
+      "extra_ms": {
+        "n": 5,
+        "median": 2.087,
+        "p95": 3.911,
+        "sum": 11.604
+      },
+      "after_ms": {
+        "n": 5,
+        "median": 1698.144,
+        "p95": 2121.203,
+        "sum": 8464.315
+      },
+      "wide_pages": 0
+    },
+    "dev_policy": {
+      "before_ms": {
+        "n": 3,
+        "median": 888.294,
+        "p95": 1991.113,
+        "sum": 3301.246
+      },
+      "extra_ms": {
+        "n": 3,
+        "median": 1.141,
+        "p95": 2.301,
+        "sum": 4.558
+      },
+      "after_ms": {
+        "n": 3,
+        "median": 889.41,
+        "p95": 1993.415,
+        "sum": 3305.804
+      },
+      "wide_pages": 0
+    },
+    "dev_known": {
+      "before_ms": {
+        "n": 2,
+        "median": 1052.421,
+        "p95": 1372.864,
+        "sum": 2104.842
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 1.432,
+        "p95": 2.182,
+        "sum": 2.864
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 1053.853,
+        "p95": 1375.046,
+        "sum": 2107.706
+      },
+      "wide_pages": 0
+    },
+    "original": {
+      "before_ms": {
+        "n": 8,
+        "median": 1998.505,
+        "p95": 8199.027,
+        "sum": 23646.663
+      },
+      "extra_ms": {
+        "n": 8,
+        "median": 1.994,
+        "p95": 2.834,
+        "sum": 14.1
+      },
+      "after_ms": {
+        "n": 8,
+        "median": 2000.788,
+        "p95": 8199.482,
+        "sum": 23660.763
+      },
+      "wide_pages": 6
+    },
+    "original_bank": {
+      "before_ms": {
+        "n": 4,
+        "median": 1998.505,
+        "p95": 2137.079,
+        "sum": 7977.828
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 2.436,
+        "p95": 2.834,
+        "sum": 9.933
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 2000.788,
+        "p95": 2139.61,
+        "sum": 7987.76
+      },
+      "wide_pages": 0
+    },
+    "original_claim": {
+      "before_ms": {
+        "n": 2,
+        "median": 1558.651,
+        "p95": 1558.865,
+        "sum": 3117.303
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 1.597,
+        "p95": 1.761,
+        "sum": 3.194
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 1560.249,
+        "p95": 1560.626,
+        "sum": 3120.497
+      },
+      "wide_pages": 0
+    },
+    "original_insurance": {
+      "before_ms": {
+        "n": 4,
+        "median": 2955.685,
+        "p95": 8199.027,
+        "sum": 15668.836
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 0.976,
+        "p95": 1.761,
+        "sum": 4.167
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 2956.825,
+        "p95": 8199.482,
+        "sum": 15673.003
+      },
+      "wide_pages": 6
+    },
+    "original_image": {
+      "before_ms": {
+        "n": 1,
+        "median": 8199.027,
+        "p95": 8199.027,
+        "sum": 8199.027
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.454,
+        "p95": 0.454,
+        "sum": 0.454
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 8199.482,
+        "p95": 8199.482,
+        "sum": 8199.482
+      },
+      "wide_pages": 2
+    },
+    "original_mixed": {
+      "before_ms": {
+        "n": 1,
+        "median": 4352.506,
+        "p95": 4352.506,
+        "sum": 4352.506
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.518,
+        "p95": 0.518,
+        "sum": 0.518
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 4353.024,
+        "p95": 4353.024,
+        "sum": 4353.024
+      },
+      "wide_pages": 4
+    },
+    "repeat": {
+      "before_ms": {
+        "n": 8,
+        "median": 1888.598,
+        "p95": 8583.706,
+        "sum": 24410.178
+      },
+      "extra_ms": {
+        "n": 8,
+        "median": 2.249,
+        "p95": 7.416,
+        "sum": 21.224
+      },
+      "after_ms": {
+        "n": 8,
+        "median": 1893.694,
+        "p95": 8584.083,
+        "sum": 24431.401
+      },
+      "wide_pages": 6
+    },
+    "repeat_bank": {
+      "before_ms": {
+        "n": 4,
+        "median": 1888.598,
+        "p95": 2136.318,
+        "sum": 7630.787
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 3.324,
+        "p95": 7.416,
+        "sum": 16.56
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 1893.694,
+        "p95": 2138.815,
+        "sum": 7647.347
+      },
+      "wide_pages": 0
+    },
+    "repeat_claim": {
+      "before_ms": {
+        "n": 2,
+        "median": 1730.833,
+        "p95": 1738.114,
+        "sum": 3461.665
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 1.899,
+        "p95": 2.002,
+        "sum": 3.797
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 1732.731,
+        "p95": 1740.116,
+        "sum": 3465.463
+      },
+      "wide_pages": 0
+    },
+    "repeat_insurance": {
+      "before_ms": {
+        "n": 4,
+        "median": 3236.066,
+        "p95": 8583.706,
+        "sum": 16779.39
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 1.142,
+        "p95": 2.002,
+        "sum": 4.664
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 3237.312,
+        "p95": 8584.083,
+        "sum": 16784.054
+      },
+      "wide_pages": 6
+    },
+    "repeat_image": {
+      "before_ms": {
+        "n": 1,
+        "median": 8583.706,
+        "p95": 8583.706,
+        "sum": 8583.706
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.377,
+        "p95": 0.377,
+        "sum": 0.377
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 8584.083,
+        "p95": 8584.083,
+        "sum": 8584.083
+      },
+      "wide_pages": 2
+    },
+    "repeat_mixed": {
+      "before_ms": {
+        "n": 1,
+        "median": 4734.019,
+        "p95": 4734.019,
+        "sum": 4734.019
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.489,
+        "p95": 0.489,
+        "sum": 0.489
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 4734.509,
+        "p95": 4734.509,
+        "sum": 4734.509
+      },
+      "wide_pages": 4
+    },
+    "reordered": {
+      "before_ms": {
+        "n": 8,
+        "median": 2018.383,
+        "p95": 9324.059,
+        "sum": 25727.706
+      },
+      "extra_ms": {
+        "n": 8,
+        "median": 2.206,
+        "p95": 8.748,
+        "sum": 27.176
+      },
+      "after_ms": {
+        "n": 8,
+        "median": 2021.052,
+        "p95": 9324.64,
+        "sum": 25754.882
+      },
+      "wide_pages": 6
+    },
+    "reordered_bank": {
+      "before_ms": {
+        "n": 4,
+        "median": 2018.383,
+        "p95": 2038.573,
+        "sum": 7912.898
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 5.553,
+        "p95": 8.748,
+        "sum": 22.454
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 2021.052,
+        "p95": 2047.321,
+        "sum": 7935.353
+      },
+      "wide_pages": 0
+    },
+    "reordered_claim": {
+      "before_ms": {
+        "n": 2,
+        "median": 1696.356,
+        "p95": 1737.609,
+        "sum": 3392.712
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 1.744,
+        "p95": 1.811,
+        "sum": 3.488
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 1698.1,
+        "p95": 1739.42,
+        "sum": 3396.2
+      },
+      "wide_pages": 0
+    },
+    "reordered_insurance": {
+      "before_ms": {
+        "n": 4,
+        "median": 3417.823,
+        "p95": 9324.059,
+        "sum": 17814.807
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 1.165,
+        "p95": 1.811,
+        "sum": 4.722
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 3419.055,
+        "p95": 9324.64,
+        "sum": 17819.529
+      },
+      "wide_pages": 6
+    },
+    "reordered_image": {
+      "before_ms": {
+        "n": 1,
+        "median": 9324.059,
+        "p95": 9324.059,
+        "sum": 9324.059
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.581,
+        "p95": 0.581,
+        "sum": 0.581
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 9324.64,
+        "p95": 9324.64,
+        "sum": 9324.64
+      },
+      "wide_pages": 2
+    },
+    "reordered_mixed": {
+      "before_ms": {
+        "n": 1,
+        "median": 5098.036,
+        "p95": 5098.036,
+        "sum": 5098.036
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.653,
+        "p95": 0.653,
+        "sum": 0.653
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 5098.689,
+        "p95": 5098.689,
+        "sum": 5098.689
+      },
+      "wide_pages": 4
+    },
+    "jpeg": {
+      "before_ms": {
+        "n": 8,
+        "median": 6737.831,
+        "p95": 10591.519,
+        "sum": 59515.252
+      },
+      "extra_ms": {
+        "n": 8,
+        "median": 0.579,
+        "p95": 1.02,
+        "sum": 5.057
+      },
+      "after_ms": {
+        "n": 8,
+        "median": 6738.43,
+        "p95": 10592.539,
+        "sum": 59520.309
+      },
+      "wide_pages": 30
+    },
+    "jpeg_bank": {
+      "before_ms": {
+        "n": 4,
+        "median": 9524.006,
+        "p95": 10591.519,
+        "sum": 36191.296
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 0.796,
+        "p95": 1.02,
+        "sum": 3.02
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 9524.802,
+        "p95": 10592.539,
+        "sum": 36194.315
+      },
+      "wide_pages": 21
+    },
+    "jpeg_claim": {
+      "before_ms": {
+        "n": 2,
+        "median": 6114.635,
+        "p95": 6862.638,
+        "sum": 12229.271
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 0.558,
+        "p95": 0.711,
+        "sum": 1.116
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 6115.194,
+        "p95": 6863.349,
+        "sum": 12230.387
+      },
+      "wide_pages": 3
+    },
+    "jpeg_insurance": {
+      "before_ms": {
+        "n": 4,
+        "median": 5989.828,
+        "p95": 6862.638,
+        "sum": 23323.956
+      },
+      "extra_ms": {
+        "n": 4,
+        "median": 0.461,
+        "p95": 0.711,
+        "sum": 2.038
+      },
+      "after_ms": {
+        "n": 4,
+        "median": 5990.274,
+        "p95": 6863.349,
+        "sum": 23325.994
+      },
+      "wide_pages": 9
+    },
+    "jpeg_image": {
+      "before_ms": {
+        "n": 1,
+        "median": 6613.024,
+        "p95": 6613.024,
+        "sum": 6613.024
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.486,
+        "p95": 0.486,
+        "sum": 0.486
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 6613.51,
+        "p95": 6613.51,
+        "sum": 6613.51
+      },
+      "wide_pages": 2
+    },
+    "jpeg_mixed": {
+      "before_ms": {
+        "n": 1,
+        "median": 4481.661,
+        "p95": 4481.661,
+        "sum": 4481.661
+      },
+      "extra_ms": {
+        "n": 1,
+        "median": 0.436,
+        "p95": 0.436,
+        "sum": 0.436
+      },
+      "after_ms": {
+        "n": 1,
+        "median": 4482.097,
+        "p95": 4482.097,
+        "sum": 4482.097
+      },
+      "wide_pages": 4
+    },
+    "dev_jpeg": {
+      "before_ms": {
+        "n": 10,
+        "median": 5632.688,
+        "p95": 7863.273,
+        "sum": 54356.441
+      },
+      "extra_ms": {
+        "n": 10,
+        "median": 0.414,
+        "p95": 0.863,
+        "sum": 4.369
+      },
+      "after_ms": {
+        "n": 10,
+        "median": 5633.145,
+        "p95": 7864.136,
+        "sum": 54360.81
+      },
+      "wide_pages": 19
+    },
+    "dev_jpeg_insurance": {
+      "before_ms": {
+        "n": 5,
+        "median": 7102.438,
+        "p95": 7863.273,
+        "sum": 34862.487
+      },
+      "extra_ms": {
+        "n": 5,
+        "median": 0.544,
+        "p95": 0.863,
+        "sum": 2.874
+      },
+      "after_ms": {
+        "n": 5,
+        "median": 7102.982,
+        "p95": 7864.136,
+        "sum": 34865.36
+      },
+      "wide_pages": 13
+    },
+    "dev_jpeg_policy": {
+      "before_ms": {
+        "n": 3,
+        "median": 3529.457,
+        "p95": 5029.599,
+        "sum": 11365.073
+      },
+      "extra_ms": {
+        "n": 3,
+        "median": 0.294,
+        "p95": 0.421,
+        "sum": 0.923
+      },
+      "after_ms": {
+        "n": 3,
+        "median": 3529.665,
+        "p95": 5030.02,
+        "sum": 11365.995
+      },
+      "wide_pages": 5
+    },
+    "dev_jpeg_known": {
+      "before_ms": {
+        "n": 2,
+        "median": 4064.441,
+        "p95": 5262.441,
+        "sum": 8128.882
+      },
+      "extra_ms": {
+        "n": 2,
+        "median": 0.286,
+        "p95": 0.408,
+        "sum": 0.573
+      },
+      "after_ms": {
+        "n": 2,
+        "median": 4064.727,
+        "p95": 5262.849,
+        "sum": 8129.455
+      },
+      "wide_pages": 1
+    }
+  }
+}

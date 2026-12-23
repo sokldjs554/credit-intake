@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>공개 금융 서류 검증 기록 · 62</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 62</header><h1>청구서를 제대로 묶었는데 은행 약정서는 왜 더 잘렸을까?</h1>
+<p><strong>61단계 분할을 유지하고 62B는 검수 제안으로만 쓴다.</strong> 새 원본 19부에서 경계 누락 하나를 찾았지만 불필요하게 다섯 곳을 더 잘랐다. 검수 표시가 줄어도 자동 적용하기에는 위험하다. 자동 등록은 꺼져 있다.</p>
+<h2>네 가지 수정과 기존 오류 재현</h2>
+<section><table>
+<thead>
+<tr>
+<th>문제</th>
+<th>수정 근거</th>
+<th>기존 자료에서 확인한 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>푸본현대생명 청구서 첫머리에 동의서 제출 안내가 있음</td>
+<td>청구서 제목이 먼저 나오고 청구 근거가 뒤따르면 본문 안의 동의서 언급과 구분</td>
+<td>3번 묶음 10~11쪽을 분리</td>
+</tr>
+<tr>
+<td>메트라이프생명 첨부 문서의 특수문자로 문맥이 끊김</td>
+<td>비교용 문자열에서 사적 사용 문자와 폭 없는 공백을 제거하고 앞 청구서와 연결</td>
+<td>5번 묶음 1~2쪽을 이어 붙임</td>
+</tr>
+<tr>
+<td>같은 은행의 다른 양식에서 긴 안내 뒤의 계약명과 신청서 뒷면을 오인</td>
+<td>계약 시작과 조항의 연속, 앞면에 딸린 작성 안내를 구분</td>
+<td>기존 은행 3/5→5/5부</td>
+</tr>
+<tr>
+<td>검수 표시 과다</td>
+<td>두 판정이 일치하고 연속 조항 등 근거가 뚜렷할 때 일부 표시 해제. 충돌은 우선 검수</td>
+<td>기존 원본 105곳 중 53→28곳</td>
+</tr>
+</tbody>
+</table></section>
+<p>61단계 원본 38부는 개발용이다. 정확 복원 32→38부, 누락 2→0곳, 과분할 2→0곳이다. 기존 보험 서식은 12→15/15부다. 원본의 문자를 고치거나 모델을 재학습하지 않았다. 기존 선택형 OCR에 문맥 판정을 추가했다.</p>
+<h2>시험을 두 번 분리한 이유</h2>
+<ol>
+<li>62A는 7a2f15e에서 고정했다. 공개 서식 26부 107쪽을 8개 묶음으로 비교했다. 보험·공제는 8→9/11부였지만 은행은 14→13/15부로 떨어졌다. 전체는 22→22부, 검수 46→43곳이었다. 계약서 중간의 기존 담보 표시와 사본 수령 확인, 공제금 청구서 제목 처리에 문제가 남았다.</li>
+<li>1차 자료를 개발용으로 전환해 기존 계약 참조와 수령 확인, 괄호가 들어간 공제금 청구서 제목을 구별했다. 62B는 21feb36에서 고정했다. 1차 자료 재검사는 22→26/26부, 검수 46→34곳이다. 이 수치는 회귀 검사로만 사용한다.</li>
+<li>2차에서는 앞선 1,734쪽 및 먼저 선정한 문서와 페이지 유사도 0.94 이상인 후보를 제외하고 새 서식 19부 69쪽을 6개 묶음으로 구성했다. 규칙과 범위를 고정한 뒤 아래 결과를 얻었고 이후 판정 규칙은 그대로 뒀다.</li>
+</ol>
+<h2>2차 검증 · 61단계 → 62B</h2>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">정확 복원</th>
+<th style="text-align: right;">누락</th>
+<th style="text-align: right;">과분할</th>
+<th style="text-align: right;">검수 표시</th>
+<th style="text-align: right;">표시 없는 누락</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>은행 원본</td>
+<td style="text-align: right;">10→10/16</td>
+<td style="text-align: right;">3→2</td>
+<td style="text-align: right;">1→6</td>
+<td style="text-align: right;">26→22</td>
+<td style="text-align: right;">0→0</td>
+</tr>
+<tr>
+<td>보험 원본</td>
+<td style="text-align: right;">3→3/3</td>
+<td style="text-align: right;">0→0</td>
+<td style="text-align: right;">0→0</td>
+<td style="text-align: right;">7→3</td>
+<td style="text-align: right;">0→0</td>
+</tr>
+<tr>
+<td>전체 원본</td>
+<td style="text-align: right;">13→13/19</td>
+<td style="text-align: right;">3→2</td>
+<td style="text-align: right;">1→6</td>
+<td style="text-align: right;">33→25</td>
+<td style="text-align: right;">0→0</td>
+</tr>
+<tr>
+<td>첫 문서를 뒤로 이동</td>
+<td style="text-align: right;">13→13/19</td>
+<td style="text-align: right;">3→2</td>
+<td style="text-align: right;">1→6</td>
+<td style="text-align: right;">33→27</td>
+<td style="text-align: right;">0→0</td>
+</tr>
+<tr>
+<td>흑백 JPEG 품질 65</td>
+<td style="text-align: right;">11→12/19</td>
+<td style="text-align: right;">3→2</td>
+<td style="text-align: right;">2→6</td>
+<td style="text-align: right;">23→25</td>
+<td style="text-align: right;">2→2</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본은 시작과 끝이 모두 맞아야 문서 1부를 맞힌 것으로 센다. 63개 인접 쪽 쌍 중 실제 경계가 13곳이다. 다쪽 문서의 정확 복원은 10→10/14부, 전체 묶음이 맞은 건 3→3/6건이었다. 같은 자료 반복 시 판정이 일치했다. 순서 변경이나 JPEG를 새 표본으로 더하지 않았다. 표의 모든 조건에서 표시 없는 과분할은 0곳이었다.</p>
+<p>검수 표시는 원본에서 8곳(24.2%) 줄었다. 사람의 실제 검수 시간은 측정하지 않았다. comparison.csv의 passed는 정확 복원 비감소, 미표시 오류 비증가, 검수 표시 감소를 뜻한다. 원본은 이 조건을 충족하지만 전체 경계 오류가 4→8곳으로 늘었다. JPEG는 검수도 늘었다.</p>
+<h2>분할 결과가 바뀐 여섯 곳</h2>
+<p>씨티은행 1번 묶음 10~11쪽은 채권양도 계약이 끝나고 채무인수 약정이 시작된다. 이 누락을 찾았다. 반면 같은 묶음 8·12·14·15쪽과 HSBC 3번 묶음 2쪽은 본문에 다시 등장한 계약명을 새 문서의 제목으로 잘못 읽었다. 11쪽 시작을 맞혀도 12쪽에서 다시 자르면 약정서 한 부를 온전히 복원하지 못한다.</p>
+<p>6곳 모두 검수 목록 맨 앞에 놓고 확정값을 비웠다. 기존 HSBC 3번 묶음 3쪽의 과분할도 남았다. 신한은행 5번 묶음 4·5쪽에서 연달아 나오는 서로 다른 동의서의 경계는 두 방식 모두 놓쳤다. JPEG에서는 우리은행 4번 묶음 4쪽과 신한은행 5번 묶음 4쪽에 검수 표시도 없었다. 검수 목록만 보고 모든 오류를 찾을 수는 없다.</p>
+<h2>처리 비용과 적용 범위</h2>
+<p>동일 CPU에서 묶음당 중앙값은 원본 1,326→1,441ms, JPEG 5,644→5,646ms였다. 기존 PDF 처리와 모델 추론, OCR 시간을 공유하고, 새 규칙과 PDF 텍스트 재추출에 걸린 시간을 더했다. 모델 준비, 다운로드, 문서 병합, 변형, 채점은 제외했다. 6개 묶음에서의 관측치로 속도 향상을 주장하지 않는다.</p>
+<p>공개 빈 서식 중 지정 범위를 병합했다. 발행 기관과 외부 재게시처, 쪽 범위와 파일 지문은 records/62 및 records/62b의 plan.json에서 확인할 수 있다. 기관이 이전 단계와 겹치며 유사도 필터만으로 양식 계통의 독립성을 보장할 수 없다. 새 기관 전체나 실제 고객 신청서, 금융기관 운영 환경의 성능은 확인하지 않았다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>62단계 재현</h1>
+<h2>컴퓨터에서 집계만 확인</h2>
+<p>ZIP을 풀고 check62.py가 있는 폴더에서 Python 3.10 이상을 사용한다. Windows는 CHECK-62.cmd를 실행할 수 있다. Mac 터미널은 아래와 같다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit62
+python3 -B -S check62.py
+python3 -B -S -m stage62.review
+</code></pre>
+<p>외부 전송과 GPU 사용 없이 저장한 결과의 지문, 규칙 재적용, 반복 판정과 표를 검산한다. 마지막에 2차 전체 정확 복원 13→13, 검수 33→25, 누락 3→2, 과분할 1→6이 나온다. 위 명령은 OCR을 재실행하지 않는다.</p>
+<h2>원문을 직접 대조할 때</h2>
+<p>먼저 records/62b/review.csv에서 conflict=1인 여섯 곳을 본다. packet은 묶음 번호, left와 right는 양쪽 쪽 번호다. 1번 묶음 7~8쪽과 10~11쪽을 비교한다. 오른쪽 쪽에서 새 계약이 실제로 시작하는지 기록한 뒤 boundaries.csv의 original 행에서 truth와 비교한다. 1은 분리, 0은 연결이다. base, a, b는 각 버전의 제안이다. 검수할 곳은 decision을 비웠다. 검수 목록은 정답을 읽지 않는다.</p>
+<p>records/62에는 1차 기록, records/62b에는 2차 기록이 있다. protocol.md와 plan.json은 선정 기준과 원천, predictions.jsonl은 판정과 특징, timing.jsonl은 측정값, documents.csv는 문서별 결과다. reg_dev 및 reg_original은 각각 61단계와 1차 원본에 62B 후처리를 적용한 회귀 결과다.</p>
+<h2>실제 CPU 재현</h2>
+<p>Linux, AMD EPYC 9V74, Python 3.12.14, PyTorch 2.11 CPU, PyMuPDF 1.26.6, Tesseract 5.5.0을 사용했다. 실행 환경에 Tesseract와 curl이 필요하다. 이전 공개 자료 캐시를 사용해 검증했다. 새 환경은 과거 단계부터 공개 자료를 받아야 하며, 발행처가 파일을 바꾸거나 내려받기를 막으면 지문 검사가 중단될 수 있다. 해당 경로에 임의 문서로 대체하지 않는다. Windows와 Mac에서 전체 학습은 검증하지 않았다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+mkdir -p local/{ref22,ref25,weights,past,52,53,54,55,56,57,571,58,59,60,61,62,62b,tess}
+export TESSDATA_PREFIX=&quot;$PWD/local/tess&quot;
+for lang in eng kor; do curl -fL &quot;https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/$lang.traineddata&quot; -o &quot;$TESSDATA_PREFIX/$lang.traineddata&quot;; done
+tesseract --list-langs
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python -m pytest tests -q
+python -m stage62.screen local/ref22 local/ref25 local/weights local/past local/52 local/53 local/54 local/55 local/56 local/57 local/571 local/58 local/59 local/60 local/61 local/62 local/62b
+python -m stage58.train local local/models58
+cmp local/models58/m58.json records/58/m58.json
+</code></pre>
+<p>기존 모델이 있으면 학습만 건너뛴다. 공개 원본과 가중치는 ZIP에 포함하지 않았다. 아래 명령은 모델 준비 후 같은 폴더에서 실행한다.</p>
+<h2>실제 추론 한 묶음</h2>
+<pre><code class="language-bash">python -c &quot;from audit62b import spec,Path;from stage59.data import packet;s=spec();Path('local/packet.pdf').write_bytes(packet(s,s['packets'][0],Path('local/62b')))&quot;
+python -m stage62.infer local/packet.pdf &gt; local/decision.json
+</code></pre>
+<p>17쪽의 pairs 16건, review_queue 11건을 확인한다. 이 명령은 준비된 모델로 PDF를 처리한다. CLI가 모델을 불러오는 시간은 집계에서 제외한다.</p>
+<h2>전체 비교 재실행</h2>
+<pre><code class="language-bash">python -m stage62.bench local/ref22 local/ref25 local/weights local/past local/models58 local/61 local/62 local/out62
+python audit62.py local/out62 --write
+python -m stage62.second local/ref22 local/ref25 local/weights local/past local/models58 local/62b local/out62b
+python -m stage62.recheck local/61 local/62 local/out62b
+python audit62b.py local/out62b --write
+for k in 62 62b; do for f in boundaries.csv documents.csv comparison.csv; do cmp local/out$k/$f records/$k/$f; done; done
+python -m stage62.review --input local/out62b/predictions.jsonl --variant jpeg
+</code></pre>
+<p>out62와 out62b는 새 경로를 쓴다. recheck는 기록된 1차 판정과 해당 PDF에서 읽은 텍스트로 회귀 검사를 한다. 처리 시간은 실행마다 달라진다. 검산 실패 시 이전 정답이나 결과를 덮어쓰지 않는다.</p></details></html>
