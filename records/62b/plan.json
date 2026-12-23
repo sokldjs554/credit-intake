@@ -1,0 +1,460 @@
+{
+  "docs": {
+    "B44_1": {
+      "source": "B44",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "금융거래 필수 동의",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "748dbec99c9de2d689677f8c2f653282e2acc58f06363dcced41f36b71d5ff33",
+        "ad8f8cd90d8dadf311246d2f8aed8483ddda91729474d45d5fbfe9f06bb12633",
+        "546ca249315d73cb77db576dbfa062508d17fd8e27563f646b05b9bf21360170",
+        "ac47c791f7ad40963a925fb5498c959c73577a97bc5bb56257991f2469851d86",
+        "02d5da1aceb6d759fc7dd899381c6bf0863856306b61fbe0b7713d723d329497",
+        "4287906112551384c66105c9e25e4723b644a2b08ab1083d9a2e04cafd2c7df7"
+      ],
+      "max_prior": 0.45185
+    },
+    "I40_1": {
+      "source": "I40",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "채권양도 계약",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "398f7a1c2811a9acbdaee90ba097ba18108c1ee7d61ff241001e5eadd73a629e",
+        "2c50a53496923e6205637f402f53ae6eb9c451cb3599be9a560f8fb5c94df7bb",
+        "16e91a717890b2a1de6f139d409e9adc4a861570396b74352fea6a8202998fc3",
+        "f6c3b4c964edb77daa0d20c010a9c26d9ae7ab630e22b6e28ec33f6367c1013e"
+      ],
+      "max_prior": 0.623526
+    },
+    "I43_1": {
+      "source": "I43",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "채무인수 약정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "3ffab6906decff2ee5fddad79c2209a8051bb6116918e5f22bfdcf8fa30c5568",
+        "58efaa1b12070946fd52e807fbf5fb3fa5b0d5c982e2bba3d448a9432e252378",
+        "2c514f6e1217523a20701b329dae05e69c8aa68ee9d4d285a9604fe39a6e7f4a",
+        "dc6116767a8d9dd10c80fe7091c878455bd847016ab134a1a33c42d0d1d0caf6",
+        "e0b3501d56b67da57a8fff0f95a45576d925bb71b6a6d7cebc8b13436734c240",
+        "8a610016f6cefb6253921a131fb3d1cf6ff77222cd219e270d1bfad0e82ef27a"
+      ],
+      "max_prior": 0.463306
+    },
+    "I45_1": {
+      "source": "I45",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "추가 약정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "9cf234645250a33843a852198be55ac49260a1edf466a7f53580623faf32df5e"
+      ],
+      "max_prior": 0.374758
+    },
+    "W3_1": {
+      "source": "W3",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "외국환거래 설명서",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d0b4f1d2d0b02e62b94df7df22ac941bc77fb5981d0359b99186e71cb98d9f59"
+      ],
+      "max_prior": 0.336351
+    },
+    "W2_1": {
+      "source": "W2",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "외국환거래 약정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "9c1b8f776cd0eaebccd52b2b2db4f2946eaa906e55403efc596f91120bf9cd8c",
+        "a5181e309715d33a88708882434c4496a3a0b625cec27ca85ff32047e41cdce9",
+        "844e6a1b4cd9d9ef2b75e684ab01e350f0996d536496d01cf140bc8ec91afc92",
+        "1bb843cb145bf58320df8ec7c7855fd06fb4fdd85f8b8b6c7f8f4aeb46aa6275",
+        "38093e10bc09545ae991bc26320b25cd4bc8b03a77e872b802a804941aaab663",
+        "9539d61dc78cd70f0c3c9f283209172e22326dbc49fbbe5f82632e560c04ad25"
+      ],
+      "max_prior": 0.462578
+    },
+    "W9_1": {
+      "source": "W9",
+      "first": 1,
+      "last": 7,
+      "pages": 7,
+      "title": "수입 관련 약정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "94e1527dcf2f8f75e16cf6d8df7d5cde6607f1fcebd76978abb009b1d068eb4b",
+        "e7af76bedba32a11d13eed350d6346dedd01b72a6ea98eb7e390150af4110602",
+        "d84938fef72c68d4df8efe021e56be4df383db14aefb7ef7eff75fe22e3ca1e2",
+        "3e78a473aad3aa0ddc5551b8c757da73ac754d68301a3e79590104c55064ac41",
+        "dc7162740624ae7f4be859239a4f8ecf9615f8b85d9bef485b4ccf2514107d85",
+        "64ce65ba03511c9e9542a5ad0498aa20945fc42a4258ee9a6cea3a7b75b99831",
+        "e369c668041efcd39e558f6d06a6ad1e5a9d6499e065101bbb533590eb1da4a6"
+      ],
+      "max_prior": 0.466819
+    },
+    "S9_1": {
+      "source": "S9",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "저당권 설정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "bd265e3ff0a2f82648dc0bf27837b9a69a2552b866be1817533f90c8f03a394c",
+        "ffe779a6925ee8726c48a0b57b321dd8d5991feca2e4d012d3ce979b75b95e48",
+        "a2b252d958267d7afd832d5b24cd7734a39ab86cc674bb8f9fcaddc885896005",
+        "59f349eee3b061f3c8cbc93e5719bf1690275a0970e406858d742373241e46ef"
+      ],
+      "max_prior": 0.591946
+    },
+    "T8_1": {
+      "source": "T8",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "대출거래 약정",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "ffc7711c891da9d936e0e2be0f6c5210ddc05b606d0fd8fee4d2b7fc9d4d5f99",
+        "ee7b69924dc34308aef67bee033317d42f293cd2bc41ccee92e2da35d2eaec19",
+        "60a39f9b407d95086d7750d92c65ad5dab5b4a74eb883823cd033ae0ffd83003",
+        "a113176ad2a8aacef19c90db0cd5fd05809c5ef0ac2e7dfe83475f89301b48e2",
+        "566993f6740a6c224610b64031cae62f3184a3adb5427a247e2553929dd12c5e",
+        "08b0b269b9d74f4166562fffcf8d0c3bc44984a6ba165b67c7249946d14fb323"
+      ],
+      "max_prior": 0.489755
+    },
+    "T10_1": {
+      "source": "T10",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "선적서류 재매입 국문 약정",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "529f36a87b2ad40c5966314b7a91db798cc7a8d836cdfcb54bad938cf73a4e11",
+        "7f94c3e9ac0bec0f6c0f0238ae55207ff7bcc9c2ae5cc8ab71754dd63acbc59d",
+        "16e5ed62136e9e1c4782ec9fe4df5c560e48afc989d51620f23042281b5246fb"
+      ],
+      "max_prior": 0.659382
+    },
+    "V8_1": {
+      "source": "V8",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "담보대출 설명서 은행용",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c3480d11471420c85b27f190cc6e75b7391fc41ffc6413ba0243e53a6f04056f",
+        "7cf5b0cda51928d7c1d26bedb94b1e35654fe7af5287d2147d95f8a31e1b6d21",
+        "99b70d3b5e4d94c77eb0c9eca04145cb38772325d2e40cc52c8fcb40a8741194"
+      ],
+      "max_prior": 0.333287
+    },
+    "V2_1": {
+      "source": "V2",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "주택담보 대출약정",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "05ea00c9798b5bf76da6dd2e04671b295145f9aa26452c8a1a924df309dbd8fc",
+        "8ca4f32fb6f9fe796a8ebe792b088c69deb00a014c294dea9f8037e74d44ec0b",
+        "095240e01612de5067915aea8bd2f5f55b28097df1e0c9b414e2d758527d9d9f"
+      ],
+      "max_prior": 0.38823
+    },
+    "O8_1": {
+      "source": "O8",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "대출 거래 은행용",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "bd09f21180782ba0b43c4f0011836d140a6badc95c4d53d3eb0dc94476c50920"
+      ],
+      "max_prior": 0.775963
+    },
+    "O8_4": {
+      "source": "O8",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "금융거래 공통 동의",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "8fd156982618dcb02dd38a51e28859e4e3abdccf06d21c26598f8ef24c1bd88b",
+        "ba2777c763af32c21d2d19a26eabb35262a9ffda872eeaef877787e294f4809a"
+      ],
+      "max_prior": 0.765484
+    },
+    "O8_6": {
+      "source": "O8",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "수집이용 동의",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a12ce061db14ae3d0d09f9ab23e8005735688a0f39b7f521991911a6680ce42f"
+      ],
+      "max_prior": 0.695438
+    },
+    "O8_7": {
+      "source": "O8",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "제3자 제공 동의",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "99ec1204cf6acd5c33a3f83e37bf6e9bb17d763b0292dcd92e8c9d082757e280"
+      ],
+      "max_prior": 0.729199
+    },
+    "R8_1": {
+      "source": "R8",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "NH농협손해보험",
+      "issuer": "NH농협손해보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "6a83eefffb0d41507d955572ea690e9dbd49e1e3fee1e74904369fe3e21002a9",
+        "a72f0161bf55a9186a671add416f5084cb6dfd307e1c411f99a61f1d9a0cbb0c",
+        "663f1b2d7806dc7719e1a796d286d7210c866d30d1e9695c214dde2872e4b6f3",
+        "9542e7f8ca02d3460e8ae59cd37d8e2a704ee9389652f2471e862212a4f794be",
+        "c69be57523a945c3688b7cd647051fed1ef5361745fccce832dbb1e0f507175d"
+      ],
+      "max_prior": 0.609065
+    },
+    "R10_1": {
+      "source": "R10",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "신한EZ손해보험",
+      "issuer": "신한EZ손해보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "0324e78893ff0bab31ae63e217ec249ac5257b891a08d22b4beedb0f61af7b82",
+        "1e2044bec8e63364ed8c54784e7eff5373e72142d8c424b203b6a41ba644e46e",
+        "8636b95bc4b1d3ab7cd9398bcd4aa2e86ae9d194e04df340395f1ebbc50ce561",
+        "5f6912f7439aed0c94f3bb96a8f47e906b2b65ea3bb77574e4106f3c95d340df",
+        "31fd1a46003fdd3b178a9d25aeff54bfa1a6cdaa14d3cade57667017b7d7e588"
+      ],
+      "max_prior": 0.535931
+    },
+    "R13_1": {
+      "source": "R13",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "라이나손해보험",
+      "issuer": "라이나손해보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "8bbaeb51d23e5d6a36a73a37db0283cda1b25e3a4f51c3730dbecb39cabfed38",
+        "6d3eb281906a016c2f2514639155b59fe44df9e132505a91993fd5a619da6d3e",
+        "e262e59be4fe6c0a1d8eabe697ff21bc087a0d6613d4d80b7dce9fd284edb320",
+        "40a95c69a38e7ea3de05b14a06fbe7c0009e96ba9d9d0c23ead3b05c6fb86dee"
+      ],
+      "max_prior": 0.413343
+    }
+  },
+  "packets": [
+    [
+      "B44_1",
+      "I40_1",
+      "I43_1",
+      "I45_1"
+    ],
+    [
+      "W3_1",
+      "W2_1",
+      "W9_1",
+      "S9_1"
+    ],
+    [
+      "T8_1",
+      "T10_1"
+    ],
+    [
+      "V8_1",
+      "V2_1"
+    ],
+    [
+      "O8_1",
+      "O8_4",
+      "O8_6",
+      "O8_7"
+    ],
+    [
+      "R8_1",
+      "R10_1",
+      "R13_1"
+    ]
+  ],
+  "sources": {
+    "B44": {
+      "url": "https://citibank.co.kr/download/cms/css/BANK_FORMS/202007_linked_loan_sgi.pdf",
+      "sha256": "a834e01530c195a3fbe44c85ad78084b408de0ff90978caec375aaa1844c9394"
+    },
+    "I40": {
+      "url": "https://citibank.co.kr/cgrp_pjt/B-44_CR-A-516_20140512.pdf",
+      "sha256": "65e6d1bcc046e38b3019fdb7e84b580a8ea5c8c3294b82324294625ca0af1418"
+    },
+    "I43": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/50_CR-A-829_20180516.pdf",
+      "sha256": "8620ba9ba73575188128879f306c6e36c4fa30215cdb5843133313a9c4c871b0"
+    },
+    "I45": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/(%20%20%20%20%20)%20%EA%B1%B0%EB%9E%98%20%EC%B6%94%EA%B0%80%EC%95%BD%EC%A0%95%EC%84%9C_%20CR-A-320.pdf",
+      "sha256": "25c7c8edfa283ff1b4735af669cab14033a594dddded778b3e3c7fd12982b351"
+    },
+    "W3": {
+      "url": "https://www.citibank.co.kr/cgrp_pjt/LC-A-703_201212.pdf",
+      "sha256": "285c6dc038dad17802b772c601ad2d1b220cf5eb1f4ad25a841599a192c442a5"
+    },
+    "W2": {
+      "url": "https://www.citibank.co.kr/cgrp_pjt/LC_A_172_201308.pdf",
+      "sha256": "5c663a694f1c24821625df307920ed5121596edc4607d3d1d078ac69749e7045"
+    },
+    "W9": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/LC-A-172_201901.pdf",
+      "sha256": "963a01c6ec4193c0f08f557e1cefd760ff5cab74a9bae45f5389abb2c068a669"
+    },
+    "S9": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/28_CR-A-330_20180528.pdf",
+      "sha256": "4bae811f8024f2d009a402d05db5bd14f2a85e5f46aaa2e94fd41b87c9511da2"
+    },
+    "T8": {
+      "url": "https://hsbc.co.kr/-/media/media/korea/pdf/tnc/agreement_loan_home_20190401.pdf",
+      "sha256": "846d2fc59d5c78d346bc4a38e62b84684e78901b5e19e4b5d52814ad870930f1"
+    },
+    "T10": {
+      "url": "https://hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_014_02_kr.pdf",
+      "sha256": "fff429db7065bd64a61b264d14a30ed0a4711f9f7804ba3912ba6d0c8b61231a"
+    },
+    "V8": {
+      "url": "https://spot.wooribank.com/pot/bbs?ARTICLE_ID=20432&ATTACH_ID=37721&BOARD_ID=B00180&cmd=download",
+      "sha256": "5c2b2791d1c51f94a1f1a813531da63194c3d6d17f62a197ddd953bc726f8a30"
+    },
+    "V2": {
+      "url": "https://spot.wooribank.com/pot/pot/mall/comm/download.jsp?PLM_BIZ_DSCD=02&PLM_ANX_SAVE_FILE_NM=PLM_P020000203_DH001_20211215095619000389.pdf&PLM_ATFL_NM=%EB%8C%80%EC%B6%9C%EA%B1%B0%EB%9E%98%EC%95%BD%EC%A0%95%EC%84%9C(%EC%A3%BC%ED%83%9D%EB%8B%B4%EB%B3%B4%EB%85%B8%ED%9B%84%EC%97%B0%EA%B8%88%EB%8C%80%EC%B6%9C%EC%9A%A9).pdf",
+      "sha256": "c19239994001242ecc11010eda95143deb1f4863b638075b8e9b822fa63c711a"
+    },
+    "O8": {
+      "url": "https://img.shinhan.com/sbank2016/form/20091230304000010007WF00003000000015.PDF?1661440940410=",
+      "sha256": "5b5a7db5dce6f538a095c50dbb88f58dea391b925d0c32ab9a04078425625c78"
+    },
+    "R8": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/NH%EB%86%8D%ED%98%91%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "57b92f60fc9c886e26f8003f86a32cb79210df8524aed126a5c0a0512e55e83c"
+    },
+    "R10": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%8B%A0%ED%95%9CEZ%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "881a41ca788d124889eaa8e389109d1c02952cda968af71986445cb786c3c9f0"
+    },
+    "R13": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%9D%BC%EC%9D%B4%EB%82%98%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "037f135795641265b6bb49a57d14b08329b7fea69f73a7b9a2a55a6b201ce87f"
+    }
+  },
+  "issuers": [
+    "씨티은행",
+    "씨티은행",
+    "HSBC",
+    "우리은행",
+    "신한은행",
+    "보험1"
+  ],
+  "tracks": [
+    "bank",
+    "bank",
+    "bank",
+    "bank",
+    "bank",
+    "claim"
+  ]
+}
