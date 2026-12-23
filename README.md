@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 61단계 · 청구서 첨부 동의서와 독립 제공요구서 구분
+
+[결과 보고서](docs/domestic61.md) · [재현과 실제 추론](docs/replay61.md) · [평가 명세](records/61/protocol.md) · [문서별 결과](records/61/documents.csv) · [경계별 결과](records/61/boundaries.csv)
+
+공개 청구서 원본 15부 중 정확 복원 3→12부, 검수 표시 27→45곳. 같은 보험 서식의 이미지 변환본은 5→11부(선택 재판독), 전체 재판독은 14부였다. 보험 외 서류를 포함한 38부의 이미지 변환본에서 묶음당 중앙값 9.15→5.66초. 자동 등록 없음. 저장 결과는 Python 3.10 이상에서 `python3 -B -S check61.py`로 검산한다.
+
 ## 60단계 · 번호 없는 금융 서식과 이미지 PDF
 
 [실험 보고서](docs/domestic60.md) · [재현 및 검수 목록](docs/replay60.md) · [판정 기준](records/60/protocol.md) · [경계별 결과](records/60/boundaries.csv) · [검수 부담](records/60/risk.csv)
