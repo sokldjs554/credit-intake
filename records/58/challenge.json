@@ -1,0 +1,218 @@
+{
+  "packets": [
+    [
+      "K6_7",
+      "K6_1",
+      "K6_3",
+      "K6_6"
+    ],
+    [
+      "D2_1",
+      "A9_1",
+      "A10_1",
+      "A11_1"
+    ],
+    [
+      "A10_1",
+      "A11_1",
+      "D2_1",
+      "A9_1"
+    ],
+    [
+      "K14_11",
+      "K14_7",
+      "K14_9",
+      "K14_10"
+    ],
+    [
+      "K16_14",
+      "K16_10",
+      "K16_12",
+      "K16_13"
+    ],
+    [
+      "K17_10",
+      "K17_7",
+      "K17_9"
+    ],
+    [
+      "D14_2",
+      "D7_2",
+      "D7_5",
+      "D7_8",
+      "D7_9"
+    ],
+    [
+      "D7_9",
+      "D14_2",
+      "D7_2",
+      "D7_5",
+      "D7_8"
+    ],
+    [
+      "K24_8",
+      "K24_2",
+      "K24_6"
+    ],
+    [
+      "A1_4",
+      "A1_5"
+    ],
+    [
+      "K5_3",
+      "K5_4",
+      "K5_7"
+    ],
+    [
+      "A1_6",
+      "F22_8",
+      "K5_6"
+    ]
+  ],
+  "focus": [
+    "K6_1",
+    "A9_1",
+    "A11_1",
+    "K14_7",
+    "K16_10",
+    "K17_7",
+    "D7_2",
+    "D14_2",
+    "K24_2",
+    null,
+    null,
+    "F22_8"
+  ],
+  "sources": {
+    "A1": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/562792a7-e096-470b-9c2b-68ae951751d7-2026.pdf",
+      "sha256": "969a1102c6d1e9dce0840e944d27ff83eb49330d027f27599745aa2e6db6514e"
+    },
+    "K5": {
+      "url": "https://api.catchreal.ai/api/bizinfo/files/2026/11/da690f47-112a-42b5-a001-f4239fbc2664-2026.pdf",
+      "sha256": "563093a278c943f36c44c1c47d85522d81855361cb6c0122588e0f09bf34702e"
+    },
+    "F22": {
+      "url": "https://safehome.warmfund.net/assets/forms/notice-2026-01.pdf",
+      "sha256": "b780848b62384a8ff32ed0acf8e620a4310ed1b25fa3850caa6427dc2a15b392"
+    }
+  },
+  "docs": {
+    "A1_4": {
+      "source": "A1",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "신용보증 보증료 지원 신청",
+      "issuer": "부산 사상구",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "dd624fd4687f9e3cf933aff4f7d46d0cc27d77bc103f96cae647a2137be0ceb8"
+      ],
+      "max_prior": 0.368871
+    },
+    "A1_5": {
+      "source": "A1",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "부산 사상구",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "c048607fbac041d9140333b09c49a914c43bd543eccbad0183c628893bf580cd"
+      ],
+      "max_prior": 0.322874
+    },
+    "A1_6": {
+      "source": "A1",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "위임장",
+      "issuer": "부산 사상구",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "2a0b3bc30d7fb8775d919ef2690780fc605aa0af9a73ab88520a07fb7f0c85d6"
+      ],
+      "max_prior": 0.280898
+    },
+    "K5_3": {
+      "source": "K5",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "융자 추천 신청",
+      "issuer": "철원군",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "73be0e46f9befdaef1888d2297398cfd162cbcdb70cad8292d31ab12e3212137"
+      ],
+      "max_prior": 0.320413
+    },
+    "K5_4": {
+      "source": "K5",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "사업계획",
+      "issuer": "철원군",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "82261cc599a336ed8fbc7fa164360181783b1e0489b46331289c068dc4d02132",
+        "dea282f91ef8ead811e90897455bbeb3ec996616439f170ad44fb343eeafbc32"
+      ],
+      "max_prior": 0.40898
+    },
+    "K5_6": {
+      "source": "K5",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "지원 결정 변경 신청",
+      "issuer": "철원군",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "d297ab4681746fe71f71d61ab813c300ca1482cf1d78ca360442002f7f8571c0"
+      ],
+      "max_prior": 0.483485
+    },
+    "K5_7": {
+      "source": "K5",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "융자 사업 실적 보고",
+      "issuer": "철원군",
+      "category": "control",
+      "kind": "other",
+      "pixels": [
+        "632950d23f3687af621999e1099e5cf15449e079b1b99fbc5a6febe0128131a9",
+        "e4264cd4851a6a03b8268e62d41549a8cfb83da233dc9257f70fea0e501b9178"
+      ],
+      "max_prior": 0.493196
+    },
+    "F22_8": {
+      "source": "F22",
+      "first": 8,
+      "last": 10,
+      "pages": 3,
+      "title": "주거복지기금 보증금대출 신청 예시",
+      "issuer": "나눔과미래",
+      "category": "example",
+      "kind": "application",
+      "pixels": [
+        "48220b7048fbd1d5878b12e6ab4c03bc56dbff894e69bb4d11a6129079a72e32",
+        "906ed9475d61c69c69f3bc86cfa2f4aebc514b760cabb40be30a109c397e43df",
+        "d53a7f76501a3b37bbaf776aa01da8015ab6ab8eafa66ec8c79ac1207578ecbd"
+      ],
+      "max_prior": 0.429907
+    }
+  }
+}
