@@ -1,0 +1,16 @@
+group,subset,issuers,gain_pp,lo,hi,better,worse
+original,all,28,-5.442,-10.714,-0.758,1,6
+original,application,8,-12.5,-37.5,0.0,0,1
+original,without_combined,5,0.0,0.0,0.0,0,0
+reordered,all,28,-2.041,-5.921,1.639,2,4
+reordered,application,8,-12.5,-37.5,0.0,0,1
+reordered,without_combined,5,0.0,0.0,0.0,0,0
+jpeg,all,28,-14.286,-21.739,-7.237,0,10
+jpeg,application,8,0.0,0.0,0.0,0,0
+jpeg,without_combined,5,0.0,0.0,0.0,0,0
+low,all,28,-16.327,-24.183,-8.633,0,12
+low,application,8,0.0,0.0,0.0,0,0
+low,without_combined,5,0.0,0.0,0.0,0,0
+skew,all,28,-12.245,-20.805,-4.225,1,8
+skew,application,8,0.0,0.0,0.0,0,0
+skew,without_combined,5,0.0,0.0,0.0,0,0
