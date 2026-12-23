@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 69단계 · 검수할 수 있는 경계가 21곳이라면
+
+[실험과 판단](docs/domestic69.md) · [재현](docs/replay69.md) · [검수량별 비교](records/69/budgets.csv) · [처리 시간](records/69/shared.csv)
+
+새 발행처 15곳의 원본에서 68B와 69 모두 57/68부를 복원했다. 21곳만 검수하면 미표시 오류가 1→0건이지만 JPEG에서는 34곳 검수 시 1→3건이다. 교체 기준 미달이다. 중복 판독을 제거한 실험에서는 비교 실행 중앙값이 300.02→167.27ms였다. 저장 결과는 `python3 -BS check69.py`로 검산한다.
+
 ## 68단계 · 맞힌 경계를 후처리가 바꿀 때
 
 [두 차례 평가와 실패 사례](docs/domestic68.md) · [재현 방법](docs/replay68.md) · [최종 조건별 결과](records/68b/comparison.csv) · [검수 정책](stage68b/policy.py)

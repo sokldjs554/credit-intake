@@ -1,6 +1,3 @@
-import copy
-from pathlib import Path
-import json
 import pytest
 from audit69 import verified,rows,rank_set,R,collect,jobs,build
 from stage69.features import heading,geometry,pages
@@ -64,3 +61,37 @@ def test_one_page():
 def test_rebuild():
     for name,content in build().items():
         assert content.encode()==(R/name).read_bytes()
+
+def test_manual_repeat_and_protect(tmp_path,monkeypatch):
+    from stage69 import manual
+    monkeypatch.setattr(manual,'packet',lambda *args:b'%PDF-test')
+    path=manual.prepare(tmp_path,1,'original')
+    assert manual.prepare(tmp_path,1,'original')==path
+    path.write_bytes(b'different')
+    with pytest.raises(ValueError):
+        manual.prepare(tmp_path,1,'original')
+    assert path.read_bytes()==b'different'
+
+def test_shared_features():
+    from stage69.features import describe
+    from stage64.data import read
+    from stage69 import shared
+    import fitz
+    with fitz.open() as d:
+        for i in [0,1]:
+            p=d.new_page()
+            p.insert_text((40,70),'Header '+str(i))
+        pdf=d.tobytes()
+    result=[]
+    from unittest.mock import patch
+    with patch('stage64.data.ocr',return_value=''):
+        read(pdf,page_observer=lambda *a:result.append(describe(*a)))
+    assert geometry(pages(pdf))==geometry(result)
+    with pytest.raises(ValueError):
+        shared.check({'layout':[0]},{'layout':[1]})
+
+def test_pdf_trailer_changes_only():
+    from stage69.manual import fingerprint
+    b=b'%PDF-1.7\ntrailer\n<</Size 1/ID[<AAA><BBB>]>>\nstartxref\n20\n%%EOF\n'
+    assert fingerprint(b)==fingerprint(b.replace(b'AAA',b'ACC'))
+    assert fingerprint(b)!=fingerprint(b.replace(b'Size 1',b'Size 2'))

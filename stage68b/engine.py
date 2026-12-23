@@ -5,9 +5,9 @@ from stage68.engine import compare as first,load,report
 from .policy import structure,decide
 
 
-def compare(pdf,models):
+def compare(pdf,models,*,page_observer=None):
     extra=[]
-    r=first(pdf,models,observe=lambda t:extra.extend(structure(t)))
+    r=first(pdf,models,page_observer=page_observer,observe=lambda t:extra.extend(structure(t)))
     r['structure']=extra
     r['initial']=r['candidate']
     r['candidate']=decide(r)

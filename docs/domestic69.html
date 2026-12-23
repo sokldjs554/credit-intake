@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 69</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 69</header><h1>검수할 수 있는 곳이 21곳이라면 어느 경계를 먼저 볼까?</h1>
+<p><strong>새 기관 15곳에서 같은 검수량으로 놓친 원본 오류는 1건에서 0건으로 줄었다. 복원한 문서는 57/68부 그대로였다.</strong> JPEG에서는 오히려 1건에서 3건으로 늘었다. 정해 둔 교체 기준을 통과하지 못해 실험 경로로 유지한다.</p>
+<h2>1. 같은 문서에서 달라진 선택</h2>
+<p>전북특별자치도 콘텐츠융합진흥원 묶음의 3쪽은 사업계획서가 시작되는 곳이다. 4쪽에는 사업 내용이 이어진다. 두 방식 모두 4쪽을 새 문서로 잘못 분할했고, 기본 정책에서는 두 방식 모두 이곳을 검수로 보냈다.</p>
+<p>전체 111곳에서 21곳만 볼 수 있다고 가정하면 결과가 달라진다. 기존 방식은 검수 사유가 한 개인 이 경계를 뒤로 미뤘다. 새 모델이 추정한 분할 점수는 0.412였다. 분할 제안과 모델이 어긋나 검수 순서가 앞당겨졌다. 이 차이로 원본에서 한 건을 더 검수할 수 있었다. 검수자가 실제로 정정했는지는 측정하지 않았다.</p>
+<h2>2. 검수량을 맞춘 비교</h2>
+<p>검수 수는 각 조건에서 67단계의 검수 수로 정했다. 아래 오류는 틀린 제안 중 그 수만큼 검수한 뒤에도 목록 밖에 남는 건수다. 복원은 사람이 고치기 전 문서 시작과 끝이 모두 정확하고 중간에 잘리지 않은 경우다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">검수 수</th>
+<th style="text-align: right;">68B → 69 미표시 오류</th>
+<th style="text-align: right;">68B → 69 복원</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">21/111</td>
+<td style="text-align: right;">1 → 0</td>
+<td style="text-align: right;">57 → 57 / 68</td>
+</tr>
+<tr>
+<td>순서 변경</td>
+<td style="text-align: right;">17/105</td>
+<td style="text-align: right;">2 → 0</td>
+<td style="text-align: right;">58 → 58 / 67</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">34/111</td>
+<td style="text-align: right;">1 → 3</td>
+<td style="text-align: right;">51 → 51 / 68</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">40/111</td>
+<td style="text-align: right;">0 → 1</td>
+<td style="text-align: right;">57 → 57 / 68</td>
+</tr>
+<tr>
+<td>1.5도 기울임</td>
+<td style="text-align: right;">30/111</td>
+<td style="text-align: right;">1 → 2</td>
+<td style="text-align: right;">54 → 54 / 68</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본의 기관 단위 재표집 95% 구간은 오류 수 차이 −3~0건이다. 기관을 5,000회 재표집했고 이미 정한 검수 순위는 유지했다. 한 기관의 차이에 의존하므로 일반적인 개선으로 단정할 수 없다. 같은 입력을 변환한 결과는 독립 표본 수에 더하지 않았다.</p>
+<h2>3. 실제 검수 표시와 정답 손실</h2>
+<section><table>
+<thead>
+<tr>
+<th>원본 방식</th>
+<th style="text-align: right;">복원</th>
+<th style="text-align: right;">다쪽 신청서</th>
+<th style="text-align: right;">누락 / 과분할</th>
+<th style="text-align: right;">검수</th>
+<th style="text-align: right;">미표시 오류</th>
+<th style="text-align: right;">원시 정답 손실 / 오답 회복</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>67</td>
+<td style="text-align: right;">58/68</td>
+<td style="text-align: right;">2/5</td>
+<td style="text-align: right;">3 / 5</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3 / 10</td>
+</tr>
+<tr>
+<td>68B</td>
+<td style="text-align: right;">57/68</td>
+<td style="text-align: right;">3/5</td>
+<td style="text-align: right;">5 / 4</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2 / 8</td>
+</tr>
+<tr>
+<td>69</td>
+<td style="text-align: right;">57/68</td>
+<td style="text-align: right;">3/5</td>
+<td style="text-align: right;">5 / 4</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2 / 8</td>
+</tr>
+</tbody>
+</table></section>
+<p>69의 기본 정책은 68B의 경고를 유지하고, 변경한 제안은 확정하지 않는다. 29건에 오류 9건이 모두 포함됐으며 정상 경계 20건도 보류했다. 영남대학교의 입주신청서 안에 이어지는 사업계획과 첨부서류 목록을 따로 잘라 원시 정답 두 곳을 잃었다. 실제 검수 정책에서도 JPEG의 단국대 근로계약서와 기울임의 제주국제대 주요 시설 현황은 각각 시작점을 표시 없이 놓쳤다. 자동 등록은 꺼 두었다.</p>
+<h2>4. 어떤 특징이 도움이 됐나</h2>
+<p>67·68A의 원본과 변환본에서 경계 1,451행을 추출했다. 기존 모델의 분할 점수, 제목·서명·뒷면 표시, 공통 머리말 뒤의 서식 번호, 페이지 상단 글자 크기와 위치, 좌우 여백과 전체 잉크 분포를 PyTorch 선형 분류기에 입력했다. 페이지를 읽을 때 파일명·발행처·정답을 입력하지 않는다.</p>
+<p>개발용 68B 원본은 58→61/72부, 미표시 3→0건, 검수 33→43건이다. 부산경제진흥원은 반복 머리말 뒤에 가려진 붙임 번호를 찾아 두 경계를 복원했다. 전주비전대 인력사항과 부산가톨릭대 입주협약 주요사항은 검수로 보냈다. 이 사례들은 규칙 결정에 사용했다.</p>
+<p>새 표본에서는 모든 조건에서 68B와 최종 분할 제안이 같았다. 기존 제안을 유지한 순위 변경만으로도 원본 결과가 같았고, 추가 지면 특징 12개를 제외해도 같은 검수량에서 미표시 0건이었다. 지면 특징의 독립적인 효과는 확인되지 않았다. 변환본에는 PDF 글자 정보가 없어서 새 분류기의 글자 위치와 머리말 특징이 비어 있고, 기존 OCR 신호와 영상 특징만 남는다. 이를 성능 악화의 단독 원인으로 확정할 수는 없다.</p>
+<h2>5. 같은 제안을 더 빨리 계산하기</h2>
+<p>최초 실험에서는 이전 모델과 지면 분석이 PDF를 따로 읽었다. 결과를 고정한 다음 같은 축소 이미지와 텍스트를 공유하도록 처리 경로만 바꿨다. 원본 15묶음에서 준비 실행을 마친 뒤 각 방식당 30회씩 번갈아 측정했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>CPU 비교 실행</th>
+<th style="text-align: right;">중앙값</th>
+<th style="text-align: right;">p95</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>두 번 읽음</td>
+<td style="text-align: right;">300.02ms</td>
+<td style="text-align: right;">650.19ms</td>
+</tr>
+<tr>
+<td>한 번 읽고 공유</td>
+<td style="text-align: right;">167.27ms</td>
+<td style="text-align: right;">360.05ms</td>
+</tr>
+</tbody>
+</table></section>
+<p>중앙값이 44.2% 줄었다. 원본과 변환본 74묶음의 특징·점수·판정이 저장 결과와 일치했다. 시간은 메모리의 PDF 입력부터 여러 방식의 판정 반환까지다. 다운로드·모델 로딩·화면 표시는 제외했다. 67단계의 T4 측정은 별개다.</p>
+<h2>6. 평가 범위와 판정</h2>
+<p>공개 사업공고 첨부 자료에서 과거 발행처 목록과 겹치지 않는 15개 기관의 빈 서식을 사용했다. 3,053쪽의 누적 지문과 비교한 뒤 68부 126쪽을 고정했다. 원본은 15묶음이고 다쪽 문서는 16부, 그중 다쪽 신청서는 5부다. 공개 자료의 명칭을 기준으로 구분해 같은 법인 산하의 모든 조직 관계까지 확인하지 못했다. 서식 경계는 표지·제출 목록·양식 번호를 근거로 한 단독 판독이다. 고객이 작성한 금융 신청서의 성능이나 영업점의 처리 효과는 알 수 없다.</p>
+<p>평가 전 고정 커밋은 d41c505, 결과 보존 커밋은 c11704f다. 자료 목록과 원본 링크, 파일 지문은 records/69/plan.json에 있다. 조건별 검수 수를 15%, 20%, 30%로 바꾼 결과는 budgets.csv에 있다. 결과를 본 뒤 정책이나 정답은 조정하지 않았다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>검산과 재현</h1>
+<h2>1. 설치 없이 저장 결과 확인</h2>
+<p>ZIP을 풀고 credit69 안에서 다음 명령을 실행한다. Windows에서는 CHECK-69.cmd를 사용할 수 있다. 검산은 Python 3.10 이상 표준 라이브러리만 사용한다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit69
+python3 -BS check69.py
+</code></pre>
+<p>repeat가 true이고 doc_change는 0, equal_error_change는 -1, replace와 automatic_registration은 false다. 입력 지문과 기존 점수에서 제안 및 검수 표시를 다시 계산하고 CSV와 비교한다. 실제 PDF 추론은 아래와 같이 별도로 실행한다.</p>
+<h2>2. 공개 서식 직접 판독</h2>
+<p>Linux CPU, Python 3.12.14, PyMuPDF 1.26.6, PyTorch 2.11.0+cpu, NumPy 2.5.5, Pillow 13.0.0, Tesseract 5.5.0에서 확인했다. 전체 실행에는 kor와 eng 언어팩이 필요하다. Mac과 Windows에서의 실제 모델 실행은 확인하지 않았다. ZIP에 local/models65와 local/models67이 포함된다. Git에서 시작할 때는 docs/replay65.md와 docs/replay67.md에 따라 기존 가중치를 먼저 준비한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+tesseract --list-langs
+python -B -m stage69.manual 8 original
+</code></pre>
+<p>local/packet69-8-original.pdf의 3쪽과 4쪽을 읽고 새 문서가 시작하는지, 검수가 필요한지 먼저 적는다. 같은 파일을 반복 생성하면 PDF 끝의 자동 생성 ID 차이만 허용한다. 다른 내용이면 기존 파일을 유지하고 중단한다. 아래로 실제 추론 후 local/result69.json의 right가 4인 항목을 확인한다.</p>
+<pre><code class="language-bash">python -B -m stage69.engine local/packet69-8-original.pdf &gt; local/result69.json
+python -B -m stage69.manual 12 jpeg
+python -B -m stage69.engine local/packet69-12-jpeg.pdf &gt; local/jpeg69.json
+</code></pre>
+<p>previous는 67, candidate는 68B, layout은 69다. split 1은 분할 제안, 0은 연결 제안이며 decision이 null이면 검수 대기다. 첫 예제의 4쪽은 사업계획서 안쪽이라 연결이 맞다. 두 방식이 모두 잘못 분할하되 검수 표시가 있다. 21건 제한을 별도 적용한 결과는 boundaries.csv의 candidate_equal과 layout_equal에서 확인한다. 두 번째 예제는 9쪽이 근로계약서의 시작이다. JPEG의 OCR 버전과 언어팩 차이로 판정이 달라질 수 있다.</p>
+<h2>3. 15개 기관 전체 추론과 대조</h2>
+<pre><code class="language-bash">set -e
+trial=$(mktemp -d local/trial.XXXXXX)
+python -Bu -m stage69.bench local &quot;$trial/output.jsonl&quot;
+python -BS audit69.py &quot;$trial/output.jsonl&quot; &quot;$trial&quot;
+diff records/69/comparison.csv &quot;$trial/comparison.csv&quot;
+diff records/69/budgets.csv &quot;$trial/budgets.csv&quot;
+python -Bu -m stage69.shared local &quot;$trial/shared.jsonl&quot;
+python -BS -m stage69.timing &quot;$trial/shared.jsonl&quot;
+python -B -m pytest tests/test_stage69.py -q
+</code></pre>
+<p>shared는 저장된 추론과 새 경로의 특징·점수·판정을 대조한다. 원본은 준비 실행 후 두 경로의 순서를 바꿔 두 번씩 측정한다. 변환본은 새 경로의 판정 일치만 검사한다. PDF를 불러오는 네트워크와 묶음 생성, 모형 초기화는 시간에서 제외했다. 동일한 CPU에서도 시간의 수치 일치는 요구하지 않는다.</p>
+<h2>4. 다시 학습하기</h2>
+<pre><code class="language-bash">work=$(mktemp -d local/train.XXXXXX)
+python -Bu -m stage69.extract local &quot;$work/fit.jsonl&quot;
+python -B -m stage69.train &quot;$work/fit.jsonl&quot; &quot;$work/model.json&quot;
+cmp records/69/model.json &quot;$work/model.json&quot;
+</code></pre>
+<p>학습에는 67과 68A만 쓴다. 68B는 개발 사례 확인용으로만 추출한다. CPU와 라이브러리가 다르면 수치가 다를 수 있다. 전체 중복 검사를 재현하려면 docs/replay65.md에 있는 stage65.screen 명령을 stage69.screen으로 바꾸고 마지막에 local/66 local/66b local/67 local/68 local/68b local/69를 추가한다. 이번에는 이전 누적 서명에 68B와 69를 이어 검사했다. 과거 모든 자료를 처음부터 다시 받은 것은 아니다.</p>
+<p>출처별 링크와 SHA-256은 records/69/plan.json에 있다. 공개 첨부 파일이 변경되면 검증이 중단된다. PDF와 고객 자료는 배포본에 포함하지 않았다.</p></details></html>

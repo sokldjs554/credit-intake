@@ -28,14 +28,18 @@ def pages(pdf):
             scale=min(288/w,400/h)
             pix=p.get_pixmap(matrix=fitz.Matrix(scale,scale),colorspace=fitz.csGRAY)
             arr=Image.frombytes('L',(pix.width,pix.height),pix.samples).resize((64,80),Image.Resampling.BOX)
-            ink=1-np.asarray(arr,dtype=float)/255
-            words=p.get_text('dict',flags=0)['blocks']
-            spans=[(sp['size']/h,(sp['bbox'][0]+sp['bbox'][2])/(2*w),sp['bbox'][1]/h)
-                   for b in words for l in b.get('lines',[]) for sp in l['spans']
-                   if sp['text'].strip() and sp['bbox'][1]<.22*h]
-            size,center,pos=max(spans,default=(0,.5,0))
-            result.append((normalize(p.get_text(sort=True)),ink,(size,abs(center-.5),pos)))
+            result.append(describe(p,arr,normalize(p.get_text(sort=True))))
     return result
+
+def describe(p,arr,text):
+    w,h=p.rect.width,p.rect.height
+    ink=1-np.asarray(arr,dtype=float)/255
+    words=p.get_text('dict',flags=0)['blocks']
+    spans=[(sp['size']/h,(sp['bbox'][0]+sp['bbox'][2])/(2*w),sp['bbox'][1]/h)
+           for b in words for l in b.get('lines',[]) for sp in l['spans']
+           if sp['text'].strip() and sp['bbox'][1]<.22*h]
+    size,center,pos=max(spans,default=(0,.5,0))
+    return text,ink,(size,abs(center-.5),pos)
 
 def geometry(items):
     texts=[a for a,_,_ in items]

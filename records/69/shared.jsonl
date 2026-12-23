@@ -1,0 +1,74 @@
+{"group": "original", "packet": 1, "equal": true, "shared": [112.827505, 113.271045], "separate": [220.461458, 216.188758]}
+{"group": "original", "packet": 2, "equal": true, "shared": [162.142335, 150.768494], "separate": [294.442116, 294.732488]}
+{"group": "original", "packet": 3, "equal": true, "shared": [291.436782, 319.082254], "separate": [560.129556, 584.314344]}
+{"group": "original", "packet": 4, "equal": true, "shared": [180.161208, 182.042707], "separate": [359.796822, 327.769021]}
+{"group": "original", "packet": 5, "equal": true, "shared": [198.692231, 176.577149], "separate": [389.493304, 331.694175]}
+{"group": "original", "packet": 6, "equal": true, "shared": [136.94766, 107.890426], "separate": [203.222463, 221.355946]}
+{"group": "original", "packet": 7, "equal": true, "shared": [96.742746, 111.331327], "separate": [174.450474, 184.155326]}
+{"group": "original", "packet": 8, "equal": true, "shared": [318.992117, 321.497825], "separate": [600.5934, 602.819559]}
+{"group": "original", "packet": 9, "equal": true, "shared": [83.824685, 86.69699], "separate": [149.285004, 163.789338]}
+{"group": "original", "packet": 10, "equal": true, "shared": [101.54089, 97.109987], "separate": [185.381551, 187.373217]}
+{"group": "original", "packet": 11, "equal": true, "shared": [267.483404, 306.881639], "separate": [473.101032, 529.316543]}
+{"group": "original", "packet": 12, "equal": true, "shared": [360.049636, 435.670261], "separate": [650.192266, 683.756051]}
+{"group": "original", "packet": 13, "equal": true, "shared": [227.149509, 196.76914], "separate": [415.549025, 402.286233]}
+{"group": "original", "packet": 14, "equal": true, "shared": [152.241077, 172.405632], "separate": [305.315432, 289.346363]}
+{"group": "original", "packet": 15, "equal": true, "shared": [112.311102, 114.744221], "separate": [204.822477, 206.661371]}
+{"group": "reordered", "packet": 1, "equal": true, "shared": [130.938896], "separate": []}
+{"group": "reordered", "packet": 2, "equal": true, "shared": [190.133124], "separate": []}
+{"group": "reordered", "packet": 3, "equal": true, "shared": [301.52551], "separate": []}
+{"group": "reordered", "packet": 4, "equal": true, "shared": [147.823714], "separate": []}
+{"group": "reordered", "packet": 5, "equal": true, "shared": [175.660598], "separate": []}
+{"group": "reordered", "packet": 6, "equal": true, "shared": [99.539226], "separate": []}
+{"group": "reordered", "packet": 7, "equal": true, "shared": [191.669104], "separate": []}
+{"group": "reordered", "packet": 8, "equal": true, "shared": [327.158064], "separate": []}
+{"group": "reordered", "packet": 9, "equal": true, "shared": [94.713564], "separate": []}
+{"group": "reordered", "packet": 10, "equal": true, "shared": [106.051018], "separate": []}
+{"group": "reordered", "packet": 11, "equal": true, "shared": [294.97833], "separate": []}
+{"group": "reordered", "packet": 12, "equal": true, "shared": [415.235337], "separate": []}
+{"group": "reordered", "packet": 14, "equal": true, "shared": [166.65252], "separate": []}
+{"group": "reordered", "packet": 15, "equal": true, "shared": [105.939625], "separate": []}
+{"group": "jpeg", "packet": 1, "equal": true, "shared": [976.999559], "separate": []}
+{"group": "jpeg", "packet": 2, "equal": true, "shared": [1093.783792], "separate": []}
+{"group": "jpeg", "packet": 3, "equal": true, "shared": [2783.82349], "separate": []}
+{"group": "jpeg", "packet": 4, "equal": true, "shared": [1500.320455], "separate": []}
+{"group": "jpeg", "packet": 5, "equal": true, "shared": [1716.115078], "separate": []}
+{"group": "jpeg", "packet": 6, "equal": true, "shared": [1800.952273], "separate": []}
+{"group": "jpeg", "packet": 7, "equal": true, "shared": [2053.227264], "separate": []}
+{"group": "jpeg", "packet": 8, "equal": true, "shared": [2103.837443], "separate": []}
+{"group": "jpeg", "packet": 9, "equal": true, "shared": [1140.731273], "separate": []}
+{"group": "jpeg", "packet": 10, "equal": true, "shared": [1126.754707], "separate": []}
+{"group": "jpeg", "packet": 11, "equal": true, "shared": [1005.199671], "separate": []}
+{"group": "jpeg", "packet": 12, "equal": true, "shared": [2257.42321], "separate": []}
+{"group": "jpeg", "packet": 13, "equal": true, "shared": [1206.864631], "separate": []}
+{"group": "jpeg", "packet": 14, "equal": true, "shared": [703.694749], "separate": []}
+{"group": "jpeg", "packet": 15, "equal": true, "shared": [520.009526], "separate": []}
+{"group": "low", "packet": 1, "equal": true, "shared": [829.792865], "separate": []}
+{"group": "low", "packet": 2, "equal": true, "shared": [990.036408], "separate": []}
+{"group": "low", "packet": 3, "equal": true, "shared": [2774.803858], "separate": []}
+{"group": "low", "packet": 4, "equal": true, "shared": [1458.346069], "separate": []}
+{"group": "low", "packet": 5, "equal": true, "shared": [1391.255042], "separate": []}
+{"group": "low", "packet": 6, "equal": true, "shared": [1761.709005], "separate": []}
+{"group": "low", "packet": 7, "equal": true, "shared": [1428.771282], "separate": []}
+{"group": "low", "packet": 8, "equal": true, "shared": [1672.872808], "separate": []}
+{"group": "low", "packet": 9, "equal": true, "shared": [996.48613], "separate": []}
+{"group": "low", "packet": 10, "equal": true, "shared": [1021.116111], "separate": []}
+{"group": "low", "packet": 11, "equal": true, "shared": [973.403756], "separate": []}
+{"group": "low", "packet": 12, "equal": true, "shared": [1822.601677], "separate": []}
+{"group": "low", "packet": 13, "equal": true, "shared": [957.936864], "separate": []}
+{"group": "low", "packet": 14, "equal": true, "shared": [1219.879203], "separate": []}
+{"group": "low", "packet": 15, "equal": true, "shared": [526.463961], "separate": []}
+{"group": "skew", "packet": 1, "equal": true, "shared": [1304.726611], "separate": []}
+{"group": "skew", "packet": 2, "equal": true, "shared": [1209.240966], "separate": []}
+{"group": "skew", "packet": 3, "equal": true, "shared": [2551.829125], "separate": []}
+{"group": "skew", "packet": 4, "equal": true, "shared": [2073.852178], "separate": []}
+{"group": "skew", "packet": 5, "equal": true, "shared": [1532.979448], "separate": []}
+{"group": "skew", "packet": 6, "equal": true, "shared": [2899.343919], "separate": []}
+{"group": "skew", "packet": 7, "equal": true, "shared": [1429.173637], "separate": []}
+{"group": "skew", "packet": 8, "equal": true, "shared": [2273.776066], "separate": []}
+{"group": "skew", "packet": 9, "equal": true, "shared": [946.020497], "separate": []}
+{"group": "skew", "packet": 10, "equal": true, "shared": [791.873698], "separate": []}
+{"group": "skew", "packet": 11, "equal": true, "shared": [894.466369], "separate": []}
+{"group": "skew", "packet": 12, "equal": true, "shared": [2917.194574], "separate": []}
+{"group": "skew", "packet": 13, "equal": true, "shared": [889.908455], "separate": []}
+{"group": "skew", "packet": 14, "equal": true, "shared": [1896.962268], "separate": []}
+{"group": "skew", "packet": 15, "equal": true, "shared": [758.867343], "separate": []}

@@ -23,11 +23,11 @@ def load(root):
 
 
 @torch.inference_mode()
-def compare(pdf,models,*,observe=None):
+def compare(pdf,models,*,observe=None,page_observer=None):
     if not pdf.startswith(b'%PDF-') or len(pdf)>25*1024**2:
         raise ValueError('invalid PDF')
     start=perf_counter_ns()
-    images,text,_,n=read(pdf)
+    images,text,_,n=read(pdf,page_observer=page_observer)
     m=len(text)-1
     args=inputs(images,text) if m else ()
     read_ms=(perf_counter_ns()-start)/1e6

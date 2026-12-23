@@ -41,7 +41,7 @@ def job_list():
             yield dict(source=source, stage=stage, packet=j+1, split=split, docs=docs), s, g
 
 
-def read(pdf, dual=False):
+def read(pdf, dual=False, *, page_observer=None):
     """Render and obtain text independently of any training/evaluation identifiers."""
     with fitz.open(stream=pdf, filetype='pdf') as doc:
         if doc.needs_pass or not 1 <= len(doc) <= 20:
@@ -55,6 +55,8 @@ def read(pdf, dual=False):
             images.append(np.asarray(im.resize((64,80),Image.Resampling.BOX)))
             text = normalize(page.get_text(sort=True))
             native.append(text)
+            if page_observer is not None:
+                page_observer(page, images[-1], text)
             if dual or len(re.findall('[가-힣]',text[:120])) < 6:
                 scale = min(1100/w, 340/(h*.18))
                 crops[i] = page.get_pixmap(matrix=fitz.Matrix(scale,scale),
