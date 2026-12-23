@@ -15,7 +15,7 @@ def label(r):
     return ('long_' if r['packet']>18 else '')+r['variant']
 
 
-def matched(old,new):
+def matched(old,new,label=label):
     """Use the baseline review count only. No labels are used for ranking."""
     budgets=Counter()
     pools=defaultdict(list)
@@ -57,11 +57,11 @@ def slices(docs):
     return table(result)
 
 
-def aggregate(folder=R):
+def aggregate(folder=R, *, R=R, jobs=jobs, label=label, methods=methods, queue=queue, accept=accept):
     params=json.loads((R.parent/'65/training.json').read_bytes())['variants']
     policy=json.loads((R/'policy.json').read_bytes())
     old,new=[rows(folder/(m+'.jsonl')) for m in ('prior','candidate')]
-    keep=matched(old,new)
+    keep=matched(old,new,label)
     counts=defaultdict(lambda:defaultdict(Counter))
     latency=defaultdict(lambda:defaultdict(list))
     peak=defaultdict(Counter)
@@ -104,6 +104,9 @@ def aggregate(folder=R):
                 old_review=int(prior['review']),matched_review=int(out['matched'][j-2]['review']),
                 review=int(e['review']),reason=e['reason'],flags='|'.join(e['flags']),
                 p_start=e['p'],risk=e['risk'],decision=e['decision']))
+            if 'strict' in out:
+                edges[-1].update(a_split=out['phase_a'][j-2]['split'],a_review=int(out['phase_a'][j-2]['review']),
+                                 strict_review=int(out['strict'][j-2]['review']))
             for name,p in [('prior',prior['p']),('uniform_raw',plain['raw']),
                            ('uniform',plain['p']),('candidate',e['p'])]:
                 cal[group,name].append((p,y))

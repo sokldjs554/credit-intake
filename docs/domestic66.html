@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 66</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 66</header><h1>신청서를 잘못 나눴을 때, 검수자가 알 수 있을까?</h1>
+<p>공개 전시 참가신청서 뒤에 신용정보 동의서가 이어졌다. 기존 모델은 두 문서를 붙이고 검수도 요청하지 않았다. 새 모델도 붙이자고 제안했다. 다만 새 문서일 확률은 65.4%로, 제목을 보고 내린 제안과 반대였다. 이 경계를 <strong>확정하지 않고 검수로 보냈다.</strong> 66B 4번 묶음 3→4쪽 사례다.</p>
+<h2>새 기관에서의 결과</h2>
+<p>65단계 주 모델과 66B를 같은 PDF로 비교했다. 정확 복원은 시작과 끝이 모두 맞은 문서 수다. 검수에 넘긴 오답도 틀린 제안으로 센다. 미표시 오류는 잘못 분리하거나 붙이고도 검수 표시가 없는 인접 쌍이다. 검수자가 고친 결과는 더하지 않았다.</p>
+<section><table>
+<thead>
+<tr>
+<th>14개 기관 56부, 108쪽</th>
+<th style="text-align: right;">원본</th>
+<th style="text-align: right;">JPEG 변환</th>
+<th style="text-align: right;">순서 변경</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>미표시 오류</td>
+<td style="text-align: right;">2→0</td>
+<td style="text-align: right;">2→0</td>
+<td style="text-align: right;">1→0</td>
+</tr>
+<tr>
+<td>정확 복원 / 56부</td>
+<td style="text-align: right;">50→52</td>
+<td style="text-align: right;">42→45</td>
+<td style="text-align: right;">54→53</td>
+</tr>
+<tr>
+<td>다쪽 / 14부</td>
+<td style="text-align: right;">10→11</td>
+<td style="text-align: right;">8→10</td>
+<td style="text-align: right;">12→11</td>
+</tr>
+<tr>
+<td>다쪽 신청서 / 4부</td>
+<td style="text-align: right;">1→2</td>
+<td style="text-align: right;">2→2</td>
+<td style="text-align: right;">3→2</td>
+</tr>
+<tr>
+<td>누락 / 과분할</td>
+<td style="text-align: right;">2 / 2 → 1 / 2</td>
+<td style="text-align: right;">6 / 4 → 6 / 1</td>
+<td style="text-align: right;">0 / 2 → 0 / 3</td>
+</tr>
+<tr>
+<td>검수 / 94쌍</td>
+<td style="text-align: right;">13→17</td>
+<td style="text-align: right;">16→23</td>
+<td style="text-align: right;">11→12</td>
+</tr>
+<tr>
+<td>검수 제외 후 오류</td>
+<td style="text-align: right;">2/81→0/77</td>
+<td style="text-align: right;">2/78→0/71</td>
+<td style="text-align: right;">1/83→0/82</td>
+</tr>
+</tbody>
+</table></section>
+<p>별도 두 기관의 12쪽·14쪽 사업계획서는 원본 2→2부, JPEG 0→2부를 온전히 유지했다. 두 문서는 내부 과분할만 확인한다. 원본을 두 번 실행해 기준과 후보 각각에서 같은 판정을 얻었다. 변형별 수치를 독립 표본으로 더하지 않는다.</p>
+<p><strong>검수량의 영향.</strong> 원본과 JPEG에서 기존 미표시 오류 각 2곳은 66B도 잘못 제안했지만 전부 보류했다. 기존과 똑같이 13곳과 16곳만 후보 우선순위에 따라 가려도 미표시 오류는 각각 0곳이었다. 이 분석은 기존 검수 건수를 사후에 사용했다. 실행 경로에서 필수 검수를 해제하지 않는다. 원본의 17건 중 14건과 JPEG 23건 중 16건은 제안이 맞았다. 엄격한 검수는 각각 40건과 47건을 요구해 30% 한도를 넘었다.</p>
+<p><strong>남은 실패.</strong> 원본 3번 서울AI허브의 기초확인자료 3→4쪽, 14번 국립경국대의 사업화 내역 10→11쪽을 잘못 잘랐다. 4번은 앞서 본 동의서 누락이다. 13번 대덕대의 신청서와 서약서 두 부를 함께 복원해 원본에서 두 부가 늘었다. 이 경계도 검수 대상이다. 순서를 바꾸자 4번의 참가신청서 내부에 경계가 생겼다. 기관 단위 1만 회 대응 재표집에서 정확 복원율 차이의 95% 구간은 원본 0.00~12.25%p, JPEG −6.67~15.79%p였다. 원본 이득이 한 기관에 집중돼 있다.</p>
+<h2>두 번 평가한 이유</h2>
+<p>65단계의 ViT와 양방향 GRU 두 모델을 고정했다. uniform은 다쪽 신청서 내부 1.6배 가중치만 제거한 모델이다. 경계 손실 가중치 2는 유지한다. 새로 학습한 부분은 경계 확률을 보정하는 로지스틱 회귀다.</p>
+<ol>
+<li><strong>66A</strong>는 uniform과 서식 번호, 뒷면, 본문, 서명 뒤 제목 등을 결합했다. 금천구와 김천시에서 놓쳤던 원본 5곳을 모두 분리 제안하고 4곳은 검수로 보냈다. 65단계 16개 기관 190쌍에서 보정했다. 임계값은 0.178이었다.</li>
+<li>66A 독립 평가에서 주 평가 18개 기관의 정확 복원은 원본 54→58/66부였지만 다쪽 신청서는 6→5/8부, 미표시 오류는 3→3곳이었다. 신청서 안에 다시 나오는 제목 두 곳을 잘랐고 장문 연결 규칙이 동의서 한 곳을 덮었다. JPEG는 35→48부, 미표시 오류 12→8곳이었다. 별도 9쪽 장문 두 부의 원본은 2→1부, JPEG는 2→2부였다. 원본 Brier와 ECE는 낮아졌지만 JPEG ECE는 0.0911→0.1036으로 악화됐다.</li>
+<li><strong>66B</strong>부터 66A를 개발 자료로 돌렸다. 같은 이미지와 텍스트를 두 모델이 공유한다. 두 모델의 분할 방향 불일치, 장문 규칙에 가려진 제목, 근거와 확률의 충돌은 검수로 넘긴다. 원본·JPEG를 같은 기관으로 묶고 한 기관씩 빼고 예측한 242쌍에서 검수율 30% 이하로 미표시 오류를 최소화했다. 71건 검수, 2건 미표시였다. 분리 제안은 1−p, 연결 제안은 p를 위험도로 삼아 0.154 이상을 보류한다. p는 새 문서가 시작할 확률이다.</li>
+<li>66B의 별도 기관에서는 위 표의 결과를 얻었다. 같은 시험 입력에서 66A 제안도 재계산했다. 원본은 51부, JPEG는 46부였다. 66B가 JPEG에서 한 부 적었다. JPEG 누락도 66A 4곳, 66B 6곳으로 늘었다.</li>
+</ol>
+<p>이전 실패 19곳을 다시 대조했다. 65 원본 5곳 중 66B가 바로잡은 제안은 2곳이고 5곳 모두 검수한다. 66A 원본 3곳 중 제안 1곳을 고쳤고 3곳 모두 검수한다. 기본 정책은 66A JPEG에서 국민대 사업계획서 시작과 경기도사회적경제원 신청서 내부 제목을 여전히 놓쳤다. 번호·앞뒷면·종결과 제목·본문 같은 방향 근거를 추가로 요구하는 엄격한 정책은 두 곳도 검수했다. 과거 오류만 모은 회귀 검사다.</p>
+<h2>보정과 비용</h2>
+<section><table>
+<thead>
+<tr>
+<th>66B 주 평가</th>
+<th style="text-align: right;">기존 uniform 보정</th>
+<th style="text-align: right;">66B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본 Brier / 10구간 ECE</td>
+<td style="text-align: right;">0.0788 / 0.1154</td>
+<td style="text-align: right;">0.0278 / 0.0722</td>
+</tr>
+<tr>
+<td>JPEG Brier / ECE</td>
+<td style="text-align: right;">0.0857 / 0.1363</td>
+<td style="text-align: right;">0.0350 / 0.0871</td>
+</tr>
+</tbody>
+</table></section>
+<p>두 수치는 작을수록 좋다. 비교 대상은 기존 보정값이다. 보정 전 uniform 자체의 ECE는 원본 0.0643, JPEG 0.0815로 66B보다 낮았다. 모델과 추가 신호를 함께 바꿔 보정 단독 효과를 분리할 수 없다.</p>
+<section><table>
+<thead>
+<tr>
+<th>Linux CPU</th>
+<th style="text-align: right;">65</th>
+<th style="text-align: right;">66B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본 PDF 처리 p50 / p95</td>
+<td style="text-align: right;">145.53 / 396.15 ms</td>
+<td style="text-align: right;">136.97 / 338.40 ms</td>
+</tr>
+<tr>
+<td>원본 모델 구간 p50</td>
+<td style="text-align: right;">2.62 ms</td>
+<td style="text-align: right;">3.66 ms</td>
+</tr>
+<tr>
+<td>JPEG PDF 처리 p50 / p95</td>
+<td style="text-align: right;">838.61 / 1,523.59 ms</td>
+<td style="text-align: right;">823.16 / 1,708.42 ms</td>
+</tr>
+<tr>
+<td>프로세스 최고 RSS</td>
+<td style="text-align: right;">470.85 MiB</td>
+<td style="text-align: right;">474.29 MiB</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본 14묶음 두 번, JPEG 14묶음 한 번이다. PDF 바이트에서 검수 판정까지 재고 파일 접근·병합·모델 준비·채점은 제외했다. 최고 RSS는 모델 준비와 장문을 포함한 각각의 프로세스 기준이다. 모델 구간과 JPEG 상위 지연은 늘었다. 처리 중앙값에는 읽기 시간 변동이 포함된다.</p>
+<h2>검증 범위와 판단</h2>
+<p>66A는 20개 기관 141쪽, 66B는 다른 16개 기관 134쪽이다. 충주시 이자차액 보전 신청, 서귀포시 융자 등 공개 서식의 재게시본을 사용했다. 신청서 외에 기업지원·창업 입주 서식도 포함했다. 과거 기관 표기와 공개 출처를 대조하고, 2,074쪽부터 순서대로 추가해 총 2,349쪽의 영상 서명을 검산했다. 66B의 이전 문서 대비 최고 유사도는 0.692662였다. 제외선은 0.94다. 기관명 별칭과 공동 주관, 양식 계보까지 완전히 분리됐다고 보장할 수 없다. 정답은 단일 판독이며 별도 검수자 합의는 없다. 원본 범위, 출처 URL과 지문은 각 plan.json에 있다.</p>
+<p>66B는 미리 정한 원본·JPEG·장문·보정·비용 조건을 충족했다. 순서 변경에서의 하락, 과거 JPEG 잔여 오류와 작은 표본을 고려해 연구용 검수 후보로만 둔다. JPEG는 흑백 품질 65의 모의 스캔이다. 실제 고객 대출 서류, 실물 스캔, 금융사 전산은 검증하지 않았다. 자동 등록은 꺼져 있다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>검산과 재현</h1>
+<h2>1. 저장 기록 검산</h2>
+<p>Mac에서 압축을 풀고 폴더에 들어간 뒤 실행한다. Windows는 CHECK-66.cmd를 실행한다. Python 3.10 이상이 필요하다. 모델 설치, GPU, 인터넷은 필요 없다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit66
+python3 -B -S check66.py
+</code></pre>
+<p>66A와 66B가 모두 통과하고 66B original candidate 복원 52, 다쪽 11, 다쪽 신청서 2, 검수 17, 미표시 오류 0이 나오면 된다. CPU와 OS에 따라 달라지는 시간은 저장한 측정값을 재집계한다. 이 명령은 새 PDF를 판독하지 않는다.</p>
+<pre><code class="language-bash">python3 -B -S -m stage66b.review --group original &gt; queue66.csv
+python3 -B -S -m stage66b.legacy &gt; older-errors.csv
+python3 -B -S -m stage66b.paired &gt; intervals66.csv
+</code></pre>
+<p>첫 파일은 정답이 없는 17개 원본 검수 위치다. 둘째 파일은 과거 19개 오류의 회귀 검사다. 셋째는 기관 단위 재표집이다. records/66b/boundaries.csv에서 group이 original이고 truth와 candidate가 다른 세 행은 모두 review가 1이고 decision이 비어 있어야 한다. 순서 변경 시 right는 재배열된 묶음 안의 쪽 번호다.</p>
+<h2>2. 공개 서식 한 묶음 실제 추론</h2>
+<p>전달 ZIP에는 local/models65 아래 공개 서식 기반 모델이 들어 있다. 원본 PDF는 제외했다. Linux CPU에서 검증했다. Intel Mac과 Windows에서 PyTorch 설치와 실제 추론은 미검증이다. 아래 명령은 Linux Python 3.12용이며 새로 받는 자료는 공개 PDF다. 개인정보가 담긴 파일을 사용하지 않는다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+python -c &quot;from stage66b.plan import spec,Path;from stage59.data import packet;s=spec();Path('local/demo.pdf').write_bytes(packet(s,s['packets'][0],Path('local/66b')))&quot;
+python -m stage66b.infer local/demo.pdf &gt; local/decision.json
+python -m stage66b.infer local/demo.pdf --strict &gt; local/strict.json
+</code></pre>
+<p>충주시의 세 쪽을 직접 열어 경계를 먼저 표시한 뒤 pairs와 비교할 수 있다. 두 경계의 분리 제안 split은 모두 1이다. 기본 정책의 첫 경계는 모델과 제목 근거가 충돌해 decision이 null이고 두 번째는 1이다. 이 기록은 전산 등록 승인과 무관하다. PDF는 최대 20쪽, 25 MiB다.</p>
+<h2>3. 두 표본의 실제 추론과 재채점</h2>
+<p>Tesseract 5.5.0과 kor+eng 언어팩, curl이 필요하다. 설치와 과거 가중치 재학습은 docs/replay65.md 참고. AMD EPYC 9V74, Python 3.12.14, PyTorch 2.11 CPU, PyMuPDF 1.26.6에서 확인했다. 과거 캐시와 고정된 모델 파일을 사용했다. 새 환경에서 모든 공개 링크가 계속 열리는지는 확인할 수 없다. 지문 불일치 시 다른 파일을 대입하지 않는다.</p>
+<pre><code class="language-bash">set -e
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+tesseract --list-langs
+trial=$(mktemp -d local/attempt.XXXXXX)
+for stage in 66 66b; do
+  for mode in prior candidate; do
+    python -Bu -m stage${stage}.bench local &quot;$trial/$stage&quot; &quot;$mode&quot;
+  done
+  python -BS audit${stage}.py &quot;$trial/$stage&quot; --write &gt; &quot;$trial/$stage-result.json&quot;
+done
+echo &quot;$trial&quot;
+</code></pre>
+<p>비교표는 해당 폴더 아래 66/comparison.csv와 66b/comparison.csv다. prior는 65, candidate는 해당 단계, phase_a는 같은 입력의 66A 제안이다. matched는 기존 검수 수량만큼 표시한 비교 실험, strict는 별도 근거 요구 방식이다. 점수 차이와 운영체제별 OCR 차이는 별도로 확인한다. 원본 저장 위치는 local/66, local/66b다. 각 기관 문서 번호는 plan.json의 packets 순서를 1부터 센다.</p>
+<h2>4. 보정과 자료 분리 검증</h2>
+<pre><code class="language-bash">python -B -m pytest tests/test_stage66.py -q
+python -B -m stage66.development local &quot;$trial/dev.jsonl&quot;
+python -B -m stage66.calibrate &quot;$trial/dev.jsonl&quot; &quot;$trial/refit&quot;
+cmp &quot;$trial/refit/policy.json&quot; records/66/policy.json
+python -B -c &quot;from stage66b.calibrate import development,tune,R,json; assert tune(development())==json.loads((R/'policy.json').read_bytes())&quot;
+</code></pre>
+<p>테스트는 고정 기록으로 두 보정 절차를 다시 실행한다. 원천부터 중복을 확인하려면 docs/replay65.md의 stage65.screen 명령에서 모듈을 stage66b.screen으로 바꾸고 맨 뒤에 local/66 local/66b를 추가한다. 이번에는 캐시된 과거 서명 1,875쪽부터 원본을 차례로 재대조해 1,963→2,074→2,215→2,349쪽을 확인했다. 전체 과거 자료를 빈 디렉터리에서 재수집하지는 않았다.</p>
+<p>66A 기준 고정 fb680a3, 결과 기록 539eac8, 66B 기준 고정 2cccf4c. 브랜치는 research/risk-aware-boundaries-66이다. ZIP은 재현용 발췌본이며 Git 이력은 포함하지 않는다.</p></details></html>

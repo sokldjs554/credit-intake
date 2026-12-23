@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 66단계 · 검수 없이 통과한 경계 오류
+
+[두 차례 평가와 실패 사례](docs/domestic66.md) · [재현](docs/replay66.md) · [사전 기준](records/66b/protocol.md) · [경계별 결과](records/66b/boundaries.csv) · [검수 정책](stage66b/policy.py)
+
+후속 평가의 새 기관 14곳 원본에서 65 대비 미표시 오류 2→0곳, 정확 복원 50→52/56부, 검수 13→17/94곳이었다. 순서 변경 시 54→53부였다. 별도 두 기관은 장문 과분할만 검사했다. 저장 기록 검산은 `python3 -B -S check66.py`로 실행한다. 기존 접수 경로는 유지한다.
+
 ## 65단계 · 신청서 뒷면과 다음 동의서 구분
 
 [평가와 실패 사례](docs/domestic65.md) · [검산과 실제 추론](docs/replay65.md) · [고정 기준](records/65/protocol.md) · [기관별 결과](records/65/slices.csv) · [모델](stage65/model.py)
