@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>공개 금융 서류 검증 기록 · 60</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:700}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:700}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 60</header><h1>서식 번호가 없는 대출 동의서도 분리할 수 있을까?</h1>
+<p>SBI저축은행의 두 동의서를 한 파일로 합쳤다. 두 번째 문서의 텍스트는 제목보다 은행에 보내는 수신 문구가 먼저 나온다. 기존 방식은 7쪽을 한 부로 묶고 검수 표시도 남기지 않았다. 앞 문서의 종료 표시와 새 수신 문구를 함께 보니 <strong>1~3쪽과 4~7쪽</strong>을 구분할 수 있었다. 반대로 보험금 청구서의 필수 동의서는 본문과 연결해야 한다. 제목만 보고 자르면 이 관계가 깨진다.</p>
+<h2>새 공개 서식에서 확인한 변화</h2>
+<p>판정 규칙과 평가 목록을 로컬 커밋 c48ade5에 고정한 뒤 같은 PDF를 한 번 처리해 두 방식을 비교했다. 아래 화살표는 59단계에서 60단계로의 변화다. 검수자가 수정하기 전에 시작과 끝을 모두 맞힌 문서만 정답이다. 검수는 이웃한 두 쪽 사이를 한 번 확인하는 단위다.</p>
+<section><table>
+<thead>
+<tr>
+<th>원본 평가군</th>
+<th style="text-align: right;">정확 복원</th>
+<th style="text-align: right;">경계 누락</th>
+<th style="text-align: right;">미표시 누락</th>
+<th style="text-align: right;">과분할</th>
+<th style="text-align: right;">검수 표시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금융기관 자체 서류</td>
+<td style="text-align: right;">1→7 / 10부</td>
+<td style="text-align: right;">6→1</td>
+<td style="text-align: right;">1→1</td>
+<td style="text-align: right;">1→1</td>
+<td style="text-align: right;">8→8 / 24곳</td>
+</tr>
+<tr>
+<td>금융 플랫폼 제출 서류</td>
+<td style="text-align: right;">1→6 / 8부</td>
+<td style="text-align: right;">5→1</td>
+<td style="text-align: right;">1→1</td>
+<td style="text-align: right;">0→0</td>
+<td style="text-align: right;">5→4 / 7곳</td>
+</tr>
+<tr>
+<td>지원사업·지자체</td>
+<td style="text-align: right;">20→22 / 22부</td>
+<td style="text-align: right;">1→0</td>
+<td style="text-align: right;">0→0</td>
+<td style="text-align: right;">0→0</td>
+<td style="text-align: right;">17→1 / 23곳</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">22→35 / 40부</td>
+<td style="text-align: right;">12→2</td>
+<td style="text-align: right;">2→2</td>
+<td style="text-align: right;">1→1</td>
+<td style="text-align: right;">30→13 / 54곳</td>
+</tr>
+</tbody>
+</table></section>
+<p>다쪽 문서만 보면 3→12부(13부 중), 금융기관의 다쪽 문서는 1→7부(8부 중)다. 검수 표시가 감소한 17곳 중 16곳은 지원사업·지자체에서 나왔다. 금융기관 자체 서류의 검수량은 그대로였다. 모든 과분할에는 검수 표시가 있었다.</p>
+<ul>
+<li><strong>은행</strong> · SBI저축은행의 동의서 2부 모두 복원했다.</li>
+<li><strong>보증</strong> · 강원신용보증재단 6부 중 4부를 복원했다. 마지막 ‘본인정보 제3자 제공요구서’는 제목 목록의 ‘요청서’와 표현이 달랐고 추출문 중간에 제어 문자도 있었다. 앞쪽 서명만 감지해 분리하지 못했다. 59단계에 있던 검수 표시마저 2등급으로 내려갔다.</li>
+<li><strong>보험</strong> · 캐롯 배포 양식과 신한라이프 양식 2부 중 1부를 복원했다. 청구서 2쪽의 필수 동의서를 기존 경로가 이미 잘랐고, 이번 경로는 기존 분리를 취소하지 않아 과분할이 남았다.</li>
+<li><strong>플랫폼</strong> · 오마이컴퍼니 제출 서류의 제한 사유 확인표는 추출문이 쪽 번호와 표 열 이름으로 시작했다. 독립 제목 신호가 없어 0등급으로 남았다.</li>
+</ul>
+<h2>무엇을 바꿨나</h2>
+<ol>
+<li>번호가 없어도 이전 쪽의 서명·종료 표시, 새 동의서의 수신 문구, 기본약관의 시작과 금융기관 보관용 제목을 조합한다. 사본·연속 쪽·같은 제목이면 추가 분리를 억제한다. 기관명이나 파일 번호는 판정에 쓰지 않는다.</li>
+<li>앞 120자 중 한글이 5자 미만이면 상단 15.5%의 기존 OCR에 27% 영역 OCR을 더한다. 서식 번호 일치와 역할 확인, 또는 두 영역의 특정 제목 일치를 요구한다. 두 판독은 같은 엔진을 쓰고 영역도 겹친다.</li>
+<li>위험도는 0~5의 검수 우선순위다. 확률로 보정하지 않았다. 기본은 3 이상이고 단계별 목록을 별도로 출력할 수 있다. 기존 모델은 고정했다.</li>
+</ol>
+<h2>위험도 기준에 따른 검수 부담</h2>
+<section><table>
+<thead>
+<tr>
+<th>원본 54곳</th>
+<th style="text-align: right;">검수 표시</th>
+<th style="text-align: right;">미표시 누락</th>
+<th style="text-align: right;">미표시 과분할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>59단계</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>60단계 2 이상</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>60단계 3 이상 · 기본</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>60단계 4 이상</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>60단계 5 이상</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></section>
+<p>금융기관에서 2등급까지 보면 24곳 중 9곳을 확인해 남은 두 오류가 모두 검수 목록에 들어간다. 보증 서류 13~14쪽을 한 번 더 보는 효과다. 기본값은 유지했다. 2등급은 다음 독립 평가에서 우선 검토할 선택지다. 이미지 변환본에서 2등급 기준은 54곳 모두를 검수하므로 절감 효과가 없다. 자동 등록에 사용하지 않는다.</p>
+<h2>OCR 검증과 비용</h2>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">정확 복원</th>
+<th style="text-align: right;">검수 표시</th>
+<th style="text-align: right;">미표시 누락</th>
+<th style="text-align: right;">묶음당 처리 시간 중앙값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>새 원본</td>
+<td style="text-align: right;">22→35 / 40</td>
+<td style="text-align: right;">30→13</td>
+<td style="text-align: right;">2→2</td>
+<td style="text-align: right;">934→938 ms</td>
+</tr>
+<tr>
+<td>순서 변경</td>
+<td style="text-align: right;">26→35 / 40</td>
+<td style="text-align: right;">30→12</td>
+<td style="text-align: right;">2→2</td>
+<td style="text-align: right;">별도 CSV</td>
+</tr>
+<tr>
+<td>동일 자료 이미지 변환</td>
+<td style="text-align: right;">6→13 / 40</td>
+<td style="text-align: right;">25→33</td>
+<td style="text-align: right;">9→2</td>
+<td style="text-align: right;">2,267→4,354 ms</td>
+</tr>
+<tr>
+<td>이미지 변환 중 금융기관</td>
+<td style="text-align: right;">3→3 / 10</td>
+<td style="text-align: right;">8→10</td>
+<td style="text-align: right;">2→1</td>
+<td style="text-align: right;">위 집계에 포함</td>
+</tr>
+</tbody>
+</table></section>
+<p>신규 원본 64쪽은 추가 OCR이 필요 없었다. 위 원본 개선은 텍스트 판정에서 나왔다. 흑백 JPEG로 변환해 텍스트 레이어를 제거한 64쪽에서 넓은 영역 재독을 끄면 6부, 켜면 13부를 맞혔다. 특히 금융기관 이미지본은 정확 복원이 늘지 않았다. 변환본 처리 시간 p95는 8,169→16,233 ms였다. 소표본 10묶음의 p95는 최댓값이다. 모델 준비와 PDF 병합을 제외하고 59단계 처리와 60단계 추가 시간을 연속 측정했다.</p>
+<h2>개발과 회귀 검사</h2>
+<ul>
+<li>기존 유니온저축은행 자료는 0→10부(10부 중)였다. 약관과 은행용 설명서, 별도 동의서가 이어지는 곳을 복구했다. 군산시 스캔은 0→5부(5부 중)였다. 세 곳에서 번호와 제목, 한 곳에서 두 영역의 제목 일치가 근거였다. 넓은 영역 재독을 끄면 군산시는 0부였다.</li>
+<li>59단계 개발 자료는 32→55부(58부 중), 미표시 누락 9→0곳, 검수 44→29곳이었다. 창원시 누락 한 곳과 화성시 과분할 두 곳은 검수 대상으로 남았다. 58단계 회귀 자료는 34→34부(38부 중), 검수 39→28곳, 미표시 누락 0→0곳이었다. 두 자료 모두 신규 성능에 합산하지 않았다.</li>
+</ul>
+<h2>범위와 검증 근거</h2>
+<p>기존 1,448쪽부터 신규 64쪽까지 다시 확인했다. 신규 문서가 앞선 페이지들과 보인 서명 벡터 최대 유사도는 0.825465로 사전 제한 0.94 미만이었다. 과거 PDF 일부에 MuPDF 구문·링크 경고가 있었고 지문 대조는 통과했다. 원본 10묶음 재실행 시 모든 특징과 판정이 일치했다.</p>
+<p>금융기관 자료는 SBI저축은행·강원신용보증재단·캐롯·신한라이프 배포처에서 구한 공개 서식이다. 나머지는 공공 지원 공고의 제출 서류를 포함하며 일부는 공고 재게시 사이트에서 확보했다. 문서 경계는 실험자가 정의했다. 지급·보증 목적에 따른 별도 동의와 청구서에 붙은 동의를 구별했고 보증 자료의 빈 두 쪽을 제외했다. 새 기관은 이 프로젝트의 이전 분할 자료 기준이다. 실제 고객 필기, 거래 순서, 금융기관 내부 접수 규정, 다른 기관 전체에 대한 성능은 확인하지 않았다.</p>
+<p>검증 기록은 ZIP의 records/60, 구현은 stage60, 검산은 check60.py에 있다. Linux 전체 테스트 345건과 하위 검사 6건이 통과했다. 외부 pytest 플러그인의 사용 중단 예정 API 경고가 하나 있었다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>60단계 검산과 재현</h1>
+<h2>저장된 판정 검산</h2>
+<p>압축을 풀어 check60.py가 보이는 폴더에서 Python 3.10 이상으로 실행한다. Windows에서는 CHECK-60.cmd를 열어도 된다.</p>
+<pre><code class="language-bash">python3 -B -S check60.py
+</code></pre>
+<p>네트워크와 GPU 사용 없이 기록의 SHA-256, 이전 판정, 고정 규칙 재적용, 반복 일치, 판정별 집계와 CSV를 대조한다. 원본 PDF의 OCR을 다시 수행하는 절차는 아래에 따로 적었다.</p>
+<ul>
+<li>records/60/plan.json에 원천 URL과 해시, 쪽 범위, 정답이 있다. 금액·고객 정보와 원본 PDF를 넣지 않았다.</li>
+<li>predictions.jsonl은 판정과 입력 특징, timing.jsonl은 실제 처리 시간이다. boundaries.csv의 right는 오른쪽 쪽 번호(첫 쪽 1), truth는 문서 시작 여부, review_after는 검수 표시, level은 검수 우선순위다. documents.csv의 1은 문서 범위 일치다. no_read는 60단계의 넓은 영역 OCR만 끈 비교다.</li>
+<li>variant는 reg(58단계), dev(59단계), original(신규), repeat(반복), reordered(첫 문서 뒤로), jpeg(이미지 변환)로 나뉜다. risk.csv의 silent는 검수 표시 없는 누락, silent_fp는 검수 표시 없는 과분할이다.</li>
+</ul>
+<h2>실제 CPU 재현</h2>
+<p>Linux, AMD EPYC 9V74, Python 3.12.14, PyTorch 2.11 CPU, PyMuPDF 1.26.6, Tesseract 5.5.0을 사용했다. 실행 환경에 Tesseract와 curl이 필요하다. 이전 공개 자료 캐시를 사용해 검증했다. 새 환경은 과거 단계부터 공개 자료를 받아야 하며, 발행처가 파일을 바꾸거나 내려받기를 막으면 지문 검사가 중단될 수 있다. 해당 경로에 임의 문서로 대체하지 않는다. Windows와 Mac에서 전체 학습은 검증하지 않았다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6
+mkdir -p local/{ref22,ref25,weights,past,52,53,54,55,56,57,571,58,59,60,tess}
+export TESSDATA_PREFIX=&quot;$PWD/local/tess&quot;
+for lang in eng kor; do curl -fL &quot;https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/$lang.traineddata&quot; -o &quot;$TESSDATA_PREFIX/$lang.traineddata&quot;; done
+tesseract --list-langs
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+python -m pytest tests -q
+python -m stage60.screen local/ref22 local/ref25 local/weights local/past local/52 local/53 local/54 local/55 local/56 local/57 local/571 local/58 local/59 local/60
+python -m stage58.train local local/models58
+cmp local/models58/m58.json records/58/m58.json
+python -m stage60.bench local/ref22 local/ref25 local/weights local/past local/models58 local/58 local/59 local/60 local/out60
+python audit60.py local/out60 --write
+for file in boundaries.csv documents.csv risk.csv; do cmp &quot;local/out60/$file&quot; &quot;records/60/$file&quot;; done
+</code></pre>
+<p>기존 58단계 가중치가 있으면 학습 단계만 생략한다. 측정 시간은 장비와 실행마다 다르므로 timing.csv와 summary.json은 그대로 일치하지 않는다. 새 폴더를 지정해야 한다. 59단계 판정과 반복 결과가 달라지면 감사 코드가 중단된다. 이번 실행은 캐시한 과거 자료와 기존 재학습 모델을 사용했다. ZIP에는 실행에 관련된 코드와 검증 기록이 들어 있고 과거 학습 가중치나 고객 문서는 들어 있지 않다.</p>
+<h2>검수할 쪽만 출력</h2>
+<pre><code class="language-bash">python3 -B -S -m stage60.review --variant original --level 3
+python3 -B -S -m stage60.review --variant original --level 2
+</code></pre>
+<p>저장 판정에서 검수 후보를 우선순위 순으로 출력한다. 정답은 읽지 않는다. 두 번째 명령은 첫 번째 목록에 2번 묶음 13~14쪽을 추가한다. 직접 추론한 결과를 확인하려면 <code>--input local/out60/predictions.jsonl</code>을 덧붙인다. 묶음 번호와 쪽 번호는 각각 1부터 시작한다.</p></details></html>
