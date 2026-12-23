@@ -6,13 +6,15 @@ from stage52.read import ocr
 from .policy import is_scan
 
 
-def reread(pdf, texts):
+def reread(pdf, texts, *, select=None):
     bands = {}
     with fitz.open(stream=pdf, filetype="pdf") as doc:
         if doc.needs_pass or len(doc) != len(texts) or not 1 <= len(doc) <= 20:
             raise ValueError("page count")
-        for i, (native, _) in enumerate(texts):
-            if not is_scan(native):
+        for i, (native, short) in enumerate(texts):
+            if not is_scan(native) or (
+                select is not None and not select(native, short)
+            ):
                 continue
             p = doc[i]
             area = fitz.Rect(0, 0, p.rect.width, p.rect.height * 0.27)

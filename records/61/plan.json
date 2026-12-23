@@ -1,0 +1,859 @@
+{
+  "docs": {
+    "H5_1": {
+      "source": "H5",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "동양생명",
+      "issuer": "동양생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "abffef99bf942436e9c6c8fa3c054c101f8f8f994c87359f2ee215545801a52a",
+        "44b2f66fccd51414d0820331bdf5b90942b0c7519075b46d8d3a0964b33ebc2a",
+        "f049cbb39bba82421e575590c5318e3a3fb880f5f427ea06f3ecd5fd826f6293",
+        "7af597aa2ff9023bd639a8088346d1268661a2c217aea3e3cc2c8823fdc8b8cc"
+      ],
+      "max_prior": 0.552448
+    },
+    "R4_1": {
+      "source": "R4",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "메리츠화재",
+      "issuer": "메리츠화재",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "ccceeb5f19ff145bd44ef787560da654040646b8aacc8bafc8b6c0e90d50e106",
+        "bef485208ea965faf5af9a5277b01abfdb638bd293566d7496e58736de44c2d8",
+        "0503238e2243ca0e66c9da7a3705a7835218ee1cfa76f838ec7a9af4a67ce949",
+        "686cd286afc6297946eafdcfae4697ff19616a136db6e08c2ca5b81e7d1a6b21"
+      ],
+      "max_prior": 0.37353
+    },
+    "R2_1": {
+      "source": "R2",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "DB손해보험",
+      "issuer": "DB손해보험",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "06733f703d58283c2b6d50fdbc394ab48af50fa799ba2b811addda40603d17a5",
+        "1aafaa4346cd8965594e75cd988d9e6c86dce98e4f8ff679ca263c9a10988b4b",
+        "b7b549e4a3689fd19a7305b1e338ceaab287289bae6b9181a9e4d1a736832c8e",
+        "9dc263883c857390dd243bdc3751489ed8ee3d48ccb79620413f0a18a7674d78",
+        "e0b86e7ffd9974d8adb6fbd0e78f31a2915886e123d0d33abd84542c4afaa4d7"
+      ],
+      "max_prior": 0.411611
+    },
+    "R7_1": {
+      "source": "R7",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "하나손해보험",
+      "issuer": "하나손해보험",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "569a06b1c55c7ff248f04bda03964a8426163e88ed3e4c852321977ece8aabd5",
+        "a6dd158349812fea23833edf6df579f8635d15461360377cfae30da8ff5b5f76",
+        "e2d072fbe75181e0d75a98fb7ad24ae42cba59e85de054889e5a4dc99baf56b1",
+        "9762b04fc48b039a2294d15d19151f378df17d9719a53c07d42a7b7a8d0b120f",
+        "e32a9ca342d3573e623b4d5b0e15d940114f17377a20477b7a8ac0a5f194c426"
+      ],
+      "max_prior": 0.412547
+    },
+    "R18_1": {
+      "source": "R18",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "미래에셋생명",
+      "issuer": "미래에셋생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "34c16563d49eb208909a07e7102d1006cd630c039c8507913b2f52b4f6366455",
+        "1048b9f5b91aad5efc985604de1f1bb87aac29fbe698b14d586028a092443bba",
+        "95525ad43855be5f28777e32b954f2c1d81d0c2e5327031562a79997393ad15c",
+        "97a08c54f4c531fcd7e5d467736615ced951628cb37fdeaa5cc47e3d1eb34264"
+      ],
+      "max_prior": 0.43694
+    },
+    "H10_1": {
+      "source": "H10",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "NH농협생명",
+      "issuer": "NH농협생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "f2940fd37034cfdb3835a171842bc3d84dae7d68eeb3b4e17ba0eab72f6991ce",
+        "adb8b07c3086b67f766897f7a41f06f15a7abfd33c0bc64f1d03df3595078050",
+        "7c2b96c8e289c0a5d37f21d74f84e34bb80815bb568f6ad857dc085880411768",
+        "0170f2df270afbe38ff247eb77332931a7aa237d3a958bd589972ae0ce0dfabb"
+      ],
+      "max_prior": 0.678553
+    },
+    "R24_1": {
+      "source": "R24",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "KDB생명",
+      "issuer": "KDB생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "be66ebec1f9cdb856838bdb65c18784cdb39ba994414141a405072ad433f7435",
+        "f05c8d6334fd222f9bcfbae6ace80dd1f7866808d7f1ada656a1caf86d864e8d",
+        "c3156152dccdb7cebd677e1e9205bfb56c6fff4fcffc1856912b9d330414b47c",
+        "8fb5e4f04bfddeebc98f9a74edb100c9cc815df5e5a378767b8c8f7d40d65920",
+        "180ecef8e7fdf2c96e8727de17275e896e82cb105ee7de98175ae78acb27bda4"
+      ],
+      "max_prior": 0.399611
+    },
+    "R25_1": {
+      "source": "R25",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "ABL생명",
+      "issuer": "ABL생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        3
+      ],
+      "pixels": [
+        "72ac2a7350e0d8fd15eae87fa8b0b99043844b6c1130f6cc03a22838614a9832",
+        "b21b36735352cf5879246aed324149cc945e81e2787ac6a25cacd08bfc208852",
+        "573c9aa52e3139e4db03b3b1cb8509a6ec99107b3c6a9ef498e5a4f92a2ffee1",
+        "c44de78abf0958ad8b22a52945a27ca0fc0ac90b6320e7a2f8bc3f877c13ff41",
+        "0552e94d9264f2e521fd6128419f99569c5f31e879aa97827f45eb62e50f937e"
+      ],
+      "max_prior": 0.388422
+    },
+    "R30_1": {
+      "source": "R30",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "푸본현대생명",
+      "issuer": "푸본현대생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "705aa456b0ce7b79405d41c67f228bdb13508d652c2b62d51af5666b35056840",
+        "2d4f5bc6b63cbb6f9d3063084dc8979ce36ca7c847fbca28f59902f0500cf31a",
+        "58d66a0c8205d15e4181e97dc7dff5a36d0d4fbe3ed069fb7c2b224fc67b7320",
+        "1151a7736bc205fa36055fb181ae92d0b8dcdf24c894661f0b4de37f9dd665ce",
+        "37c7480b328bb27b2ebb81011e41ec60dcff7f6910de5d3d71a2fa686772bfc9"
+      ],
+      "max_prior": 0.430471
+    },
+    "R0_1": {
+      "source": "R0",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "삼성화재",
+      "issuer": "삼성화재",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "b8e09efff10b03a599d31b47b1c7fa461b55740746b7940efbb06fa5a962f514",
+        "e41745364d8ed694220f25cef77cbdad12af317004a171ab8758bf6138e590f7",
+        "a9bf48b189de45abd0b529ece31a9908ff62209f159fc09a8b1f9ec5a98b1c8f",
+        "94a4608e4b35a55a910b96b3d021ea59bb99081071741df002a2d1c524c43bb2",
+        "27deec31d81e39e43abb779837cfb7e4f12628b8b61540e2822355fe407ed7a9"
+      ],
+      "max_prior": 0.386357
+    },
+    "R23_1": {
+      "source": "R23",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "DB생명",
+      "issuer": "DB생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "eb8940e5f19319ff2ed6aa0a5c0cd2df2268191b485644634a9b7612177ae61b",
+        "7e2e2fd2347bb2585ee87a660ec8690e0c89724e095b573bf827cb8d16658226",
+        "1f2d62b81558535a8136976d8e9b968e67241b25c938a77e9334473ae15d2a20",
+        "f16045e8016d5eb235a2e4db4ed609203ffbae2f2e23f581fba1bee4121dcc72"
+      ],
+      "max_prior": 0.303387
+    },
+    "R6_1": {
+      "source": "R6",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "흥국화재",
+      "issuer": "흥국화재",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "b5c6927651a7d897b66a1d130c9d831738e206797cfc5423526a249d6044907d",
+        "42381f6aebc39e50728602f80ced81f51d06bd1e5d16fce899341fe0e66461e3",
+        "efa07dcfa5100988eb6a4b34d1ed300c5d1435559db8c791d216b88002caf50a",
+        "bd8d863f4d367833f1fd31c3c195444e93e24b911f82cd7d5817158bdbc58acd"
+      ],
+      "max_prior": 0.403977
+    },
+    "R27_1": {
+      "source": "R27",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "메트라이프생명",
+      "issuer": "메트라이프생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "a089c9f22c80c687fa11cadee1047206e526f2de47a6c33b8874cbb60fe2371d",
+        "731df23a76e156a2b2fdd5c842858a71c5e354cfe9c5f540a854eda1156f5a29",
+        "45141950d75f82354a086348e63288a29ce409eda4019abf8df3aaa9e5903e24"
+      ],
+      "max_prior": 0.402883
+    },
+    "R19_1": {
+      "source": "R19",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "KB라이프생명",
+      "issuer": "KB라이프생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "9b64cc98f53217a4766c0a403635d815ba39fb0bd06e33be3784a9f2c0878a95",
+        "73e81e9afb9b848e3e53cb4c1c87bb79ce789f2706437ba18e63771ce82daf5d",
+        "e9038d7eb735b2d11c940f2aee772b32f0fa2494dfe4e9ab449b79aa26d7e8c2",
+        "859add5faa0751a7653b7099462686819812853165d96dc571a831b51c41991b"
+      ],
+      "max_prior": 0.491507
+    },
+    "Q8_1": {
+      "source": "Q8",
+      "first": 1,
+      "last": 8,
+      "pages": 8,
+      "title": "삼성생명",
+      "issuer": "삼성생명",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "11f97ce865b73e321d3bed523b351c796c09cc7ee7408ffe0fa1fef087f87d81",
+        "c7326fb132a7228c227143f99f03fcacf76b7bf8ee43f7090169d00fa297c43b",
+        "11b47af2a07aa78068e47b8edab5345d00b3dc625a2626edf1b21aa47605a4f7",
+        "f55998544ba82119261e01ea81b662d2d3cf2c9f945aacd5384bfdf408402a27",
+        "98e08418d904a896c0b420d1dfcf1266bb6d53a6e34fa00f0d6d06fba2519916",
+        "126e8bad01874907b0ff12cc205dcaa55535e8a1fbbda017147a66634268fd5c",
+        "a064649cfa44383085a6aa10c3725e77f4587ca160e26f688326083c4e697e07",
+        "15d2333814f71284b74b1c569d00feed339fa550bfc9ec82fef4f1e1ac5d75db"
+      ],
+      "max_prior": 0.609652
+    },
+    "L1_2": {
+      "source": "L1",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "융자신청",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6847447c9bfd184366413590d766c1ff6ea54cccd9be0c2027c47f3eca002b87"
+      ],
+      "max_prior": 0.419018
+    },
+    "L1_3": {
+      "source": "L1",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "자가진단",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b4cb589709a464a8b8dfdeacdec944539823fc4e2c3643e00b95af67fa1cc976"
+      ],
+      "max_prior": 0.477993
+    },
+    "L1_4": {
+      "source": "L1",
+      "first": 4,
+      "last": 10,
+      "pages": 7,
+      "title": "신용정보 동의",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "81e229d21aeca57c394f721a7aca054b831d1d639946ceece6cb132a644e8736",
+        "ab7b3362d2d20b9b0a82333e13905da384d98faf736300d8267145d60980f76d",
+        "a7fe80af70557ecd0f33dd6fc2edeb41540a265a00f14aef9306dde4b8aaeed2",
+        "76e690135e97bb39515358fc1d5fec0abad04d33848fd5872f18b0e2d9c3b756",
+        "f090a514a9ca559803eb01faca45de1ca327715524879f25db78690000f4cb81",
+        "32079bd171f062718908e30e30e4a8879b32dd6e4fe697aebe962fa66d3fe938",
+        "0e992630161c4c1be7e8b8fc85607b7f0b820c2358d58bea0b99e35b8d64bd0f"
+      ],
+      "max_prior": 0.424336
+    },
+    "L1_11": {
+      "source": "L1",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "사전고지",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "297fe427fabffa640e1d05c07de1bb93d397b811febbe37418899b9411f6d6ef"
+      ],
+      "max_prior": 0.441735
+    },
+    "L1_12": {
+      "source": "L1",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "영업사실 확인",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e4a7fd46151fa389d7df64b94b00cce124aef413e30f86bb3ae97de3ade4b452"
+      ],
+      "max_prior": 0.32865
+    },
+    "L1_13": {
+      "source": "L1",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "고용유지",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d1d922f3408bb3356c040d1ae72a5e31db53801557e955f6149de10249950f15"
+      ],
+      "max_prior": 0.470623
+    },
+    "L1_14": {
+      "source": "L1",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "임대료 인하",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "2082111faf3e09bce1014b1abb615aecbb537794c96d1632562e57854409fee7"
+      ],
+      "max_prior": 0.380743
+    },
+    "L1_15": {
+      "source": "L1",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "삭제 요청",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "4643ad43bcd0d8e0039e4a236b3338bb6f69037fc3c3921d3b24d1e2b40247d4"
+      ],
+      "max_prior": 0.364707
+    },
+    "L1_16": {
+      "source": "L1",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "상환유예",
+      "issuer": "소상공인 정책자금",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "cef7f27a435917421ad7901b2c7f4782417274c28199da246383a326d80a4c87"
+      ],
+      "max_prior": 0.502739
+    },
+    "P2_1": {
+      "source": "P2",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "시설자금 신청",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c88c46fb5dd0dc4417a8c09fc00164ce2d43ea9f9cd37b784b6fa88aecce45a7"
+      ],
+      "max_prior": 0.369255
+    },
+    "P2_2": {
+      "source": "P2",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "은행 상담 확인 및 뒷면",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "dcf59078e3a57d3f15bee37ba8ff5996cbb5096c76267f02d1829dfc788f8077",
+        "a8b5479ea3db3803d737ccfb05231aaad16fd6b5621d8f8195703efcd9e9d862"
+      ],
+      "max_prior": 0.389028
+    },
+    "P2_4": {
+      "source": "P2",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "사용계획",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e76f09c88b5a968c65b96e3d82b47dc880d533b763229f09f43746fbfdba9d35",
+        "4c9a9f7482b0442bb29f52f6b82294f6ffaa13a1a8123d20727f1295b0d3523e"
+      ],
+      "max_prior": 0.352463
+    },
+    "P2_6": {
+      "source": "P2",
+      "first": 6,
+      "last": 7,
+      "pages": 2,
+      "title": "완료보고",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "0492bd9da1f0da8aa2a7e0d0050467f0a34467091b72ceae341681bd4f17e6e4",
+        "4171b11115e713e7a4af0b097166355a43cfd3161977de0cc7d22464ddfd1803"
+      ],
+      "max_prior": 0.413684
+    },
+    "P2_8": {
+      "source": "P2",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보 동의",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "4c7e8a8aebeecb5b710d2c6b615141715dc47ee46eb5bfd93cfd185481b788a7"
+      ],
+      "max_prior": 0.451996
+    },
+    "P2_9": {
+      "source": "P2",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "환수 동의",
+      "issuer": "울산광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "0794f1f7ca39ea1dc19aa4fd7254db399b2e5f9785374742af336aaaa0c1f290"
+      ],
+      "max_prior": 0.394453
+    },
+    "N4_2": {
+      "source": "N4",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "대출신청서와 이면",
+      "issuer": "광주광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d75d6bad0b23e9c1cc0f2c786fe69473722ce4ad85b2c013e90f389b8310f592",
+        "8ee9c84f957dd70c6a0cba618668683506dd59765fd60feb9107813bbda37985"
+      ],
+      "max_prior": 0.442247
+    },
+    "N4_4": {
+      "source": "N4",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "사업계획서",
+      "issuer": "광주광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "ebd615c92e0f7fbe5565e034bc0e5540507df2ff220612b8268a87f375203c69"
+      ],
+      "max_prior": 0.306246
+    },
+    "N4_5": {
+      "source": "N4",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "정보 동의",
+      "issuer": "광주광역시",
+      "track": "policy",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e568a55dd686bea81d863e88cc13c99fb9fdd8fd0ce3b813e1af716f3623c7f5"
+      ],
+      "max_prior": 0.349767
+    },
+    "C2_1": {
+      "source": "C2",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "수신 본인행정정보 제공요구",
+      "issuer": "신한은행",
+      "track": "known",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "1a1634019575967d06e77dfb60e75703770ba0df21107baf3668ad3d831f6ece",
+        "a9442cfaab128832fbbbe607c3c08e28c62758ffb82daf5bbb5ce86b1c081588",
+        "ee391733006c014c05b599b08b016f147fe9dfe7a5bf15605709a616ac980d3f"
+      ],
+      "max_prior": 0.507424
+    },
+    "C4_1": {
+      "source": "C4",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "여신 본인행정정보 제공요구",
+      "issuer": "신한은행",
+      "track": "known",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e70a648f1824cefbb35d5f3998bcc805bba6ff998a4da61ad17acfdafa82f256",
+        "6b775535841a29be476e111f5490beb0d70e11e645cba6b074ee0c7118019f03",
+        "c52b07a311f832f7e4bf2a7491724c490d77e0dd5caa7c9d65ea48240fffe98c",
+        "3f3fb36e6b6374b28acf5ec3a5eae29252b377f45f7b23b89dd7cc954868b329"
+      ],
+      "max_prior": 0.413683
+    },
+    "C5_1": {
+      "source": "C5",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "본인정보 제3자 제공요구",
+      "issuer": "신한은행",
+      "track": "known",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "7140a0ae4558ce6762ea169ab8f875ff083935523548eea5b0497b006a226c52"
+      ],
+      "max_prior": 0.928122
+    },
+    "B2_1": {
+      "source": "B2",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "여신거래 기본약관",
+      "issuer": "씨티은행",
+      "track": "known",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d4fd75c0f90ccdd3133369368d7f2c3bf63dba53676f7e7bf66e0822f5cd74fd",
+        "0b06c906e477a991da3029b9fc3b7ce3c22fd1cf887c8f9619f727c6a8dcac68",
+        "a4d515b040c3893fe780459b8511506da23b6fc198be70dd9a3f9bc8f66349c6",
+        "3984445bbe4a0dfa8a7aa928636838f2203bdaa7510bc4c6a76f4c4b256ce5f5"
+      ],
+      "max_prior": 0.487086
+    },
+    "B6_1": {
+      "source": "B6",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "어음거래 약정",
+      "issuer": "씨티은행",
+      "track": "known",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a38614fe1e096c96712091150a5edf6a1b55cd2cda76db3989a12ca217819762",
+        "099a752029a5c84894beb4f41d1e02eea2168dd125b04d1d54c544f9d251b230",
+        "bebab6adeb74260d08f81fe8fc849e9ce625d600602410315434fdc5276d5b2b",
+        "05d0f36afa30b8799d0a08f4cdc4799dbedc88af1e555b4560874f9173f2fad7",
+        "f1f9087d5791ccab48287c122f63edf9088e66c9935edca55c364f48b5ee43cd",
+        "3d461d65b278f6e9fe5b7a9af512d21dc745600a5d0e63b6125fd5fff8631229"
+      ],
+      "max_prior": 0.625626
+    }
+  },
+  "packets": [
+    [
+      "H5_1",
+      "R4_1",
+      "R2_1"
+    ],
+    [
+      "R7_1",
+      "R18_1",
+      "H10_1"
+    ],
+    [
+      "R24_1",
+      "R25_1",
+      "R30_1"
+    ],
+    [
+      "R0_1",
+      "R23_1",
+      "R6_1"
+    ],
+    [
+      "R27_1",
+      "R19_1",
+      "Q8_1"
+    ],
+    [
+      "L1_2",
+      "L1_3",
+      "L1_4",
+      "L1_11",
+      "L1_12",
+      "L1_13",
+      "L1_14",
+      "L1_15",
+      "L1_16"
+    ],
+    [
+      "P2_1",
+      "P2_2",
+      "P2_4",
+      "P2_6",
+      "P2_8",
+      "P2_9"
+    ],
+    [
+      "N4_2",
+      "N4_4",
+      "N4_5"
+    ],
+    [
+      "C2_1",
+      "C4_1",
+      "C5_1"
+    ],
+    [
+      "B2_1",
+      "B6_1"
+    ]
+  ],
+  "sources": {
+    "H5": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%8F%99%EC%96%91%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "21aef96826773b3d5366aed8cba0ddef6bf43f8501ed58311f2be95dda589fb4"
+    },
+    "R4": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%A9%94%EB%A6%AC%EC%B8%A0%ED%99%94%EC%9E%AC-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "577191902364831681dd1764e52175365f7c5e9640a9063bf165cdc98768a490"
+    },
+    "R2": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "a4d74163812d28c68c09e8699adb5c2a8943a7cdf10747e5a5e733b1f49904b0"
+    },
+    "R7": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%ED%95%98%EB%82%98%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "3e3deaeb846d86e304bc75d295ccc3463f5be67e8efff43e391e2a13ced26d1c"
+    },
+    "R18": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "4b4a4bc90a85946cad788fef51ff558fc5bb24cca85c776db3cafe723551ec06"
+    },
+    "H10": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/NH%EB%86%8D%ED%98%91%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "0a43b0dde13321d91fdada79071a140c6cd953fe398956b7cc0cd278d3b835ab"
+    },
+    "R24": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/KDB%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "b5c95424d1ac736c32f8136bf1dfc720d06d5c92a12b4a9154a383d6a6dd440e"
+    },
+    "R25": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/ABL%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "18adeb27d9113573e372072b02766f16405020b7aa06424bb70a95307841409b"
+    },
+    "R30": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%ED%91%B8%EB%B3%B8%ED%98%84%EB%8C%80%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "622d988b0d3458135aa80cfcb0e114b12e6855810accaa17898c28ddeea2750d"
+    },
+    "R0": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "d7dbded705789e292e262fa0543b4611dfb3f17d0f59ec9374500e1c2f89e8ec"
+    },
+    "R23": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/DB%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "ee5eae26b4420a8467e1aaba62935548ce6c48eb1328038b9f1783875f75ff03"
+    },
+    "R6": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%ED%9D%A5%EA%B5%AD%ED%99%94%EC%9E%AC-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "1fbb55d966d3b96c49c59b6cf90e184ea44e0af6785dcd032eee96df0ae402d1"
+    },
+    "R27": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%A9%94%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "caaeb980c554f8f15faa14a05ba7eaa83d47cbc279170bb192f85328f9b857a1"
+    },
+    "R19": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/KB%EB%9D%BC%EC%9D%B4%ED%94%84%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "61ca403ffb9f26ff1f98ec076d39d504c58207130cb11b6f5e568596edfe56b5"
+    },
+    "Q8": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "e08fc954da6016a069d5a81ce1ec20836377088060545eb18fce3280c206de39"
+    },
+    "L1": {
+      "url": "https://grant-documents.thevc.kr/182939_(%EC%8B%A0%EC%B2%AD%EC%84%9C%EB%A5%98)23%EB%85%84%2B4%EB%B6%84%EA%B8%B0%2B%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EC%A0%95%EC%B1%85%EC%9E%90%EA%B8%88%2B%EB%8C%80%EB%A6%AC%EB%8C%80%EC%B6%9C%2B%EC%8B%A0%EC%B2%AD%EC%84%9C%EB%A5%98.pdf",
+      "sha256": "8554100140088bf7eda4d9558a3ce35d1b1d4bcb86c964d69beeaace9973f420"
+    },
+    "P2": {
+      "url": "https://grant-documents.thevc.kr/252084_%EC%8B%9C%EC%84%A4%EC%9E%90%EA%B8%88+%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D.pdf",
+      "sha256": "d9a3ee1b2cc64e3a9d307b3829f07014b4758ca887b99f16b698f201268336ee"
+    },
+    "N4": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/0a631be6-efb6-4833-b2cf-fa1c2cac6498-2026.pdf",
+      "sha256": "9a7d62c6cb38c1041fa97ddf73efb0d39066e28cbad83fe616269947aae77d6b"
+    },
+    "C2": {
+      "url": "https://img.shinhan.com/sbank2016/form/20250812000000680001WF00001000000001.PDF?1755703274771",
+      "sha256": "d187aca2f8a384c386bdf766f87cf1f82ddaef1ad37b432cc4dad6d20bbe3b11"
+    },
+    "C4": {
+      "url": "https://img.shinhan.com/sbank2016/form/20250722000001170002WF00001000000001.PDF?1778685618563",
+      "sha256": "b4af3b7c0638fd3dc7fe8b6904c1fdeaad880b366491d45b41ca8ea259931b2b"
+    },
+    "C5": {
+      "url": "https://img.shinhan.com/sbank2016/form/20231205000000560002WF00003000000005.PDF?1762874588698",
+      "sha256": "8b3a4bc119d399764610e7ff9a61d9113daa652cd5ce06c61efaf23d150aa98a"
+    },
+    "B2": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/1.%EC%9D%80%ED%96%89%EC%97%AC%EC%8B%A0%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B3%B8%EC%95%BD%EA%B4%80(%EA%B8%B0%EC%97%85%EC%9A%A9).pdf",
+      "sha256": "375c9732b840d3c1e0cc789f57d80f56df1dbe3ce3d2ea8db266cf462cd9e36f"
+    },
+    "B6": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/CR-A-594_%EC%96%B4%EC%9D%8C%EA%B1%B0%EB%9E%98%EC%95%BD%EC%A0%95%EC%84%9C(CP%EC%A7%81%EC%A0%91%EB%A7%A4%EC%9E%85%EC%9A%A9)%ED%8F%90%EC%A7%80.pdf",
+      "sha256": "bb632c63ea1669892c2fe1b516eff088367f05aa739d274dcfe7037c498c3254"
+    }
+  },
+  "issuers": [
+    "청구 1",
+    "청구 2",
+    "청구 3",
+    "청구 4",
+    "청구 5",
+    "소상공인 정책자금",
+    "울산광역시",
+    "광주광역시",
+    "신한은행",
+    "씨티은행"
+  ],
+  "tracks": [
+    "insurance",
+    "insurance",
+    "insurance",
+    "insurance",
+    "insurance",
+    "policy",
+    "policy",
+    "policy",
+    "known",
+    "known"
+  ]
+}
