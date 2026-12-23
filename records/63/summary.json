@@ -1,0 +1,1398 @@
+{
+  "groups": {
+    "dev": {
+      "v61": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 13,
+        "tp": 10,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 33,
+        "found": 4,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 10,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "v62b": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 13,
+        "tp": 11,
+        "fp": 6,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 25,
+        "found": 8,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 10,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "v63": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 19,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "exact_packet": 6,
+        "review": 25,
+        "found": 0,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 14,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "every": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 5,
+        "tp": 13,
+        "fp": 50,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 50,
+        "multi_doc": 14,
+        "multi_hit": 0,
+        "attached_consent": 3,
+        "cut_consent": 3
+      }
+    },
+    "dev_jpeg": {
+      "v61": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 11,
+        "tp": 10,
+        "fp": 2,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 23,
+        "found": 3,
+        "edges": 63,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 7,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "v62b": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 12,
+        "tp": 11,
+        "fp": 6,
+        "fn": 2,
+        "exact_packet": 2,
+        "review": 25,
+        "found": 6,
+        "edges": 63,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 8,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "v63": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 15,
+        "tp": 11,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 4,
+        "review": 27,
+        "found": 2,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 14,
+        "multi_hit": 11,
+        "attached_consent": 3,
+        "cut_consent": 0
+      },
+      "every": {
+        "pages": 69,
+        "packets": 6,
+        "docs": 19,
+        "exact_docs": 5,
+        "tp": 13,
+        "fp": 50,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 63,
+        "silent": 0,
+        "silent_fp": 50,
+        "multi_doc": 14,
+        "multi_hit": 0,
+        "attached_consent": 3,
+        "cut_consent": 3
+      }
+    },
+    "new": {
+      "v61": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v62b": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v63": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "every": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 24,
+        "tp": 22,
+        "fp": 8,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 30,
+        "silent": 0,
+        "silent_fp": 8,
+        "multi_doc": 5,
+        "multi_hit": 0
+      }
+    },
+    "new_same": {
+      "v61": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v62b": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v63": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "every": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 6,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 6,
+        "multi_doc": 3,
+        "multi_hit": 0
+      }
+    },
+    "aux": {
+      "v61": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 18,
+        "found": 4,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "v62b": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 17,
+        "found": 4,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "v63": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 14,
+        "tp": 12,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 17,
+        "found": 1,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "every": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 13,
+        "fp": 19,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 19,
+        "multi_doc": 8,
+        "multi_hit": 0
+      }
+    },
+    "new_repeat": {
+      "v61": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v62b": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v63": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "every": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 24,
+        "tp": 22,
+        "fp": 8,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 30,
+        "silent": 0,
+        "silent_fp": 8,
+        "multi_doc": 5,
+        "multi_hit": 0
+      }
+    },
+    "new_repeat_same": {
+      "v61": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v62b": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v63": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "every": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 6,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 6,
+        "multi_doc": 3,
+        "multi_hit": 0
+      }
+    },
+    "aux_repeat": {
+      "v61": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 18,
+        "found": 4,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "v62b": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 4,
+        "exact_packet": 0,
+        "review": 17,
+        "found": 4,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "v63": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 14,
+        "tp": 12,
+        "fp": 0,
+        "fn": 1,
+        "exact_packet": 2,
+        "review": 17,
+        "found": 1,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "every": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 13,
+        "fp": 19,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 19,
+        "multi_doc": 8,
+        "multi_hit": 0
+      }
+    },
+    "new_reordered": {
+      "v61": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 9,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v62b": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 9,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "v63": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 1,
+        "fn": 3,
+        "exact_packet": 3,
+        "review": 9,
+        "found": 2,
+        "edges": 30,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 3
+      },
+      "every": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 24,
+        "tp": 22,
+        "fp": 8,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 30,
+        "silent": 0,
+        "silent_fp": 8,
+        "multi_doc": 5,
+        "multi_hit": 0
+      }
+    },
+    "new_reordered_same": {
+      "v61": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v62b": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "v63": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 20,
+        "tp": 17,
+        "fp": 1,
+        "fn": 2,
+        "exact_packet": 3,
+        "review": 8,
+        "found": 2,
+        "edges": 25,
+        "silent": 1,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 2
+      },
+      "every": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 6,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 6,
+        "multi_doc": 3,
+        "multi_hit": 0
+      }
+    },
+    "aux_reordered": {
+      "v61": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 18,
+        "found": 5,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 5
+      },
+      "v62b": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 17,
+        "found": 5,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 5
+      },
+      "v63": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 12,
+        "tp": 11,
+        "fp": 0,
+        "fn": 2,
+        "exact_packet": 1,
+        "review": 17,
+        "found": 2,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 5
+      },
+      "every": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 13,
+        "fp": 19,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 19,
+        "multi_doc": 8,
+        "multi_hit": 0
+      }
+    },
+    "new_jpeg": {
+      "v61": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 15,
+        "tp": 14,
+        "fp": 1,
+        "fn": 8,
+        "exact_packet": 2,
+        "review": 20,
+        "found": 6,
+        "edges": 30,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 1
+      },
+      "v62b": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 15,
+        "tp": 14,
+        "fp": 1,
+        "fn": 8,
+        "exact_packet": 2,
+        "review": 20,
+        "found": 6,
+        "edges": 30,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 1
+      },
+      "v63": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 15,
+        "tp": 14,
+        "fp": 1,
+        "fn": 8,
+        "exact_packet": 2,
+        "review": 20,
+        "found": 6,
+        "edges": 30,
+        "silent": 3,
+        "silent_fp": 0,
+        "multi_doc": 5,
+        "multi_hit": 1
+      },
+      "every": {
+        "pages": 37,
+        "packets": 7,
+        "docs": 29,
+        "exact_docs": 24,
+        "tp": 22,
+        "fp": 8,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 30,
+        "silent": 0,
+        "silent_fp": 8,
+        "multi_doc": 5,
+        "multi_hit": 0
+      }
+    },
+    "new_jpeg_same": {
+      "v61": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 13,
+        "tp": 12,
+        "fp": 1,
+        "fn": 7,
+        "exact_packet": 2,
+        "review": 18,
+        "found": 6,
+        "edges": 25,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 0
+      },
+      "v62b": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 13,
+        "tp": 12,
+        "fp": 1,
+        "fn": 7,
+        "exact_packet": 2,
+        "review": 18,
+        "found": 6,
+        "edges": 25,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 0
+      },
+      "v63": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 13,
+        "tp": 12,
+        "fp": 1,
+        "fn": 7,
+        "exact_packet": 2,
+        "review": 18,
+        "found": 6,
+        "edges": 25,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 3,
+        "multi_hit": 0
+      },
+      "every": {
+        "pages": 31,
+        "packets": 6,
+        "docs": 25,
+        "exact_docs": 22,
+        "tp": 19,
+        "fp": 6,
+        "fn": 0,
+        "exact_packet": 4,
+        "review": 0,
+        "found": 0,
+        "edges": 25,
+        "silent": 0,
+        "silent_fp": 6,
+        "multi_doc": 3,
+        "multi_hit": 0
+      }
+    },
+    "aux_jpeg": {
+      "v61": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 7,
+        "tp": 8,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 16,
+        "found": 3,
+        "edges": 32,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 5
+      },
+      "v62b": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 7,
+        "tp": 8,
+        "fp": 0,
+        "fn": 5,
+        "exact_packet": 0,
+        "review": 16,
+        "found": 3,
+        "edges": 32,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 5
+      },
+      "v63": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 11,
+        "tp": 10,
+        "fp": 0,
+        "fn": 3,
+        "exact_packet": 1,
+        "review": 16,
+        "found": 1,
+        "edges": 32,
+        "silent": 2,
+        "silent_fp": 0,
+        "multi_doc": 8,
+        "multi_hit": 6
+      },
+      "every": {
+        "pages": 35,
+        "packets": 3,
+        "docs": 16,
+        "exact_docs": 8,
+        "tp": 13,
+        "fp": 19,
+        "fn": 0,
+        "exact_packet": 0,
+        "review": 0,
+        "found": 0,
+        "edges": 32,
+        "silent": 0,
+        "silent_fp": 19,
+        "multi_doc": 8,
+        "multi_hit": 0
+      }
+    }
+  },
+  "timings": {
+    "dev": {
+      "final_ms": {
+        "n": 6,
+        "median": 1578.963,
+        "p95": 2958.887,
+        "sum": 10062.974
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 1503.906,
+        "p95": 2316.775,
+        "sum": 8989.687
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 123.42,
+        "p95": 332.31,
+        "sum": 967.356
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 4.202,
+        "p95": 11.632,
+        "sum": 32.26
+      }
+    },
+    "dev_jpeg": {
+      "final_ms": {
+        "n": 6,
+        "median": 6829.267,
+        "p95": 9962.887,
+        "sum": 37862.109
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 6695.636,
+        "p95": 10441.446,
+        "sum": 37843.007
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 2.614,
+        "p95": 5.095,
+        "sum": 17.085
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 0.622,
+        "p95": 0.768,
+        "sum": 3.284
+      }
+    },
+    "new": {
+      "final_ms": {
+        "n": 7,
+        "median": 687.576,
+        "p95": 1979.408,
+        "sum": 5710.212
+      },
+      "total_ms": {
+        "n": 7,
+        "median": 543.686,
+        "p95": 1982.95,
+        "sum": 4924.52
+      },
+      "added_ms": {
+        "n": 7,
+        "median": 63.89,
+        "p95": 94.77,
+        "sum": 448.876
+      },
+      "post_ms": {
+        "n": 7,
+        "median": 1.302,
+        "p95": 2.588,
+        "sum": 9.194
+      }
+    },
+    "new_same": {
+      "final_ms": {
+        "n": 6,
+        "median": 686.639,
+        "p95": 1979.408,
+        "sum": 5022.636
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 491.071,
+        "p95": 1982.95,
+        "sum": 4266.695
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 56.435,
+        "p95": 94.77,
+        "sum": 375.115
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 1.098,
+        "p95": 2.588,
+        "sum": 7.527
+      }
+    },
+    "new_paired": {
+      "final_ms": {
+        "n": 14,
+        "median": 685.718,
+        "p95": 2006.216,
+        "sum": 11665.95
+      },
+      "total_ms": {
+        "n": 14,
+        "median": 645.994,
+        "p95": 1982.95,
+        "sum": 10956.31
+      },
+      "added_ms": {
+        "n": 14,
+        "median": 62.565,
+        "p95": 121.599,
+        "sum": 937.321
+      },
+      "post_ms": {
+        "n": 14,
+        "median": 1.508,
+        "p95": 2.588,
+        "sum": 19.409
+      }
+    },
+    "aux": {
+      "final_ms": {
+        "n": 3,
+        "median": 1867.509,
+        "p95": 2577.134,
+        "sum": 5736.331
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 1703.522,
+        "p95": 2151.063,
+        "sum": 4794.119
+      },
+      "added_ms": {
+        "n": 3,
+        "median": 208.424,
+        "p95": 217.137,
+        "sum": 572.057
+      },
+      "post_ms": {
+        "n": 3,
+        "median": 3.571,
+        "p95": 4.264,
+        "sum": 10.723
+      }
+    },
+    "new_repeat": {
+      "final_ms": {
+        "n": 7,
+        "median": 683.861,
+        "p95": 2006.216,
+        "sum": 5955.739
+      },
+      "total_ms": {
+        "n": 7,
+        "median": 686.333,
+        "p95": 1913.725,
+        "sum": 6031.79
+      },
+      "added_ms": {
+        "n": 7,
+        "median": 61.239,
+        "p95": 121.599,
+        "sum": 488.445
+      },
+      "post_ms": {
+        "n": 7,
+        "median": 1.603,
+        "p95": 2.048,
+        "sum": 10.215
+      }
+    },
+    "new_repeat_same": {
+      "final_ms": {
+        "n": 6,
+        "median": 639.153,
+        "p95": 2006.216,
+        "sum": 5099.526
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 666.298,
+        "p95": 1913.725,
+        "sum": 5012.375
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 55.93,
+        "p95": 121.599,
+        "sum": 421.687
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 1.508,
+        "p95": 2.048,
+        "sum": 8.266
+      }
+    },
+    "aux_repeat": {
+      "final_ms": {
+        "n": 3,
+        "median": 1879.207,
+        "p95": 2529.166,
+        "sum": 5498.133
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 1626.588,
+        "p95": 2332.479,
+        "sum": 4852.066
+      },
+      "added_ms": {
+        "n": 3,
+        "median": 186.684,
+        "p95": 225.525,
+        "sum": 529.381
+      },
+      "post_ms": {
+        "n": 3,
+        "median": 4.298,
+        "p95": 4.614,
+        "sum": 12.418
+      }
+    },
+    "new_reordered": {
+      "final_ms": {
+        "n": 7,
+        "median": 652.531,
+        "p95": 1765.789,
+        "sum": 5638.867
+      },
+      "total_ms": {
+        "n": 7,
+        "median": 566.419,
+        "p95": 1586.994,
+        "sum": 4779.305
+      },
+      "added_ms": {
+        "n": 7,
+        "median": 57.808,
+        "p95": 103.67,
+        "sum": 467.28
+      },
+      "post_ms": {
+        "n": 7,
+        "median": 1.729,
+        "p95": 2.055,
+        "sum": 10.347
+      }
+    },
+    "new_reordered_same": {
+      "final_ms": {
+        "n": 6,
+        "median": 608.467,
+        "p95": 1765.789,
+        "sum": 4738.964
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 518.396,
+        "p95": 1586.994,
+        "sum": 4071.229
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 52.418,
+        "p95": 103.67,
+        "sum": 382.955
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 1.468,
+        "p95": 2.055,
+        "sum": 8.302
+      }
+    },
+    "aux_reordered": {
+      "final_ms": {
+        "n": 3,
+        "median": 2137.506,
+        "p95": 2487.131,
+        "sum": 5783.593
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 1595.611,
+        "p95": 2493.112,
+        "sum": 4946.756
+      },
+      "added_ms": {
+        "n": 3,
+        "median": 224.167,
+        "p95": 227.411,
+        "sum": 559.513
+      },
+      "post_ms": {
+        "n": 3,
+        "median": 4.355,
+        "p95": 4.366,
+        "sum": 11.564
+      }
+    },
+    "new_jpeg": {
+      "final_ms": {
+        "n": 7,
+        "median": 1886.745,
+        "p95": 3417.297,
+        "sum": 14223.855
+      },
+      "total_ms": {
+        "n": 7,
+        "median": 1936.735,
+        "p95": 3440.992,
+        "sum": 14289.89
+      },
+      "added_ms": {
+        "n": 7,
+        "median": 1.133,
+        "p95": 2.007,
+        "sum": 8.406
+      },
+      "post_ms": {
+        "n": 7,
+        "median": 0.09,
+        "p95": 0.841,
+        "sum": 1.451
+      }
+    },
+    "new_jpeg_same": {
+      "final_ms": {
+        "n": 6,
+        "median": 1765.396,
+        "p95": 3417.297,
+        "sum": 11477.964
+      },
+      "total_ms": {
+        "n": 6,
+        "median": 1721.68,
+        "p95": 3440.992,
+        "sum": 11541.31
+      },
+      "added_ms": {
+        "n": 6,
+        "median": 1.056,
+        "p95": 2.007,
+        "sum": 6.766
+      },
+      "post_ms": {
+        "n": 6,
+        "median": 0.088,
+        "p95": 0.164,
+        "sum": 0.61
+      }
+    },
+    "aux_jpeg": {
+      "final_ms": {
+        "n": 3,
+        "median": 4730.146,
+        "p95": 5983.412,
+        "sum": 14294.011
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 4518.048,
+        "p95": 6084.505,
+        "sum": 13882.611
+      },
+      "added_ms": {
+        "n": 3,
+        "median": 2.48,
+        "p95": 2.733,
+        "sum": 6.625
+      },
+      "post_ms": {
+        "n": 3,
+        "median": 0.252,
+        "p95": 0.454,
+        "sum": 0.944
+      }
+    }
+  },
+  "gates": {
+    "new": false,
+    "new_jpeg": false,
+    "new_reordered": false
+  },
+  "automatic_registration": false
+}

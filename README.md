@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 63단계 · 본문에 반복되는 계약명과 연속 동의서
+
+[결과와 한계](docs/domestic63.md) · [재현](docs/replay63.md) · [평가 기준](records/63/protocol.md) · [문서별 결과](records/63/documents.csv) · [검수 목록](records/63/review.csv)
+
+개발 자료 19부는 62B의 13부에서 19부로 정확 복원이 늘었다. 별도 9개 기관은 22/29부로 같았고 검수 표시가 없는 누락이 원본 2곳, JPEG 3곳 남았다. 원본 7묶음 2회 처리 중앙값은 685.718→645.994ms였다. 자동 등록 없이 61단계를 유지한다. `python3 -B -S check63.py`로 저장 결과를 대조할 수 있다.
+
 ## 62단계 · 청구서 제목과 계약서 본문 구별
 
 [평가 결과](docs/domestic62.md) · [실행 방법](docs/replay62.md) · [2차 고정 기준](records/62b/protocol.md) · [분할 오류](records/62b/boundaries.csv) · [검수 목록](records/62b/review.csv)

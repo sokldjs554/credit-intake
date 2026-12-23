@@ -1,0 +1,219 @@
+variant,group,packet,key,issuer,title,first,last,v61,v62b,v63,every
+dev,dev,1,B44_1,씨티은행,금융거래 필수 동의,1,6,1,1,1,0
+dev,dev,1,I40_1,씨티은행,채권양도 계약,7,10,0,0,1,0
+dev,dev,1,I43_1,씨티은행,채무인수 약정,11,16,0,0,1,0
+dev,dev,1,I45_1,씨티은행,추가 약정,17,17,1,1,1,1
+dev,dev,2,W3_1,씨티은행,외국환거래 설명서,1,1,1,1,1,1
+dev,dev,2,W2_1,씨티은행,외국환거래 약정,2,7,1,1,1,0
+dev,dev,2,W9_1,씨티은행,수입 관련 약정,8,14,1,1,1,0
+dev,dev,2,S9_1,씨티은행,저당권 설정,15,18,1,1,1,0
+dev,dev,3,T8_1,HSBC,대출거래 약정,1,6,0,0,1,0
+dev,dev,3,T10_1,HSBC,선적서류 재매입 국문 약정,7,9,1,1,1,0
+dev,dev,4,V8_1,우리은행,담보대출 설명서 은행용,1,3,1,1,1,0
+dev,dev,4,V2_1,우리은행,주택담보 대출약정,4,6,1,1,1,0
+dev,dev,5,O8_1,신한은행,대출 거래 은행용,1,1,1,1,1,1
+dev,dev,5,O8_4,신한은행,금융거래 공통 동의,2,3,0,0,1,0
+dev,dev,5,O8_6,신한은행,수집이용 동의,4,4,0,0,1,1
+dev,dev,5,O8_7,신한은행,제3자 제공 동의,5,5,0,0,1,1
+dev,dev,6,R8_1,NH농협손해보험,NH농협손해보험,1,5,1,1,1,0
+dev,dev,6,R10_1,신한EZ손해보험,신한EZ손해보험,6,10,1,1,1,0
+dev,dev,6,R13_1,라이나손해보험,라이나손해보험,11,14,1,1,1,0
+dev_jpeg,dev_jpeg,1,B44_1,씨티은행,금융거래 필수 동의,1,6,1,1,1,0
+dev_jpeg,dev_jpeg,1,I40_1,씨티은행,채권양도 계약,7,10,1,0,1,0
+dev_jpeg,dev_jpeg,1,I43_1,씨티은행,채무인수 약정,11,16,0,0,1,0
+dev_jpeg,dev_jpeg,1,I45_1,씨티은행,추가 약정,17,17,1,1,1,1
+dev_jpeg,dev_jpeg,2,W3_1,씨티은행,외국환거래 설명서,1,1,1,1,1,1
+dev_jpeg,dev_jpeg,2,W2_1,씨티은행,외국환거래 약정,2,7,1,1,1,0
+dev_jpeg,dev_jpeg,2,W9_1,씨티은행,수입 관련 약정,8,14,0,1,1,0
+dev_jpeg,dev_jpeg,2,S9_1,씨티은행,저당권 설정,15,18,0,1,1,0
+dev_jpeg,dev_jpeg,3,T8_1,HSBC,대출거래 약정,1,6,0,0,1,0
+dev_jpeg,dev_jpeg,3,T10_1,HSBC,선적서류 재매입 국문 약정,7,9,1,1,1,0
+dev_jpeg,dev_jpeg,4,V8_1,우리은행,담보대출 설명서 은행용,1,3,0,0,0,0
+dev_jpeg,dev_jpeg,4,V2_1,우리은행,주택담보 대출약정,4,6,0,0,0,0
+dev_jpeg,dev_jpeg,5,O8_1,신한은행,대출 거래 은행용,1,1,1,1,1,1
+dev_jpeg,dev_jpeg,5,O8_4,신한은행,금융거래 공통 동의,2,3,0,0,0,0
+dev_jpeg,dev_jpeg,5,O8_6,신한은행,수집이용 동의,4,4,0,0,0,1
+dev_jpeg,dev_jpeg,5,O8_7,신한은행,제3자 제공 동의,5,5,1,1,1,1
+dev_jpeg,dev_jpeg,6,R8_1,NH농협손해보험,NH농협손해보험,1,5,1,1,1,0
+dev_jpeg,dev_jpeg,6,R10_1,신한EZ손해보험,신한EZ손해보험,6,10,1,1,1,0
+dev_jpeg,dev_jpeg,6,R13_1,라이나손해보험,라이나손해보험,11,14,1,1,1,0
+test,new,1,S54_6,전라남도,벤처기업육성자금 신청서,1,1,1,1,1,1
+test,new,1,S54_7,전라남도,기술사업계획서,2,5,1,1,1,0
+test,new,1,S54_11,전라남도,사업완료보고서,6,6,1,1,1,1
+test,new,1,S54_12,전라남도,대출상담확인서,7,7,1,1,1,1
+test,new,1,S54_13,전라남도,기업정보 동의서,8,8,1,1,1,1
+test,new,1,S54_14,전라남도,대출취급일자 연장,9,9,0,0,0,1
+test,new,1,S54_15,전라남도,추천서 관련 서식,10,10,0,0,0,1
+test,new,2,S22_3,안양시,서약서,1,1,1,1,1,1
+test,new,2,S22_4,안양시,신청자 동의서,2,2,1,1,1,1
+test,new,2,S22_5,안양시,가족 동의서,3,3,1,1,1,1
+test,new,2,S22_6,안양시,전월세 보증금 대출이자 지원신청서,4,4,1,1,1,1
+test,new,2,S22_7,안양시,재산신고서,5,5,1,1,1,1
+test,new,3,S94_5,인천광역시,융자신청서,1,1,1,1,1,1
+test,new,3,S94_6,인천광역시,사업계획서,2,2,1,1,1,1
+test,new,3,S94_7,인천광역시,개인정보동의서,3,3,1,1,1,1
+test,new,4,S85_5,수원시,동행지원 신청서,1,1,1,1,1,1
+test,new,4,S85_6,수원시,개인·기업정보 동의서,2,2,0,0,0,1
+test,new,4,S85_7,수원시,이행각서,3,3,0,0,0,1
+test,new,4,S85_8,수원시,변경신고서,4,4,1,1,1,1
+test,new,5,S51_2,충청북도기업진흥원,청년소상공인 지원신청서,1,1,1,1,1,1
+test,new,5,S51_3,충청북도기업진흥원,개인정보동의서,2,2,1,1,1,1
+test,new,5,S51_4,충청북도기업진흥원,기업정보동의서,3,3,1,1,1,1
+test,new,5,S51_5,충청북도기업진흥원,지원금지급확약서,4,4,1,1,1,1
+test,new,6,S89_5,무주군,소상공인 융자금 신청서 앞뒷면,1,2,1,1,1,0
+test,new,6,S66_1,대·중소기업·농어업협력재단,개인 법인 정보 동의,3,4,0,0,0,0
+test,new,6,S66_3,대·중소기업·농어업협력재단,개인정보 이용동의,5,5,0,0,0,1
+test,new,6,S65_1,대구테크노파크,개인신용정보 동의서,6,6,1,1,1,1
+test,new,7,S77_1,광주테크노파크,실증지원 참여신청서,1,3,1,1,1,0
+test,new,7,S77_4,광주테크노파크,기업 및 개인정보 동의서,4,5,0,0,0,0
+test,aux,8,SP31_1,유안타증권,공동매매계좌 이용약정서,1,3,1,1,1,0
+test,aux,8,S78_1,한국콘텐츠진흥원,콘텐츠 IP 보증신청서,4,5,0,0,0,0
+test,aux,8,S78_3,한국콘텐츠진흥원,보증 사업계획서와 별첨,6,17,0,0,0,0
+test,aux,9,S19_1,소상공인시장진흥공단,직접대출 자가진단,1,2,1,1,1,0
+test,aux,9,S19_3,소상공인시장진흥공단,정책자금 대출신청서,3,3,1,1,1,1
+test,aux,9,S19_4,소상공인시장진흥공단,사업현황,4,4,0,0,1,1
+test,aux,9,S19_5,소상공인시장진흥공단,홈택스 자료발급번호,5,5,0,0,1,1
+test,aux,9,S19_6,소상공인시장진흥공단,기업신용정보 동의서,6,7,1,1,1,0
+test,aux,9,S19_8,소상공인시장진흥공단,개인신용정보 동의서,8,9,1,1,1,0
+test,aux,9,S19_10,소상공인시장진흥공단,윤리준수 약속,10,10,1,1,1,1
+test,aux,9,S19_11,소상공인시장진흥공단,시설투자계획서,11,11,1,1,1,1
+test,aux,10,S63_1,상지대학교 창업보육센터,개인신용정보 동의서,1,2,1,1,1,0
+test,aux,10,S103_1,열매나눔재단,개인 및 기업 정보 동의서,3,4,1,1,1,0
+test,aux,10,S104_1,한국농수산식품유통공사,정보 제공 조회 동의서,5,5,0,0,1,1
+test,aux,10,S106_1,장애인기업종합지원센터,센터 제출용 동의서,6,6,0,0,1,1
+test,aux,10,S106_2,장애인기업종합지원센터,신용조회회사 제출용 동의서,7,7,0,0,1,1
+test_repeat,new_repeat,1,S54_6,전라남도,벤처기업육성자금 신청서,1,1,1,1,1,1
+test_repeat,new_repeat,1,S54_7,전라남도,기술사업계획서,2,5,1,1,1,0
+test_repeat,new_repeat,1,S54_11,전라남도,사업완료보고서,6,6,1,1,1,1
+test_repeat,new_repeat,1,S54_12,전라남도,대출상담확인서,7,7,1,1,1,1
+test_repeat,new_repeat,1,S54_13,전라남도,기업정보 동의서,8,8,1,1,1,1
+test_repeat,new_repeat,1,S54_14,전라남도,대출취급일자 연장,9,9,0,0,0,1
+test_repeat,new_repeat,1,S54_15,전라남도,추천서 관련 서식,10,10,0,0,0,1
+test_repeat,new_repeat,2,S22_3,안양시,서약서,1,1,1,1,1,1
+test_repeat,new_repeat,2,S22_4,안양시,신청자 동의서,2,2,1,1,1,1
+test_repeat,new_repeat,2,S22_5,안양시,가족 동의서,3,3,1,1,1,1
+test_repeat,new_repeat,2,S22_6,안양시,전월세 보증금 대출이자 지원신청서,4,4,1,1,1,1
+test_repeat,new_repeat,2,S22_7,안양시,재산신고서,5,5,1,1,1,1
+test_repeat,new_repeat,3,S94_5,인천광역시,융자신청서,1,1,1,1,1,1
+test_repeat,new_repeat,3,S94_6,인천광역시,사업계획서,2,2,1,1,1,1
+test_repeat,new_repeat,3,S94_7,인천광역시,개인정보동의서,3,3,1,1,1,1
+test_repeat,new_repeat,4,S85_5,수원시,동행지원 신청서,1,1,1,1,1,1
+test_repeat,new_repeat,4,S85_6,수원시,개인·기업정보 동의서,2,2,0,0,0,1
+test_repeat,new_repeat,4,S85_7,수원시,이행각서,3,3,0,0,0,1
+test_repeat,new_repeat,4,S85_8,수원시,변경신고서,4,4,1,1,1,1
+test_repeat,new_repeat,5,S51_2,충청북도기업진흥원,청년소상공인 지원신청서,1,1,1,1,1,1
+test_repeat,new_repeat,5,S51_3,충청북도기업진흥원,개인정보동의서,2,2,1,1,1,1
+test_repeat,new_repeat,5,S51_4,충청북도기업진흥원,기업정보동의서,3,3,1,1,1,1
+test_repeat,new_repeat,5,S51_5,충청북도기업진흥원,지원금지급확약서,4,4,1,1,1,1
+test_repeat,new_repeat,6,S89_5,무주군,소상공인 융자금 신청서 앞뒷면,1,2,1,1,1,0
+test_repeat,new_repeat,6,S66_1,대·중소기업·농어업협력재단,개인 법인 정보 동의,3,4,0,0,0,0
+test_repeat,new_repeat,6,S66_3,대·중소기업·농어업협력재단,개인정보 이용동의,5,5,0,0,0,1
+test_repeat,new_repeat,6,S65_1,대구테크노파크,개인신용정보 동의서,6,6,1,1,1,1
+test_repeat,new_repeat,7,S77_1,광주테크노파크,실증지원 참여신청서,1,3,1,1,1,0
+test_repeat,new_repeat,7,S77_4,광주테크노파크,기업 및 개인정보 동의서,4,5,0,0,0,0
+test_repeat,aux_repeat,8,SP31_1,유안타증권,공동매매계좌 이용약정서,1,3,1,1,1,0
+test_repeat,aux_repeat,8,S78_1,한국콘텐츠진흥원,콘텐츠 IP 보증신청서,4,5,0,0,0,0
+test_repeat,aux_repeat,8,S78_3,한국콘텐츠진흥원,보증 사업계획서와 별첨,6,17,0,0,0,0
+test_repeat,aux_repeat,9,S19_1,소상공인시장진흥공단,직접대출 자가진단,1,2,1,1,1,0
+test_repeat,aux_repeat,9,S19_3,소상공인시장진흥공단,정책자금 대출신청서,3,3,1,1,1,1
+test_repeat,aux_repeat,9,S19_4,소상공인시장진흥공단,사업현황,4,4,0,0,1,1
+test_repeat,aux_repeat,9,S19_5,소상공인시장진흥공단,홈택스 자료발급번호,5,5,0,0,1,1
+test_repeat,aux_repeat,9,S19_6,소상공인시장진흥공단,기업신용정보 동의서,6,7,1,1,1,0
+test_repeat,aux_repeat,9,S19_8,소상공인시장진흥공단,개인신용정보 동의서,8,9,1,1,1,0
+test_repeat,aux_repeat,9,S19_10,소상공인시장진흥공단,윤리준수 약속,10,10,1,1,1,1
+test_repeat,aux_repeat,9,S19_11,소상공인시장진흥공단,시설투자계획서,11,11,1,1,1,1
+test_repeat,aux_repeat,10,S63_1,상지대학교 창업보육센터,개인신용정보 동의서,1,2,1,1,1,0
+test_repeat,aux_repeat,10,S103_1,열매나눔재단,개인 및 기업 정보 동의서,3,4,1,1,1,0
+test_repeat,aux_repeat,10,S104_1,한국농수산식품유통공사,정보 제공 조회 동의서,5,5,0,0,1,1
+test_repeat,aux_repeat,10,S106_1,장애인기업종합지원센터,센터 제출용 동의서,6,6,0,0,1,1
+test_repeat,aux_repeat,10,S106_2,장애인기업종합지원센터,신용조회회사 제출용 동의서,7,7,0,0,1,1
+test_reordered,new_reordered,1,S54_7,전라남도,기술사업계획서,1,4,1,1,1,0
+test_reordered,new_reordered,1,S54_11,전라남도,사업완료보고서,5,5,1,1,1,1
+test_reordered,new_reordered,1,S54_12,전라남도,대출상담확인서,6,6,1,1,1,1
+test_reordered,new_reordered,1,S54_13,전라남도,기업정보 동의서,7,7,1,1,1,1
+test_reordered,new_reordered,1,S54_14,전라남도,대출취급일자 연장,8,8,0,0,0,1
+test_reordered,new_reordered,1,S54_15,전라남도,추천서 관련 서식,9,9,0,0,0,1
+test_reordered,new_reordered,1,S54_6,전라남도,벤처기업육성자금 신청서,10,10,1,1,1,1
+test_reordered,new_reordered,2,S22_4,안양시,신청자 동의서,1,1,1,1,1,1
+test_reordered,new_reordered,2,S22_5,안양시,가족 동의서,2,2,1,1,1,1
+test_reordered,new_reordered,2,S22_6,안양시,전월세 보증금 대출이자 지원신청서,3,3,1,1,1,1
+test_reordered,new_reordered,2,S22_7,안양시,재산신고서,4,4,1,1,1,1
+test_reordered,new_reordered,2,S22_3,안양시,서약서,5,5,1,1,1,1
+test_reordered,new_reordered,3,S94_6,인천광역시,사업계획서,1,1,1,1,1,1
+test_reordered,new_reordered,3,S94_7,인천광역시,개인정보동의서,2,2,1,1,1,1
+test_reordered,new_reordered,3,S94_5,인천광역시,융자신청서,3,3,1,1,1,1
+test_reordered,new_reordered,4,S85_6,수원시,개인·기업정보 동의서,1,1,0,0,0,1
+test_reordered,new_reordered,4,S85_7,수원시,이행각서,2,2,0,0,0,1
+test_reordered,new_reordered,4,S85_8,수원시,변경신고서,3,3,1,1,1,1
+test_reordered,new_reordered,4,S85_5,수원시,동행지원 신청서,4,4,1,1,1,1
+test_reordered,new_reordered,5,S51_3,충청북도기업진흥원,개인정보동의서,1,1,1,1,1,1
+test_reordered,new_reordered,5,S51_4,충청북도기업진흥원,기업정보동의서,2,2,1,1,1,1
+test_reordered,new_reordered,5,S51_5,충청북도기업진흥원,지원금지급확약서,3,3,1,1,1,1
+test_reordered,new_reordered,5,S51_2,충청북도기업진흥원,청년소상공인 지원신청서,4,4,1,1,1,1
+test_reordered,new_reordered,6,S66_1,대·중소기업·농어업협력재단,개인 법인 정보 동의,1,2,0,0,0,0
+test_reordered,new_reordered,6,S66_3,대·중소기업·농어업협력재단,개인정보 이용동의,3,3,0,0,0,1
+test_reordered,new_reordered,6,S65_1,대구테크노파크,개인신용정보 동의서,4,4,1,1,1,1
+test_reordered,new_reordered,6,S89_5,무주군,소상공인 융자금 신청서 앞뒷면,5,6,1,1,1,0
+test_reordered,new_reordered,7,S77_4,광주테크노파크,기업 및 개인정보 동의서,1,2,0,0,0,0
+test_reordered,new_reordered,7,S77_1,광주테크노파크,실증지원 참여신청서,3,5,1,1,1,0
+test_reordered,aux_reordered,8,S78_1,한국콘텐츠진흥원,콘텐츠 IP 보증신청서,1,2,0,0,0,0
+test_reordered,aux_reordered,8,S78_3,한국콘텐츠진흥원,보증 사업계획서와 별첨,3,14,0,0,0,0
+test_reordered,aux_reordered,8,SP31_1,유안타증권,공동매매계좌 이용약정서,15,17,1,1,1,0
+test_reordered,aux_reordered,9,S19_3,소상공인시장진흥공단,정책자금 대출신청서,1,1,1,1,1,1
+test_reordered,aux_reordered,9,S19_4,소상공인시장진흥공단,사업현황,2,2,0,0,1,1
+test_reordered,aux_reordered,9,S19_5,소상공인시장진흥공단,홈택스 자료발급번호,3,3,0,0,1,1
+test_reordered,aux_reordered,9,S19_6,소상공인시장진흥공단,기업신용정보 동의서,4,5,1,1,1,0
+test_reordered,aux_reordered,9,S19_8,소상공인시장진흥공단,개인신용정보 동의서,6,7,1,1,1,0
+test_reordered,aux_reordered,9,S19_10,소상공인시장진흥공단,윤리준수 약속,8,8,1,1,1,1
+test_reordered,aux_reordered,9,S19_11,소상공인시장진흥공단,시설투자계획서,9,9,1,1,1,1
+test_reordered,aux_reordered,9,S19_1,소상공인시장진흥공단,직접대출 자가진단,10,11,1,1,1,0
+test_reordered,aux_reordered,10,S103_1,열매나눔재단,개인 및 기업 정보 동의서,1,2,1,1,1,0
+test_reordered,aux_reordered,10,S104_1,한국농수산식품유통공사,정보 제공 조회 동의서,3,3,0,0,1,1
+test_reordered,aux_reordered,10,S106_1,장애인기업종합지원센터,센터 제출용 동의서,4,4,0,0,1,1
+test_reordered,aux_reordered,10,S106_2,장애인기업종합지원센터,신용조회회사 제출용 동의서,5,5,0,0,0,1
+test_reordered,aux_reordered,10,S63_1,상지대학교 창업보육센터,개인신용정보 동의서,6,7,0,0,0,0
+test_jpeg,new_jpeg,1,S54_6,전라남도,벤처기업육성자금 신청서,1,1,0,0,0,1
+test_jpeg,new_jpeg,1,S54_7,전라남도,기술사업계획서,2,5,0,0,0,0
+test_jpeg,new_jpeg,1,S54_11,전라남도,사업완료보고서,6,6,1,1,1,1
+test_jpeg,new_jpeg,1,S54_12,전라남도,대출상담확인서,7,7,1,1,1,1
+test_jpeg,new_jpeg,1,S54_13,전라남도,기업정보 동의서,8,8,0,0,0,1
+test_jpeg,new_jpeg,1,S54_14,전라남도,대출취급일자 연장,9,9,0,0,0,1
+test_jpeg,new_jpeg,1,S54_15,전라남도,추천서 관련 서식,10,10,0,0,0,1
+test_jpeg,new_jpeg,2,S22_3,안양시,서약서,1,1,0,0,0,1
+test_jpeg,new_jpeg,2,S22_4,안양시,신청자 동의서,2,2,0,0,0,1
+test_jpeg,new_jpeg,2,S22_5,안양시,가족 동의서,3,3,1,1,1,1
+test_jpeg,new_jpeg,2,S22_6,안양시,전월세 보증금 대출이자 지원신청서,4,4,1,1,1,1
+test_jpeg,new_jpeg,2,S22_7,안양시,재산신고서,5,5,1,1,1,1
+test_jpeg,new_jpeg,3,S94_5,인천광역시,융자신청서,1,1,1,1,1,1
+test_jpeg,new_jpeg,3,S94_6,인천광역시,사업계획서,2,2,1,1,1,1
+test_jpeg,new_jpeg,3,S94_7,인천광역시,개인정보동의서,3,3,1,1,1,1
+test_jpeg,new_jpeg,4,S85_5,수원시,동행지원 신청서,1,1,0,0,0,1
+test_jpeg,new_jpeg,4,S85_6,수원시,개인·기업정보 동의서,2,2,0,0,0,1
+test_jpeg,new_jpeg,4,S85_7,수원시,이행각서,3,3,0,0,0,1
+test_jpeg,new_jpeg,4,S85_8,수원시,변경신고서,4,4,1,1,1,1
+test_jpeg,new_jpeg,5,S51_2,충청북도기업진흥원,청년소상공인 지원신청서,1,1,1,1,1,1
+test_jpeg,new_jpeg,5,S51_3,충청북도기업진흥원,개인정보동의서,2,2,1,1,1,1
+test_jpeg,new_jpeg,5,S51_4,충청북도기업진흥원,기업정보동의서,3,3,1,1,1,1
+test_jpeg,new_jpeg,5,S51_5,충청북도기업진흥원,지원금지급확약서,4,4,1,1,1,1
+test_jpeg,new_jpeg,6,S89_5,무주군,소상공인 융자금 신청서 앞뒷면,1,2,1,1,1,0
+test_jpeg,new_jpeg,6,S66_1,대·중소기업·농어업협력재단,개인 법인 정보 동의,3,4,0,0,0,0
+test_jpeg,new_jpeg,6,S66_3,대·중소기업·농어업협력재단,개인정보 이용동의,5,5,0,0,0,1
+test_jpeg,new_jpeg,6,S65_1,대구테크노파크,개인신용정보 동의서,6,6,1,1,1,1
+test_jpeg,new_jpeg,7,S77_1,광주테크노파크,실증지원 참여신청서,1,3,0,0,0,0
+test_jpeg,new_jpeg,7,S77_4,광주테크노파크,기업 및 개인정보 동의서,4,5,0,0,0,0
+test_jpeg,aux_jpeg,8,SP31_1,유안타증권,공동매매계좌 이용약정서,1,3,1,1,1,0
+test_jpeg,aux_jpeg,8,S78_1,한국콘텐츠진흥원,콘텐츠 IP 보증신청서,4,5,0,0,0,0
+test_jpeg,aux_jpeg,8,S78_3,한국콘텐츠진흥원,보증 사업계획서와 별첨,6,17,0,0,0,0
+test_jpeg,aux_jpeg,9,S19_1,소상공인시장진흥공단,직접대출 자가진단,1,2,1,1,1,0
+test_jpeg,aux_jpeg,9,S19_3,소상공인시장진흥공단,정책자금 대출신청서,3,3,1,1,1,1
+test_jpeg,aux_jpeg,9,S19_4,소상공인시장진흥공단,사업현황,4,4,0,0,1,1
+test_jpeg,aux_jpeg,9,S19_5,소상공인시장진흥공단,홈택스 자료발급번호,5,5,0,0,1,1
+test_jpeg,aux_jpeg,9,S19_6,소상공인시장진흥공단,기업신용정보 동의서,6,7,1,1,1,0
+test_jpeg,aux_jpeg,9,S19_8,소상공인시장진흥공단,개인신용정보 동의서,8,9,0,0,1,0
+test_jpeg,aux_jpeg,9,S19_10,소상공인시장진흥공단,윤리준수 약속,10,10,0,0,1,1
+test_jpeg,aux_jpeg,9,S19_11,소상공인시장진흥공단,시설투자계획서,11,11,1,1,1,1
+test_jpeg,aux_jpeg,10,S63_1,상지대학교 창업보육센터,개인신용정보 동의서,1,2,1,1,1,0
+test_jpeg,aux_jpeg,10,S103_1,열매나눔재단,개인 및 기업 정보 동의서,3,4,1,1,1,0
+test_jpeg,aux_jpeg,10,S104_1,한국농수산식품유통공사,정보 제공 조회 동의서,5,5,0,0,0,1
+test_jpeg,aux_jpeg,10,S106_1,장애인기업종합지원센터,센터 제출용 동의서,6,6,0,0,0,1
+test_jpeg,aux_jpeg,10,S106_2,장애인기업종합지원센터,신용조회회사 제출용 동의서,7,7,0,0,0,1
