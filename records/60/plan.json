@@ -1,0 +1,772 @@
+{
+  "docs": {
+    "D1_1": {
+      "source": "D1",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "여신 필수 동의",
+      "issuer": "SBI저축은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d3f07a375f5fee008cb1d5ce9b1bf40002fb5d4a7a855e90b10e1c678cbe972c",
+        "b9b28e196b2c0ff5219bf10724f7af689e6b81d0481602b75efcc8a592c037c7",
+        "4a34045232448754bdef04a996b3af3b1d2db4ab678aff2e998282b3a7facefd"
+      ],
+      "max_prior": 0.429117
+    },
+    "D2_1": {
+      "source": "D2",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "수집·이용·제공·조회 동의",
+      "issuer": "SBI저축은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "41f1f9251d3db4e05934c7b339a53976ad989ec4b8856c8f25cef691dacc34c4",
+        "0045d80446200fce3aa516e20f4f6e64355be32aabf083cc5a4357d6cc75df5a",
+        "e67464148eeb1d5089ea5111628324c393e60c47bdf15fbd5dbfa392ce7842fe",
+        "c7d6624302d90d43d149ec91243e5740a104f453b33d6ae606d25a3662af7bc1"
+      ],
+      "max_prior": 0.519183
+    },
+    "I9_1": {
+      "source": "I9",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "신용보증 신청 및 조사",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "17e742e70e4f7b69b7524383ccfd1ee041f6fceab174d7e953f2a47f822983a5",
+        "673e3bd93e10b57855cfc41fe785ecfb6e448049bb40e8af76a2b1bcbdae8fa0"
+      ],
+      "max_prior": 0.42181
+    },
+    "J4_1": {
+      "source": "J4",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "개인정보 필수 동의",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b81b800e25ec43159b4e97893342dd9be076690573edb73a2d07ecc85796a14a",
+        "337b63ca7e94b2d693ed1aef1d1c6532808fa108500405e4d64e92553f7dc1cf",
+        "17f0970b8b16cc8c328116c997b0539f03cb6fb07f2dc1d147252047df30d86f"
+      ],
+      "max_prior": 0.431713
+    },
+    "J4_5": {
+      "source": "J4",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "개인정보 선택 동의",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "90ae2c2e5955da42428dfe5d01ad1fd0f01fbcf7efe50ebda7f750e36125003a",
+        "aaa78b84640a3b7abf560f1aa11ff08b10c63d484d84a1027cc49daa44b5fe1e"
+      ],
+      "max_prior": 0.46289
+    },
+    "J4_7": {
+      "source": "J4",
+      "first": 7,
+      "last": 11,
+      "pages": 5,
+      "title": "기업정보 동의",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "e1e828106c12ccbec0af52d4ebfa2f1899156ee3b7df00d37a9700f66634dfed",
+        "5d448624e66b024f9194080504023ee4ec567c4517336213d47ef01306ce3012",
+        "8822e4b58b7d142fd0d580df035a21e39ef9cd1a6b25447dee089c9e0b809037",
+        "fc8d09badda8d2956112f517b65474968fe8c9439fb4f238eb1c6c88f5405a88",
+        "55a76321e8c55473e7e50a732e521b4908c49b4f504ae436cab5519612e87aa7"
+      ],
+      "max_prior": 0.825465
+    },
+    "J4_13": {
+      "source": "J4",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "보증상품 안내 동의",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "74cdaa4cc6a3b0f07f65c5b935372517a86a962f308b69bfbd2fc3fee5233702"
+      ],
+      "max_prior": 0.642513
+    },
+    "J4_14": {
+      "source": "J4",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "본인정보 제공 요구",
+      "issuer": "강원신용보증재단",
+      "track": "guarantee",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "fa182a54150abf57aacc669834379f17601e7e5549e045eff25e9fb58e2edfec"
+      ],
+      "max_prior": 0.42174
+    },
+    "F1_1": {
+      "source": "F1",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "캐롯 배포 보험금 청구·동의",
+      "issuer": "보험 청구 2종",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "d293fd3ff1f989ab0cc080bf352b5897a27ea5399f7e4bc590ade4f8f8c349bc",
+        "87e33bfff703c70bf187a3e0ef089d8b291942dac2b757130d0c9b333cbe5b13",
+        "c4737bb26313d739336fe5298b027888350c88f0cdd284e4d8f1e39f1d86f9a1"
+      ],
+      "max_prior": 0.368762
+    },
+    "F25_1": {
+      "source": "F25",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "신한라이프 보험금 청구·동의",
+      "issuer": "보험 청구 2종",
+      "track": "insurance",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "22c4d1fcf811655d859fd3161ebc20f6660fd42934098f34eb5187bc965b1158",
+        "3c0936fd783914a6419db743692c7becbbc85bcad5c881546417adc7a904c4ba",
+        "42b9d05852c19d5f64f1713840e1ab535728e44faab8fb3d526b9b25eb4628cb"
+      ],
+      "max_prior": 0.468871
+    },
+    "N27_1": {
+      "source": "N27",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "대출형 참여 신청",
+      "issuer": "비플러스 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "02186794da9724e2d0eb24348c2974c648a6aa67e4c5a718f668f6dc3529aef1"
+      ],
+      "max_prior": 0.39589
+    },
+    "N27_2": {
+      "source": "N27",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "수집 이용 동의",
+      "issuer": "비플러스 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "297ef8895f71f9d719d44c1f20f51649b9c215effd25eb36e95d63431030f20c"
+      ],
+      "max_prior": 0.374682
+    },
+    "N27_3": {
+      "source": "N27",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "조회 동의",
+      "issuer": "비플러스 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "473385c95ae76a6c1ff2e3e8f8c298a70f6ac30007d6591e5d51fda37f632057"
+      ],
+      "max_prior": 0.360192
+    },
+    "N27_4": {
+      "source": "N27",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "제공 동의",
+      "issuer": "비플러스 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "deb989b5782ed3cde7defd0d72f49c1135c63c96deb802502fc0b062294f6baa",
+        "ec2f002417a414bbfd68e70cc3cb3028f1c81d8b81044c2ffdd32f1b6dcd0da8"
+      ],
+      "max_prior": 0.402286
+    },
+    "N31_21": {
+      "source": "N31",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "증권형 신청",
+      "issuer": "오마이컴퍼니 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "00d0a60336de2d5ea8e1b596ac2865bdbd46a10f72048f1ec1cee7336cb387a7"
+      ],
+      "max_prior": 0.404553
+    },
+    "N31_22": {
+      "source": "N31",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "수집 이용 동의",
+      "issuer": "오마이컴퍼니 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "7168c33f63b20237708e0e2b06019a1efaaf933ea12f87f7705f085927550980"
+      ],
+      "max_prior": 0.436438
+    },
+    "N31_23": {
+      "source": "N31",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "조회 동의",
+      "issuer": "오마이컴퍼니 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "f273638ac7f9902e17f04dd3ab6abde5612d28229b5091c0a279949316de767d"
+      ],
+      "max_prior": 0.56213
+    },
+    "N31_24": {
+      "source": "N31",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "제한사유 확인",
+      "issuer": "오마이컴퍼니 제출 서류",
+      "track": "platform",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "7fe2c6c781f52c92988808a9c9ce70fa24ab7b2ac47077fef76b8b5f4fefde04"
+      ],
+      "max_prior": 0.49048
+    },
+    "L12_7": {
+      "source": "L12",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "IP 담보대출 연계 평가 신청",
+      "issuer": "한국발명진흥회",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "5456e1c785d375fe70a57f3e3be731d9f3ec275294d80ac5adf98314c0bff5ba"
+      ],
+      "max_prior": 0.456854
+    },
+    "L12_8": {
+      "source": "L12",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "정보 동의",
+      "issuer": "한국발명진흥회",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "8699ab24c86894bc5f0163cd40d672412f0568945f3d3cfb72303f692ac7a17a",
+        "bd98815d6b652e1b4bc82b969052fc34bab11900e38d7aa7944788c96022caaa"
+      ],
+      "max_prior": 0.489806
+    },
+    "L12_10": {
+      "source": "L12",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "위임장",
+      "issuer": "한국발명진흥회",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "3696019ddb684d3c448a177718947861765d8caf7cf31519744c8604664a94e2"
+      ],
+      "max_prior": 0.367607
+    },
+    "L12_11": {
+      "source": "L12",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "보조금 신청",
+      "issuer": "한국발명진흥회",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "97e99f958ff373982a62b77e9753a83e14799138520f46d5725ddfb224d56b72"
+      ],
+      "max_prior": 0.634099
+    },
+    "N35_22": {
+      "source": "N35",
+      "first": 22,
+      "last": 24,
+      "pages": 3,
+      "title": "기업정보 동의",
+      "issuer": "중소벤처기업진흥공단",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6493a5c5278337b700a078c0e0f2f3f12400471a738ceefb015a88f1551e4bb8",
+        "7b319e44a01e6eb05363bbc11e0c108d300a548c3e6a7bd331559867178d8cec",
+        "e48ad9b7f34fc32273b353146c22ec867e46966b15972628d979fe6db0f1e677"
+      ],
+      "max_prior": 0.486145
+    },
+    "N35_25": {
+      "source": "N35",
+      "first": 25,
+      "last": 27,
+      "pages": 3,
+      "title": "개인정보 동의",
+      "issuer": "중소벤처기업진흥공단",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "239e4a866d51f59f8b408ecb6767eca304cb11637c3c3a06746f04e6d92d6d27",
+        "0e2b0aa8bce7f0081839fb38bcd6f3169bc6d8e79e220a8cdedf51e02a9d62fb",
+        "ea90c61ede47b805e0abfd4548d85222b58d4d9e9eea901cea16032730f9ee4b"
+      ],
+      "max_prior": 0.678765
+    },
+    "N35_28": {
+      "source": "N35",
+      "first": 28,
+      "last": 28,
+      "pages": 1,
+      "title": "정보 활용 동의",
+      "issuer": "중소벤처기업진흥공단",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "580b9b91cade783535b55d87d78fbb8336351900891796649e0050d32524bee6"
+      ],
+      "max_prior": 0.47134
+    },
+    "N35_29": {
+      "source": "N35",
+      "first": 29,
+      "last": 30,
+      "pages": 2,
+      "title": "청렴서약",
+      "issuer": "중소벤처기업진흥공단",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c1d205c1310f06ec68b35ba988c14f0000e451eca90814a869b08bbea7ea4c4f",
+        "970878aa09027b1fc8b80d6c14a8a776cde3742b2a00e012203288c2e9c131e1"
+      ],
+      "max_prior": 0.344196
+    },
+    "L30_3": {
+      "source": "L30",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "특례보증 신청",
+      "issuer": "부천시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c2590f9f75c853e90a4ad997165b35a39c9c6b2d2dfbfbcebd653babdcff6cff"
+      ],
+      "max_prior": 0.432014
+    },
+    "L30_4": {
+      "source": "L30",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "육성자금 지원 신청",
+      "issuer": "부천시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "f6bf5d525f612b8856db22e911674bed5c6f8db85b5a7d5cd354a08ac06c6784"
+      ],
+      "max_prior": 0.395109
+    },
+    "L30_5": {
+      "source": "L30",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "부천시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "63b20a656887a7b5b9a2c4c99a4d5d4bec68436db00330582ceff88cf70360e8"
+      ],
+      "max_prior": 0.399616
+    },
+    "L30_6": {
+      "source": "L30",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "사후관리 등 동의",
+      "issuer": "부천시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "9df06d246b813705bf6f562687977e045364c2af15946814f8e31e7b832e1f19"
+      ],
+      "max_prior": 0.431325
+    },
+    "L35_15": {
+      "source": "L35",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "이차보전 신청",
+      "issuer": "원주시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "21b15b862d3e5482ebd8d0e651b526b3a0dc0044a7eda5bce3199ff3c3fccfb2"
+      ],
+      "max_prior": 0.436531
+    },
+    "L35_16": {
+      "source": "L35",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "사업계획",
+      "issuer": "원주시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "fd11a3e41091a9e2d1e87e8098938a2d7761775864ef8d33311c607abbabcbcc"
+      ],
+      "max_prior": 0.302595
+    },
+    "L35_17": {
+      "source": "L35",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "원주시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "bedda8579c816b8b622a92db822c1ee2b86fc727a7079078a9556f8d2e6d1988"
+      ],
+      "max_prior": 0.444015
+    },
+    "L35_18": {
+      "source": "L35",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "변경 신청",
+      "issuer": "원주시",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d968f7d4627a9da8aa2a7cd287b9cdb8eed4e2b87060fa06525663f1bc0ecbae"
+      ],
+      "max_prior": 0.453781
+    },
+    "M17_8": {
+      "source": "M17",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "신혼부부 이자 신청",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a38c02ca4cbbdb72572fa21d8bedbd8e06a1a7bd87fe25ce316a7aabfcef31db"
+      ],
+      "max_prior": 0.387039
+    },
+    "M17_9": {
+      "source": "M17",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "신혼부부 서약",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6d5b0a6df0bacac64c2ceee8aae1210df2a9c67bf5b3d6e77a5ebaf5ffbb1be9"
+      ],
+      "max_prior": 0.395319
+    },
+    "M17_10": {
+      "source": "M17",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "다자녀 이자 신청",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "75d2f2a91b7bc09fc29550218e0f48c8e5503e6514965d71ef1823b347e461b6"
+      ],
+      "max_prior": 0.792296
+    },
+    "M17_11": {
+      "source": "M17",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "다자녀 서약",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a4ec4e0f36cf2e8274006c4b16d47ffb6261d73e29880feeb7ff523472c364d7"
+      ],
+      "max_prior": 0.580757
+    },
+    "M17_12": {
+      "source": "M17",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "8f053b74fc8e0f939372fb3b14d22f7b52735f50f4003500357f57fd672c70e8"
+      ],
+      "max_prior": 0.463071
+    },
+    "M17_13": {
+      "source": "M17",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "행정정보 동의",
+      "issuer": "음성군",
+      "track": "support",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "662b4912a049b9945e97249615c7b7b02666d9eea5bd83a7af0b203219664a9f"
+      ],
+      "max_prior": 0.402978
+    }
+  },
+  "packets": [
+    [
+      "D1_1",
+      "D2_1"
+    ],
+    [
+      "I9_1",
+      "J4_1",
+      "J4_5",
+      "J4_7",
+      "J4_13",
+      "J4_14"
+    ],
+    [
+      "F1_1",
+      "F25_1"
+    ],
+    [
+      "N27_1",
+      "N27_2",
+      "N27_3",
+      "N27_4"
+    ],
+    [
+      "N31_21",
+      "N31_22",
+      "N31_23",
+      "N31_24"
+    ],
+    [
+      "L12_7",
+      "L12_8",
+      "L12_10",
+      "L12_11"
+    ],
+    [
+      "N35_22",
+      "N35_25",
+      "N35_28",
+      "N35_29"
+    ],
+    [
+      "L30_3",
+      "L30_4",
+      "L30_5",
+      "L30_6"
+    ],
+    [
+      "L35_15",
+      "L35_16",
+      "L35_17",
+      "L35_18"
+    ],
+    [
+      "M17_8",
+      "M17_9",
+      "M17_10",
+      "M17_11",
+      "M17_12",
+      "M17_13"
+    ]
+  ],
+  "sources": {
+    "D1": {
+      "url": "https://www.babilloan.com/pdfDownload?stpulSeq=535",
+      "sha256": "3846fb97a03297a5d90507b7aedfba9d8c1285841dd3ebc70a551e0b3719e28e"
+    },
+    "D2": {
+      "url": "https://www.babilloan.com/pdfDownload?stpulSeq=699",
+      "sha256": "b11bc59d5bc7e62f3a3d97fe4e12ee9cc2d8ec197050a11ba87ace570b630f5b"
+    },
+    "I9": {
+      "url": "https://www.gwsinbo.or.kr/board/board_download.php?id=4154&view_id=14&board_name=data",
+      "sha256": "5340b214a90be214019bfd0faf92538a715d963d31a7f031287bdddcc3ee9f1b"
+    },
+    "J4": {
+      "url": "https://www.gwsinbo.or.kr/board/board_download.php?id=3888&view_id=35&board_name=data",
+      "sha256": "ed3f199c43cd97c2c185397f50855424144c4681e959f0d183585c9a6184237b"
+    },
+    "F1": {
+      "url": "https://www.carrotins.com/cdn/dis/doc/pdf/form/0_%ED%95%9C%ED%99%94%EC%86%90%EB%B3%B4%EC%88%98%EC%A0%95_%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "5c9ec36eec8a7966b7b3e444b4710aa6af63a4e705099649c1281714eb4b46d2"
+    },
+    "F25": {
+      "url": "https://www.shinhanlife.co.kr/bizxpress/cdh/cdhf/ps/fd/__etc/%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C%5B%ED%95%84%EC%88%98%5D_%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EB%A5%BC_%EC%9C%84%ED%95%9C_%EC%83%81%EC%84%B8_%EB%8F%99%EC%9D%98%EC%84%9C_202312.pdf",
+      "sha256": "5987aa25b2c1536f6cf330bcb2b5856cf11c0953b0211040becb9c8601d348f5"
+    },
+    "N27": {
+      "url": "https://grant-documents.thevc.kr/227755_%5B%EB%B6%99%EC%9E%842%5D+%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D(%EB%8C%80%EC%B6%9C%ED%98%95).pdf",
+      "sha256": "d4e74f51d874c9c55c3cedb2c2549246b3eb410d80e62f68dcd820e8ec888f7d"
+    },
+    "N31": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/11/741b3d8e-560d-424c-ac1d-b7ba39f39b91-2026.pdf",
+      "sha256": "00bb52c31635e9d710690f8d7bf5f81e604b53c20ff01befb8235955ec736440"
+    },
+    "L12": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/4555598e-bcea-4d29-83c8-aa50cd717483-2026-_IP-_-_-_-_-260226.pdf",
+      "sha256": "13e5c6b6e39626257a0fecb2c95b6a721a3c565592aeb7495f13159dd7d8735f"
+    },
+    "N35": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/08/a7c33f0f-56cc-4f46-8096-684ef872d561-2026-_-_CBAM-_-_-_-_3-_-1.pdf",
+      "sha256": "8c8eb81416014a0a7a7f1812ed006fb0b0f6d454ee64a62ff2fc018c606fe59e"
+    },
+    "L30": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/57fa59ff-a315-418e-bf2d-ac6cc91494cc-2026.pdf",
+      "sha256": "fe81969e836b9566f9c1681181691f4a51908be77fdcb4257e26e7e532e3c53f"
+    },
+    "L35": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/3579db63-e749-42e1-90c9-b8e7f45d1e1c-2026-260327.pdf",
+      "sha256": "d3941acd1bf22693e6f627132bf1dc7e8761d5232bea6c2063f84cf7cff49671"
+    },
+    "M17": {
+      "url": "https://www.eumseong.go.kr/www/downloadBbsFile.do?atchmnflNo=152033",
+      "sha256": "f74d0f2fa32476e70e728392d16b8dde515853a03a042a6cef26d589b0ce7a1c"
+    }
+  },
+  "issuers": [
+    "SBI저축은행",
+    "강원신용보증재단",
+    "보험 청구 2종",
+    "비플러스 제출 서류",
+    "오마이컴퍼니 제출 서류",
+    "한국발명진흥회",
+    "중소벤처기업진흥공단",
+    "부천시",
+    "원주시",
+    "음성군"
+  ],
+  "tracks": [
+    "bank",
+    "guarantee",
+    "insurance",
+    "platform",
+    "platform",
+    "support",
+    "support",
+    "support",
+    "support",
+    "support"
+  ]
+}

@@ -34,6 +34,7 @@ def screen(history, cache):
                 raise ValueError(k)
             history = np.vstack([history, x])
     print("checked", len(history))
+    return history
 
 
 if __name__ == "__main__":
