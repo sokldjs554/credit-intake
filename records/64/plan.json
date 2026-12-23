@@ -1,0 +1,825 @@
+{
+  "docs": {
+    "F00_2": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 2,
+      "last": 5,
+      "pages": 4,
+      "title": "중소기업육성자금 융자신청서 및 첨부 기업체현황",
+      "kind": "other",
+      "pixels": [
+        "a1988bb3698a4394628bf6d8daf0c00cfc070de173fc6e828acb2a0762f45d14",
+        "12ae0088027f8d60aee1bb74e1c3f254b65575166101d4334bba5a876c4a2770",
+        "bb97be937ce639b066a12989c5fdac31faa111c349ff7fee66eaceeaa49d9937",
+        "430a1fc19cfadc2eee89553a0b3351531f97252a76fbe12a20031c355311825c"
+      ],
+      "max_prior": 0.39997
+    },
+    "F00_6": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "이자 반환 각서",
+      "kind": "other",
+      "pixels": [
+        "d2522fde284591546f0f6fa7c8581ad3db1db654fe83eff1f0fe0a1ffa92ee70"
+      ],
+      "max_prior": 0.393144
+    },
+    "F00_7": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "자금 사용계획서",
+      "kind": "other",
+      "pixels": [
+        "357a514a6fe95e7e46edbcfabf5931a53cf29601f6a999d9b36f0ab056c55379"
+      ],
+      "max_prior": 0.36419
+    },
+    "F00_8": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "사용완료보고서",
+      "kind": "other",
+      "pixels": [
+        "51ae0ba6163067faa5e6b8b515dcbdd805c35a0fb05b997953d394ead02cf358"
+      ],
+      "max_prior": 0.454372
+    },
+    "F00_9": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "d71fad0e821daf4c744ec7adcb5e2a3ec0a52b797103808a84b311e1c20938f5"
+      ],
+      "max_prior": 0.404747
+    },
+    "F00_10": {
+      "issuer": "군포시",
+      "source": "F00",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "행정정보 공동이용 동의서",
+      "kind": "other",
+      "pixels": [
+        "8aab29a0bb6003c57e20a21ffb76fc3c278d755bdc9470015a96ca1ead56796a"
+      ],
+      "max_prior": 0.40745
+    },
+    "F10_1": {
+      "issuer": "대구광역시",
+      "source": "F10",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "융자추천신청서와 준수사항",
+      "kind": "other",
+      "pixels": [
+        "bbd32e1caa10341ec7181dcba2f6b700605a6acb11d76580afe2e569b7128dda",
+        "1eb468f40fdf178ac256d61976b9c5acf852821948a9655e2d9a51605625ba20"
+      ],
+      "max_prior": 0.361402
+    },
+    "F10_3": {
+      "issuer": "대구광역시",
+      "source": "F10",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "개인정보 및 기업정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "891fe2dc2827ec2604c87ea9d47ffeaad4f9638cd6eff67857e1f2c33d1c6012"
+      ],
+      "max_prior": 0.364784
+    },
+    "F10_4": {
+      "issuer": "대구광역시",
+      "source": "F10",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "통합관리 정보활용 동의서",
+      "kind": "other",
+      "pixels": [
+        "38cac99f6fee8e6d6198ed79d598397be04f557089aa1b972647f8f2928efa7d"
+      ],
+      "max_prior": 0.396435
+    },
+    "F24_1": {
+      "issuer": "한국사회투자",
+      "source": "F24",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "융자 신청서",
+      "kind": "other",
+      "pixels": [
+        "0255179e38a9841c803bd33e46faf6dd1c83d61dcf69e582ac56fd301b89f552"
+      ],
+      "max_prior": 0.436633
+    },
+    "F24_2": {
+      "issuer": "한국사회투자",
+      "source": "F24",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "융자조건 확인서",
+      "kind": "other",
+      "pixels": [
+        "a2b4d5252547dc3edad9bf38051ee5dabdb9432d0bac19a0b49e549faf89749e"
+      ],
+      "max_prior": 0.495924
+    },
+    "F24_3": {
+      "issuer": "한국사회투자",
+      "source": "F24",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "주주동의서",
+      "kind": "other",
+      "pixels": [
+        "b2a48389276cf772350ee83287382c232c1b4d79ec7399a1d8cef243dd33ca8a"
+      ],
+      "max_prior": 0.488231
+    },
+    "F24_4": {
+      "issuer": "한국사회투자",
+      "source": "F24",
+      "first": 4,
+      "last": 15,
+      "pages": 12,
+      "title": "기업정보와 사업계획",
+      "kind": "other",
+      "pixels": [
+        "c2ecc7634786ab7fef3c87857a631c6779a6012c950d0134b1f613a1a8ad5c3b",
+        "79cd37b6decf1fd127f133cf1f9dc02e93c7bf751641512313409c7c6fa30f60",
+        "b3f4ddafec11db521ad7819ae6fd01676c04c0a60a1b276c0367e5f7dd1c7349",
+        "f13745b9e64f315e8247b9cb31891dc4c6178be6069a2a06de0eccd7ef90a7f2",
+        "0937640558306f905b2037219c063851f875123732e5249bc58b78419668217a",
+        "32e17528f69a9eee6fd65c53944d6d5e31c129c7c2808ea993f177952b845d1e",
+        "e12f188adf6a4d0526345f6ae5b82381c6c0eb2107770d7a057a405ffa7cc12e",
+        "9ffcb95ffd3c2f0ef231df1742450798d9a97505288b21335f3c51adfe849411",
+        "6410d4a9ad746d00fd911e9bb2090ef6812387f911446f6e30aeb2b2eb873677",
+        "c54e3de7afcc59de7d38041452f8adb6589115005a832c7267a66403f5dd3cc2",
+        "29efef9a25dbe5fe0a542e78d1fab4f247667e40d8efff325507867e073797a3",
+        "44aec970cf58c285791639fe4ed6162b6368c678c13050d81b32e45493ef885f"
+      ],
+      "max_prior": 0.643014
+    },
+    "F24_16": {
+      "issuer": "한국사회투자",
+      "source": "F24",
+      "first": 16,
+      "last": 18,
+      "pages": 3,
+      "title": "개인 및 기업신용정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "202a7161ee48babc84f90bd22389d7afb6f66a0b6d1a456367a13fb7bf0bb1bb",
+        "da487c7e0c88bee8adc93707fe529d4b1c28334e8a5f9aac9dfda726a020b999",
+        "2e5c0405df95841dbc2cff39b708920b476b553845ecb925f9082af3d98f59bf"
+      ],
+      "max_prior": 0.470077
+    },
+    "F38_15": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 15,
+      "last": 16,
+      "pages": 2,
+      "title": "중소기업운전자금 융자신청서 앞뒷면",
+      "kind": "other",
+      "pixels": [
+        "0ef4400dd8eafa55e750fab3880aaf5642f679a32f795cae3bdf87bdd69b2283",
+        "c1398266f71e5f3050298584344d027ae5a6e82a107d5678ff46f655e34a11fe"
+      ],
+      "max_prior": 0.528494
+    },
+    "F38_17": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "5ad8e0345a371dc300cf9d221be8a3a432f56235242f10d0b10338014c0dcb57"
+      ],
+      "max_prior": 0.470795
+    },
+    "F38_18": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "기업정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "09268b7ac2c2568e96f69f0d0a0ae81a6d53c7b9989fcbabdacd4b0f46838020"
+      ],
+      "max_prior": 0.386864
+    },
+    "F38_19": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "개인정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "35631beb94c9d5e6b3359454877976d62e74faa67573ee633897c439b163bb0c"
+      ],
+      "max_prior": 0.416012
+    },
+    "F38_20": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "대출상담확인서",
+      "kind": "other",
+      "pixels": [
+        "b38e6166ce86ef93d6bbb48d302d2a0bfa2734867c5420c457bc9c9700b49585"
+      ],
+      "max_prior": 0.263346
+    },
+    "F38_21": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "추천서 6호",
+      "kind": "other",
+      "pixels": [
+        "09f6949e6eb994f3c4e3b11d516a8d02107bf9109d5e6e9428730a2c304568c3"
+      ],
+      "max_prior": 0.387167
+    },
+    "F38_22": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "추천서 7호",
+      "kind": "other",
+      "pixels": [
+        "0dcbf2cbca092ec67ab7475cbc94d52e9e2adcc5e27a365cff5aae3115ee12c7"
+      ],
+      "max_prior": 0.572999
+    },
+    "F38_23": {
+      "issuer": "성주군",
+      "source": "F38",
+      "first": 23,
+      "last": 24,
+      "pages": 2,
+      "title": "재해확인증 및 사진",
+      "kind": "other",
+      "pixels": [
+        "555dae9bc6c330cbafd79b7106b47b7a1ab13d988095ded09435ff9bd85405b5",
+        "66cf1e9e732017147a3784e5bd773553c06a9e7f0c02acd9a13c50f2b8067947"
+      ],
+      "max_prior": 0.46213
+    },
+    "F50_3": {
+      "issuer": "영광군",
+      "source": "F50",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "이자 지원 신청",
+      "kind": "other",
+      "pixels": [
+        "a24b0223c88248e0add499885dfa0188b45f046786ef40b600ef3a1a7752e4c1"
+      ],
+      "max_prior": 0.41554
+    },
+    "F50_4": {
+      "issuer": "영광군",
+      "source": "F50",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "807203e5e3b2d30d500a4e66cc9579865b46eec36b8e63b2519129a8035e26df"
+      ],
+      "max_prior": 0.518138
+    },
+    "F50_5": {
+      "issuer": "영광군",
+      "source": "F50",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "개인신용정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "62a8a7db3dc9bf38b842ff8e59a2a52931d233548b6159d6a8ea91eeaf6a7c8f"
+      ],
+      "max_prior": 0.432783
+    },
+    "F50_6": {
+      "issuer": "영광군",
+      "source": "F50",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인 및 기업신용정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "b4572ee7934d51305dbbab872e7daba8adc136338bea6bf0d3ee296b70890e1b"
+      ],
+      "max_prior": 0.380651
+    },
+    "F52_9": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "참가자 정보 동의",
+      "kind": "other",
+      "pixels": [
+        "a125e5e55304ea2e7c6f531919d7e1ec85d6e106ea347b6a666a1bda62d5a574"
+      ],
+      "max_prior": 0.444771
+    },
+    "F52_10": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "청년창업계획서",
+      "kind": "other",
+      "pixels": [
+        "1b2537f8cfd2f0f98cb4ab372e4d067b54032e615c3f42d1679606602ed55d9d",
+        "a0abaaf1899ca8edcc4e58b1b2b7542c94bcc1683da1c6a1aabc14a606f9c13c"
+      ],
+      "max_prior": 0.400523
+    },
+    "F52_12": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "이자비 신청서",
+      "kind": "other",
+      "pixels": [
+        "45737ce9d96a769e73daaf4484afc513fd05ecf6dc134dfa4fcc8bd015f9869d"
+      ],
+      "max_prior": 0.376554
+    },
+    "F52_14": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "경쟁오디션 신청서",
+      "kind": "other",
+      "pixels": [
+        "8c88e480a0718c03d220a5a86a8bf5dd1d3f20c6fa85451b6c31d70fd923b4e0"
+      ],
+      "max_prior": 0.529164
+    },
+    "F52_15": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "사업화 신청서",
+      "kind": "other",
+      "pixels": [
+        "c0cb6022e2bb18a409e67d2e55a45a2194c1409cc032536e740d3769f846a1a6"
+      ],
+      "max_prior": 0.384913
+    },
+    "F52_16": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "지급요청서",
+      "kind": "other",
+      "pixels": [
+        "89846709c3c5272836d998253cb3ba78a1e2d24f155cfda0c2840b8f4dd372c8"
+      ],
+      "max_prior": 0.450786
+    },
+    "F52_17": {
+      "issuer": "경기도시장상권진흥원",
+      "source": "F52",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "완료확인서",
+      "kind": "other",
+      "pixels": [
+        "a7bb8d0559db32e1e6a61607e40b14fe3d22033a91ce5265245d262c86b3bf5d"
+      ],
+      "max_prior": 0.501453
+    },
+    "F59_6": {
+      "issuer": "이천시",
+      "source": "F59",
+      "first": 6,
+      "last": 7,
+      "pages": 2,
+      "title": "기숙사 임차비 지원신청서 및 명단",
+      "kind": "other",
+      "pixels": [
+        "aa22c3705577f1aa9b80c2c16b2ab1b32002a69afc9b14f8285e808e003efc15",
+        "9a1cd9a4351c798d18eaf0c82a663baee202bc1ca37f2d5f9ee309702501b71f"
+      ],
+      "max_prior": 0.456894
+    },
+    "F59_8": {
+      "issuer": "이천시",
+      "source": "F59",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "중복지원 동의",
+      "kind": "other",
+      "pixels": [
+        "f0c38cf8d948ce6176c884bbe94ef780a33e72ba660633e75c4f8d02afb988c1"
+      ],
+      "max_prior": 0.500368
+    },
+    "F59_9": {
+      "issuer": "이천시",
+      "source": "F59",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보 동의",
+      "kind": "other",
+      "pixels": [
+        "c38cb08bc98abdbf2f5a22d794f7c05ea980a1337107a9e97f92b3f15e164c30"
+      ],
+      "max_prior": 0.43806
+    },
+    "F59_10": {
+      "issuer": "이천시",
+      "source": "F59",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "공실 변경신고서",
+      "kind": "other",
+      "pixels": [
+        "e82a17d8452a2cbe112e06d15729139cae1fdd6b1f331db3f486212d0be35502"
+      ],
+      "max_prior": 0.528753
+    },
+    "G07_6": {
+      "issuer": "정읍시",
+      "source": "G07",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "특례보증 지원신청",
+      "kind": "other",
+      "pixels": [
+        "cff93e89c7f6bb20876ab91fc1607f414bc6645bcee80b536e30b925e1ca2cdb"
+      ],
+      "max_prior": 0.367109
+    },
+    "G07_7": {
+      "issuer": "정읍시",
+      "source": "G07",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "b532fa7761ee39bd4d103ca38205cfcc0ccde039a8a324417c188faaa7c12968"
+      ],
+      "max_prior": 0.346817
+    },
+    "G07_8": {
+      "issuer": "정읍시",
+      "source": "G07",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "기업정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "4f386047654dab485c8a17c8c5c45850473c848f787e6024aa32294888852266"
+      ],
+      "max_prior": 0.470316
+    },
+    "G14_2": {
+      "issuer": "광주사회적경제지원센터",
+      "source": "G14",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "ESG 지원신청서",
+      "kind": "other",
+      "pixels": [
+        "f1cc863bfe3f1c64daa16c71508c79f447b92b3b6dd7af42801387ba8e1cc79f"
+      ],
+      "max_prior": 0.439129
+    },
+    "G14_3": {
+      "issuer": "광주사회적경제지원센터",
+      "source": "G14",
+      "first": 3,
+      "last": 5,
+      "pages": 3,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "36de84df6dba0fabb8616e1da225536d6a2aca0ea6b58600645b91b65d7c4cdd",
+        "eb474980d83c0b9ef5e5a1767ffa3b12815a555ad6843ea6512dc1017c96ac17",
+        "b5aa4a86f51334d968417f29097ef62f53add979763c472af8d1faded85c780f"
+      ],
+      "max_prior": 0.467911
+    },
+    "G14_6": {
+      "issuer": "광주사회적경제지원센터",
+      "source": "G14",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "확약서",
+      "kind": "other",
+      "pixels": [
+        "d2c9bb2d0484b1ff40f0d30230a24ceed720b9e75649dd134377b7945686caa6"
+      ],
+      "max_prior": 0.413016
+    },
+    "G14_7": {
+      "issuer": "광주사회적경제지원센터",
+      "source": "G14",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "청렴 서약서",
+      "kind": "other",
+      "pixels": [
+        "6e1ef7bddcd8e4726c60aaf2a73098b74e293113c62623451fd8f5ac1fee442b"
+      ],
+      "max_prior": 0.488025
+    },
+    "G14_8": {
+      "issuer": "광주사회적경제지원센터",
+      "source": "G14",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "616a17979eb9a6fdb4044b7d829a6227e262833b20691763eefcbfa7672f65a1"
+      ],
+      "max_prior": 0.495132
+    },
+    "G28_2": {
+      "issuer": "서울경제진흥원",
+      "source": "G28",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "IR 참가신청서",
+      "kind": "other",
+      "pixels": [
+        "6387ad46c9cde4a1fba6aa82b0a584634a6666294ea0a867aa4c74eced4a53e6",
+        "f5d57df921424b83ccbb104183b0150bd0dcfdd020d0cf5ecb3cfaabaa626dca"
+      ],
+      "max_prior": 0.519354
+    },
+    "G28_4": {
+      "issuer": "서울경제진흥원",
+      "source": "G28",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "7de93be7dac128876be0843fd78848470c08dc60c6a4c42fdd49522d9bedffce"
+      ],
+      "max_prior": 0.415005
+    },
+    "G28_5": {
+      "issuer": "서울경제진흥원",
+      "source": "G28",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "기업정보 동의서",
+      "kind": "other",
+      "pixels": [
+        "7fc7d4a15728fd34500be448abac942b5d6b319d588f02008f636aa022bbf8c2"
+      ],
+      "max_prior": 0.506758
+    },
+    "G28_6": {
+      "issuer": "서울경제진흥원",
+      "source": "G28",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "참여 제한 점검표",
+      "kind": "other",
+      "pixels": [
+        "9ab2d90ad815aa4b653cb2dec6ab780475b37c648d65e6502313496bf9b4a345"
+      ],
+      "max_prior": 0.560971
+    },
+    "G35_1": {
+      "issuer": "NH농협은행",
+      "source": "G35",
+      "first": 1,
+      "last": 15,
+      "pages": 15,
+      "title": "가계대출상품설명서 및 용어 부록",
+      "kind": "other",
+      "pixels": [
+        "158b2fa86aa120691720c4dbbc5264e2d97c0e88e3cfd1d00a7f8858a1e4df9e",
+        "706c074efba4589cab700bc2706e5cff0967a28f1c4bb3435a2dd46f5ada12ed",
+        "ce8390258076ed105be3dda05b34db211faf5b1dca55ec27d0c90f7e0c2e0342",
+        "d6f8d1d53fcd2994433bc7e6406bfb0a96de1573653dc8a281c990f75d74263a",
+        "932fe7bacddd3de742a14052387e189cc838c1a7eae3768e927e389d1277db05",
+        "0d8b8b4eb573cfcb96f999cee4c6df1ce4a697464e1665dcc2343b3c5bdc1878",
+        "579449457cb5ba929bb3f519165ea5ea713ac3cbf857f8c7f1cdf548aa76b408",
+        "de5bc94fbf5cf9abc3d12d6ac0200c1db308965cc40e0533ce4d205ac16bd1de",
+        "eac9d648c0bd72d19519917015f632f6117f7062b6847be3a9fe8fb75df6f4b1",
+        "6edf9430c0166dac07ab888521cb4b7ccd971cf80d8a847f5b11d39c2f532f57",
+        "555da2de4407794cb2198bb31414bb4061ca029536d42fe6ca784f23d71efac2",
+        "6bb6a820c076a9fbc115c892ea6b5efca9333558f3638d32bb3ae50dbaefbae4",
+        "c68590cdd19875ba0704599732b90aa947d6030caeaf8a2fa4b06c0047f66df2",
+        "437f464b77a449c0ba74876455f9965c47d235f421fc944fd3dc910f105cfcaa",
+        "052c2375a1ae82e5fbae2d6514f0bf770f3b633e220699933f78fab6beaa745a"
+      ],
+      "max_prior": 0.39151
+    }
+  },
+  "sources": {
+    "F00": {
+      "url": "https://grant-documents.thevc.kr/255400_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%EC%9C%A1%EC%84%B1%EC%9E%90%EA%B8%88+%EC%9C%B5%EC%9E%90+%EC%8B%A0%EC%B2%AD%EC%84%9C%EB%A5%98.pdf",
+      "sha256": "39829eddf09680a7645d2a224132482359c939547ba5bc140b6e7e89e9b02287"
+    },
+    "F10": {
+      "url": "https://grant-documents.thevc.kr/235369_(%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98)+%EC%8B%A0%EC%B2%AD%EC%84%9C+%EB%B0%8F+%EC%A0%95%EB%B3%B4%ED%99%9C%EC%9A%A9%EB%8F%99%EC%9D%98%EC%84%9C+%EC%84%9C%EC%8B%9D.pdf",
+      "sha256": "c4c38c28058771604733c3c76bb7c481a69a90c6ebe55658958135aa1aae8c4f"
+    },
+    "F24": {
+      "url": "https://grant-documents.thevc.kr/277949_%5B%EC%84%9C%EC%8B%9D1~5%5D+%EC%8B%A0%EC%B2%AD%EC%84%9C%2C+%ED%99%95%EC%9D%B8%EC%84%9C%2C+%EC%A3%BC%EC%A3%BC%EB%8F%99%EC%9D%98%EC%84%9C%2C+%EA%B8%B0%EC%97%85%EC%A0%95%EB%B3%B4%2C++_%EA%B0%9C%EC%9D%B8(%EC%8B%A0%EC%9A%A9)%EC%A0%95%EB%B3%B4+%EB%B0%8F+%EA%B8%B0%EC%97%85(%EC%8B%A0%EC%9A%A9)%EC%A0%95%EB%B3%B4%EC%9D%98+%EC%88%98%EC%A7%91%E2%80%A4+%EC%9D%B4%EC%9A%A9+%E2%80%A4+%EC%A0%9C%EA%B3%B5_%EC%A1%B0%ED%9A%8C+%EB%8F%99%EC%9D%98%EC%84%9C.pdf",
+      "sha256": "a5619433caa3fb299ba05cb64f4d52b8b30f1756f2f46b84c4f45952ea0ac2ed"
+    },
+    "F38": {
+      "url": "https://api.catchreal.ai/api/bizinfo/files/2026/11/ed1dd5df-ea02-48de-93d2-20639404ee25-2026.pdf",
+      "sha256": "692baac22608a3b8c87c8c255f3c33426b2dd6e2547aa8a51515a3df782eef46"
+    },
+    "F50": {
+      "url": "https://grant-documents.thevc.kr/239783__%EA%B3%B5%EA%B3%A0%EB%AC%B8(2024+%ED%95%98%EB%B0%98%EA%B8%B0+%EC%9D%B4%EC%9E%90+%EB%B0%8F+%EB%B3%B4%EC%A6%9D%EC%88%98%EC%88%98%EB%A3%8C+%EC%A7%80%EC%9B%90).pdf",
+      "sha256": "d398a883cfd3ff8fc9f8c210824f8f17f1908cde1f81a7dadb45752abf3ff492"
+    },
+    "F52": {
+      "url": "https://grant-documents.thevc.kr/281650_(GMR-2025-56%ED%98%B8)2025%EB%85%84_%EA%B2%BD%EA%B8%B0%EB%8F%84_%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8_%EC%B2%AD%EB%85%84_%EC%B0%BD%EC%97%85_%EC%9B%90%EC%8A%A4%ED%85%9D_%EC%82%AC%EC%97%85%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EB%B0%8F_%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D_%EB%93%B1(3%EC%B0%A8)_%EC%97%B0%EC%9E%A5.pdf",
+      "sha256": "90843e7ec667a3e7365b3030bccea9985336861080e8388113ccb3a0d4e772e0"
+    },
+    "F59": {
+      "url": "https://grant-documents.thevc.kr/201977_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%EA%B8%B0%EC%88%99%EC%82%AC+%EC%9E%84%EC%B0%A8%EB%B9%84+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "3a2a81e424a2c6c102442edc79072b82c837f86dd571c4eeeeb1c99a4ed446b0"
+    },
+    "G07": {
+      "url": "https://grant-documents.thevc.kr/278582_(8%EC%9B%94)%EA%B3%B5%EA%B3%A0%EB%AC%B8+(25%EB%85%84+%EC%9D%B8%EA%B5%AC%EA%B0%90%EC%86%8C%EC%A7%80%EC%97%AD+%EC%86%8C%EC%9E%AC+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%ED%8A%B9%EB%A1%80%EB%B3%B4%EC%A6%9D+%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90).pdf",
+      "sha256": "3286bb6daa3d2b7e05c0228a8543a86dce83a1c46eea90bac21a03345bbff567"
+    },
+    "G14": {
+      "url": "https://grant-documents.thevc.kr/279929_%EC%8B%A0%EC%B2%AD%EC%84%9C+%EC%84%9C%EC%8B%9D1~5%ED%98%B8%EC%9D%B8%EC%A6%9D.pdf",
+      "sha256": "1cec7a4254d3196efe7e2755cbf21f263594fb37d537b19e3919bda36eb96e29"
+    },
+    "G28": {
+      "url": "https://grant-documents.thevc.kr/267061_%5B%EC%B0%B8%EA%B0%80%EC%8B%A0%EC%B2%AD%EC%84%9C%5D+2025+IR%ED%94%BC%EC%B9%AD%EB%8D%B0%EC%9D%B4+%EC%B0%B8%EC%97%AC%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EC%8B%A0%EC%B2%AD%EC%84%9C+%EB%93%B1+%EC%96%91%EC%8B%9D+%EB%AA%A8%EC%9D%8C.pdf",
+      "sha256": "bc5c61fd4119572c5b2e24cab1888f3c30d86078c485802d52ac8f887f610b3e"
+    },
+    "G35": {
+      "url": "https://blog.kakaocdn.net/dn/bXw2sp/btr91Q8kCnW/RhmmePAl8WZsktcprkLM2K/tfile.PDF",
+      "sha256": "a765203018c575acf22a259271c4bdf948104e9bfbb2a29e2ef018a16f018ffa"
+    }
+  },
+  "packets": [
+    [
+      "F00_2",
+      "F00_6",
+      "F00_7",
+      "F00_8",
+      "F00_9",
+      "F00_10"
+    ],
+    [
+      "F10_1",
+      "F10_3",
+      "F10_4"
+    ],
+    [
+      "F24_1",
+      "F24_2",
+      "F24_3",
+      "F24_4",
+      "F24_16"
+    ],
+    [
+      "F38_15",
+      "F38_17",
+      "F38_18",
+      "F38_19",
+      "F38_20",
+      "F38_21",
+      "F38_22",
+      "F38_23"
+    ],
+    [
+      "F50_3",
+      "F50_4",
+      "F50_5",
+      "F50_6"
+    ],
+    [
+      "F52_9",
+      "F52_10",
+      "F52_12",
+      "F52_14",
+      "F52_15",
+      "F52_16",
+      "F52_17"
+    ],
+    [
+      "F59_6",
+      "F59_8",
+      "F59_9",
+      "F59_10"
+    ],
+    [
+      "G07_6",
+      "G07_7",
+      "G07_8"
+    ],
+    [
+      "G14_2",
+      "G14_3",
+      "G14_6",
+      "G14_7",
+      "G14_8"
+    ],
+    [
+      "G28_2",
+      "G28_4",
+      "G28_5",
+      "G28_6"
+    ],
+    [
+      "G35_1"
+    ]
+  ],
+  "issuers": [
+    "군포시",
+    "대구광역시",
+    "한국사회투자",
+    "성주군",
+    "영광군",
+    "경기도시장상권진흥원",
+    "이천시",
+    "정읍시",
+    "광주사회적경제지원센터",
+    "서울경제진흥원",
+    "NH농협은행"
+  ]
+}
