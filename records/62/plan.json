@@ -1,0 +1,667 @@
+{
+  "docs": {
+    "S2_1": {
+      "source": "S2",
+      "first": 1,
+      "last": 8,
+      "pages": 8,
+      "title": "근담보권 설정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "d29c0965076b441be305a91b97e9b0b5f3400396175f1bb03a1d667979f8f6c8",
+        "c6544c3bde37937e4292be55fa627c6ca23b844d6a6012cd0c3d3ec34cc79a64",
+        "1fa66df199e835ad08a0ea2215f0761b8c3df762f050882ba54acb20ec412e19",
+        "30814160acfd646715d9c9cbf5bd1c6d07689ef1aa176afc38bd751a664fa62e",
+        "b47beda7ce3ff44852ec15461a16f43cb1f5040bd14de6585c87b84f21d5413d",
+        "6263a0e03209d1f81b4da9fd8eca2260c85a44820aca966d7989787c24e0b933",
+        "8a9b0529ab1e0b077cda92daa468c25fa6ad1cff9ace2cce70df1aea13b34d31",
+        "a0c4db67809f4b894344522fb7d49b77ffaae48e33a5bd18890051b964ea994c"
+      ],
+      "max_prior": 0.505752
+    },
+    "S3_1": {
+      "source": "S3",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "질권 설정",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "3c09d706138c0f1ffe155bc2d50c2a51e02c21d27ddf7447a47472f3ff24a21e",
+        "e37f74a348b6c15491e5b8094dd08c856f95728249eff7614eae19ff6e7b4d07",
+        "390ad9c60459f27684d8ce9c517e130398b67868144118444188ae4a7bf18ad5",
+        "6a29e9fda767b5a035607963058b93b4b5473b4bf3309f1927d46b1cf535379a"
+      ],
+      "max_prior": 0.604036
+    },
+    "S4_1": {
+      "source": "S4",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "근저당권 변경",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b0b0ddb979dad160e73920fbcf26f57103d6e208236086858f6ead4cc691da1f",
+        "ba36691b47e79fd0846f75d976bacd5f6428f5ab079e36a4f97f95b1139d5e81"
+      ],
+      "max_prior": 0.45471
+    },
+    "S10_1": {
+      "source": "S10",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "저당권 설정계약 변경",
+      "issuer": "씨티은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a14e3904b03e14e7ebfb1fb9303e86ca4223695d8e07af01784216ee5dd5c7a6",
+        "180d655d67c911b4c11008841f6120ffd1c6facb0070e685c79ec7a05e592673"
+      ],
+      "max_prior": 0.588019
+    },
+    "T2_1": {
+      "source": "T2",
+      "first": 1,
+      "last": 7,
+      "pages": 7,
+      "title": "근질권 설정",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "6729c306513311499e5f00693d56f54408144757a86895e87411000109e0492c",
+        "9477d7d527e4af4bbcb241aec74ec9ce835012783a2e9ee86d3da12af06193c3",
+        "9aea77280e71d9103b53f0ccc77b2f09195e20fbb8fd3157da55cc9d8eab0269",
+        "f3a699f0de99be059ab2e1fb2d703de9c78eca4f96c4480b6e9ceb528a964ab5",
+        "d1043abf8db44a94ed6548745b887eb21c374a075c985fb4f7b6e650242afe5f",
+        "603ffa43d4edba6c2e0bf7464f8448201a621f1e525145957712dbf8d4c17a5e",
+        "609841e7c7094357b70d35441eaf7e04a45e3d5880a0f90e0077f53ee19b2306"
+      ],
+      "max_prior": 0.49334
+    },
+    "T3_1": {
+      "source": "T3",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "근저당권 설정",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "a963ce1f54e311d24a3ceec4d5480c8cd8703977a34f6ed3473b4ffdcc9312f8",
+        "b836992bdbde6b988737111607e4dde9ebcee5a9ef537995d50e90163cd1ceb3",
+        "f764be701931adf9a70e1dd99c69337c87144488a436e9a328e683e552184bd7",
+        "66134911de65a8fe7d4b695713c74fbb7ecfc2743ccb81785ba3453e9558a991"
+      ],
+      "max_prior": 0.586727
+    },
+    "T7_1": {
+      "source": "T7",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "양도담보",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "528e0ed824ebf60b9b8b1d062866e6482d5f2c61a2ed21d80530f2ce0966d62a",
+        "5bc4e97818707c84fc63963271e5772707105378927bc0bbbe78aa6b1decc17a"
+      ],
+      "max_prior": 0.474556
+    },
+    "T9_1": {
+      "source": "T9",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "수출채권 매입",
+      "issuer": "HSBC",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "0a4f72136eac76df3b07b68a0e1e3660c645713cfb64cef18832f7bab5902bff",
+        "086ab92f8502e198bca4965f29c7d072af44d2a12c1478fd42ccc348b2656f30",
+        "c6d33a038f2a5f5bd5caa615cbc6d9385acd9fd3f5335ba10f45fc553a344ef2",
+        "54165a7c28d3ad9a63e2ea03f206c03b2f9d27fff36e1a24d27d90ea674cd93d",
+        "d520291ef024063c752d9056b2783d1abbd1aeb75f8b67e28df74e967ef50669",
+        "0a34fe59a9c240326b2eac99d1878750590f68d10ad1b0cdcd29427164dd6b0b"
+      ],
+      "max_prior": 0.478927
+    },
+    "U1_1": {
+      "source": "U1",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "여신거래 기본약관",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "bfa1eb07b6c7407c58dae215ef41fa21608b1b826f65d80a9d060acb6bdc3904",
+        "18afa4bf9c38b93b5c9a921f2919d992796652affa8d514164732b256a898dbd"
+      ],
+      "max_prior": 0.756888
+    },
+    "U2_1": {
+      "source": "U2",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "기금 대출 약정 은행용",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "c488f10ca97e0bc52034bcf263506f7e241f338b2cf6f1e679a7f62e0d8bd5dd",
+        "e0eb48604ab1536a8bdc9d39d47d3f87c2408fdcf4ce2c243a5492f53f6f752a",
+        "6106fb655e974fd222bc86fd895a0db338bb09bbb203939e8c647a9c73698f64"
+      ],
+      "max_prior": 0.916433
+    },
+    "Z9_1": {
+      "source": "Z9",
+      "first": 1,
+      "last": 8,
+      "pages": 8,
+      "title": "원격거래 서비스 약정",
+      "issuer": "신한은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "b906fdda1810b3f1bf21f23fbab3135f2c525c4c9242ed122ad3b476cad091a0",
+        "0d11dfad6211810677be2e133f31b104e2943edc7c1973a156bf46270332a115",
+        "79788b4b281757d7a240bd9bbc70ca611163eaf8adec2062bbece73259c42e44",
+        "9dfc88fae53e3d751567e9fab98575ca7eb00a83954eaab9ffdb3a3cc78e5463",
+        "b0c723447fe103faeb0ff089c5d50e272196dac773e6ab629f098533e15bb0c3",
+        "31a0ba402b164b39d5af4f9e2259c8f97c85516767a04248c6c12a3eba95a492",
+        "41889a4e9e9952283d9488ae4f326ef39328f4defd5e9e57c73ef34a463b7497",
+        "fba853abf448d383cc54d46ae8b7b09a6b27853715265b8cd859c5320f5383ae"
+      ],
+      "max_prior": 0.444686
+    },
+    "V4_1": {
+      "source": "V4",
+      "first": 1,
+      "last": 8,
+      "pages": 8,
+      "title": "여신거래 기본약관",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "1a138885a3ce47a8490c719a7ef9736c3a6a19fd19804ca61d126adff575d1fc",
+        "41d8f52872a1ab49834730012c3fb64e1a455a981cc93062d0d048adac80fc0e",
+        "8321b9f4ded9d4ae3c9506bf7172b47a7681e4bc3f38ece3920077bae7353130",
+        "1d1fea065784a2d666ba92345d8765b452418ea6ca33651c96d9aa8477670e62",
+        "d2d163620cd9a34463f5e898460a53b39cb8e3a2c454e94fa1f69c189e77e250",
+        "0e5c141ee1717becfe44bbcbfa1ccedce6f32130fb2897a6416a43bf68aec646",
+        "a1c5cd74a135e997004a88ddb5b4f6930448b93749a6d40aeb357c0004d0ef3f",
+        "088eab65a1d4160d3680d45ad22d393acfa5e78ab9f5ae33dff33bdaa73ef645"
+      ],
+      "max_prior": 0.440764
+    },
+    "V1_1": {
+      "source": "V1",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "가계대출 은행용",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "545503c4dfa1d13dc726af13c78f00fde863d385c1c7784e99813efd49d2dc60",
+        "c562f3b73b7738a228ff77579d92b0dcb46ae24a1024d024e2ca13c14068706c"
+      ],
+      "max_prior": 0.331259
+    },
+    "V3_1": {
+      "source": "V3",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "기금 대출 약정",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "09976bc6599a7113a6f3b9b0ddae6fb7a67d5d21dc74322ad395375dd334d466",
+        "7d5c3baa88e6a62d90ca814e7852dcb4cb3c08e54c3953dbe26c48aad8c67280"
+      ],
+      "max_prior": 0.43372
+    },
+    "V10_1": {
+      "source": "V10",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "담보여신 추가약정",
+      "issuer": "우리은행",
+      "track": "bank",
+      "kind": "other",
+      "enclosures": [],
+      "pixels": [
+        "5ef2fb5629fff48e07fe0d16e02f0e601e2eb2b63063b45e273f2d2609422a1c",
+        "d19e6cc64ad549ad050a32ee18b21a9cc1b0b87de6585aedb3433d8ff45d4d2b"
+      ],
+      "max_prior": 0.440783
+    },
+    "R32_1": {
+      "source": "R32",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "iM라이프",
+      "issuer": "iM라이프",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "e31a0b365e64b80534498da3ebe75b0464370cb8c1ea1c8a470ee789e4839708",
+        "834e20d3a7fff0a59e499b2aa93e2668fda9243d2286623bd9da7c4133c4ef4b",
+        "e4b5fec849977705bdc931acef1ed725552ea160202e779a5a48c400f6fdef13",
+        "394ff8841a6861256c638adabcd7e7d3392ee6b7ac62864eb8e19e35075404d4"
+      ],
+      "max_prior": 0.409757
+    },
+    "R37_1": {
+      "source": "R37",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "예별손해보험",
+      "issuer": "예별손해보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "2d10913de7aec078a2a5d747f31b1cca8c90531f51ef90332d1b987ddaecf35e",
+        "fcf63256644627814c8858415a5d87123337c9e94b5aeaf31b93e56d9e6f6b6d",
+        "10830970cc7ee64702ab8d718a268d8f55ae66e69324506ceb8aa96aa435ec2d",
+        "45e12d65470bf2daccef4b24996aadf52664f2e7ac9d76e1b25928de0c576792",
+        "ff531fdb11f225e3878079859ac4ccdf09f00c120c3bc0c114d86c98aa80d148"
+      ],
+      "max_prior": 0.717993
+    },
+    "R9_1": {
+      "source": "R9",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "카카오페이손해보험",
+      "issuer": "카카오페이손해보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "654bcd7a27f1340d304f9fc974423b9cb6168dd0a3eafafe14cb6d4c02ab4977",
+        "4255c31b6ff28b4dce85f6f38c5d64b0f7911d6e30b9c13e3b218bdf21a95840",
+        "e0ce256c5d4aa58f31f8b33923357dfcc19b0dba5d5804c7f8b45b2af33f6a69",
+        "9b4e67a87f62569eb343ea49d29a6688d99692dae8cebc78498fa82a8a3bb47d"
+      ],
+      "max_prior": 0.412004
+    },
+    "R35_1": {
+      "source": "R35",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "한국교직원공제회",
+      "issuer": "한국교직원공제회",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "2d3e75bbcddc703ff15efd5c6fc91753d50e199c5352a92c3b47756446152917",
+        "803d5a9da5deca3b6f547c84742c03e49cd553b5f8c0a142ddb2eed7fa6ca7a3",
+        "1dafccbb798b9a1195e1edfa02ddadec1eb7ac2f24b80d062c7a9554a97b3678",
+        "61d57f8e10be1ef712f3321bbc5da84cf2a62ad70fa81393fa180b6f88e01cb9"
+      ],
+      "max_prior": 0.495773
+    },
+    "R34_1": {
+      "source": "R34",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "우체국보험",
+      "issuer": "우체국보험",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "3f3bb3dee5faba34147b87373c326789785c590be7631ae18f0174b744cacdc6",
+        "3c5a266968fc5a9781a856261bb86a8d87a6ac44cbc75b988f365e0b620bb506",
+        "1bcab34ae879ec181e85a131973c849bab7814a12d8b26ff82ea0cd2904959aa",
+        "6df6777ee92dbab57c99f392ef240aede84827692ce1f644ad4570ccfb5daca6"
+      ],
+      "max_prior": 0.623378
+    },
+    "R29_1": {
+      "source": "R29",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "처브라이프",
+      "issuer": "처브라이프",
+      "track": "claim",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "2a3e5418d87098f59135bb3736a649fb40245e274e6cfe6fad4e0f5328fea778",
+        "9a9738fa3eb94c6005a30d8da5850db7a2986c2a9dc7d3563c770cf0dfe3e030",
+        "c21a793141a71d6d3a87442290227a0dadcb74c7586444eb895f7636e4bce13d"
+      ],
+      "max_prior": 0.48204
+    },
+    "R5_1": {
+      "source": "R5",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "롯데손해보험",
+      "issuer": "롯데손해보험",
+      "track": "image",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "1a5bc3525aebafe684ba1ca0926a9e06c6d3f762896af67aa2a1e074d01f2de4",
+        "4b82417e56ed560a017d30f77d6145a4e4f4185a78d3f66f6257e42fa4a8e33b",
+        "b7409e20f7ef366fc56c9b07260e556c72e8f9017e23c75ef72a91fcecdee49c",
+        "0a79c732bc532027c80a4f15d5db1320df70f4e7da0467fc2bf4fe120d146278",
+        "83d8bdf489fafa23178cb3bcc9109774a88da83b01826491da835befb8c994f7"
+      ],
+      "max_prior": 0.424245
+    },
+    "R16_1": {
+      "source": "R16",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "한화생명",
+      "issuer": "한화생명",
+      "track": "image",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "de9fb60e2aa606440a71fb0b8d346f3d421a9c540e07c7ecf6345036ddd42e23",
+        "d7bffb340c4c82d0aab2800dbd64b83923b028fed4ddd24519f50ff105ffd486",
+        "46223ce21ef0538b1ca77d23e66ca28863037057855d604891d1a193b4d2008e",
+        "34f22be0b76bd097a001408f69694afeeb5473cfbbd128fade95375e181d2199",
+        "3085ec414327f2a183e277a34d055a6908116897d68712ce1d10471a46b58c65"
+      ],
+      "max_prior": 0.478831
+    },
+    "R39_1": {
+      "source": "R39",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "신협",
+      "issuer": "신협",
+      "track": "image",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "5e0eb15cff2afc8973b94d25523797e9fe63b6443cd444ca68c0e235fa0bc36f",
+        "c9fc175afa8625ecb93d1b275381341e3d0ce46ee9facb514018934c2b4623dc",
+        "df46337dd8a0e2c0f48a8c66914a2b0f5a068d7dfd69722aba74eea02074318b"
+      ],
+      "max_prior": 0.324976
+    },
+    "R36_1": {
+      "source": "R36",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "새마을금고",
+      "issuer": "새마을금고",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "3b9476944ceeb13cb81ee03050b56250459f14631ac09fa0eefc54b8547e56fa",
+        "33f037b09874460361617bc9396866cf2be9cc16e0cd825dd577770e23805144",
+        "3fd7ccd2653207e482530af52ad4254ae4894f4fef818a9e6d5174d24624bf24",
+        "51936fbbc01fe0af541e738267b02a4afde720566d2f9600e458c390d776c1f2"
+      ],
+      "max_prior": 0.432975
+    },
+    "R38_1": {
+      "source": "R38",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "수협",
+      "issuer": "수협",
+      "track": "mixed",
+      "kind": "other",
+      "enclosures": [
+        2
+      ],
+      "pixels": [
+        "6913bb5324647f4e61bd34742bbcaebc2abd6f9390dec376c97e5f2845593b5e",
+        "d663638cc68a16daa349e1f192452318b8002f15b5c1db41e6b7dd57db90e212",
+        "f99b107f08443ba61385dca18db86fa158e3c56bfe329c8234b0cf7385923c3a",
+        "372353e2c698da5cde7fc5f177a8362a9614a04236cb350e2fcb9ee60c771ab8"
+      ],
+      "max_prior": 0.449866
+    }
+  },
+  "packets": [
+    [
+      "S2_1",
+      "S3_1",
+      "S4_1",
+      "S10_1"
+    ],
+    [
+      "T2_1",
+      "T3_1",
+      "T7_1",
+      "T9_1"
+    ],
+    [
+      "U1_1",
+      "U2_1",
+      "Z9_1"
+    ],
+    [
+      "V4_1",
+      "V1_1",
+      "V3_1",
+      "V10_1"
+    ],
+    [
+      "R32_1",
+      "R37_1",
+      "R9_1"
+    ],
+    [
+      "R35_1",
+      "R34_1",
+      "R29_1"
+    ],
+    [
+      "R5_1",
+      "R16_1",
+      "R39_1"
+    ],
+    [
+      "R36_1",
+      "R38_1"
+    ]
+  ],
+  "sources": {
+    "S2": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/45_CR-A-824_201508.pdf",
+      "sha256": "69b1f4fd4cda6ebef96a4082d96286ee583ade95b4374c13f854d9fc34779afc"
+    },
+    "S3": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/CR-A-513_201107.pdf",
+      "sha256": "ff12a6ea33690f9dbb48e6ba6a8f3804b6f22b6e0827c962b3aeede81ffb2ab0"
+    },
+    "S4": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/27_CR-A-518_20180516.pdf",
+      "sha256": "003055605cc05b65dcd0a2c15fc977f03794830edc320ed71a7caa6b7181955e"
+    },
+    "S10": {
+      "url": "https://citibank.co.kr/cgrp_pjt/down/kor/CR-A-351.pdf",
+      "sha256": "9a8abe8f0ee9b56c00bacce8979d50cffa2a5b17f6874bd7fabe93c5a2b117c0"
+    },
+    "T2": {
+      "url": "https://hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_019-05_kor.pdf",
+      "sha256": "4ad8d12551319d3ebd25d948510a2606b46a9c1aa7635010ef1ea67540d4b065"
+    },
+    "T3": {
+      "url": "https://hsbc.co.kr/-/media/media/korea/pdf/tnc/term_loan_025_kr.pdf",
+      "sha256": "018da6b52f8eaced906c78ffbc64bdfe54367a53e7eae7a5cffea3b0042aff40"
+    },
+    "T7": {
+      "url": "https://hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/biz_agreement_006-02-new.pdf",
+      "sha256": "04e3814ab961175ba26f3519f53628a8bf3fff6209329072e011e7bf180d3ead"
+    },
+    "T9": {
+      "url": "https://hsbc.co.kr/-/media/korea/attachments/korea-kr/cmb-agreement/export-bond-purchase-agreement-kr.pdf",
+      "sha256": "648c693f43b815486b7bd28bd645309aae6a8ee8550ea621222b7d44a530a8a7"
+    },
+    "U1": {
+      "url": "https://img.shinhan.com/sbank2016/yak/20060422000200000011LC000030.PDF",
+      "sha256": "8a2a01161371eee0d961b880f2abc0fcc115f801139de54261ca2b0360e33b0b"
+    },
+    "U2": {
+      "url": "https://img.shinhan.com/sbank2016/yak/20210707000000090023LC00003000000178.PDF?1742743202279=",
+      "sha256": "34cd49ce97c1a1c58ce3a8096e7060184f6ff81a5820177c9d2886b3cc6c4c01"
+    },
+    "Z9": {
+      "url": "https://img.shinhan.com/sbank2016/yak/20120828218000000009LC00003000000140.PDF?1702221616220",
+      "sha256": "bac02014e971a59d6e09f25adb9b1613c7cd6e702a426ea8e6576ef2789ddc33"
+    },
+    "V4": {
+      "url": "https://spot.wooribank.com/pot/bbs?ARTICLE_ID=7407&ATTACH_ID=7165&BOARD_ID=B00249&cmd=download",
+      "sha256": "04f2c5eb82afc612ccff042fb1db5c9724fb149a58fdfdbe554f8f1398dbe1c3"
+    },
+    "V1": {
+      "url": "https://spot.wooribank.com/pot/pib/dream/termsGuide/download.jsp?PLM_BIZ_DSCD=00&PLM_ANX_SAVE_FILE_NM=PLM_P00XXXXXXX_D08AA_20191213161031000492.pdf&PLM_PDCD=1000101609&PLM_PAPS_CD=D08AA&PLM_BIZ_DSCD=00&VIEW_SUM=2&VIEW_SUM=2&PLM_ATFL_NM=%EB%8C%80%EC%B6%9C%EA%B1%B0%EB%9E%98%EC%95%BD%EC%A0%95%EC%84%9C%20(%EA%B0%80%EA%B3%84%EC%9A%A9)",
+      "sha256": "d09f6757fd7fc2c8ac9ca2386571f7fe56acb03c0c3e24a1ca346eefb8be1dc2"
+    },
+    "V3": {
+      "url": "https://spot.wooribank.com/pot/bbs;jsessionid=QjKglGpThK86WPyXKx1KrnsFdrvBeusJK4pqs0ow4EsvytnGmpXA!1109334633?ARTICLE_ID=17851&ATTACH_ID=27142&BOARD_ID=B00228&cmd=download",
+      "sha256": "f6928dd7de2efe6853f607d7154aeb15cb567a3ded7ab30525bb1800b7bca57a"
+    },
+    "V10": {
+      "url": "https://spot.wooribank.com/pot/pot/mall/comm/download.jsp?PLM_BIZ_DSCD=02&PLM_ANX_SAVE_FILE_NM=PLM_P020000007_DH003_20180503000100000341.pdf&PLM_ATFL_NM=%EA%B0%80%EA%B3%84%EB%8B%B4%EB%B3%B4%EC%97%AC%EC%8B%A0%EC%83%81%ED%92%88%20%EC%B6%94%EA%B0%80%EC%95%BD%EC%A0%95%EC%84%9C(%EA%B0%9C%EC%A0%95%ED%9B%84)%EA%B3%B5%EC%8B%9C%EC%9A%A9.pdf",
+      "sha256": "2d5054f420e9dad69b0723c7cd1b8a40b65d9919948683cea15eecb944863ca7"
+    },
+    "R32": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/iM%EB%9D%BC%EC%9D%B4%ED%94%84%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "0f4cc1cf638ee92fcc2568cde450fdfa261d16120994283a09000a04402d655a"
+    },
+    "R37": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/MG%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98%28%EC%98%88%EB%B3%84%EB%B3%B4%ED%97%98%ED%9A%8C%EC%82%AC%29-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "b7380deb5b87303fd4c9ec9246ed37ad8249b531c410c3ed8d20f0eeeb7abc7a"
+    },
+    "R9": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "fd22bc649524debefb46a2d8973add272f1cfba1fa99a277fddd61a9056ad034"
+    },
+    "R35": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/The%C2%B7K-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "432b163136beed2da9abf5bed3775108bdae8225c14f48de87cfe12f1233813e"
+    },
+    "R34": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "ce47f9cd29b414c67bd9e75c58fea4a9964923b88215eb17f5d705eadcbf30a5"
+    },
+    "R29": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%B2%98%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%94%84-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "23f2ac601ad61bba042d7f5b1f88efadc8c6309420cccfcc7c509e17dde37193"
+    },
+    "R5": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EB%A1%AF%EB%8D%B0%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "7e815c6a88910d3b20f3058c5abc4e431e3d62df00dea923f5b0c51ea3f259c7"
+    },
+    "R16": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "3fc1fbd3b615c42ac0f074de0ea135e2d8769c2a4acc731dde8a668682e4400e"
+    },
+    "R39": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%8B%A0%ED%98%91-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "7885290b15b9708906f415d4ada5328f4eb7e96232649b7a8c4455f9749af629"
+    },
+    "R36": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/MG%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "dcc225197e96a79ee15eab0b74f9ce63b19af4f7f19e2c196ed2a1a54183f5b1"
+    },
+    "R38": {
+      "url": "https://xn--2e0br60d.com/assets/pdf/%EC%88%98%ED%98%91-%EB%B3%B4%ED%97%98%EA%B8%88%EC%B2%AD%EA%B5%AC%EC%84%9C.pdf",
+      "sha256": "6779211042b7f298e3499f9143dee0d71a6b868508f46c18448ec8be034d5eac"
+    }
+  },
+  "issuers": [
+    "씨티은행",
+    "HSBC",
+    "신한은행",
+    "우리은행",
+    "생명·손해",
+    "보험·공제",
+    "이미지 청구서",
+    "혼합 청구서"
+  ],
+  "tracks": [
+    "bank",
+    "bank",
+    "bank",
+    "bank",
+    "claim",
+    "claim",
+    "image",
+    "mixed"
+  ]
+}
