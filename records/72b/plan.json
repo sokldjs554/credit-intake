@@ -1,0 +1,280 @@
+{
+  "docs": {
+    "J013_1": {
+      "issuer": "거창군",
+      "source": "J013",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "창업지원신청서",
+      "kind": "application",
+      "pixels": [
+        "58083f2bf618e4c21a41be0585af594fa2fa2b568a5cc6839642066358c1d506",
+        "6f98ba4501d2584e52ac7a64d5a9345c7b26dca02cd54811cc1b1f44836d153e"
+      ],
+      "max_prior": 0.486561
+    },
+    "J013_3": {
+      "issuer": "거창군",
+      "source": "J013",
+      "first": 3,
+      "last": 5,
+      "pages": 3,
+      "title": "운영계획서",
+      "kind": "other",
+      "pixels": [
+        "8de35a5aab3656a2f5b929facf28ff6ab40b6899e2be6f0e2f0c664506c8a9ff",
+        "9b6a5b77c1d9468c94bbc1aec8f29a8a68022c00f7e27789563625f03a717456",
+        "abc2e44dc6b3b02b50f67f947c6b4c1d0dd5c961a427594f351431aed6c366af"
+      ],
+      "max_prior": 0.487681
+    },
+    "J013_6": {
+      "issuer": "거창군",
+      "source": "J013",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "243b61183dfebd35da5b50c52721d2b307f9edd6ab01d1cd1723b78c975d959e"
+      ],
+      "max_prior": 0.472934
+    },
+    "M016_1": {
+      "issuer": "대전일자리경제진흥원",
+      "source": "M016",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "출품제품소개서",
+      "kind": "other",
+      "pixels": [
+        "b2b769626a3cfa05213fbbf61dd6ff33f3606fe11ce205ba64b17f3343271a6d"
+      ],
+      "max_prior": 0.535566
+    },
+    "M016_2": {
+      "issuer": "대전일자리경제진흥원",
+      "source": "M016",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "성과조사지",
+      "kind": "other",
+      "pixels": [
+        "6e30dae009ade0cdf2ebcc42b31b64f094e03936f71055cd8db63f53d3359460"
+      ],
+      "max_prior": 0.475382
+    },
+    "M016_3": {
+      "issuer": "대전일자리경제진흥원",
+      "source": "M016",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "참가서약서",
+      "kind": "other",
+      "pixels": [
+        "cc1ac88e0cceb594820942ea77a93e768d4281204c3ba6a3af2be84ae2245edc"
+      ],
+      "max_prior": 0.441747
+    },
+    "M016_4": {
+      "issuer": "대전일자리경제진흥원",
+      "source": "M016",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "b08bafcdcb3676aa9889eeebecc25e74810de44d7387bdbcce125518c8a73a02"
+      ],
+      "max_prior": 0.487814
+    },
+    "M016_5": {
+      "issuer": "대전일자리경제진흥원",
+      "source": "M016",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "정보활용동의서",
+      "kind": "other",
+      "pixels": [
+        "79c50ac0f7a3674797ae072f7ce3d2c8b6912ece88b41e3566c507aa767c4269"
+      ],
+      "max_prior": 0.47874
+    },
+    "M029_1": {
+      "issuer": "강원테크노파크",
+      "source": "M029",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "3e4dfe9c528d947ff61766040ea1e4e5fcae5a08a067d73c00dbd08c53d849c4"
+      ],
+      "max_prior": 0.44852
+    },
+    "M029_2": {
+      "issuer": "강원테크노파크",
+      "source": "M029",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "참가계획서",
+      "kind": "other",
+      "pixels": [
+        "fb126501fc4d122964574cd170a34c56a6032ec3759e6c7ea68ab847de2627e7",
+        "1631b5bd638f6a3685dcbf18f5b353ea1365dc24a373a4f37085de15000f7906"
+      ],
+      "max_prior": 0.409073
+    },
+    "M029_4": {
+      "issuer": "강원테크노파크",
+      "source": "M029",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "450d1c620d2c78cb59d140e52fa64e3d6102cc29b2cb1734a84fbcf9e8551cb3"
+      ],
+      "max_prior": 0.42495
+    },
+    "M029_5": {
+      "issuer": "강원테크노파크",
+      "source": "M029",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "중복지원확인서",
+      "kind": "other",
+      "pixels": [
+        "2d2f80336c89141b903f66636fcb691e48a634760a58c0a8a9a09d62fdb81916"
+      ],
+      "max_prior": 0.341158
+    },
+    "M029_6": {
+      "issuer": "강원테크노파크",
+      "source": "M029",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "이행확약서",
+      "kind": "other",
+      "pixels": [
+        "f717731c6609091cab6c78ba71da7fa66f9d4f27f7af3a33f1b3e4bdce01f68a"
+      ],
+      "max_prior": 0.425858
+    },
+    "M034_1": {
+      "issuer": "강원정보문화산업진흥원",
+      "source": "M034",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "참가지원신청서",
+      "kind": "application",
+      "pixels": [
+        "b8e95156d509391e934b7a2cf03d17ec807e94bfbb52eb9065ef0a8b0cb7f97d"
+      ],
+      "max_prior": 0.455622
+    },
+    "M034_2": {
+      "issuer": "강원정보문화산업진흥원",
+      "source": "M034",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "참가계획서",
+      "kind": "other",
+      "pixels": [
+        "e009dea0ed84891d6b865e87b67d310f1b174ea13f4aeb97afd946c7d67179be"
+      ],
+      "max_prior": 0.45619
+    },
+    "M034_3": {
+      "issuer": "강원정보문화산업진흥원",
+      "source": "M034",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "6f50ba5a533bf2f73fdf62014bb54cb587c8b53dd69b1939ed95e60d12cc1daa"
+      ],
+      "max_prior": 0.388099
+    },
+    "M034_4": {
+      "issuer": "강원정보문화산업진흥원",
+      "source": "M034",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "중복지원금지확약서",
+      "kind": "other",
+      "pixels": [
+        "0c452a8d16babed95d2323095e4ff8c3c89b1bab0da5e77319fadb74c30684e3"
+      ],
+      "max_prior": 0.3672
+    }
+  },
+  "sources": {
+    "J013": {
+      "url": "https://grant-documents.thevc.kr/280786_(%EB%B6%99%EC%9E%842)%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D.pdf",
+      "sha256": "15accd8928f7eb4604b815efc79e865aa3efd500f4a3b0e3cf43248bf6011a39"
+    },
+    "M016": {
+      "url": "https://grant-documents.thevc.kr/271887_%5B%EB%B6%99%EC%9E%841_5%5D%EC%A0%9C%ED%92%88%EC%86%8C%EA%B0%9C%EC%84%9C%2B%EC%B0%B8%EA%B0%80%EC%84%9C%EC%95%BD%EC%84%9C%2B%EB%B0%8F%2B%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%ED%99%9C%EC%9A%A9%EB%8F%99%EC%9D%98%EC%84%9C%2B%EB%93%B1.pdf",
+      "sha256": "7beff3dd624a5a420d58c8d7216a7606353bdf41e11777d25af9c1ffe82c8476"
+    },
+    "M029": {
+      "url": "https://grant-documents.thevc.kr/289365_(%EC%8B%A0%EC%B2%AD%EC%84%9C)+2026%EB%85%84+%ED%8F%89%EC%B0%BD%EA%B5%B0+%EA%B4%80%EB%82%B4%EA%B8%B0%EC%97%85+%EA%B5%AD%EB%82%B4%EC%99%B8+%EB%B0%95%EB%9E%8C%ED%9A%8C+%EC%B0%B8%EA%B0%80%EA%B8%B0%EC%97%85+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85.pdf",
+      "sha256": "d9605401f82ffbaba539445ba3479e689717e7ec444d564217eb57fa910fd6f8"
+    },
+    "M034": {
+      "url": "https://grant-documents.thevc.kr/288760_%5B%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D%5D+2026%EB%85%84+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%EA%B5%AD%EB%82%B4+%EB%B0%95%EB%9E%8C%ED%9A%8C+%EC%B0%B8%EA%B0%80%EC%A7%80%EC%9B%90+%EC%82%AC%EC%97%85+1%EC%B0%A8+%EB%AA%A8%EC%A7%91.pdf",
+      "sha256": "87284fc33c953aaa7a1d3f47e9bca98b0286c696febdf4f74713348587868036"
+    }
+  },
+  "packets": [
+    [
+      "J013_1",
+      "J013_3",
+      "J013_6"
+    ],
+    [
+      "M016_1",
+      "M016_2",
+      "M016_3",
+      "M016_4",
+      "M016_5"
+    ],
+    [
+      "M029_1",
+      "M029_2",
+      "M029_4",
+      "M029_5",
+      "M029_6"
+    ],
+    [
+      "M034_1",
+      "M034_2",
+      "M034_3",
+      "M034_4"
+    ]
+  ],
+  "issuers": [
+    "거창군",
+    "대전일자리경제진흥원",
+    "강원테크노파크",
+    "강원정보문화산업진흥원"
+  ]
+}
