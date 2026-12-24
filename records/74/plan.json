@@ -1,0 +1,406 @@
+{
+  "docs": {
+    "E087_2": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 2,
+      "last": 7,
+      "pages": 6,
+      "title": "공모신청서",
+      "kind": "application",
+      "pixels": [
+        "28c125e5b817087394d030f079d224cd92824d91f559298372394ac51547c368",
+        "36ff95eb5c4edbc0553ae55c3045d50c80f04862bd8aacd859c9c470c8510b19",
+        "a65d71bcc8dbc906d7f1e6a5bc4fcffac935c294b26bb8cbc331bc7e0f435203",
+        "030b01ebc7e08f8b14738b151ca64a192eeec9a8f4d2558ded2d812d4b0df526",
+        "dc1b2a049e799230fea0c432678367fbde5c0dcfd40c2a82b50d265d52847561",
+        "0221c798260ca8d49fc46082d89d9f75891e5c5f976d594a5e637d104dc8945f"
+      ],
+      "max_prior": 0.548057
+    },
+    "E087_8": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "체크리스트",
+      "kind": "other",
+      "pixels": [
+        "1625254251c9dbc933553499cb604917b304895408081ecfdb51809f98aa2947"
+      ],
+      "max_prior": 0.546735
+    },
+    "E087_9": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "3d6cd0301ba5e6bb7b46bffaa0e3c5e68c1b8ac99957b4c55ec648891f46e2b9"
+      ],
+      "max_prior": 0.49427
+    },
+    "E087_10": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "공모지원확인서",
+      "kind": "other",
+      "pixels": [
+        "81b0c8171f8b1066fa26da182c3e791433a6ced1fa1ee183d40225b72715b637"
+      ],
+      "max_prior": 0.521855
+    },
+    "E087_11": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "예방서약서",
+      "kind": "other",
+      "pixels": [
+        "54168334ed17440c898c1bbaeea3088d9aacf0d2e9ec46039b007a69e85c87cf"
+      ],
+      "max_prior": 0.516492
+    },
+    "E087_12": {
+      "issuer": "예술경영지원센터",
+      "source": "E087",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "정부지원수혜현황",
+      "kind": "other",
+      "pixels": [
+        "dca05881151ab68efd8236c577543afa4dd9c3efe004ddd99aafda1c6443f34e"
+      ],
+      "max_prior": 0.534401
+    },
+    "G143_2": {
+      "issuer": "한국인터넷진흥원",
+      "source": "G143",
+      "first": 2,
+      "last": 5,
+      "pages": 4,
+      "title": "참여신청서",
+      "kind": "application",
+      "pixels": [
+        "bf7c7ce615d3a27efb70fcab167eac05281c5e064f7ca6af5952048159d0e322",
+        "ee7c2769b1f10e0a0fedc5c01bbcb7e1a2d6ff7a12481373158db85a2a4479d9",
+        "1f0c2b88bae94f59c131c63d3dbd91213a89cabf0653d47b4192080aeaaee995",
+        "cb98d681431cf08c304dbed25341bf792b8bca1b44a887f17ba49a4f3b51b81a"
+      ],
+      "max_prior": 0.690187
+    },
+    "G143_6": {
+      "issuer": "한국인터넷진흥원",
+      "source": "G143",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "f5afdccd57a5f1c2d213e1c6c3aeba039e7f59edf1213821d5e4d48f0f5a177e"
+      ],
+      "max_prior": 0.397232
+    },
+    "G143_7": {
+      "issuer": "한국인터넷진흥원",
+      "source": "G143",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "정보제공동의서",
+      "kind": "other",
+      "pixels": [
+        "9ebc1ff061940aeb67c801c5f021a53ad87495a9784f85392c9bfe9a4021a541"
+      ],
+      "max_prior": 0.467478
+    },
+    "G092_1": {
+      "issuer": "경기중소기업성장지원센터",
+      "source": "G092",
+      "first": 1,
+      "last": 7,
+      "pages": 7,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "b0a5887fde50e79ae89b5c70afc19a50818253ddd32f511b990e951ce2e4d9dc",
+        "9b63c45638804a561758bdce28699d89fcbe097bf60e49e986ae48c1fd04aaa9",
+        "a0785394481722777232537cb19860b1f20dde6db0d6753d7a9fe5fb7c38862a",
+        "ab2b48171a891451d8d63e7c86e97f857b7afbf388407826643b568df88c2926",
+        "9e108f788dca9913732c19dcd59fc61132e128cdda0dfc17d3dfebd9407481e8",
+        "5c99fe937ec1c49f26bed452b91a5fc37142226747e486387e5a15f14c4eeeda",
+        "50ae92f2c7f14c9f5ee4f91aab5bb3daa14127ed1be2f043296d022a3df16f99"
+      ],
+      "max_prior": 0.472122
+    },
+    "G092_8": {
+      "issuer": "경기중소기업성장지원센터",
+      "source": "G092",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "e65784239952f68240e3154722675088bc074e046450fa6b6a3852a3a3c7e7fb"
+      ],
+      "max_prior": 0.458172
+    },
+    "G092_9": {
+      "issuer": "경기중소기업성장지원센터",
+      "source": "G092",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "법위반사실부존재확약서",
+      "kind": "other",
+      "pixels": [
+        "f0f51377f4f0fb28903843589d5341c31fc53375fba6379f54a23de80bb1abf0"
+      ],
+      "max_prior": 0.416183
+    },
+    "G095_1": {
+      "issuer": "서울창업디딤터",
+      "source": "G095",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "멘토링신청서",
+      "kind": "application",
+      "pixels": [
+        "4bde67a70bb55381e114bf642b92ea11dc6ebb83c364d8c69d59e5b06aeff0cb"
+      ],
+      "max_prior": 0.458226
+    },
+    "G095_2": {
+      "issuer": "서울창업디딤터",
+      "source": "G095",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "97f7b19221b4fb7b9333a28fbbf2708f5271a79275c3b6b0f924080e5e7128dd"
+      ],
+      "max_prior": 0.46516
+    },
+    "H092_1": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "의무이행서약서",
+      "kind": "other",
+      "pixels": [
+        "fa401de249d4f3645c144dc6d9af821fb66b344b0b770389fe88079bf6e51107"
+      ],
+      "max_prior": 0.437162
+    },
+    "H092_2": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "신청자격확인서",
+      "kind": "other",
+      "pixels": [
+        "1fabb98673b382c03adde98ed588ffabc437b4d37845a7cd45dfb5df6476bde6",
+        "243a8a76ecb8e1ccd81bf530d94060d3ed97a0bb742611294a527aec6362ee4b"
+      ],
+      "max_prior": 0.513801
+    },
+    "H092_4": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 4,
+      "last": 6,
+      "pages": 3,
+      "title": "개인정보및과세정보동의서",
+      "kind": "other",
+      "pixels": [
+        "59ab76b38113a2abff3cdfd8d92b8ca3512616117ae2ed9ec1e99315b0cab7b3",
+        "46c569c585cfb77357cd7fc118a7d2d2dd984620014beff6c30f81ddf9edeff0",
+        "4df94b83a4bc95fb3aab5a30f9545cb4d3a47db429e7682621d02c1f2b85ef31"
+      ],
+      "max_prior": 0.482175
+    },
+    "H092_7": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "동시수행확인서",
+      "kind": "other",
+      "pixels": [
+        "06b1692bc01b419ff9d2bcfee5736ea86def4b1926aaecfd35e5ce016fea0bd7"
+      ],
+      "max_prior": 0.45247
+    },
+    "H092_8": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "연구개발비사용신청서",
+      "kind": "application",
+      "pixels": [
+        "e73771c7c0a69099939576605f03ae7f5754c05973ce167e5addb893afa2306b"
+      ],
+      "max_prior": 0.430152
+    },
+    "H092_9": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "부담확약서",
+      "kind": "other",
+      "pixels": [
+        "dd642b5f34ecd429b4cbdbc94f4d448be66af9107b0f7e950fbd3ba386ec43a2"
+      ],
+      "max_prior": 0.476974
+    },
+    "H092_10": {
+      "issuer": "한국표준과학연구원",
+      "source": "H092",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "입주확인서",
+      "kind": "other",
+      "pixels": [
+        "3ffb70cd4d4dcf87b90b1ba7859f5750cb7c586023d127dbeaec992025e02617"
+      ],
+      "max_prior": 0.407418
+    },
+    "F072_5": {
+      "issuer": "한국언론진흥재단",
+      "source": "F072",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "융자신청서및작성방법",
+      "kind": "application",
+      "pixels": [
+        "48586a8fdff31a11bb27f4826a7c3e9b34014a917c05da253eb48499d7156f7c",
+        "100e9ef2e6617a5b2ced1f7c1679ae9d517966ca6b792b2fa467bb69948a40e2"
+      ],
+      "max_prior": 0.393438
+    },
+    "F072_7": {
+      "issuer": "한국언론진흥재단",
+      "source": "F072",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "융자거래약정서",
+      "kind": "other",
+      "pixels": [
+        "1f256b68aec68a4c3dc2c82944339a7ce6eab44aac7373f75a3e8aa688e25f0e"
+      ],
+      "max_prior": 0.340578
+    },
+    "F072_8": {
+      "issuer": "한국언론진흥재단",
+      "source": "F072",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "신용정보동의서",
+      "kind": "other",
+      "pixels": [
+        "4bab0a400b8ec6826287c2edec24d8faca913164774cb4574fcff04f3b6fca48"
+      ],
+      "max_prior": 0.438244
+    }
+  },
+  "sources": {
+    "E087": {
+      "url": "https://grant-documents.thevc.kr/246442_2.+(%EA%B3%B5%EB%AA%A8%EC%8B%A0%EC%B2%AD%EC%84%9C)+2025+%EC%95%84%ED%8A%B8%EC%BD%94%EB%A6%AC%EC%95%84%EB%9E%A9+%EA%B8%80%EB%A1%9C%EB%B2%8C+%ED%98%91%EB%A0%A5%EA%B8%B0%EB%B0%98+%EC%A7%80%EC%9B%90+-+%EB%89%B4%EC%9D%B4%EB%AF%B8%EC%A7%80+%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C(3).pdf",
+      "sha256": "272f1a20101962df6892ea5a1e43a7bff8ddb6a17755ef1798450b92211fec91"
+    },
+    "G143": {
+      "url": "https://grant-documents.thevc.kr/214688_%5B%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0%EB%AC%B8%5D+2024%EB%85%84+%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8+%EC%88%98%EC%9A%94%EA%B3%B5%EA%B8%89+%ED%98%91%EC%9D%98%EC%B2%B4+%EA%B3%B5%EA%B8%89%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0_%EC%B5%9C%EC%A2%85.pdf",
+      "sha256": "638f92769a0d9930c2dff118231e9d4a9118e76141b7039d228e008d62a58fa0"
+    },
+    "G092": {
+      "url": "https://grant-documents.thevc.kr/245048_(%EA%B2%BD%EA%B8%B0%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%84%B1%EC%9E%A5%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0)+%EC%9E%85%EC%A3%BC%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "6d9d83fc3971d11e0546a2e6260dbba995bec410738fddc27f8a1f0e40db9709"
+    },
+    "G095": {
+      "url": "https://grant-documents.thevc.kr/289309_2026%EB%85%84+%EC%9E%85%EC%A3%BC%EA%B8%B0%EC%97%85+%EC%83%81%EC%8B%9C+%EB%A9%98%ED%86%A0%EB%A7%81+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8+%EB%A9%98%ED%86%A0%EB%A7%81+%EC%8B%A0%EC%B2%AD%EC%84%9C_%EA%B8%B0%EC%97%85%EB%AA%85.pdf",
+      "sha256": "f5e237aab54371f070efd1eb183dceea9ec2c401029e872760186bac02574c4b"
+    },
+    "H092": {
+      "url": "https://grant-documents.thevc.kr/235236_%5B%EC%84%9C%EC%8B%9D2~9%5D.%EC%96%91%EC%9E%90%EC%A0%84%ED%99%98(QX)+%EA%B8%B0%EC%88%A0+%EC%8A%A4%EC%BC%80%EC%9D%BC%EC%97%85+%EC%82%AC%EC%97%85.pdf",
+      "sha256": "778899be37f715b6efbe0bbeefc6efd24f6837cd8982596444e96dc5cac6a654"
+    },
+    "F072": {
+      "url": "https://www.kpf.or.kr/commonfile/fileidDownLoad.do?file_id=00008A401730DC3700DEAE546B2F2D82",
+      "sha256": "669d7f6db5263c368702913b9875ff69ba6cd86d47da3f9127e5cb9c6bbc892a"
+    }
+  },
+  "packets": [
+    [
+      "E087_2",
+      "E087_8",
+      "E087_9",
+      "E087_10",
+      "E087_11",
+      "E087_12"
+    ],
+    [
+      "G143_2",
+      "G143_6",
+      "G143_7"
+    ],
+    [
+      "G092_1",
+      "G092_8",
+      "G092_9"
+    ],
+    [
+      "G095_1",
+      "G095_2"
+    ],
+    [
+      "H092_1",
+      "H092_2",
+      "H092_4",
+      "H092_7",
+      "H092_8",
+      "H092_9",
+      "H092_10"
+    ],
+    [
+      "F072_5",
+      "F072_7",
+      "F072_8"
+    ]
+  ],
+  "issuers": [
+    "예술경영지원센터",
+    "한국인터넷진흥원",
+    "경기중소기업성장지원센터",
+    "서울창업디딤터",
+    "한국표준과학연구원",
+    "한국언론진흥재단"
+  ]
+}
