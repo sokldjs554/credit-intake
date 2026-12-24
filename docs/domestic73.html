@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 73</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3731b9;font-weight:730}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:730}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 73</header><h1>‘사업비 집행계획서’에서 파일을 나눠야 할까?</h1>
+<p>거창군 신청 묶음 5쪽은 별도 양식처럼 보였지만 앞장의 세부사업별 계획과 이어진다. 반면 홍릉 창업학교 신청 묶음 2쪽의 사업계획서에는 새 서식 번호가 붙었다. 두 곳에서 같은 단어가 다른 문서 경계를 뜻했다.</p>
+<p><strong>새 8곳의 원본에서 35부 중 20부를 정확히 복원하던 결과가 24부로 늘었다.</strong> JPEG에서 먼저 검수할 13건 밖의 오류가 4건에서 1건으로 줄었지만, 기울임은 4건이 그대로 남았다. 진주시 단체등록증에 검수 표시가 빠져 교체 기준을 통과하지 못했다.</p>
+<h2>바꾼 판단</h2>
+<ul>
+<li>앞 세 쪽에서 사업계획의 문맥을 찾는다. 새 번호와 신청 주체 표기가 없고 예산 제목과 산출 근거가 함께 있으면 앞장에 붙인다. 독립 서식은 제목과 번호, 인접한 신청서, 뒷면 표시를 확인한다.</li>
+<li>연결했는데 독립 제목이 있거나 분리했는데 내부 항목처럼 보일 때 검수 순위를 높인다. 새 번호와 제목이 함께 확인된 시작점의 우선순위는 낮춘다. 원시 판단과 충돌하는 제안은 사람이 확인한다.</li>
+<li>텍스트가 짧거나 서식 역할과 제안이 다를 때, 사본·뒷면이 의심될 때 제목을 다시 읽는다. 제목만으로 구분이 어려울 때 상단 전체를 읽는다. 번호가 선명해도 원시 연결을 후처리가 뒤집었다면 두 영역을 확인한다. PyTorch 가중치는 그대로 유지했다.</li>
+</ul>
+<h2>처음 본 공개 양식</h2>
+<p>8개 발행처 35부 73쪽이다. 65개 쪽 경계 중 13개를 먼저 확인했다. 문서 첫쪽과 끝쪽, 내부 연결을 전부 맞혀야 완전 복원이다. 화살표는 72B에서 73으로 바뀐 결과다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">완전 복원 / 35</th>
+<th style="text-align: right;">경계 누락</th>
+<th style="text-align: right;">과분할</th>
+<th style="text-align: right;">검수 표시</th>
+<th style="text-align: right;">미표시 오류</th>
+<th style="text-align: right;">상위 13건 밖 오류</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">20 → 24</td>
+<td style="text-align: right;">8 → 5</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">24 → 25</td>
+<td style="text-align: right;">1 → 0</td>
+<td style="text-align: right;">3 → 0</td>
+</tr>
+<tr>
+<td>순서 변경</td>
+<td style="text-align: right;">30 → 32</td>
+<td style="text-align: right;">3 → 1</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">23 → 24</td>
+<td style="text-align: right;">1 → 0</td>
+<td style="text-align: right;">2 → 0</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">22 → 22</td>
+<td style="text-align: right;">8 → 7</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">35 → 35</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">4 → 1</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">20 → 20</td>
+<td style="text-align: right;">9 → 9</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">33 → 33</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">3 → 1</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">20 → 20</td>
+<td style="text-align: right;">8 → 8</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">36 → 36</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">4 → 4</td>
+</tr>
+</tbody>
+</table></section>
+<p>원본에서 진주시 단체소개서·참여자서약서와 홍릉 사업계획서의 시작을 찾았다. 다쪽 문서 9부 중 3→5부를 복원했다. 원시 모델이 맞힌 경계를 후처리가 틀린 건수는 원본 3→2건이었다. 발행처 단위 5,000회 재표집에서 원본 복원율 차이 +11.43%p의 95% 구간은 0~25%p였다. 8개 기관으로 일반적인 향상을 확정하기는 어렵다.</p>
+<h3>바뀐 판정과 검수 순위의 효과</h3>
+<p>아래 숫자는 각각 상위 13건 밖의 경계 오답이다. 한도 내 오류가 실제로 수정됐다고 가정하지 않는다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">72B</th>
+<th style="text-align: right;">순위만 변경</th>
+<th style="text-align: right;">판정만 변경</th>
+<th style="text-align: right;">둘 다 변경</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>순서 변경</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></section>
+<p>저해상도의 감소는 검수 순위에서 나왔다. 기울임에서는 진주시 단체소개서·단체등록증과 충북대학교·홍릉 사업계획서가 한도 밖에 남았다. 36건 중 13건을 먼저 안내하고 23건은 대기 상태다. 표시가 없는 단체등록증은 이 목록에도 없다. 자동 등록은 꺼 두었다.</p>
+<h2>재판독과 처리 시간</h2>
+<p>CPU에서 각 방식이 같은 PDF를 별도로 읽었다. 묶음당 처리 시간 중앙값에는 첫 판독, 모델 추론, 재판독, 분할 및 검수 제안이 들어간다. 다운로드, 시험 이미지 생성, 모델 적재와 사람 검수는 제외했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">추가 판독 쪽 / 73</th>
+<th style="text-align: right;">추가 OCR 호출</th>
+<th style="text-align: right;">묶음 p50</th>
+<th style="text-align: right;">8묶음 합계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">73 → 27</td>
+<td style="text-align: right;">146 → 41</td>
+<td style="text-align: right;">3.545 → 2.089초</td>
+<td style="text-align: right;">26.57 → 16.04초</td>
+</tr>
+<tr>
+<td>저해상도</td>
+<td style="text-align: right;">73 → 26</td>
+<td style="text-align: right;">146 → 42</td>
+<td style="text-align: right;">3.494 → 2.107초</td>
+<td style="text-align: right;">28.53 → 17.12초</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">73 → 30</td>
+<td style="text-align: right;">146 → 44</td>
+<td style="text-align: right;">3.670 → 2.432초</td>
+<td style="text-align: right;">28.19 → 17.28초</td>
+</tr>
+</tbody>
+</table></section>
+<p>기본 OCR과 공통 경로는 유지했다. 표는 추가 제목 OCR만 센다. 원본은 두 방식 모두 추가 호출이 없었고 p50은 156→175ms로 늘었다. 스캔별 측정은 각 8묶음의 소규모 CPU 실험이다. timing.csv에서 주 모델 추론과 재판독 시간을 구분했다.</p>
+<h3>놓친 근거</h3>
+<ul>
+<li>저해상도 울산 중구 7쪽에서 제목만 읽고 멈춰 상단 전체에서만 보이는 서식 5번을 놓쳤다. 동일한 새 규칙에 전체 재판독을 쓰면 22부, 선택적으로 읽으면 20부다. 기존 72B와 같아도 속도와 맞바꾼 개선 기회가 있었다.</li>
+<li>진주시 6쪽은 단체등록증을 붙이는 별도 양식이다. 원본에서는 ‘필수2’가 검수 신호였지만 JPEG와 기울임에서는 독립 번호를 찾지 못했다. 기존 전체 재판독도 놓친 사례다. 두 조건은 같은 원본의 변형이다.</li>
+<li>부산대학교 4쪽의 ‘Ⅱ 창업 계획서’는 입주신청서 안의 절로 채점했다. 원본과 기울임에서 독립 문서로 오인했다. 양식의 일부를 어떻게 묶는지는 업무 기준에 따라 달라질 수 있다.</li>
+</ul>
+<h2>회귀와 독립성</h2>
+<p>개발용 72B의 거창군 5쪽을 앞장에 연결해 JPEG·축소·기울임에서 상위 3건 밖 오류가 각각 1→0건이 됐다. 청주시 기울임 뒷면, 사하구 신청서, 달서 증빙도 별도로 확인했다. 새 기관에서 같은 크기의 효과를 확인한 것은 아니다.</p>
+<p>공개 지원사업·입주·사업화 서식 사본을 사용했다. 발행처명과 기존 3,832쪽의 영상 서명을 대조했다. 새 문서별 최대 기존 유사도는 0.7578로 제외 기준 0.94보다 낮았다. 발행기관이 직접 정답을 검증하지 않았다. 다쪽 신청서 자체는 한 부이며 다쪽 문서에는 계획서와 동의서도 포함된다. 원본과 변형을 서로 다른 표본으로 더하지 않았다. 계열 기관과 사전학습 데이터의 중복 여부는 확인할 수 없다. 실제 고객 대출 서류와 운영 환경은 평가하지 않았다.</p>
+<p>최초 고정은 9930973이다. 초안 실행과 병행한 개발 회귀에서 청주시 오류를 발견했다. 새 평가의 예측 내용을 열기 전 b4d4267에서 번호와 원시 연결이 충돌할 때의 재판독을 추가로 고정했다. 초안은 draft.jsonl, 독립 재실행은 output.jsonl이다. 새 평가 결과를 보고 판정 기준을 다시 맞추지 않았다. 기준 미달로 기존 경로 교체와 자동 등록을 보류했다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>73단계 실행 안내</h1>
+<h2>저장된 결과 검산</h2>
+<p>ZIP을 풀고 credit73 폴더에서 실행한다. Python 3.10 이상이면 된다. Windows에서는 CHECK-73.cmd를 열어도 된다. 이 검산에는 GPU와 OCR 설치가 필요 없다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit73
+python3 -BS check73.py
+python3 -BS -m stage73.budget skew &gt; waiting.json
+</code></pre>
+<p>check73은 입력 해시와 재판독 선택, 경계 판정, 표를 다시 확인한다. waiting.json에는 먼저 검수할 경계와 나머지 대기 목록이 있다. 검수 한도는 묶음 수가 아니라 인접 쪽 65쌍 중 13쌍이다. 실제 검수가 끝났다고 가정하지 않는다.</p>
+<h2>실제 PDF 재추론</h2>
+<p>검증한 환경은 Linux x86-64, Python 3.12, PyTorch CPU, Tesseract 5.5 계열, kor+eng다. Windows와 Mac은 이번에 실측하지 않았다. ZIP에는 기존 모델 가중치를 넣었다. Git 사본에서는 docs/replay65.md와 docs/replay67.md에 따라 준비한다. Tesseract 실행 파일과 한국어·영어 데이터가 필요하다. 처음 한 번은 공개 양식 사본을 내려받으므로 네트워크가 필요하며 파일 해시가 바뀌면 중단한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6 opencv-python-headless==5.1.0.95
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2
+tesseract --list-langs
+python -B -m stage73.replay
+</code></pre>
+<p>마지막 명령은 거창군 4조건, 청주시 기울임, 사하구 원본, 달서구 기울임을 공개 PDF부터 다시 처리한다. 0은 앞쪽에 연결, 1은 새 문서의 시작이다. 거창군의 4번째 경계가 1에서 0으로 바뀌는지 확인한다.</p>
+<h2>직접 한 묶음 검산하기</h2>
+<pre><code class="language-bash">python -B -m stage73.manual 1 skew
+</code></pre>
+<p>local/packet73-1-skew.pdf를 열고 각 문서가 몇 쪽인지 적는다. 비용 항목이 내부 표인지 확인한다. 아래 숫자는 입력법 예시로, 본인이 적은 묶음 길이로 바꾼다. 입력 기록은 덮어쓰지 않는다.</p>
+<pre><code class="language-bash">python -BS -m stage72.blind local/packet73-1-skew.pdf counts.json --lengths 2 2 2
+python -B -m stage73.engine local/packet73-1-skew.pdf &gt; answer.json
+python -BS -m stage72.blind local/packet73-1-skew.pdf counts.json --result answer.json
+python -B -m stage72b.engine local/packet73-1-skew.pdf &gt; before.json
+</code></pre>
+<p>두 JSON의 new.pairs가 각 방식의 최종 제안이다. answer.json에서 selected는 선별 판독 후 새 판정 규칙 적용 전이며 guard는 70단계다. routes와 calls는 72단계부터 추가된 제목 재판독의 사유와 호출 수를 나타낸다. 공통 경로의 기본 OCR과 이전 재시도는 여기에 포함하지 않는다. 원본과 결과에 고객 정보가 있으면 외부에 올리지 않는다.</p>
+<h2>전체 실행과 산출물</h2>
+<pre><code class="language-bash">python -B -m stage73.bench local local/run73.jsonl
+python -BS audit73.py local/run73.jsonl local/results73
+python -B -m pytest tests/test_stage73.py -q
+</code></pre>
+<p>결과 파일은 새 이름을 사용한다. 실측 시간은 환경마다 달라진다. 모든 표의 guard는 72B, new는 73이다. comparison.csv의 unmarked는 실제 검수 미표시 오류다. budgets.csv의 p20에서 unmarked는 검수 한도 밖 오류다. rerank는 72B 판정에 새 순위만 적용하고 resplit은 새 판정에 기존 순위를 적용한다. selected_only는 선별 재판독만 바꾸고 rules_full은 전체 재판독에 새 판정과 순위를 적용한다. changes.csv와 outside.csv에서 반복을 제외한 변경 및 잔여 오류를 확인한다. dev 접두어는 개발용이다.</p>
+<p>원본 URL·해시·정답은 records/73/plan.json, 입력 순서는 ranges.txt, 고정 기준은 protocol.md에 있다. 과거 중복 검사 전체를 재현하려면 docs/replay65.md의 stage65.screen을 stage73.screen으로 변경하고 local/66 local/66b local/67 local/68 local/68b local/69 local/70 local/71 local/71b local/71c local/72 local/72b local/73을 차례로 추가한다. 이번에는 과거 영상 서명 캐시도 이용했다.</p></details></html>

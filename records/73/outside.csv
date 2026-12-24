@@ -1,0 +1,7 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision
+jpeg,2,진주시,6,1,0,0,0,0,0,0,0,0,0,0.0852705,0.0147127,0.014713,0.129468,keep,,0
+low,4,충북대학교글로벌테크벤처센터,2,1,0,0,1,0,1,1,0,0,0,0.0449486,0.6233536,0.003354,0.989837,keep,prior_warning|scan_heading|scan_gap,
+skew,2,진주시,5,1,0,0,1,0,1,0,0,0,0,0.0457315,0.1778568,0.017857,0.235431,keep,weak_text|prior_warning,
+skew,2,진주시,6,1,0,0,0,0,0,0,0,0,0,0.0233814,0.0109274,0.010927,0.10744,keep,,0
+skew,4,충북대학교글로벌테크벤처센터,2,1,0,0,1,0,1,0,0,0,0,0.1080674,0.6443398,0.02434,0.985484,keep,model_disagreement|prior_warning|scan_heading|head_conflict|scan_gap,
+skew,5,홍릉강소특구사업단,2,1,0,0,1,0,1,0,0,0,0,0.0964427,0.6499719,0.029972,0.690819,keep,prior_warning|scan_heading|scan_gap,

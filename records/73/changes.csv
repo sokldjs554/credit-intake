@@ -1,0 +1,7 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision
+original,2,진주시,5,1,0,0,1,1,1,0,0,0,0,0.071957,0.2679572,0.002127,0.01868,distinct_form,unresolved_title|heading_conflict|distinct_form|primary_conflict,
+original,2,진주시,7,1,0,0,1,1,1,1,0,0,0,0.2026927,0.3509408,0.026535,0.001788,distinct_form,model_disagreement|unresolved_title|prior_warning|head_conflict|heading_conflict|consent_scope|distinct_form|primary_conflict,
+original,5,홍릉강소특구사업단,2,1,1,0,1,1,1,1,1,1,1,0.2029488,0.4130981,0.024662,0.986932,distinct_form,unnumbered_split|ambiguous_scope|small_margin|connected_heading|head_conflict|primary_disagreement|changed|primary_conflict|auxiliary_conflict|heading_conflict|distinct_form,
+reordered,2,진주시,4,1,0,0,1,1,1,0,1,0,0,0.072021,0.2679202,0.002045,0.016944,distinct_form,unresolved_title|heading_conflict|distinct_form|primary_conflict,
+reordered,2,진주시,6,1,0,0,1,1,1,1,1,0,0,0.2036055,0.3512467,0.027215,0.001721,distinct_form,model_disagreement|unresolved_title|prior_warning|head_conflict|heading_conflict|consent_scope|distinct_form|primary_conflict,
+jpeg,2,진주시,5,1,0,0,1,1,1,0,0,0,0,0.0956127,0.3066607,0.008135,0.252766,distinct_form,unresolved_title|scan_heading|heading_conflict|distinct_form|primary_conflict,
