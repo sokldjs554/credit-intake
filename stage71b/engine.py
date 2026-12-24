@@ -1,0 +1,33 @@
+"""Measure both proposals with a shared OCR pass."""
+import json
+from pathlib import Path
+import torch
+from stage71.engine import compare as base,setup
+from .policy import signals,refine
+
+def compare(pdf,bundle):
+    from time import perf_counter_ns as tick
+    texts=[]
+    r=base(pdf,bundle,observe=texts.extend)
+    t=tick()
+    r['first71']=r.pop('new')
+    r['link']=signals(texts)
+    r['new']=refine(r)
+    r['additional_ms']+=(tick()-t)/1e6
+    return r
+
+if __name__=='__main__':
+    import argparse
+    from stage65.infer import report
+    ap=argparse.ArgumentParser()
+    ap.add_argument('pdf',type=Path)
+    ap.add_argument('--root',type=Path,default=Path('local'))
+    args=ap.parse_args()
+    torch.set_num_threads(1)
+    if args.pdf.stat().st_size>25*1024**2:
+        raise ValueError('oversize file')
+    from hashlib import sha256
+    pdf=args.pdf.read_bytes()
+    r=compare(pdf,setup(args.root))
+    result={k:report(dict(outputs=r[k],ocr=r['ocr'])) for k in ('candidate','layout','guard','first71','new')}
+    print(json.dumps(dict(result,pdf=sha256(pdf).hexdigest()),ensure_ascii=False,indent=2))

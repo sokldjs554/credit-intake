@@ -1,0 +1,1201 @@
+{
+  "docs": {
+    "V129_23": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "단체선정신청서",
+      "kind": "application",
+      "pixels": [
+        "84dc547f9ba569221ebddbe5c2759760a8bc96a5269f0bdf1f557a92a1e25fcd"
+      ],
+      "max_prior": 0.319128
+    },
+    "V129_24": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 24,
+      "last": 28,
+      "pages": 5,
+      "title": "의무이행세부계획서",
+      "kind": "other",
+      "pixels": [
+        "6295edc34c0333d152d110446f57deaebdb523f2fe192bbf2d72cb28e3c5d183",
+        "46380c2905832cd00caf33a1f33a64c57ea47e28f607f01eb1cb966e3fcc572b",
+        "8f294a4c2d22164fd7717c34d52b4692c711b3fd45bba5ba1383bcc780b1efa7",
+        "384d994567702b41acd44e985d684177ab851068ad766dfc06b13a676149770b",
+        "bab5b76604ca2676c529d74bb0451dd8cc23758a541dc96ad7b87cfb0e9e7e3c"
+      ],
+      "max_prior": 0.663296
+    },
+    "V129_29": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 29,
+      "last": 29,
+      "pages": 1,
+      "title": "위판기록확인요청서",
+      "kind": "other",
+      "pixels": [
+        "e8fa3453b80af53f637e6a0b1ea30187e144af698a6a0c817382f93b80d810f3"
+      ],
+      "max_prior": 0.445802
+    },
+    "V129_30": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 30,
+      "last": 30,
+      "pages": 1,
+      "title": "구매확인서",
+      "kind": "other",
+      "pixels": [
+        "bded54bd0bb857e81e7509d6aa8279c3a9bfc74ae6740d4aa262d95010a31ad9"
+      ],
+      "max_prior": 0.463587
+    },
+    "V129_31": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 31,
+      "last": 33,
+      "pages": 3,
+      "title": "개인선정신청서",
+      "kind": "application",
+      "pixels": [
+        "1c2d9afc003d19e522726343dc1be036d0be2163296d05e2999554d79e7ddc6d",
+        "4696394648697aad31123761da46cfb02cfb9685d8170ca2fde5d12356cfe7d0",
+        "fe6d6ebfa654a8cdbb2480bddc356441f68d52cda4f045b8f50d23e9c3570d2a"
+      ],
+      "max_prior": 0.513793
+    },
+    "V129_34": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 34,
+      "last": 34,
+      "pages": 1,
+      "title": "의무이행계획서",
+      "kind": "other",
+      "pixels": [
+        "fc31a72b055e181717bed41deeacd27bcfea7da86e9313e3078a643b472b2234"
+      ],
+      "max_prior": 0.469455
+    },
+    "V129_35": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 35,
+      "last": 35,
+      "pages": 1,
+      "title": "신청내역확인목록",
+      "kind": "other",
+      "pixels": [
+        "a3570aaf0f02fccbb997ad80a1471504ebc9d7e37178c3596fdf0fa720ac7d00"
+      ],
+      "max_prior": 0.518476
+    },
+    "V129_36": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 36,
+      "last": 36,
+      "pages": 1,
+      "title": "신청결과",
+      "kind": "other",
+      "pixels": [
+        "74c8f82c634f2f61995093571c823f5af4d12c3446270c63d9cdda3c72fe607f"
+      ],
+      "max_prior": 0.621647
+    },
+    "V129_37": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 37,
+      "last": 37,
+      "pages": 1,
+      "title": "우선지급대상후보자통지서",
+      "kind": "other",
+      "pixels": [
+        "90161bf3a1865e2cb5d87861e9d92f0e51f1c842964c52166d7f1ffbce18303d"
+      ],
+      "max_prior": 0.508749
+    },
+    "V129_38": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 38,
+      "last": 38,
+      "pages": 1,
+      "title": "예비지급대상후보자통지서",
+      "kind": "other",
+      "pixels": [
+        "00576ca6ddb72366a3b020b1cd0139115917f4c2da6cce74e9997417071e6cbc"
+      ],
+      "max_prior": 0.709796
+    },
+    "V129_39": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 39,
+      "last": 39,
+      "pages": 1,
+      "title": "이행점검결과",
+      "kind": "other",
+      "pixels": [
+        "f6fd333389021e116cd7d38c3cfaea3ff0efcace439a1957b80894174755029d"
+      ],
+      "max_prior": 0.552747
+    },
+    "V129_40": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 40,
+      "last": 40,
+      "pages": 1,
+      "title": "보조금지급대상자확정결과",
+      "kind": "other",
+      "pixels": [
+        "f18b7b6d46cd8299e2cddaf2deb4637358441c05fcaf055b7255556dd4cfc48d"
+      ],
+      "max_prior": 0.668948
+    },
+    "V129_41": {
+      "issuer": "해양수산부",
+      "source": "V129",
+      "first": 41,
+      "last": 41,
+      "pages": 1,
+      "title": "지급어업현황",
+      "kind": "other",
+      "pixels": [
+        "2fff7ad4c30086b7779f9778ab4f726b5f71796efa32f04e55136a73a2ac4d44"
+      ],
+      "max_prior": 0.772332
+    },
+    "W046_2": {
+      "issuer": "부산관광공사",
+      "source": "W046",
+      "first": 2,
+      "last": 4,
+      "pages": 3,
+      "title": "제휴시설가입신청서",
+      "kind": "application",
+      "pixels": [
+        "99db020da1012a5c26eec6772e8e111516e4b3fc7d020e68b59678b3c46ffff4",
+        "789dea4cb944747462bac71932233f99e520709a16ad244c3026c7327da3c5cd",
+        "9f130167e5b9c4308a5386d9df77c5c8175de12dde05c019b3ec7f3bcad1b7f0"
+      ],
+      "max_prior": 0.681221
+    },
+    "W046_5": {
+      "issuer": "부산관광공사",
+      "source": "W046",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "제출동의서",
+      "kind": "other",
+      "pixels": [
+        "a68ca11375e39a3cacc1066f2e99efb897bff0c2c4d30acd3371a23596058b8f"
+      ],
+      "max_prior": 0.400336
+    },
+    "W046_6": {
+      "issuer": "부산관광공사",
+      "source": "W046",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "4655d969d3446ccd918bab1d289e4f1461ccdaed0899cbf70625f323f5a055ec"
+      ],
+      "max_prior": 0.408606
+    },
+    "N120_3": {
+      "issuer": "대전상공회의소",
+      "source": "N120",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "마케팅지원사업신청서",
+      "kind": "application",
+      "pixels": [
+        "adc1d0aa12d9cf61d8d11b48af38db8890ab6d3588e46f788845b2f5bdfb3639"
+      ],
+      "max_prior": 0.458803
+    },
+    "N120_4": {
+      "issuer": "대전상공회의소",
+      "source": "N120",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "추진계획서",
+      "kind": "other",
+      "pixels": [
+        "f0967eea6c604e08baa217c6b461662394730a30bff5077d8bb7b9c8546d6a85"
+      ],
+      "max_prior": 0.448023
+    },
+    "N120_5": {
+      "issuer": "대전상공회의소",
+      "source": "N120",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "개인기업정보동의서",
+      "kind": "other",
+      "pixels": [
+        "bde578385bf0ef741b44de8b497062c7bae66ba121b8eedde92cb32a6e611721"
+      ],
+      "max_prior": 0.410311
+    },
+    "N120_6": {
+      "issuer": "대전상공회의소",
+      "source": "N120",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "결과보고서",
+      "kind": "other",
+      "pixels": [
+        "6ec56f5533e8d8a2ff64f524fd706a948bf333efb5ee730891f1549250fba0a9"
+      ],
+      "max_prior": 0.488197
+    },
+    "N138_1": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "협력기업신청서",
+      "kind": "application",
+      "pixels": [
+        "ef96c0b5dd70375c56c55cb715441d118ba3f9bfb4c16c36119ed2b8e050459d"
+      ],
+      "max_prior": 0.520286
+    },
+    "N138_2": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "사업자등록증",
+      "kind": "other",
+      "pixels": [
+        "737a5ca58f153bd015bcfbc4c8f2b5e8ad00bdd5771a5063b4e7e372cd2e6a22"
+      ],
+      "max_prior": 0.582226
+    },
+    "N138_3": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "참여의사확인서",
+      "kind": "other",
+      "pixels": [
+        "e9fd690196419d11022239bd3794d3e8f166884ba3067930a020f6ec66830b5c"
+      ],
+      "max_prior": 0.528963
+    },
+    "N138_4": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "입주의향서",
+      "kind": "other",
+      "pixels": [
+        "20bc82b16b39f437d0d48988b0307d6f1b39ab0f5909513ae520cabbc42fc7fd"
+      ],
+      "max_prior": 0.437322
+    },
+    "N138_5": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "특화단지지원",
+      "kind": "other",
+      "pixels": [
+        "9ed55e9a51a227359c14191b5b696d5ab226d0a2f69dbc469a523fca8e890735",
+        "ffd982630a05d9c272c028fe5bcd78b29c26b5e4f095cf6511a2ef68e4105fdf"
+      ],
+      "max_prior": 0.400774
+    },
+    "N138_7": {
+      "issuer": "한국탄소산업진흥원",
+      "source": "N138",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "특화단지추진목표",
+      "kind": "other",
+      "pixels": [
+        "e3a8020f8ce18d63fbb4b83330461266a9363f98166d917682d728cd58d049c9"
+      ],
+      "max_prior": 0.450216
+    },
+    "V087_1": {
+      "issuer": "제천한방천연물산업진흥재단",
+      "source": "V087",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "26b3e5bf64f91d38c7e869e0aeab2bce37d9d5d61adaef5e7f70054285c97264"
+      ],
+      "max_prior": 0.357133
+    },
+    "V087_2": {
+      "issuer": "제천한방천연물산업진흥재단",
+      "source": "V087",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "시설운영계획서",
+      "kind": "other",
+      "pixels": [
+        "54462090e269f6741343c90736b1a0414bf421c5f8f1c8adf76f24536b4f2b39",
+        "68726f698c88e42b2d3cb4e8d2ba3a42431664fde1e33e42d422cb3981f92af6"
+      ],
+      "max_prior": 0.350693
+    },
+    "V087_4": {
+      "issuer": "제천한방천연물산업진흥재단",
+      "source": "V087",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인기업정보동의서",
+      "kind": "other",
+      "pixels": [
+        "1fcd50bed044e6a089c4704c514ec2f1df16ecbd2ebcf35f98081a286cf57ed6"
+      ],
+      "max_prior": 0.413671
+    },
+    "V124_1": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "기업지원신청서",
+      "kind": "application",
+      "pixels": [
+        "ce71816ffa39993ef0a4efe7a22becbb855a58cfe47cbe82b64026b1ce6b2ad1"
+      ],
+      "max_prior": 0.49671
+    },
+    "V124_2": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "사업추진계획서",
+      "kind": "other",
+      "pixels": [
+        "3c12fe301c64f899be598a854efbb1574b0a265e325ab15439a1d189bcea10f7",
+        "9a47ccbe76d69aa9a54ecf885c3e5cc6f5e90a91b1d23723ed1b6f2acaf27555"
+      ],
+      "max_prior": 0.5893
+    },
+    "V124_4": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "연구개발비투자",
+      "kind": "other",
+      "pixels": [
+        "45a55ae4f2d12ffb867b0e0940f795be9aaefd7c1ab29c7d103c525e86ee0349",
+        "d44ad58a13b58cba558b6f64795a2a33d826c52e0334821417596ab054a19227"
+      ],
+      "max_prior": 0.459176
+    },
+    "V124_6": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "정보활용동의서",
+      "kind": "other",
+      "pixels": [
+        "d207e96c5e37e7c4be3adce71226781a9cedffc32ee7a2300848bdcd3092e75b"
+      ],
+      "max_prior": 0.593125
+    },
+    "V124_7": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "대표자동의서",
+      "kind": "other",
+      "pixels": [
+        "a085049361dd31c9abdefbf5fc25321b951238322f53b15441f9670e757fde0c",
+        "6a626bff61b8dcb27b2a0ea9b7ec17c186d7cf1b9a55724057246c737a30b560"
+      ],
+      "max_prior": 0.473516
+    },
+    "V124_9": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "담당자동의서",
+      "kind": "other",
+      "pixels": [
+        "224c92795622700b2b1e9bd5018074d57a581ab6a51143d56bea1b05dfb8898d"
+      ],
+      "max_prior": 0.372403
+    },
+    "V124_10": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "정부사업중복지원검토확인서",
+      "kind": "other",
+      "pixels": [
+        "e325edfec8b306d3955f825314040d02a70b60df64d2775933deff60d2efc93c"
+      ],
+      "max_prior": 0.580718
+    },
+    "V124_11": {
+      "issuer": "동아대학교클린에너지융합부품소재사업단",
+      "source": "V124",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "컨설팅및기술지도신청서",
+      "kind": "application",
+      "pixels": [
+        "55ed6fdaa819cd0a58713126c7dcaf8026e066c9b5e903a50ed7fdb1c026ce1a"
+      ],
+      "max_prior": 0.454836
+    },
+    "W035_6": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "방문계획서",
+      "kind": "other",
+      "pixels": [
+        "b91c300d3ef442ea96d5971b51bd212b851ca1a14e9115842890672c41d94f77"
+      ],
+      "max_prior": 0.462353
+    },
+    "W035_7": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "일정표",
+      "kind": "other",
+      "pixels": [
+        "764815a800c14483598192246d3703da313d4edfc7196fc08c65688324acdcb4"
+      ],
+      "max_prior": 0.401216
+    },
+    "W035_8": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "인센티브지급신청서",
+      "kind": "application",
+      "pixels": [
+        "eff660896384480b5dff746c6d86e69906db7d8706803abae0a0ba5268842a8f"
+      ],
+      "max_prior": 0.485425
+    },
+    "W035_9": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "관광객명단",
+      "kind": "other",
+      "pixels": [
+        "ca5a6705ed5f714755462451175bdc0fc398ee39d6f03c1bf772d2c53285c82f"
+      ],
+      "max_prior": 0.546475
+    },
+    "W035_10": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "음식점이용확인서",
+      "kind": "other",
+      "pixels": [
+        "dc53ad2bac6e4012a79700e6c46b252e647b5169945c2edddc0b5b4e18aaaf24"
+      ],
+      "max_prior": 0.433212
+    },
+    "W035_11": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "숙박업소이용확인서",
+      "kind": "other",
+      "pixels": [
+        "ec8db5591ccc47ab6a308554c5ce7848147bf84a72b8ae925d963045122dcc26"
+      ],
+      "max_prior": 0.461981
+    },
+    "W035_12": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "이용증빙서류",
+      "kind": "other",
+      "pixels": [
+        "3bd45b999ddb3042facb2bf933337502caf3a4c542167a9675e4884af90e9f05"
+      ],
+      "max_prior": 0.48951
+    },
+    "W035_13": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "증빙사진대장",
+      "kind": "other",
+      "pixels": [
+        "cf9c91e150073bccab5fc1668ca7ed56a3b2af9f964df54ec9b2aa493be2ab93"
+      ],
+      "max_prior": 0.435833
+    },
+    "W035_14": {
+      "issuer": "장성군",
+      "source": "W035",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "5bd4bd862a62f8a78364bd61920c68459c0d9947586a72bf953bca05e79b26b2"
+      ],
+      "max_prior": 0.482203
+    },
+    "W041_8": {
+      "issuer": "문화체육관광부",
+      "source": "W041",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "공모신청서",
+      "kind": "application",
+      "pixels": [
+        "f5a34fd24348aede9ec8001b8712ddfaae956b05f0aec28eb7c792378e1919d7"
+      ],
+      "max_prior": 0.494513
+    },
+    "W041_9": {
+      "issuer": "문화체육관광부",
+      "source": "W041",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "시설조성요약",
+      "kind": "other",
+      "pixels": [
+        "89ae90add2a4dbe45a87b127b209356918235c24ad97e774249c678d151949e6"
+      ],
+      "max_prior": 0.392803
+    },
+    "W041_10": {
+      "issuer": "문화체육관광부",
+      "source": "W041",
+      "first": 10,
+      "last": 19,
+      "pages": 10,
+      "title": "시설조성사업계획서",
+      "kind": "other",
+      "pixels": [
+        "c1462b55bc2297e0e565935102a7f6d70324d720c8af6852e90c8f046cf56ea9",
+        "b8cec15269ebcb2d7188ea70ac7b513c40cd070936d61f8f80ea97592040d6f3",
+        "ef44c9319de3e1bb1935f251bb4d9b3ee9dbbf9fe245569f2f47c22a01c10238",
+        "ff65afb1a130da3d546d77aac975d08814beb39f7519018c5fdfef0f3ed4710b",
+        "5df8f97962c050c247292f4cb105e4731ec413d6937c3e9491cfac82fc7a7d40",
+        "d47dbb8451fb701fff8a2c838be19a87b6f55b8f1ccaba60452e3fbe3bcead2f",
+        "96c8928751a06d8844eaf9c712aef9cfe29607f267c0542c6998a061521803cf",
+        "c9b89fc0f9349a86dce6b54b103edb80cb524ead2b4687db070201e115a5e4f0",
+        "7e1e2483ccbc0d5ebff36616bd5b371eb22970cbd75f761c56d6ffcb24d5d70c",
+        "17121e7e236aca50d04c7db0ef9b55dd49b401a82cfe51e1d0cf96a9f8dfd667"
+      ],
+      "max_prior": 0.691679
+    },
+    "W041_20": {
+      "issuer": "문화체육관광부",
+      "source": "W041",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "운영지원요약",
+      "kind": "other",
+      "pixels": [
+        "5db6ae88c279adfd765d6ef3976d8c4dbd4b7ea82bd078994c79428e8b85ac81"
+      ],
+      "max_prior": 0.606868
+    },
+    "W041_31": {
+      "issuer": "문화체육관광부",
+      "source": "W041",
+      "first": 31,
+      "last": 31,
+      "pages": 1,
+      "title": "지방비확보확약서",
+      "kind": "other",
+      "pixels": [
+        "010a20e16cec5aa9f9be4e27c9edcd8bfb9919207a83bc195499aa6cb756a976"
+      ],
+      "max_prior": 0.458494
+    },
+    "W049_6": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "공모신청서",
+      "kind": "application",
+      "pixels": [
+        "8e1f668e795f25934550c034367c0141bdab898cf0bcc643b76fa3fbc3c8519c"
+      ],
+      "max_prior": 0.410739
+    },
+    "W049_7": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "f29b6ddd350d3b3dad07ddc9f7855e589d9049841d8c0850d0037ee04eddf0af"
+      ],
+      "max_prior": 0.315613
+    },
+    "W049_8": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "9c46663f67de57881e65c27784b11be2eda6cbd623b5045cb0a43a1adfceafac"
+      ],
+      "max_prior": 0.491065
+    },
+    "W049_9": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 9,
+      "last": 10,
+      "pages": 2,
+      "title": "사업수행실적",
+      "kind": "other",
+      "pixels": [
+        "111353f21e21f46427f0d7b8d4aeda571d97617ebda54e01932757a0cf7893f4",
+        "db414c6a93660c25a08cb6a5fede6557275acc22811fccae9f427dbe34724c01"
+      ],
+      "max_prior": 0.565639
+    },
+    "W049_11": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "홍보마케팅실적",
+      "kind": "other",
+      "pixels": [
+        "281c630b745594b16de708f4d37c0969243ecf1d972589d92477a218c989f26d"
+      ],
+      "max_prior": 0.519343
+    },
+    "W049_12": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "운영제안서",
+      "kind": "other",
+      "pixels": [
+        "d4d008d0b876dcac2385176dfb5edaaf179a947c62c57dbe21ba50a0a9bdc0a2"
+      ],
+      "max_prior": 0.464503
+    },
+    "W049_13": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "특화테마관광상품",
+      "kind": "other",
+      "pixels": [
+        "9f5adb120ea68a1fb10efe0632f905ff588ad38a1432967cfe1f1f4b4d58e642"
+      ],
+      "max_prior": 0.48858
+    },
+    "W049_14": {
+      "issuer": "경상북도",
+      "source": "W049",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "공동마케팅계획",
+      "kind": "other",
+      "pixels": [
+        "102a22b03c5e2da4afa25f35804461a58982fb9e0ac9063a1eec2b6e756dfb92"
+      ],
+      "max_prior": 0.592482
+    },
+    "W053_7": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "참여신청서",
+      "kind": "application",
+      "pixels": [
+        "d3730c9ae8392cc287a90324e1e912880bc207ebeda2c35bc552184d753d4d6b"
+      ],
+      "max_prior": 0.429549
+    },
+    "W053_8": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "주민사업체소개",
+      "kind": "other",
+      "pixels": [
+        "11569a92b9e9410008b89361829dc8b052676716748d4ee3b2ba28ee7383234c",
+        "c00bfc5f602a921bbf9f589cab7a07ded894dc37b61f5534789625a2558ab3fe"
+      ],
+      "max_prior": 0.606446
+    },
+    "W053_10": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "세부추진계획서",
+      "kind": "other",
+      "pixels": [
+        "053ea65089669bb8fe7d9ffa39cea3606db58a15d9d5c85ef20f5ef5929d36c9",
+        "aef5c50459876246d4123d5f9d67e989e3629cde4ad0c7dd9f91f06be6c05e48"
+      ],
+      "max_prior": 0.485718
+    },
+    "W053_12": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "사업추진일정",
+      "kind": "other",
+      "pixels": [
+        "f8cffe9b28d1bb4a6606386396465e20e97c1582bfa9850e63d3952ec9a0f6a5"
+      ],
+      "max_prior": 0.521337
+    },
+    "W053_13": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "주민사업체구성",
+      "kind": "other",
+      "pixels": [
+        "9c369ce0035ad7afe71f4030a19598c05a2a8db373e5826b20a1272fbd228278"
+      ],
+      "max_prior": 0.546917
+    },
+    "W053_14": {
+      "issuer": "전라남도관광재단",
+      "source": "W053",
+      "first": 14,
+      "last": 16,
+      "pages": 3,
+      "title": "동의서및서약서",
+      "kind": "other",
+      "pixels": [
+        "4085924b8513cadca9cf290946e35b7e3da0bd0753d13c7ec7b8e501267a67ba",
+        "c469153e67eb2fef5e48c40ed9fa0596b47a8a4c0aeea2121bbc0874ddb22f4f",
+        "abaa215e8b7faab4fe9c704e525714a2d2c1d76606e281b2d16991469234b0f2"
+      ],
+      "max_prior": 0.485954
+    },
+    "W075_6": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "이차보전지원대상업종",
+      "kind": "other",
+      "pixels": [
+        "b79beb90ec4803b538313bd74ed9242b864ef1c9b2a2c81d1f83cc37d9da1de3"
+      ],
+      "max_prior": 0.475865
+    },
+    "W075_7": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "제출공문",
+      "kind": "other",
+      "pixels": [
+        "b149d854f7c2acd43151c1a00ccff2a93cdd5064cc4991b59afbfd49914c95f9"
+      ],
+      "max_prior": 0.419208
+    },
+    "W075_8": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "중소기업육성자금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "74ff73c53daa1ca72c2da30f3681c9102601466357ccd057c406ca7d9fa5797a"
+      ],
+      "max_prior": 0.491794
+    },
+    "W075_9": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "48826f66a3ebdf7cdd20df0d582802f4ccee966ff30621f41aef37587e3ff514"
+      ],
+      "max_prior": 0.444497
+    },
+    "W075_10": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "대출상담확인서",
+      "kind": "other",
+      "pixels": [
+        "0bd3cdb302fbb5df62d64c4cfd7980f3193b6906c9b0c093738b4f9f5a6853a9"
+      ],
+      "max_prior": 0.373153
+    },
+    "W075_11": {
+      "issuer": "나주시",
+      "source": "W075",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "변경신고승인신청서",
+      "kind": "application",
+      "pixels": [
+        "49c626b1f157a604af705a8a53de9c1c29515331d16ff63bbc446c2a37d60fcc"
+      ],
+      "max_prior": 0.537444
+    },
+    "W110_11": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "참여기업신청서",
+      "kind": "application",
+      "pixels": [
+        "8fb4a71e6a6bc00be3daed802a2a3625fd57ebf097b4d473f56480f361d8c4b9"
+      ],
+      "max_prior": 0.519794
+    },
+    "W110_12": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "기업신용정보동의서",
+      "kind": "other",
+      "pixels": [
+        "3af603c8ba486710c145248323b79258be362f767d4800d854eb92285a4ac176",
+        "2060641feaa2a3e917029564f384c78c0e20eef23eba28488e35154fca5ab73d"
+      ],
+      "max_prior": 0.550383
+    },
+    "W110_14": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 14,
+      "last": 15,
+      "pages": 2,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "a0e6ba2c0d9eb4f7f836d1ff74019c6c661be7f9b21fd0f645e7a86d53e536e5",
+        "25becb3f3fa0f71dac4a04ef058646c8f99d19ff8835f1fcb0c085f27ea89e79"
+      ],
+      "max_prior": 0.60117
+    },
+    "W110_16": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "청렴이행서약서",
+      "kind": "other",
+      "pixels": [
+        "2faec0dce22626b5a157ec343412100a677b613a53c3fefd34a8b18248321538"
+      ],
+      "max_prior": 0.408885
+    },
+    "W110_17": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "평가표",
+      "kind": "other",
+      "pixels": [
+        "faefe6fa11a3b76dcc2e178d2fb819ffda96231c172dcfa9aa930f194920f6ff"
+      ],
+      "max_prior": 0.408656
+    },
+    "W110_18": {
+      "issuer": "중소벤처기업부",
+      "source": "W110",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "가점표",
+      "kind": "other",
+      "pixels": [
+        "e4c26441ea4569fa92166b827015647c4a2ab07205a278f2dadcf8e03d72189c"
+      ],
+      "max_prior": 0.530644
+    }
+  },
+  "sources": {
+    "V129": {
+      "url": "https://grant-documents.thevc.kr/242145_2025%EB%85%84+%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90%EB%B3%B4%ED%98%B8+%EC%A7%81%EB%B6%88%EC%A0%9C+%EC%82%AC%EC%97%85+%EC%8B%9C%ED%96%89%EC%A7%80%EC%B9%A8(%EC%B5%9C%EC%A2%85).pdf",
+      "sha256": "c5d2a6ce89a6aba931dbf515d65b1a1f1cdd7d01cadd1ce176f48d2af378504e"
+    },
+    "W046": {
+      "url": "https://grant-documents.thevc.kr/188344_%5B%EB%B6%99%EC%9E%842%5D+2024+%EB%B9%84%EC%A7%93%EB%B6%80%EC%82%B0%ED%8C%A8%EC%8A%A4+%EC%A0%9C%ED%9C%B4%EC%8B%9C%EC%84%A4+%EC%B0%B8%EA%B0%80+%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "5bf67a7a0d496d0b599540f3706d37813a54133738d73cd2a1d790a999b3f0b1"
+    },
+    "N120": {
+      "url": "https://grant-documents.thevc.kr/261243_%EB%8C%80%EC%A0%84%EC%83%81%EA%B3%B5%ED%9A%8C%EC%9D%98%EC%86%8C+%EB%A7%88%EC%BC%80%ED%8C%85(%ED%99%8D%EB%B3%B4)+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "cc1a908c323a934364b52caa624199aaed6242fd03bb00085cade5ed6926c980"
+    },
+    "N138": {
+      "url": "https://grant-documents.thevc.kr/229432_%EB%B6%99%EC%9E%84.2_%EC%A0%84%EB%B6%81_%ED%83%84%EC%86%8C%EC%86%8C%EC%9E%AC_%EC%86%8C%EB%B6%80%EC%9E%A5%ED%8A%B9%ED%99%94%EB%8B%A8%EC%A7%80_%ED%98%91%EB%A0%A5%EA%B8%B0%EC%97%85_%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%96%91%EC%8B%9D_24%EB%85%84%EB%8F%84.pdf",
+      "sha256": "1af1fd7a8110350e86f4e444dfc2875fa1ae43a534a8c877a0d6dcd5064c73d0"
+    },
+    "V087": {
+      "url": "https://grant-documents.thevc.kr/278426_%5B%EB%B6%99%EC%9E%841%2B2%5D%EC%A0%9C%EC%B2%9C%ED%95%9C%EB%B0%A9%EC%97%91%EC%8A%A4%ED%8F%AC%EA%B3%B5%EC%9B%90%2B%EC%9E%85%EC%A3%BC%EC%8B%A0%EC%B2%AD%EC%84%9C%2B%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C%2B%EC%A0%95%EB%B3%B4%EB%8F%99%EC%9D%98%EC%84%9C.pdf",
+      "sha256": "24a2e9f374fc414fcb5cbf00e4f2d66b10001d7da76894bc14cec0d42a6f87ad"
+    },
+    "V124": {
+      "url": "https://grant-documents.thevc.kr/228884_%EC%B2%A8%EB%B6%802.+%ED%81%B4%EB%A6%B0%EC%97%90%EB%84%88%EC%A7%80+%EC%9C%B5%ED%95%A9%EB%B6%80%ED%92%88%EC%86%8C%EC%9E%AC%EC%82%B0%EC%97%85+%EC%8B%9C%EC%9E%A5%EC%A7%80%ED%96%A5%ED%98%95+%EC%82%AC%EC%97%85%ED%99%94%EC%A7%80%EC%9B%90+%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "f38a76106e1e9e0df8489c6d371296ca612f33a09aaad2a7a925f40a22472395"
+    },
+    "W035": {
+      "url": "https://grant-documents.thevc.kr/286971_2026%EB%85%84+%EC%9E%A5%EC%84%B1%EA%B5%B0+%EB%8B%A8%EC%B2%B4%EA%B4%80%EA%B4%91%EA%B0%9D+%EC%9C%A0%EC%B9%98+%EC%9D%B8%EC%84%BC%ED%8B%B0%EB%B8%8C+%EC%9A%B4%EC%98%81%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "02ab8d7e0aa530989146ed7cfe293d122c247a5f401753b22584a174c9120c35"
+    },
+    "W041": {
+      "url": "https://grant-documents.thevc.kr/211120_(%EB%B6%99%EC%9E%84)%2B2024%EB%85%84%2B%EC%9B%8C%EC%BC%80%EC%9D%B4%EC%85%98%2B%ED%99%9C%EC%84%B1%ED%99%94%2B%EC%82%AC%EC%97%85%2B%EA%B3%B5%EB%AA%A8%EC%95%88%EB%82%B4%EC%84%9C.pdf",
+      "sha256": "8726bd87af5ffa363df7103f81bf34a463b821d19028cf9aa19f40383a316fb5"
+    },
+    "W049": {
+      "url": "https://grant-documents.thevc.kr/207095_%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84_%EA%B5%AD%EC%99%B8%EC%A0%84%EB%8B%B4%EC%97%AC%ED%96%89%EC%82%AC_%EC%9A%B4%EC%98%81_%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "c1fa6d20cfeabc2e7960e4cb12e3435a0a8e1e07816b65e3dc41e0ea79a1dcba"
+    },
+    "W053": {
+      "url": "https://grant-documents.thevc.kr/221866_2024+%EC%A0%84%EB%82%A8+%EA%B4%80%EA%B4%91%EB%91%90%EB%A0%88+%EC%8B%A0%EA%B7%9C+%EC%A3%BC%EB%AF%BC%EC%82%AC%EC%97%85%EC%B2%B4+%EC%B6%94%EA%B0%80%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "7036ad1eb7c5bfcb22dcc580ab2e952d451555208058e46ea9de354337538f68"
+    },
+    "W075": {
+      "url": "https://grant-documents.thevc.kr/281152_2025%EB%85%84+%EB%82%98%EC%A3%BC%EC%8B%9C+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1%EC%9E%90%EA%B8%88+%EC%9C%B5%EC%9E%90%EC%B6%94%EC%B2%9C+%EB%B0%8F+%EC%9D%B4%EC%B0%A8%EB%B3%B4%EC%A0%84+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EB%B3%80%EA%B2%BD+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "fd511655655fba40105be680f563b1ba649925bd9043598aee134bf2cce9e1dd"
+    },
+    "W110": {
+      "url": "https://grant-documents.thevc.kr/299492_%5B%EA%B3%B5%EA%B3%A0%EB%AC%B8%5D_2026%EB%85%84_%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%88%98%EC%B6%9C_%EB%AC%BC%EB%A5%98_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85(%EC%B6%94%EA%B2%BD%ED%8F%AC%ED%95%A8)_%EC%B0%B8%EC%97%AC%EA%B8%B0%EC%97%85_%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "8bf0384cdc5eb0a5052df06e6b2c1670883f4856194ed732af9c11e4182f5df4"
+    }
+  },
+  "packets": [
+    [
+      "V129_23",
+      "V129_24",
+      "V129_29",
+      "V129_30",
+      "V129_31",
+      "V129_34",
+      "V129_35",
+      "V129_36",
+      "V129_37",
+      "V129_38",
+      "V129_39",
+      "V129_40",
+      "V129_41"
+    ],
+    [
+      "W046_2",
+      "W046_5",
+      "W046_6"
+    ],
+    [
+      "N120_3",
+      "N120_4",
+      "N120_5",
+      "N120_6"
+    ],
+    [
+      "N138_1",
+      "N138_2",
+      "N138_3",
+      "N138_4",
+      "N138_5",
+      "N138_7"
+    ],
+    [
+      "V087_1",
+      "V087_2",
+      "V087_4"
+    ],
+    [
+      "V124_1",
+      "V124_2",
+      "V124_4",
+      "V124_6",
+      "V124_7",
+      "V124_9",
+      "V124_10",
+      "V124_11"
+    ],
+    [
+      "W035_6",
+      "W035_7",
+      "W035_8",
+      "W035_9",
+      "W035_10",
+      "W035_11",
+      "W035_12",
+      "W035_13",
+      "W035_14"
+    ],
+    [
+      "W041_8",
+      "W041_9",
+      "W041_10",
+      "W041_20",
+      "W041_31"
+    ],
+    [
+      "W049_6",
+      "W049_7",
+      "W049_8",
+      "W049_9",
+      "W049_11",
+      "W049_12",
+      "W049_13",
+      "W049_14"
+    ],
+    [
+      "W053_7",
+      "W053_8",
+      "W053_10",
+      "W053_12",
+      "W053_13",
+      "W053_14"
+    ],
+    [
+      "W075_6",
+      "W075_7",
+      "W075_8",
+      "W075_9",
+      "W075_10",
+      "W075_11"
+    ],
+    [
+      "W110_11",
+      "W110_12",
+      "W110_14",
+      "W110_16",
+      "W110_17",
+      "W110_18"
+    ]
+  ],
+  "issuers": [
+    "해양수산부",
+    "부산관광공사",
+    "대전상공회의소",
+    "한국탄소산업진흥원",
+    "제천한방천연물산업진흥재단",
+    "동아대학교클린에너지융합부품소재사업단",
+    "장성군",
+    "문화체육관광부",
+    "경상북도",
+    "전라남도관광재단",
+    "나주시",
+    "중소벤처기업부"
+  ]
+}

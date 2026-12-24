@@ -15,7 +15,7 @@ from .plan import R
 def setup(root):
     return parent(root),json.loads((R/'model.json').read_bytes())
 
-def compare(pdf,bundle):
+def compare(pdf,bundle,*,observe=None):
     from time import perf_counter_ns as tick
     ((models,head),nets),model=bundle
     features,visual=[],[]
@@ -33,6 +33,8 @@ def compare(pdf,bundle):
     r.update(scores(r,visual,nets))
     r['guard']=guard(r)
     t1=tick()
+    if observe is not None:
+        observe(tuple(texts))
     r['cues']=cues([t[:160] for t in texts])
     r['new']=decide(r,model)
     r.update(shared_ms=(t1-t)/1e6,additional_ms=(tick()-t1)/1e6)
