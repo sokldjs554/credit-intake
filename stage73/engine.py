@@ -11,7 +11,7 @@ from stage72b.policy import markers,refine as resolve
 from .policy import features,select,propose
 from .reader import scan
 
-def compare(pdf,bundle):
+def compare(pdf,bundle,protect=True):
     texts=[]
     r=base(pdf,bundle,observe=texts.extend)
     r['first71']=r.pop('new')
@@ -20,7 +20,7 @@ def compare(pdf,bundle):
     r['scope']=scope(texts)
     r['prev']=finalize(r)
     r['topics']=features(texts)
-    r['routes']=select(r)
+    r['routes']=select(r,protect)
     t=tick()
     reads,r['calls']=scan(pdf,r['routes'])
     r['recovery_ms']=(tick()-t)/1e6

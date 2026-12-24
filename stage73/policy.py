@@ -22,7 +22,7 @@ def features(texts):
             placeholder=has('필수제출|증빙서류|첨부자료|등본|사본|이력서|증명서',26)))
     return pages
 
-def select(r):
+def select(r,protect=True):
     """Gate the optional second OCR, independent of the comparand's output."""
     reasons=[]
     for i,p in enumerate(r['topics']):
@@ -31,6 +31,8 @@ def select(r):
             why='native'
         elif p['placeholder'] or p['short']:
             why='weak_read'
+        elif protect and p['serial'] and prior and prior['split'] and r['z'][i-1]<0:
+            why='reverse_check'
         elif p['serial'] and (not prior or prior['split']):
             why='readable_index'
         elif prior and (not prior['split'] and (p['title'] or p['identity']) or
