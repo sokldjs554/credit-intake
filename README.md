@@ -4,6 +4,12 @@
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)
 
+## 71단계 · 신청서의 뒷면과 별도 동의서 구분
+
+최종 미사용 13개 기관 67부에서 원본 완전 복원 56→59부, 저해상도 51→54부. 기울임 미표시 오류 1건과 JPEG 검수 한도 밖 오류 2→3건으로 교체는 보류했다. 공개 서식을 이용한 검증이다.
+
+[단계별 결과](docs/domestic71.md) · [재현과 직접 검산](docs/replay71.md) · [고정 기준](records/71c/protocol.md) · [경계별 기록](records/71c/boundaries.csv)
+
 ## 70단계 · 원본과 스캔 문서의 경계 검증
 
 [실험과 실패 사례](docs/domestic70.md) · [실행](docs/replay70.md) · [복원 결과](records/70/comparison.csv) · [검수 대기](stage70/queue.py)
