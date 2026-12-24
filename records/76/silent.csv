@@ -1,0 +1,2 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,earlier,fast_only,number,extra
+jpeg,8,부산디자인진흥원,5,1,0,0,0,0,0,0,0,0,0,0.0320878,0.00400444,0.004258,0.008456,keep,,0,0,0,0,

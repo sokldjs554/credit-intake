@@ -1,0 +1,6 @@
+group,packet,page,marked,target_split,kind,forced_roi,forced_line,forced_block
+original,6,7,1,0,line,,,
+reordered,6,6,1,0,line,,,
+jpeg,6,7,1,0,line,,,
+jpeg,8,5,0,1,line,서식3,서식3,서식3
+low,6,7,1,0,none,,,

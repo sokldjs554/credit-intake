@@ -1,0 +1,2 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,earlier,fast_only,number,extra
+skew,6,천안시,6,1,0,0,1,1,1,1,1,0,0,0.0715606,0.67744283,0.122695,0.049384,next_form,missing_index|scan_gap|uncertain_header|possible_start|next_form|primary_conflict,,0,0,4,

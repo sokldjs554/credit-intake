@@ -35,6 +35,8 @@ def export(pdf,r):
 
 
 if __name__=='__main__':
+    import sys,fitz
+    fitz.set_messages(stream=sys.stderr)
     ap=argparse.ArgumentParser()
     ap.add_argument('pdf',type=Path)
     ap.add_argument('--root',type=Path,default=Path('local'))

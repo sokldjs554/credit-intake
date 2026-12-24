@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 76</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3761b9;font-weight:760}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:760}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 76</header><h1>서식 번호를 다시 읽는 비용을 줄이면 검수도 줄어들까?</h1>
+<p><strong>번호 영역 처리 시간은 27.09%, 스캔 전체 시간은 6.04% 줄었다.</strong> 새 발행처의 기울어진 서식은 57부 중 48부에서 50부로 완전 복원이 늘었다. 우선 검수 밖 오류 수는 어느 조건에서도 줄지 않았다. JPEG에서 한 오류가 검수 표시 없이 남아 기존 경로를 유지했다.</p>
+<h2>개발 자료에서 찾은 원인</h2>
+<p>남양주시 교부신청서와 포기서는 상단의 ‘서식 4’와 ‘서식 5’가 연속된다. 75단계는 번호를 읽은 뒤에도 두 쪽을 연결했고 기울임 검수 13위로 보냈다. 76단계는 본문과 번호 칸에서 얻은 번호를 함께 비교한다. 앞 번호 다음에 한 번만 등장하는 번호가 이어지면 독립 경계를 제안한다. 뒷면, 본문 참조, 내부 절, 예산, 하위 양식 또는 번호 충돌에는 적용하지 않는다. 변경한 제안은 사람이 확인한다.</p>
+<p>75단계의 52부를 개발용으로 돌려 남양주시 포기서 시작을 JPEG·축소·기울임에서 복구했다. 기울임 완전 복원은 42→46부, 검수 10건 밖 오류는 1→0건이었다. 이 수치는 아래 새 발행처 평가와 분리했다.</p>
+<h2>처음 대조한 국내 발행처 11곳</h2>
+<p><a href="https://hiks.or.kr/Related/download/2412/4950">광주인재평생교육진흥원 이용권 서식</a>, 한국경영혁신중소기업협회 신용정보 동의서, 천안시 사업 제안 서류, 대학 입학원서 등 공개 빈 서식 57부 74쪽이다. 발행처별로 11개 PDF를 구성했다. 75단계와 76단계에 같은 PDF를 입력하고, 검수자가 수정하기 전의 제안을 채점했다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">완전 복원 / 57</th>
+<th style="text-align: right;">다쪽 신청서 / 6</th>
+<th style="text-align: right;">누락 + 과분할</th>
+<th style="text-align: right;">상위 12건 밖 오류</th>
+<th style="text-align: right;">표시 없는 오류</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">50 → 50</td>
+<td style="text-align: right;">5 → 5</td>
+<td style="text-align: right;">3+2 → 3+2</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">0 → 0</td>
+</tr>
+<tr>
+<td>첫 문서를 끝으로</td>
+<td style="text-align: right;">49 → 49</td>
+<td style="text-align: right;">4 → 4</td>
+<td style="text-align: right;">3+2 → 3+2</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">0 → 0</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">51 → 51</td>
+<td style="text-align: right;">6 → 6</td>
+<td style="text-align: right;">2+2 → 2+2</td>
+<td style="text-align: right;">2 → 2</td>
+<td style="text-align: right;">1 → 1</td>
+</tr>
+<tr>
+<td>65% 축소 JPEG</td>
+<td style="text-align: right;">46 → 46</td>
+<td style="text-align: right;">4 → 4</td>
+<td style="text-align: right;">5+2 → 5+2</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">0 → 0</td>
+</tr>
+<tr>
+<td>±1.5° JPEG</td>
+<td style="text-align: right;">48 → 50</td>
+<td style="text-align: right;">4 → 4</td>
+<td style="text-align: right;">4+1 → 3+1</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">0 → 0</td>
+</tr>
+</tbody>
+</table></section>
+<p>한 부의 양 끝과 내부 경계가 모두 맞아야 완전 복원이다. 다쪽 문서 15부 중 신청서·원서 6부는 4곳에 집중돼 있다. 이 6부의 복원 성능은 그대로다. 기울임에서 개선된 한 경계는 천안시의 사업비 집행계획서와 팀소개서 사이다. 이 경계를 복구하자 두 문서 모두 맞았다. 11곳 단위로 5,000회 다시 뽑은 복원율 차이의 95% 구간은 0~10.71%p다. 다른 기관 전반에 효과가 있다고 단정할 수 없다.</p>
+<p>검수 한도는 63개 경계의 20%를 내림한 12건이다. 검수 표시는 원본 23건, 재배열 20건, JPEG·축소 각각 38건, 기울임 41건이었다. 한도 밖 표시는 대기 상태다. 기울임에서 12건 밖 오답이 없어도 29건이 대기한다. 자동 등록은 모든 경로에서 꺼 두었다.</p>
+<h2>처리 시간과 번호 판독</h2>
+<p>기존에는 번호를 읽을 때마다 Tesseract 실행 파일을 호출했다. 새 방식은 독립적인 두 엔진을 준비하고 영역마다 이미지와 적응 상태를 지운다. 인식 결과를 캐시하지 않는다. 세 스캔 조건에서 번호 판독은 양쪽 모두 91회였다. 추가 영역의 번호·위치·시도 횟수는 전부 일치했다. 번호 인식기만 바꾼 경우의 분할 판정도 같았다.</p>
+<section><table>
+<thead>
+<tr>
+<th>스캔 33묶음 합계</th>
+<th style="text-align: right;">74 참조</th>
+<th style="text-align: right;">75</th>
+<th style="text-align: right;">76</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>번호 영역 처리</td>
+<td style="text-align: right;">없음</td>
+<td style="text-align: right;">15.86초</td>
+<td style="text-align: right;">11.57초</td>
+</tr>
+<tr>
+<td>PDF 입력부터 제안 반환</td>
+<td style="text-align: right;">75.27초</td>
+<td style="text-align: right;">90.60초</td>
+<td style="text-align: right;">85.14초</td>
+</tr>
+</tbody>
+</table></section>
+<section><table>
+<thead>
+<tr>
+<th>묶음당 중앙값</th>
+<th style="text-align: right;">75</th>
+<th style="text-align: right;">76</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">374ms</td>
+<td style="text-align: right;">273ms</td>
+</tr>
+<tr>
+<td>재배열</td>
+<td style="text-align: right;">418ms</td>
+<td style="text-align: right;">239ms</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">2,444ms</td>
+<td style="text-align: right;">2,160ms</td>
+</tr>
+<tr>
+<td>축소</td>
+<td style="text-align: right;">2,209ms</td>
+<td style="text-align: right;">1,978ms</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">3,031ms</td>
+<td style="text-align: right;">2,546ms</td>
+</tr>
+</tbody>
+</table></section>
+<p>74 대비 스캔 총시간 증가는 13.10%로 사전 한도 15% 이내였다. 새 번호 엔진의 일회성 초기화 358ms와 다운로드, 변형 생성은 제외했다. CPU에서 세 경로의 순서를 순환했다. 각 스캔 묶음은 경로별 한 번씩 측정했다. 짧은 일회성 실행과 장기 운영에서 같은 속도를 보장하지 않는다.</p>
+<p>번호 48개 중 75·76 모두 원본 정답 40개, 오독 3개, 빈 값 5개였다. 기울임은 각각 35개, 6개, 7개였다. 번호가 없는 26쪽에서 오검출은 없었다. 기존 번호 판독 오류가 그대로 남았다.</p>
+<h2>왜 교체하지 않았나</h2>
+<ol>
+<li><strong>부산디자인진흥원 JPEG 5쪽</strong>에서 활동경력 서식을 공간활용계획서에 붙였다. 검수 점수가 0.004로 낮았고 최초 번호 신호도 없어 왼쪽 상단 행을 찾고도 추가 OCR을 건너뛰었다. 검수 표시가 없었다. 사후에 영역·제목 행·상단 블록을 강제 판독하자 세 방식 모두 ‘서식 3’을 읽었다. 이 결과를 본평가의 정답으로 바꾸지 않았다.</li>
+<li><strong>천안시 팀소개서의 두 번째 쪽</strong>은 팀 구성원 현황이다. 원본, 재배열, JPEG, 축소에서 별도 문서로 잘랐다. 모두 검수 대기였다. 추가 판독으로도 번호가 나오지 않았다. 원본에서 최초 모델은 올바르게 연결했으나 이전 후처리가 뒤집었다. 75 대비 76이 새로 잃은 정답은 없었다.</li>
+<li><strong>고려대 원본</strong>에서 MuPDF가 글꼴 경고를 출력했다. 5쪽 모두 렌더링과 텍스트 추출을 확인하고 그대로 채점했다. 원본에서는 4부 중 1부만 완전히 복원했고 입학원서도 실패했다. 경고가 오답을 일으켰는지는 확인하지 못했다. 명령행 경고는 JSON과 분리했다.</li>
+</ol>
+<h2>검증 범위</h2>
+<p>예측 전에 커밋 b40e05c로 기준, 규칙, 평가 범위와 정답을 고정했다. 앞선 4,014쪽과 이번에 채택한 쪽을 순차 대조했다. 충남대 창업보육센터 후보 3부는 유사도가 모두 0.94 이상이라 제외했다. 최종 4,088쪽 검사를 다시 수행했고 새 PDF 11개의 원본 지문도 재확인했다. 정답은 프로젝트에서 판독한 구간이며 발행처 공식 채점은 아니다. 기관명과 영상 수준으로 검사했으며 모든 계열 기관이나 외부 모델의 사전학습 이력까지 알 수는 없다.</p>
+<p>공개된 서식을 실험용으로 합치고 화질을 바꿨다. 조건별 건수를 합쳐 신규 문서 수로 세지 않는다. 실제 대출 신청자나 금융기관 내부 전산의 성능으로 해석할 수 없다. 원문 PDF는 ZIP에 넣지 않았다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>76단계 검산과 실제 실행</h1>
+<h2>저장 자료 검산</h2>
+<p>ZIP을 푼 후 Python 3.10 이상에서 실행한다. Windows는 CHECK-76.cmd도 가능하다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit76
+python3 -BS check76.py
+python3 -BS -m stage76.budget skew &gt; waiting76.json
+</code></pre>
+<p>기록의 지문을 확인한 다음 판정과 통계를 재계산한다. 인터넷과 GPU는 필요 없다. OCR이나 모델은 실행하지 않는다. 검수 우선순위는 review_now, 대기는 waiting이다. 자동 등록은 꺼져 있다.</p>
+<h2>실제 PDF 추론</h2>
+<p>측정 환경은 Linux x86-64, Python 3.12, PyTorch 2.11 CPU, PyMuPDF 1.26.6, OpenCV 5.1, Tesseract 5.5.0이다. tesseract 실행 파일과 libtesseract 5, kor·eng 언어 데이터를 준비한다. 리눅스에서 언어 자료가 사용자 경로에 있으면 TESSDATA_PREFIX에 두 traineddata 파일이 들어 있는 폴더를 지정한다. 시스템 라이브러리를 찾지 못하면 기존 명령행 방식으로 동작하므로 속도 비교 시 backend를 확인한다. 다른 언어 모델에서는 판독이 달라질 수 있다. ZIP에는 분할 가중치가 있다. Git에서 재현할 때는 docs/replay65.md와 docs/replay67.md를 먼저 확인한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6 opencv-python-headless==5.1.0.95
+export OMP_THREAD_LIMIT=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2
+tesseract --list-langs
+python -Bu -m stage76.replay
+python -B -m pytest -p no:cacheprovider tests/test_stage76.py -q
+</code></pre>
+<p>최초 실행에서 공개 PDF를 내려받는다. 파일이나 렌더링 지문이 달라지면 중단한다. replay는 두 기존 오류와 남양주시 포기서 세 조건을 실제 판독한다. 0 → 1 review는 앞 문서에 붙인 쪽을 새 문서 시작으로 제안하고 확인을 요청한다는 의미다.</p>
+<h2>직접 쪽수 대조</h2>
+<pre><code class="language-bash">python -B -m stage76.manual 4 original
+</code></pre>
+<p>local/packet76-4-original.pdf를 열어 먼저 각 문서의 길이를 적는다. 아래 1 2 2는 형식 예시이므로 본인의 쪽수로 바꾼다. 문서와 검산 기록의 지문을 대조한다. 기존 기록이 있으면 새 이름을 쓴다.</p>
+<pre><code class="language-bash">python -BS -m stage72.blind local/packet76-4-original.pdf counts76.json --lengths 1 2 2
+python -B -m stage76.engine local/packet76-4-original.pdf &gt; answer76.json 2&gt; warnings76.log
+python -BS -m stage72.blind local/packet76-4-original.pdf counts76.json --result answer76.json
+</code></pre>
+<p>answer76.json의 old와 guard는 이번 판독값에 75 규칙을 적용한 결과다. new는 76 제안이다. 실제 세 경로를 독립적으로 실행하는 명령은 아래에 있다. differences가 비어 있어도 marked의 경계는 사람의 검수가 필요하다.</p>
+<h2>전체 평가와 사후 진단</h2>
+<pre><code class="language-bash">python -Bu -m stage76.bench local local/run76.jsonl
+python -BS audit76.py local/run76.jsonl local/report76
+python -B -m stage76.dev local &gt; local/dev76.jsonl
+python -B -m stage76.probe local &gt; local/probe76.csv
+</code></pre>
+<p>새 실행에는 새 경로를 쓴다. bench는 11묶음 × 6조건 × 3경로를 실제 실행해 조건·묶음별 66행을 남긴다. 실행 시간과 지문은 환경에 따라 달라질 수 있다. audit76.py의 입력은 새 평가 실행 파일이며 개발 자료는 저장된 상태로 대조한다. dev는 과거 75의 개발 표본에서 번호 영역만 다시 읽는다. probe는 배포된 records/76/outside.csv에 기록된 우선 검수 밖 오답만 강제 판독한다. 진단값은 본평가에 반영하지 않는다. 전체 과거 영상 중복 검사에는 docs/replay73.md 마지막 절의 stage73.screen을 stage76.screen으로 변경하고 local/74 local/75 local/76을 끝에 추가한다.</p>
+<h3>표 읽는 법</h3>
+<ul>
+<li>records/76/plan.json에 원본 URL·지문·쪽 범위가 있다. candidates.txt에는 제외 전 후보도 포함한다.</li>
+<li>comparison.csv에서 74는 이전 참조 경로, guard는 75, pool_only는 새 판독기와 75 규칙의 조합, new는 76이다. unmarked는 검수 표시 없는 오류다.</li>
+<li>budgets.csv의 p20에서 unmarked는 우선 확인할 12건 밖의 오답이다. 미표시 오류와 대기 중인 오류를 모두 포함한다. outside.csv와 silent.csv에서 해당 쪽을 확인할 수 있다.</li>
+<li>timing.csv에서 total_ms는 묶음별 처리 시간 합계, region_ms는 그중 번호 영역 처리 시간, model_p50_ms는 기존 분할 모델의 중앙값이다. region_calls는 영역 판독 횟수이며 프로세스 생성 횟수와 다르다.</li>
+</ul></details></html>

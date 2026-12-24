@@ -1,0 +1,6 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,earlier,fast_only,number,extra
+original,6,천안시,7,0,0,1,1,1,1,0,0,1,1,0.8979174,0.12393561,0.999146,7.8e-05,keep,unresolved_title|small_margin|policy_disagreement|prior_warning|changed_proposal|head_conflict|primary_disagreement|primary_conflict|weak_anchor|possible_enclosure,,1,1,0,
+reordered,6,천안시,6,0,0,1,1,1,1,0,0,1,1,0.8979591,0.12445998,0.99913,8.9e-05,keep,unresolved_title|small_margin|policy_disagreement|prior_warning|changed_proposal|head_conflict|primary_disagreement|primary_conflict|weak_anchor|possible_enclosure,,1,1,0,
+jpeg,6,천안시,7,0,1,1,1,1,1,0,0,1,1,0.6854112,0.0034007,0.958077,0.000817,keep,model_disagreement|unnumbered_split|prior_warning|head_conflict|heading_conflict|weak_anchor,,1,1,0,
+jpeg,8,부산디자인진흥원,5,1,0,0,0,0,0,0,0,0,0,0.0320878,0.00400444,0.004258,0.008456,keep,,0,0,0,0,
+low,6,천안시,7,0,1,1,1,1,1,0,0,1,1,0.6633037,0.00463975,0.95988,0.00086,keep,model_disagreement|unnumbered_split|small_margin|prior_warning|head_conflict|heading_conflict|weak_anchor,,1,1,0,
