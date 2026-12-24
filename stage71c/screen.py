@@ -1,0 +1,19 @@
+"""Run the historical overlap check independently."""
+from stage66b.screen import finish,run,verify,verify_plan,previous,old,spec,current,new,follow
+from stage67.plan import spec as test
+from stage68.plan import spec as final
+from stage68b.plan import spec as confirm
+from stage69.plan import spec as final69
+from stage70.plan import spec as final70
+from stage71.plan import spec as final71
+from stage71b.plan import spec as confirm71
+from .plan import spec as new71
+from pathlib import Path
+import sys
+
+if __name__=='__main__':
+    *past,a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,t=map(Path,sys.argv[1:])
+    history=finish(verify(run(*past),a),b,c,d,e)
+    for plan,folder,expected in [(previous,f,1734),(old,g,1803),(spec,h,1875),
+                                  (current,i,1963),(new,j,2074),(follow,k,2215),(test,l,2349),(final,m,2600),(confirm,n,2895),(final69,o,3053),(final70,p,3179),(final71,q,3364),(confirm71,r,3525),(new71,t,3631)]:
+        history=verify_plan(history,plan(),folder,expected)

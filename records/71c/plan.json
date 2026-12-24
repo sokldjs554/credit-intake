@@ -1,0 +1,1083 @@
+{
+  "docs": {
+    "Y062_3": {
+      "issuer": "부산광역시사하구",
+      "source": "Y062",
+      "first": 3,
+      "last": 4,
+      "pages": 2,
+      "title": "어선기반구축사업신청서",
+      "kind": "application",
+      "pixels": [
+        "ad41f889eeddb354169a032b14aabc3a60308c5b2e8f645c91806e5e9fee746e",
+        "b2d9accc45ff40e5841475cbc6147760b775ef0eb2688b85ff87bc77e07d85ac"
+      ],
+      "max_prior": 0.45374
+    },
+    "Y062_5": {
+      "issuer": "부산광역시사하구",
+      "source": "Y062",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "a6f40aa6800f4a03f94d0d0da5a60e1a0ca8e5fd814390ddae456717fc26c83d"
+      ],
+      "max_prior": 0.42937
+    },
+    "Y062_6": {
+      "issuer": "부산광역시사하구",
+      "source": "Y062",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "신용조사서",
+      "kind": "other",
+      "pixels": [
+        "d657ee3df539346d888248a8f4a0aa5e875278f7f9172ac840ee767d8cbf45a9"
+      ],
+      "max_prior": 0.470854
+    },
+    "X002_9": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "참여신청서",
+      "kind": "application",
+      "pixels": [
+        "b04e4ddec9484802594af33a737bb24d167a848901a3d48fff58ded0c51a9cdc"
+      ],
+      "max_prior": 0.43552
+    },
+    "X002_10": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "사업주확인서",
+      "kind": "other",
+      "pixels": [
+        "756f5ea319a78369eb1c250e2600977401694d05c7bb5685f7174d0829d984d8"
+      ],
+      "max_prior": 0.474171
+    },
+    "X002_11": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 11,
+      "last": 12,
+      "pages": 2,
+      "title": "지원협약서",
+      "kind": "other",
+      "pixels": [
+        "cd7ea6df11968e9bf44d13a13fb154c8adfde7594dcaca5fc515b1604bb7ba75",
+        "e8c2050cbc1fcd17b8d18ff65a1774a492fb814ca996d86f93ca326499c9ac07"
+      ],
+      "max_prior": 0.489408
+    },
+    "X002_13": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "6a5e9b9e9d081d836b77bdf8799823fb3c843128193d5a1b161dfa6aea897ccf"
+      ],
+      "max_prior": 0.465109
+    },
+    "X002_14": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "정규직명단제출서",
+      "kind": "other",
+      "pixels": [
+        "271ae39753f3dde5d2b1c1b263980ca9fc34cfe8741a11ec1a221552969a0fc5"
+      ],
+      "max_prior": 0.389181
+    },
+    "X002_15": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "사업주확인서",
+      "kind": "other",
+      "pixels": [
+        "a79c525bd889ecbbbb4bcda210375dd5c5f1fdcd0b962175d7ea9a1c285a7530"
+      ],
+      "max_prior": 0.450957
+    },
+    "X002_16": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "근로자동의서",
+      "kind": "other",
+      "pixels": [
+        "f4653c104480eb1f00a8b142a414d1655d03b9035f508be4481992f343975c66"
+      ],
+      "max_prior": 0.475903
+    },
+    "X002_17": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "중도퇴사자명단제출서",
+      "kind": "other",
+      "pixels": [
+        "1c78c563f8bd4fbff8a2529d747e5213ccda13d1c74f2cde14a683bc66120e1f"
+      ],
+      "max_prior": 0.832942
+    },
+    "X002_18": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "지급신청서",
+      "kind": "application",
+      "pixels": [
+        "e85c8a377a056eee9673b2825e989c838a5dacf3b68da0bc9c23c6511254ac9d"
+      ],
+      "max_prior": 0.51228
+    },
+    "X002_19": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "사업주확인서",
+      "kind": "other",
+      "pixels": [
+        "1fe6436f9357ef5996fca27627941c7988c7529afca76fd659e5c10b25892546"
+      ],
+      "max_prior": 0.586806
+    },
+    "X002_20": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "결정통지서",
+      "kind": "other",
+      "pixels": [
+        "51381fe270a071c5a81dc4bad0b717d0dab6cfb0bad244659cf82cbf26dd0197"
+      ],
+      "max_prior": 0.424849
+    },
+    "X002_21": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "개인기업정보동의서",
+      "kind": "other",
+      "pixels": [
+        "1702be62cf5876aa55befe49446b03d5e3ab85fc63ef0b777277a4acd0910a28"
+      ],
+      "max_prior": 0.394409
+    },
+    "X002_22": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "기업도약보장패키지참가신청서",
+      "kind": "application",
+      "pixels": [
+        "21f7a7295e9d9be401dcff4a39a9dc0e8ed69bee9e2b4efeaf7fa4304925ad6e"
+      ],
+      "max_prior": 0.45571
+    },
+    "X002_23": {
+      "issuer": "광주경영자총협회",
+      "source": "X002",
+      "first": 23,
+      "last": 26,
+      "pages": 4,
+      "title": "산업분류표",
+      "kind": "other",
+      "pixels": [
+        "3da94a863c836eb14f78446e1f9ea0421233928c4f80ed3fd1f6248116c84e49",
+        "69c3861cd8e44e40a48f5a0931f9b6be83f9f78b77af9da7e78660cf41e745af",
+        "d490a552301f6b6fffc084ea7e638aa7d329a3f2a6de2eb705035ed03a7a4948",
+        "ff155cdc624606899748faac7a5f73b6c863a322d7828c83dd8c251b2f468089"
+      ],
+      "max_prior": 0.502521
+    },
+    "X003_14": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "실증참여신청서",
+      "kind": "application",
+      "pixels": [
+        "50c97c5a8244293d61104a18863d4bb8f10aae65b3cda18a3e4168395c636c91"
+      ],
+      "max_prior": 0.509234
+    },
+    "X003_15": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "기업소개서",
+      "kind": "other",
+      "pixels": [
+        "58a21eba2d942a7707966ee6684b2f8893d1fed1e74b4fb6b8e75e623dc1a709"
+      ],
+      "max_prior": 0.694217
+    },
+    "X003_16": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "실증제품소개서",
+      "kind": "other",
+      "pixels": [
+        "133bec5763e7a52f72d8aa66e5970b55a4b5f598d4e8781e725f854a275fad4b"
+      ],
+      "max_prior": 0.562739
+    },
+    "X003_17": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 17,
+      "last": 18,
+      "pages": 2,
+      "title": "실증요구서",
+      "kind": "other",
+      "pixels": [
+        "2ed59ee42c1e921061b985681279b42c93a5d7462cd9aab23f74711eb3b693a0",
+        "e6dedb5749c2044c01a3b512077eb5e6ca233f7e8d6830504516f2377518a3d4"
+      ],
+      "max_prior": 0.606127
+    },
+    "X003_19": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 19,
+      "last": 20,
+      "pages": 2,
+      "title": "실증항목분류체계",
+      "kind": "other",
+      "pixels": [
+        "3f05a47f4e9143875cd42371a12c5b9a50555b9fef9f42905a316d036c9a9786",
+        "0a8e8a606cd8f8dedf84babab73f4dd925c955394abdabe6150a3918ca13f3a3"
+      ],
+      "max_prior": 0.414836
+    },
+    "X003_21": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "18a08a491425c89a6cd5768fc378a71c0645963f5b37a5a642f1daaa277a7aa2"
+      ],
+      "max_prior": 0.488944
+    },
+    "X003_22": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "제외대상확인서",
+      "kind": "other",
+      "pixels": [
+        "e9889e0476a2584c7acec6d5be52e9e4a2c00bcefe95ad52988b6e2911602b52"
+      ],
+      "max_prior": 0.568118
+    },
+    "X003_23": {
+      "issuer": "한국교육학술정보원",
+      "source": "X003",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "성과활용확약서",
+      "kind": "other",
+      "pixels": [
+        "ba151cb28ca4663535c1d15295f89df5d02316ac2e6ed1979096bc9d77da309f"
+      ],
+      "max_prior": 0.46476
+    },
+    "X006_4": {
+      "issuer": "한국생산기술연구원",
+      "source": "X006",
+      "first": 4,
+      "last": 7,
+      "pages": 4,
+      "title": "기술지원사업계획서",
+      "kind": "other",
+      "pixels": [
+        "a996edd7c93bb16c49440550c9aaa91a8e15b028f460894a548c30d8429c4107",
+        "0eeb3e3f6514953106c7ef5fd5cc3e3fbb0999b9cd5a31c2088277f0816ff045",
+        "90ee709d04f7d13f88e945b5cf54e934924f1f49296a2f94fba954635eb9335d",
+        "4883b687bd1a600467333eb58529b4436fdb675ca3a1f2ffea2c52060b51b836"
+      ],
+      "max_prior": 0.467044
+    },
+    "X006_8": {
+      "issuer": "한국생산기술연구원",
+      "source": "X006",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "정보활용동의서",
+      "kind": "other",
+      "pixels": [
+        "38e060179368425528818677be0979da41149ef771a2abc5c0cb756314c43ef9"
+      ],
+      "max_prior": 0.475435
+    },
+    "X006_9": {
+      "issuer": "한국생산기술연구원",
+      "source": "X006",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "현장실태조사",
+      "kind": "other",
+      "pixels": [
+        "ddf880f73a72c1fcdf3293eea6a58d8be42d7c9df4a08ac715a9b508da790047"
+      ],
+      "max_prior": 0.474647
+    },
+    "X023_1": {
+      "issuer": "성균관대학교창업보육센터",
+      "source": "X023",
+      "first": 1,
+      "last": 11,
+      "pages": 11,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "fe667179b6d10e81bc65ef05a911f240ae70778313cdd38bdad290fa9a3a6e1a",
+        "223c758fb7f50c9810727a671ad666f0a0f11ed7cb766a6f6a41ac7a78a14501",
+        "7f8b3ffc869a95973c7835f0c02fb5f71d8bb2de27eda1c00be049eb7494dadd",
+        "edd520c791e5d5cfa0cac724f1f9b7a5c6daa92bb3fbbf3592c037f686f5e1c0",
+        "19cf1ba57f7f5f9bdd5409a6a1a0a69309e2fae8e165217281f2282c2029ba69",
+        "d3312bee262db3efef891074b8eac57bfeaa5ace52c8920890ccc0152e3ff833",
+        "4c15258ea67a20bb9cba28e68a03a544242caa25c310b9d4246b86d5edff08a2",
+        "c80c40f4ef2b6acc82c8f58750e5b8934ab07939b93b1344cc477882af9f5389",
+        "06c8a41172172ce01fdedf9a7f335000369d26bf020847ca0c438dddfd9a3807",
+        "1074124f5135d316697f67ac8d5e46300011d556e810d526e055017e0292b56c",
+        "0bfe1e58a390463055c1d5d5353d34fdaf0d8404bfec4adfaef709db2a7a7483"
+      ],
+      "max_prior": 0.445606
+    },
+    "X023_12": {
+      "issuer": "성균관대학교창업보육센터",
+      "source": "X023",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "e9bd57414e0941a6198aac876bf009eb806295ef572f7ad2f7edf6a79d1f0c04"
+      ],
+      "max_prior": 0.422098
+    },
+    "X025_6": {
+      "issuer": "서울특별시",
+      "source": "X025",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인및기업정보동의서",
+      "kind": "other",
+      "pixels": [
+        "bd3869a6ff071be3f8f21a19e30314d8812918865e5ed6b74f1ea80d28523c65"
+      ],
+      "max_prior": 0.561956
+    },
+    "X025_7": {
+      "issuer": "서울특별시",
+      "source": "X025",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "유의사항확인서",
+      "kind": "other",
+      "pixels": [
+        "f2b6d21ed57ba5515d759c13e69a022af34a7544476d8dd7280cf6273c3b7640"
+      ],
+      "max_prior": 0.479116
+    },
+    "X025_8": {
+      "issuer": "서울특별시",
+      "source": "X025",
+      "first": 8,
+      "last": 10,
+      "pages": 3,
+      "title": "입주보육지원서",
+      "kind": "other",
+      "pixels": [
+        "3859851523bbdc1a3715ef70f28eecfeaf494f5ee2c163dba00011de85309606",
+        "ae7fe39b48c503c1e4d3244fa1cd3c7cf5eec61e1d1467e88a3294b3dd2fcb30",
+        "b9c6410d51d1322a4cbddc2ed271793b6eaa9ea51dd3983e7665c52820651b1f"
+      ],
+      "max_prior": 0.492704
+    },
+    "X032_1": {
+      "issuer": "제주관광공사",
+      "source": "X032",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "인센티브지원신청서",
+      "kind": "application",
+      "pixels": [
+        "a71b0290c1dc332b0549903d510e57ea3881f0b1cbb99252ab662f4ab9b04b8f"
+      ],
+      "max_prior": 0.448585
+    },
+    "X032_2": {
+      "issuer": "제주관광공사",
+      "source": "X032",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "청렴이행각서",
+      "kind": "other",
+      "pixels": [
+        "343a33bbffbfb3d587738784a4593137b6c09b9c1fec9359c20d61377125488a",
+        "b41a59bfeeaa7e2dda77ba72107d9600002bfb562f2049ffed57c7219cacf2e9"
+      ],
+      "max_prior": 0.373715
+    },
+    "X032_4": {
+      "issuer": "제주관광공사",
+      "source": "X032",
+      "first": 4,
+      "last": 5,
+      "pages": 2,
+      "title": "지원결과보고",
+      "kind": "other",
+      "pixels": [
+        "64eee58393ad4d6419af959ae9c4c3281edad54931535c5c1c714801e6989133",
+        "e609efd30f89d3220b3d291abf3691ccec84d13b7d943a883cdc16eb8b9690d2"
+      ],
+      "max_prior": 0.431697
+    },
+    "X034_6": {
+      "issuer": "부산경영자총협회",
+      "source": "X034",
+      "first": 6,
+      "last": 8,
+      "pages": 3,
+      "title": "지원대상분류코드",
+      "kind": "other",
+      "pixels": [
+        "50451cce3ec1af466445713c82a7ec6de2d467f85edf43b68cbcd527b7847fe9",
+        "7400a6b58e4de66c69357bbd228d96bb93f910110e1d0b365a1bb8bf23e9b12b",
+        "d78d11e88f728c8186380fd4a250be5d6d96562659108fd43754b21a81168d17"
+      ],
+      "max_prior": 0.498282
+    },
+    "X034_9": {
+      "issuer": "부산경영자총협회",
+      "source": "X034",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "사업신청서",
+      "kind": "application",
+      "pixels": [
+        "28263ae0f463e6c3a8aed69810da0238267772b1827d35cbf4230db5fd6721a1"
+      ],
+      "max_prior": 0.403225
+    },
+    "X034_10": {
+      "issuer": "부산경영자총협회",
+      "source": "X034",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "9721736d66db1a68cc6e2d5be81fd610ee3dddb8fc8058e0226af90cf6d71575"
+      ],
+      "max_prior": 0.411796
+    },
+    "X034_11": {
+      "issuer": "부산경영자총협회",
+      "source": "X034",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "개인정보동의서추가",
+      "kind": "other",
+      "pixels": [
+        "f7f9bde627313e1280bf4fe2b1490f3662724064ad320385c67e62fa3ff4049c"
+      ],
+      "max_prior": 0.523345
+    },
+    "X035_10": {
+      "issuer": "경기창조경제혁신센터",
+      "source": "X035",
+      "first": 10,
+      "last": 12,
+      "pages": 3,
+      "title": "협업계획서",
+      "kind": "other",
+      "pixels": [
+        "5a733278aa49f14858a0ea548c8b539612ff3e7725a5723957950b687923dba7",
+        "c2e1d610f318298d2929fa8fc3655871130ce02e676b3002d627e9f5781377c5",
+        "03e3adb8904b08262a55bc1a99820081c9221cef6a6ab41ca4ee2e35e3b9bf56"
+      ],
+      "max_prior": 0.626611
+    },
+    "X035_13": {
+      "issuer": "경기창조경제혁신센터",
+      "source": "X035",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "기업신용정보동의서",
+      "kind": "other",
+      "pixels": [
+        "081348a526fac7f7c55fa3401c199f4247737fe6ebec50828f4c13ab3375d404"
+      ],
+      "max_prior": 0.405406
+    },
+    "X035_14": {
+      "issuer": "경기창조경제혁신센터",
+      "source": "X035",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "65bbf12ee28cda7bfe9459936e03bd672d0d572fd95b7fb7b397d59620b79c97"
+      ],
+      "max_prior": 0.438244
+    },
+    "X035_15": {
+      "issuer": "경기창조경제혁신센터",
+      "source": "X035",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "보안각서",
+      "kind": "other",
+      "pixels": [
+        "a9b4560f868372fef5a4ac4c79305a09a11f2c0753365d81f8b40083b971af8b"
+      ],
+      "max_prior": 0.443486
+    },
+    "X044_1": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "35c04c1032c7954b81947a3ec89e09cbeb2fb10835bd246a6ed73b8fb92350f4",
+        "6d0715cae3af2d413e67b7c02cf7060cb9769e4645fdaeec37b869e766b087a2"
+      ],
+      "max_prior": 0.458043
+    },
+    "X044_3": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "bd450ab5aa73e754346677741235d28939e641579af6c0787c615cc1d60c359c"
+      ],
+      "max_prior": 0.496654
+    },
+    "X044_4": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "이력서",
+      "kind": "other",
+      "pixels": [
+        "58171005603a146a38fc99e94367cf2a4486dbc207c8281de648de9e1aca8811"
+      ],
+      "max_prior": 0.428129
+    },
+    "X044_5": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "신분증사본",
+      "kind": "other",
+      "pixels": [
+        "4a060ca4b8386111981f39d37a137ae0a994a71f42b51562b9000f052c953f64"
+      ],
+      "max_prior": 0.920701
+    },
+    "X044_6": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "주민등록등본",
+      "kind": "other",
+      "pixels": [
+        "4085deeaa3a841caf7e1f648a2f3c64d46ac0cd80cb9118d9a2ce9637437a69d"
+      ],
+      "max_prior": 0.877687
+    },
+    "X044_7": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "증빙서류",
+      "kind": "other",
+      "pixels": [
+        "93669c9c7ed0c3a0a6177aa5d4e3400eca0282033482095828231efa3e1e7757"
+      ],
+      "max_prior": 0.656992
+    },
+    "X044_8": {
+      "issuer": "대구달서여성새로일하기센터",
+      "source": "X044",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "창업신청서",
+      "kind": "application",
+      "pixels": [
+        "2d3ff2149acb695ebdf92f6bc4d7cb03dd6084d8183aa94008ecfbe16ccbc39e",
+        "10d1a72cdf206c912b97d7aea4f079d807a029849695ce23e38f8b85a409b166"
+      ],
+      "max_prior": 0.444691
+    },
+    "W112_8": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "참여기업신청서",
+      "kind": "application",
+      "pixels": [
+        "22d5bdd8f108055c9c088eb1141a96f23b35423732ae0043267b3feefb2a49ea"
+      ],
+      "max_prior": 0.491237
+    },
+    "W112_9": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 9,
+      "last": 11,
+      "pages": 3,
+      "title": "협약및서약서",
+      "kind": "other",
+      "pixels": [
+        "feb5a135081e5078c01d1c91d2bbeb4e71e72f900cb4ac1f3068681e357f0e5c",
+        "f3e24ecf4d29f8b7a96701aeb2dfd9e2341e5efcbb99db35e2a4fa452f188912",
+        "778715226f134e084a84bed2154dd5231fd59de5268aee9720440cf72563fce5"
+      ],
+      "max_prior": 0.467106
+    },
+    "W112_12": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "참여기업확인서",
+      "kind": "other",
+      "pixels": [
+        "f15a4530ae1e63459278903541c3041cf6e4669fa5be1b6de841a1e291c8a651"
+      ],
+      "max_prior": 0.517168
+    },
+    "W112_13": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 13,
+      "last": 14,
+      "pages": 2,
+      "title": "운영계획서",
+      "kind": "other",
+      "pixels": [
+        "cc7d56a5378ad9ab57bd9c0022ad5037f9793c59564328203399fff839cf84c3",
+        "3a1782dd481f90ad63d9db48a5cc23549a3c05eea7fe4d0f301bdf6f29593056"
+      ],
+      "max_prior": 0.551776
+    },
+    "W112_15": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "참여신청서",
+      "kind": "application",
+      "pixels": [
+        "043bc9c75e11abccb8f378024769ec44cedbc78fbf99f6a98519a19721f84172"
+      ],
+      "max_prior": 0.513362
+    },
+    "W112_16": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "0f4ec03cfcb657af5a05e48ccc3036fd0135cd9455b7fc0c15a6e5300a97a099"
+      ],
+      "max_prior": 0.524153
+    },
+    "W112_17": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "참여동의서",
+      "kind": "other",
+      "pixels": [
+        "040ae106b86efdc4a0f6ee8bcb1794e5675f03da59ab320df67d7f8115583310"
+      ],
+      "max_prior": 0.438268
+    },
+    "W112_18": {
+      "issuer": "제주상공회의소",
+      "source": "W112",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "참여청년확인서",
+      "kind": "other",
+      "pixels": [
+        "9ecf2c139ab090533f96fd940eb24387075b32666e609af88fcd7705acf1a1ee"
+      ],
+      "max_prior": 0.594891
+    },
+    "W144_1": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 1,
+      "last": 12,
+      "pages": 12,
+      "title": "임대신청서및사업계획서",
+      "kind": "application",
+      "pixels": [
+        "eb0c4d793e624be45a45065080c045d849deaa62d840b5fed9d8042532be8b2d",
+        "e08868837a1b807fc80070473ec38209a1869df4cff00ac238fd591d03932dbe",
+        "6b972e3498f0b0317ec4db7d9a0e312d8282cf81c072c148fae63682970ba611",
+        "6983d8e667f57c230f0030fecb2c78b0f6ac129442e4f3166e8e1e371ef26a00",
+        "ecb3a7b2717e90aaba65487b28025b9386098296b758965ac4a763240bc16830",
+        "0b45d52fc3c26abac9a9277abacfa39c2824b661b045d09d17bb5bdbc2522995",
+        "85f1078b12457cf55e3555e8dc5e0d18e25723a76df086078cacf3e628006523",
+        "63ce81a765d4023f0385be0c85a936e208c6b422811c64482d06f96b4179011e",
+        "b86f47a193f94b881e7d4f3b879f85f8c261bbf8e92a5142a5b548524de10aaf",
+        "679789a973d243bde7fb4bb75463a517e8968902707c6fa695a1f10fe4f68f8d",
+        "672c1ac7e65bd68d8e70ee7ed3d0a3e025faf01461763cd094b93519535eef1f",
+        "0256d0607bedbcaa8efd75eba773ba1a7d49c7aa9f38d8a003e2313252cf2bf3"
+      ],
+      "max_prior": 0.665993
+    },
+    "W144_13": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "380b2b6f18dbc55ee3ce9b9e0ea6411a579b571140d394df542da6fcf066e2df"
+      ],
+      "max_prior": 0.730049
+    },
+    "W144_14": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "교원창업기업확인서",
+      "kind": "other",
+      "pixels": [
+        "aad829858af05e54b317915cf84b2b8fae137d5f7997ba7cc7dbd0321ec68f3b"
+      ],
+      "max_prior": 0.458103
+    },
+    "W144_15": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "재학생창업기업확인서",
+      "kind": "other",
+      "pixels": [
+        "e0266009885843e774cf0dd72849db12d4d5cb04464b41e8b05f032e8f606bdf"
+      ],
+      "max_prior": 0.933813
+    },
+    "W144_16": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "우수기업확인서",
+      "kind": "other",
+      "pixels": [
+        "992da72c3e852d91d82c9571136b5292d755f7099d0ec33878ad8494a22c5323"
+      ],
+      "max_prior": 0.681035
+    },
+    "W144_17": {
+      "issuer": "한국토지주택공사강원지역본부",
+      "source": "W144",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "입주기업확인서",
+      "kind": "other",
+      "pixels": [
+        "43fcbeb6605a1ed7b7ea2a910f27762cb0bdcaca6c7bc6dd79cc634017773e95"
+      ],
+      "max_prior": 0.718336
+    },
+    "Y045_1": {
+      "issuer": "강남구",
+      "source": "Y045",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "각서및성실이행서약서",
+      "kind": "other",
+      "pixels": [
+        "b1f2c0d22474cc2c15e23e2a0151f546cf74ca1cbd5d00160255766bfb5a0fe3"
+      ],
+      "max_prior": 0.445463
+    },
+    "Y045_2": {
+      "issuer": "강남구",
+      "source": "Y045",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "210370e3c89691e6a826dd391d0e9c702aae09daba395dd437c9053f1681d76e"
+      ],
+      "max_prior": 0.455011
+    }
+  },
+  "sources": {
+    "Y062": {
+      "url": "https://grant-documents.thevc.kr/285258_2026%EB%85%84+%EC%95%88%EC%A0%84%EB%B3%B5%EC%A7%80%ED%98%95+%EC%97%B0%EA%B7%BC%ED%95%B4%EC%96%B4%EC%84%A0+%EA%B8%B0%EB%B0%98%EA%B5%AC%EC%B6%95+%EC%82%AC%EC%97%85+%EC%8B%A0%EC%B2%AD%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "7e8383bfac7430458683a9fc5d683c8a84cbf61785ebe3bf8a33754d25d1563c"
+    },
+    "X002": {
+      "url": "https://grant-documents.thevc.kr/212203_3.(%EA%B8%B0%EC%97%85%EC%A7%80%EC%9B%90)%EB%BF%8C%EB%A6%AC%EC%9D%BC%EC%9E%90%EB%A6%AC%EB%8F%84%EC%95%BD%EC%9E%A5%EB%A0%A4%EA%B8%88%EA%B3%B5%EA%B3%A0%EB%AC%B8%EB%B0%8F%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "f683a7f972a8a3c9b7f8db0af957b58f8579448fd78e1cdb0ae8125fad2e157f"
+    },
+    "X003": {
+      "url": "https://grant-documents.thevc.kr/248929_2.+2025%EB%85%84+%EC%97%90%EB%93%80%ED%85%8C%ED%81%AC+%EC%86%8C%ED%94%84%ED%8A%B8%EB%9E%A9+%EC%8B%A4%EC%A6%9D+%ED%9D%AC%EB%A7%9D+%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91_%EA%B3%B5%EB%AA%A8+%EC%95%88%EB%82%B4%EC%84%9C.pdf",
+      "sha256": "655572b0e2fded417f85f2f56c0dc95de5e265d6ece3aec9337a31ee294d8e72"
+    },
+    "X006": {
+      "url": "https://grant-documents.thevc.kr/222111_2024%EB%85%84%EB%8F%84+%EA%B3%A0%EC%97%90%EB%84%88%EC%A7%80%EC%9D%91%EC%9A%A9%EA%B8%B0%EC%88%A0+%EA%B8%B0%EB%B0%98%ED%99%9C%EC%9A%A9+%EB%AF%B8%EB%9E%98%EC%B0%A8%EB%B6%80%ED%92%88+%EC%A0%9C%EC%A1%B0%EC%97%AD%EB%9F%89+%EA%B0%95%ED%99%94%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%EC%82%AC%EC%97%85%EA%B3%B5%EA%B3%A0+%EB%B0%8F+%EC%8B%A0%EC%B2%AD%EC%84%9C+(2%EC%B0%A8).pdf",
+      "sha256": "5127ff4f283f99e790221a2df125ad5ce54dc9d96d70ac14cbeadca101c47740"
+    },
+    "X023": {
+      "url": "https://grant-documents.thevc.kr/197807_2.%EC%9E%85%EC%A3%BC%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "ff82d169066310decbab9b6b053470b07d943221a8278e6cd89de82d004f834d"
+    },
+    "X025": {
+      "url": "https://grant-documents.thevc.kr/287018_2026%EB%85%84+%EC%B2%AD%EB%85%84+%EC%BF%A1+%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4+%EC%84%BC%ED%84%B0+%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0_%EC%B5%9C%EC%A2%85+(%EC%A7%80%EC%9B%90%EC%84%9C%EB%A5%98+%ED%8F%AC%ED%95%A8).pdf",
+      "sha256": "0fc06692e796803efefff2754c8da331c24ea4fbbd0de4877b772ae02cf207c2"
+    },
+    "X032": {
+      "url": "https://grant-documents.thevc.kr/279152_3-1_1.pdf",
+      "sha256": "2a215bde4c93652f4f36efdf1eb484b8c0352c94eb236a2461781f32054e4408"
+    },
+    "X034": {
+      "url": "https://grant-documents.thevc.kr/281137_(4%EC%B0%A8)2025+%EB%B6%80%EC%82%B0+%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B6%80%ED%92%88+%EC%9E%AC%EC%A7%81%EC%9E%90+%EA%B7%BC%EB%A1%9C%EC%95%88%EC%A0%95+%ED%8C%A8%ED%82%A4%EC%A7%80+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0%EB%AC%B8+%EB%B0%8F+%EC%84%9C%EC%8B%9D.pdf",
+      "sha256": "949bc15fd5bbe5e9017f2f963916d0c8c20d14b917f5f014bb6409f6cdbe413a"
+    },
+    "X035": {
+      "url": "https://grant-documents.thevc.kr/294576_(%EA%B3%B5%EA%B3%A0%EB%AC%B8)+2026%EB%85%84+%EB%AF%BC%EA%B0%84%EC%A3%BC%EB%8F%84+%EC%98%A4%ED%94%88%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+PoC+%ED%8A%B8%EB%9E%99+%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85+%EB%AA%A8%EC%A7%91_%EC%B5%9C%EC%A2%85.pdf",
+      "sha256": "65578912144d14e9598c7299d0401f351cd5e31b5f192752a49a5fe6a9bd86e1"
+    },
+    "X044": {
+      "url": "https://grant-documents.thevc.kr/220243_%ED%95%84%EC%88%98%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98+%EC%84%9C%EC%8B%9D_%EB%A1%9C%EC%BB%AC%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%84%B0+%EC%9C%A1%EC%84%B1%EA%B3%BC%EC%A0%95.pdf",
+      "sha256": "d8b4f17cddf623fda7cc955ad9763458f9b960c5085206b7eff0edff2012f70c"
+    },
+    "W112": {
+      "url": "https://grant-documents.thevc.kr/261014_2025%EB%85%84%EB%8F%84+%EC%B2%AD%EB%85%84+%EC%9D%BC%EA%B2%BD%ED%97%98+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EC%B0%B8%EC%97%AC%EA%B8%B0%EC%97%85+%EB%B0%8F+%EC%B2%AD%EB%85%84+%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0__.pdf",
+      "sha256": "43fe27e2157345e5e011c0e81992a68467ffd03760d8f33aa6218c5accae709b"
+    },
+    "W144": {
+      "url": "https://grant-documents.thevc.kr/296144_2.+%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90+%EC%BA%A0%ED%8D%BC%EC%8A%A4+%ED%98%81%EC%8B%A0%ED%8C%8C%ED%81%AC+%EC%9E%84%EB%8C%80%EC%8B%A0%EC%B2%AD%EC%84%9C+%EB%B0%8F+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C+%EC%84%9C%EC%8B%9D+%EB%93%B1.pdf",
+      "sha256": "391fb85a0cf13a6896ce0b470df18f622b40652b052759bbc3eb191e061906bf"
+    },
+    "Y045": {
+      "url": "https://grant-documents.thevc.kr/239812_4)+(%EC%84%9C%EC%95%BD%EC%84%9C+%EB%B0%8F+%EC%A0%95%EB%B3%B4%EC%9D%B4%EC%9A%A9+%EB%8F%99%EC%9D%98%EC%84%9C)+24+%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EC%86%8C%EC%8B%B1%ED%8E%98%EC%96%B4+%EA%B0%95%EB%82%A8%EA%B4%80+%EC%B0%B8%EA%B0%80+%EC%A7%80%EC%9B%90+%EC%82%AC%EC%97%85.pdf",
+      "sha256": "a279fc03ffc64219ed1320afe183b208190f592dd1dc3506d49f031aacdecba6"
+    }
+  },
+  "packets": [
+    [
+      "Y062_3",
+      "Y062_5",
+      "Y062_6"
+    ],
+    [
+      "X002_9",
+      "X002_10",
+      "X002_11",
+      "X002_13",
+      "X002_14",
+      "X002_15",
+      "X002_16",
+      "X002_17",
+      "X002_18",
+      "X002_19",
+      "X002_20",
+      "X002_21",
+      "X002_22",
+      "X002_23"
+    ],
+    [
+      "X003_14",
+      "X003_15",
+      "X003_16",
+      "X003_17",
+      "X003_19",
+      "X003_21",
+      "X003_22",
+      "X003_23"
+    ],
+    [
+      "X006_4",
+      "X006_8",
+      "X006_9"
+    ],
+    [
+      "X023_1",
+      "X023_12"
+    ],
+    [
+      "X025_6",
+      "X025_7",
+      "X025_8"
+    ],
+    [
+      "X032_1",
+      "X032_2",
+      "X032_4"
+    ],
+    [
+      "X034_6",
+      "X034_9",
+      "X034_10",
+      "X034_11"
+    ],
+    [
+      "X035_10",
+      "X035_13",
+      "X035_14",
+      "X035_15"
+    ],
+    [
+      "X044_1",
+      "X044_3",
+      "X044_4",
+      "X044_5",
+      "X044_6",
+      "X044_7",
+      "X044_8"
+    ],
+    [
+      "W112_8",
+      "W112_9",
+      "W112_12",
+      "W112_13",
+      "W112_15",
+      "W112_16",
+      "W112_17",
+      "W112_18"
+    ],
+    [
+      "W144_1",
+      "W144_13",
+      "W144_14",
+      "W144_15",
+      "W144_16",
+      "W144_17"
+    ],
+    [
+      "Y045_1",
+      "Y045_2"
+    ]
+  ],
+  "issuers": [
+    "부산광역시사하구",
+    "광주경영자총협회",
+    "한국교육학술정보원",
+    "한국생산기술연구원",
+    "성균관대학교창업보육센터",
+    "서울특별시",
+    "제주관광공사",
+    "부산경영자총협회",
+    "경기창조경제혁신센터",
+    "대구달서여성새로일하기센터",
+    "제주상공회의소",
+    "한국토지주택공사강원지역본부",
+    "강남구"
+  ]
+}
