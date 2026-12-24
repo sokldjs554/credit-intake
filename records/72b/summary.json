@@ -1,0 +1,7 @@
+{
+  "repeat": true,
+  "regression": true,
+  "noninferior_counts": true,
+  "changed": 1,
+  "automatic_registration": false
+}
