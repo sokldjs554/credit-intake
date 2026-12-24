@@ -1,0 +1,7 @@
+group,docs,applications,silent_free,no_more_lost,no_more_pending,p20_gain,faster
+original,True,True,True,True,True,0,False
+repeat,True,True,True,True,True,0,False
+reordered,True,True,True,True,True,0,True
+jpeg,True,True,True,True,True,0,False
+low,True,True,True,True,True,0,False
+skew,True,True,True,True,True,0,True

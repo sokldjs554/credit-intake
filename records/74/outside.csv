@@ -1,0 +1,6 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision
+original,3,경기중소기업성장지원센터,8,1,0,0,1,0,1,0,0,0,0,0.0481904,0.085957,0.005957,0.450496,keep74,possible_start,
+reordered,1,예술경영지원센터,6,1,0,0,1,0,1,0,0,0,0,0.1099839,0.0929796,0.01298,0.007837,keep74,possible_start,
+jpeg,1,예술경영지원센터,11,1,0,0,1,0,1,0,0,0,0,0.1881698,0.7578395,0.21784,0.005914,keep74,sequence_conflict|scan_gap,
+low,1,예술경영지원센터,11,1,0,0,1,0,1,0,0,0,0,0.1626776,0.7547388,0.214739,0.005996,keep74,sequence_conflict|scan_gap,
+skew,1,예술경영지원센터,11,1,0,0,1,0,1,0,0,0,0,0.11377,0.7255738,0.185574,0.007179,keep74,sequence_conflict|scan_gap,

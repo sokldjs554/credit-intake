@@ -1,0 +1,9 @@
+{
+  "scan_time_ratio": 1.04131,
+  "repeat": true,
+  "regression": true,
+  "scan_gain": false,
+  "faster_scans": false,
+  "automatic_registration": false,
+  "eligible": false
+}

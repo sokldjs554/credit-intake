@@ -1,0 +1,11 @@
+group,packet,right,rank,inside,expected,proposed,route,calls,selected_number,conflict,probe_line,probe_block,aligned,angle
+original,3,8,9,0,1,0,native,0,0,False,0,0,False,0.0
+reordered,1,6,10,0,1,0,role_mismatch,1,0,False,0,0,False,0.0
+jpeg,1,11,8,0,1,0,weak_read,1,0,False,0,0,False,0.0
+jpeg,2,5,3,1,1,0,weak_read,2,0,False,0,0,False,0.0
+jpeg,5,5,4,1,0,1,role_mismatch,1,0,False,0,0,False,0.0
+low,1,11,8,0,1,0,weak_read,1,0,False,0,0,False,0.0
+low,2,5,5,1,1,0,weak_read,2,0,False,0,0,False,0.0
+skew,1,11,8,0,1,0,weak_read,1,0,False,0,0,True,-1.49
+skew,2,5,3,1,1,0,weak_read,2,0,False,0,0,True,-1.45
+skew,5,5,4,1,0,1,role_mismatch,1,0,False,0,0,True,-1.48
