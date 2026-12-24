@@ -27,12 +27,12 @@ def checks(r):
             raise ValueError('unexpected release')
     return dict(old,new=new)
 
-def collect(stream,expected):
+def collect(stream,expected,verify=checks):
     groups=defaultdict(list)
     for r,(v,i,s,g) in zip(stream,expected,strict=True):
         if (v,i)!=(r['group'],r['packet']):
             raise ValueError('wrong packet')
-        pred=checks(r)
+        pred=verify(r)
         docs=[dict(s['docs'][k],key=k) for k in g]
         truth=sum(([1]+[0]*(d['pages']-1) for d in docs),[])[1:]
         if len(r['z'])!=len(truth):
