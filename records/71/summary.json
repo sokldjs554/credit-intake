@@ -1,0 +1,7 @@
+{
+  "repeat": true,
+  "regression": true,
+  "improved_scan_budget": false,
+  "eligible": false,
+  "automatic_registration": false
+}

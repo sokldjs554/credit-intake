@@ -1,0 +1,7 @@
+group,issuers,doc_pp_lo,doc_pp_hi,errors_lo,errors_hi
+original,21,0.0,0.0,0,0
+repeat,21,0.0,0.0,0,0
+reordered,19,0.0,0.0,0,0
+jpeg,21,0.0,0.0,-2,7
+low,21,0.0,6.25,-3,3
+skew,21,0.0,5.3097,-4,4

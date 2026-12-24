@@ -48,6 +48,8 @@ if __name__=='__main__':
     torch.set_num_threads(1)
     if args.pdf.stat().st_size>25*1024**2:
         raise ValueError('oversize file')
-    r=compare(args.pdf.read_bytes(),setup(args.root))
-    print(json.dumps({k:report(dict(outputs=r[k],ocr=r['ocr'])) for k in ('candidate','layout','guard','new')},
-                     ensure_ascii=False,indent=2))
+    from hashlib import sha256
+    pdf=args.pdf.read_bytes()
+    r=compare(pdf,setup(args.root))
+    result={k:report(dict(outputs=r[k],ocr=r['ocr'])) for k in ('candidate','layout','guard','new')}
+    print(json.dumps(dict(result,pdf=sha256(pdf).hexdigest()),ensure_ascii=False,indent=2))
