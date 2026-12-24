@@ -1,0 +1,6 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,risk74
+jpeg,5,남양주시,9,1,0,0,1,1,1,0,0,0,0,0.0694309,0.03559572,0.001496,0.212731,isolated_serial,missing_index|new_serial|primary_conflict,,0.03559572
+jpeg,13,대전세종지방중소벤처기업청,2,1,0,0,1,1,1,1,1,0,0,0.2141565,0.12494914,0.413393,0.454444,isolated_serial,weak_text|prior_warning|scan_heading|sequence_conflict|scan_gap|new_serial|primary_conflict,,0.12494914
+low,13,대전세종지방중소벤처기업청,2,1,0,0,1,1,1,1,1,0,0,0.1083067,0.10763588,0.266955,0.772031,isolated_serial,prior_warning|scan_heading|sequence_conflict|scan_gap|new_serial|primary_conflict,,0.10763588
+skew,5,남양주시,8,1,0,0,1,1,1,1,1,0,0,0.4201917,0.81429019,0.83443,0.003276,isolated_serial,weak_text|prior_warning|sequence_conflict|missing_index|scan_gap|heading_conflict|new_serial|primary_conflict,,0.81429019
+skew,13,대전세종지방중소벤처기업청,2,1,0,0,1,1,1,1,1,0,0,0.2491466,0.76600542,0.362421,0.667288,isolated_serial,prior_warning|scan_heading|sequence_conflict|scan_gap|heading_conflict|new_serial|primary_conflict,,0.76600542

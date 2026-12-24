@@ -25,8 +25,15 @@ def compare(pdf,bundle):
     r['rank_ms']=(clock()-t)/1e6
     return r
 
-if __name__=='__main__':
+def export(pdf,r):
     from stage65.infer import report
+    result={k:report(dict(outputs=r[k],ocr=r['ocr'])) for k in ('old','new')}
+    # The blind comparison tool calls the protected baseline 'guard'.
+    return dict(pdf=sha256(pdf).hexdigest(),risk=r['risk'],regions=r['regions'],
+                guard=result['old'],**result)
+
+
+if __name__=='__main__':
     ap=argparse.ArgumentParser()
     ap.add_argument('pdf',type=Path)
     ap.add_argument('--root',type=Path,default=Path('local'))
@@ -36,6 +43,4 @@ if __name__=='__main__':
         raise ValueError('oversize PDF')
     pdf=args.pdf.read_bytes()
     r=compare(pdf,setup(args.root))
-    print(json.dumps(dict(pdf=sha256(pdf).hexdigest(),risk=r['risk'],regions=r['regions'],
-                          **{k:report(dict(outputs=r[k],ocr=r['ocr'])) for k in ('old','new')}),
-                     indent=2,ensure_ascii=False))
+    print(json.dumps(export(pdf,r),indent=2,ensure_ascii=False))

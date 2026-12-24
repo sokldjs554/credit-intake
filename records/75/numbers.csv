@@ -1,0 +1,13 @@
+group,method,correct,wrong,empty,false_positive,negative
+original,prior,39,0,9,0,19
+original,current,44,2,2,0,19
+repeat,prior,39,0,9,0,19
+repeat,current,44,2,2,0,19
+reordered,prior,39,0,9,0,19
+reordered,current,45,2,1,0,19
+jpeg,prior,23,5,20,0,19
+jpeg,current,39,6,3,0,19
+low,prior,27,2,19,0,19
+low,current,38,2,8,0,19
+skew,prior,25,3,20,0,19
+skew,current,42,3,3,0,19

@@ -1,0 +1,2 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,risk74
+skew,5,남양주시,4,1,0,0,1,0,1,1,0,0,0,0.1519203,0.08584903,0.074234,0.054382,keep,prior_warning|scan_heading|missing_index|scan_gap|uncertain_header|possible_start,,0.08584903
