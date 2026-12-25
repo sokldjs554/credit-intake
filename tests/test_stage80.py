@@ -75,3 +75,34 @@ def test_user_t4():
     g['context']['decision_diff']=1
     with pytest.raises(ValueError):
         verify(g)
+
+def test_secondary_holdout():
+    from stage80b.plan import spec as fresh
+    from stage80b.risk import rescore,load
+    assert set(fresh()['issuers']).isdisjoint(spec()['issuers'])
+    model=load()
+    assert sum(m['n'] for m in model['groups'].values())==725
+    for r in rows(R.parent/'80b/output.jsonl'):
+        b=rescore(r,model)
+        assert b==r['reranked']
+        for old,new in zip(r['new'],b,strict=True):
+            assert old['split']==new['split']
+            assert not old['review'] or new['review']
+            assert 0<=new['risk80b']<=1
+
+def test_invalid_rank_model():
+    from stage80b.risk import rescore,load
+    r=rows(R/'output.jsonl')[0]
+    with pytest.raises(ValueError):
+        rescore(r,dict(load(),bias=float('nan')))
+
+def test_gate_rejects_hidden_regression():
+    from stage80b.gate import decide,VARIANTS
+    data=[dict(group=k,edges=35,budget=7,silent_before=0,silent_after=0,
+        outside_before=2,outside_after=1,error=3) for k in VARIANTS]
+    assert decide(data)['adopted']
+    data[-1]['outside_after']=3
+    assert not decide(data)['adopted']
+    assert not decide(data)['automatic_registration']
+    with pytest.raises(ValueError):
+        decide(data[:-1])
