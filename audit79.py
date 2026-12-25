@@ -76,7 +76,7 @@ def ablate(r,name):
 
 
 def title_metrics(v,g,stats,t):
-    for key in ('title','restored','single_raw','single','raw','context'):
+    for key in ('title','restored','single_raw','single','window_raw','context'):
         edges=stats[2]
         t['titles'].append(dict(group=v,head=key,n=len(edges),
             rotated=sum(e['rotated'] for e in edges),
@@ -118,7 +118,7 @@ def evaluate(data,expected,t,prefix=''):
         for e in stats[2]:
             r=batch[e['packet']-1]
             j=e['right']-1
-            e.update(before_priority=r['prior78'][j-1]['priority'],**r['heads'][j-1],**r['window'][j-1],rotated=int(r['visual'][j]['applied']),angle=r['visual'][j]['angle'])
+            e.update(before_priority=r['prior78'][j-1]['priority'],**r['heads'][j-1],**{('window_raw' if k=='raw' else k):a for k,a in r['window'][j-1].items()},rotated=int(r['visual'][j]['applied']),angle=r['visual'][j]['angle'])
             key=e['packet'],e['right']
             e.update(capacity=q['capacity'],**{m+'_rank' if m!='rank_only' else m:order.get(key)
                                             for m,order in ranks.items()})
