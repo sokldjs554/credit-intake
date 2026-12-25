@@ -1,0 +1,22 @@
+{
+  "repeat": true,
+  "regression": true,
+  "scan_ms": {
+    "77": 65699.694,
+    "78": 66474.355
+  },
+  "backend": "libtesseract5+libtesseract5",
+  "init_ms": 513.583,
+  "speed": true,
+  "quality": false,
+  "rank_gain": [
+    3,
+    0,
+    2,
+    2,
+    -1
+  ],
+  "rank_ok": false,
+  "eligible": false,
+  "automatic_registration": false
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>신청서 분할과 검수 · 78</title><style>
+*{box-sizing:border-box}body{font:17px/1.8 system-ui,sans-serif;color:#14214a;max-width:910px;margin:0 auto;padding:42px 5vw 80px;word-break:keep-all;overflow-wrap:anywhere}header{color:#3c27b8;letter-spacing:.04em;padding:10px 0;border-bottom:2px solid #3781b9;font-weight:780}h1{font-size:clamp(26px,4vw,38px);line-height:1.35;letter-spacing:-.04em}h2{font-size:25px;padding-top:28px;line-height:1.35;color:#3926ab;border-top:1px solid #cecbf9;margin-top:45px}h3{font-size:21px;line-height:1.4;margin-top:36px}a{color:#3b27b2}section{overflow:auto}table{font-size:16px;width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 12px;text-align:left;border-bottom:1px solid #d9d6f2}th{background:#14214a;color:white}tr:nth-child(even){background:#f4f2ff}strong{color:#a13317}pre{white-space:pre-wrap;word-break:break-all;padding:14px;background:#f0eeff;font-size:14px}li{margin-bottom:14px}summary{padding:16px 0;cursor:pointer;font-weight:bold}a[download]{display:inline-block;background:#4128bd;color:white;border-radius:7px;text-decoration:none;padding:10px 18px;font-weight:780}nav{padding:20px 0}details{margin:24px 0;border-top:2px solid #3926ab}</style><header>기업 여신 서류 접수　/　실험 78</header><h1>35개 경계 중 7개만 볼 수 있다면</h1>
+<p><strong>78단계 · 새 발행처 10곳에서 우선 검수 밖 오류가 10건에서 4건으로 줄었다.</strong> 표시와 분할을 그대로 두고 순위만 바꿔도 같은 감소가 나타났다. 기울인 문서에서는 오히려 한 건을 더 놓쳤고, JPEG에서는 검수 표시조차 없는 오류가 한 건 남았다. 기본 경로 교체는 보류했다.</p>
+<h2>무엇을 먼저 확인해야 했나</h2>
+<p>개발용 JPEG에서 울산양산경영자총협회의 채용자 명단 제출서와 경인여자대학교의 자기소개서는 둘 다 새 문서였다. 앞 문서에 붙여 놓고도 기존 점수는 각각 27위와 26위였다. 사람이 볼 수 있는 한도는 13건이었다. 새 순위에서는 12위와 11위다. 두 경계 모두 분할 오류가 남아 검수자의 판단이 필요하다.</p>
+<h2>제목과 검수 순위를 따로 학습한 이유</h2>
+<ol>
+<li><strong>독립 제목 분류</strong> — 상단 22%에서 표 테두리를 제거하고 처음 두 줄의 높이·정렬·글자 밀도·여백을 계산했다. OCR의 제목·연속 문단 단서와 함께 PyTorch 다층 퍼셉트론에 넣어 문서 시작 여부를 예측했다. 번호 단서가 감지된 경계의 학습 가중치는 0.35다. 제목 글자를 새로 인식하는 모델은 아니다.</li>
+<li><strong>오류 순위 학습</strong> — 과거 검수 대상 중 실제로 틀린 제안을 정답보다 위에 놓도록 두 번째 모델을 학습했다. 이진 교차 엔트로피와 오답·정답 쌍의 순위 손실을 결합했다. 학습용 제목 점수는 발행처 기준 4분할로 각 발행처를 제외하고 계산했다. 기존 점수에 오류 점수와 제목 점수·분할 제안 차이의 절반을 더했다. 합산값은 정렬 전용이다.</li>
+<li><strong>보수적인 분할 변경</strong> — 개발에서 0.95를 기준으로 바꾸면 기존 정답 2건이 뒤집혔다. 0.98에서는 정답 손실 없이 4건을 고쳤다. 번호·뒷면·장 제목·이전 단계 재판독 등과 충돌하지 않을 때만 새 시작을 제안하고 검수 표시는 유지했다.</li>
+</ol>
+<p>학습에는 71~75단계 87개 발행처의 경계 관측 2,813건을 썼다. 순위 학습은 검수 표시 1,294건 중 오답 218건을 사용했다. 76~77단계 24개 발행처는 개발용이다. 변형이 포함된 수치이며 각 원문의 변형은 같은 구획에 묶었다. 모델과 기준을 로컬 커밋 24c4e34에 고정한 뒤 새 기관을 채점했다.</p>
+<h2>새로운 발행처에서의 비교</h2>
+<p>공개 서식 39부 45쪽을 10묶음으로 구성했다. 이전 4,168쪽과 영상 서명을 대조해 철원군 4부를 모두 제외했다. 양양군 중소기업육성자금과 주택도시보증공사 배포 대출이자 지원 서식을 포함했다. 선정 단위는 발행·배포 주체다. 대학 계열이나 외부 모델 사전학습 이력까지 독립인지는 확인하지 못했다. 실제 고객 접수나 금융 신청서만의 성능으로 해석할 수 없다.</p>
+<section><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align: right;">한도 밖 77 → 78</th>
+<th style="text-align: right;">미표시 77 → 78</th>
+<th style="text-align: right;">분할 오류 77 → 78</th>
+<th style="text-align: right;">완전 복원 77 → 78</th>
+<th style="text-align: right;">검수 표시 77 → 78</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td style="text-align: right;">3 → 0</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">5 → 4</td>
+<td style="text-align: right;">30 → 32</td>
+<td style="text-align: right;">16 → 16</td>
+</tr>
+<tr>
+<td>재배열</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">5 → 5</td>
+<td style="text-align: right;">29 → 29</td>
+<td style="text-align: right;">17 → 17</td>
+</tr>
+<tr>
+<td>JPEG</td>
+<td style="text-align: right;">3 → 1</td>
+<td style="text-align: right;">1 → 1</td>
+<td style="text-align: right;">5 → 5</td>
+<td style="text-align: right;">31 → 31</td>
+<td style="text-align: right;">23 → 23</td>
+</tr>
+<tr>
+<td>축소</td>
+<td style="text-align: right;">3 → 1</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">5 → 5</td>
+<td style="text-align: right;">31 → 31</td>
+<td style="text-align: right;">24 → 24</td>
+</tr>
+<tr>
+<td>기울임</td>
+<td style="text-align: right;">1 → 2</td>
+<td style="text-align: right;">0 → 0</td>
+<td style="text-align: right;">5 → 5</td>
+<td style="text-align: right;">31 → 31</td>
+<td style="text-align: right;">20 → 20</td>
+</tr>
+</tbody>
+</table></section>
+<p>각 조건에서 35개 경계 중 7개를 먼저 검수한다. 표시 없이 통과한 오류와 순위가 밀린 대기 오류를 합쳐 한도 밖 오류로 셌다. 같은 문서의 변형을 포함하는 합계이며 원본 반복 실행은 제외했다. 우선 검수 안에 들어간 오류가 실제로 해결된 것으로 가정하지 않았다. 완전 복원은 양끝과 내부 경계가 모두 맞은 문서 수다. 다쪽 신청서 3부 중 복원은 모든 조건에서 두 방식 모두 1부였다.</p>
+<section><table>
+<thead>
+<tr>
+<th>우선순위에 추가한 항목</th>
+<th style="text-align: right;">원본</th>
+<th style="text-align: right;">재배열</th>
+<th style="text-align: right;">JPEG</th>
+<th style="text-align: right;">축소</th>
+<th style="text-align: right;">기울임</th>
+<th style="text-align: right;">한도 밖 합계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기존 점수 유지</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>오류 점수</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>제목과 기존 제안의 불일치</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>두 항목 모두</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></section>
+<p>네 행은 분할과 검수 표시를 고정했다. 오류 모델 자체도 제목 점수를 입력받는다. 표는 최종 점수에 더하는 항의 효과를 비교한다. 발행처별 5,000회 재표집에서 조건별 차이의 95% 구간은 모두 0을 포함한다. 표본이 작아 일반적인 개선을 단정할 수 없다.</p>
+<h2>어디까지 고쳤고 무엇을 놓쳤나</h2>
+<p>번호 없는 원본 20개 경계에서 제목 분류 단독 기준 0.5로 시작 14개 중 13개, 내부 6개 중 6개를 맞혔다. 기울임에서는 각각 10개와 5개였다. 최종 제안이 바뀐 곳은 원본 KAIST동문학술장학재단 자기소개서 시작 한 곳이다. 이 경계를 되찾아 두 문서가 복원됐다. 77에서 맞던 경계를 새로 틀린 사례는 없었다.</p>
+<p>한도 밖 4건은 모두 대구예술대학교의 두 경계였다. 자기소개서는 축소에서 12 → 8위, 기울임에서 6 → 10위였다. 학업계획서는 기울임에서 16위에 머물렀고 JPEG에서는 두 방식 모두 표시가 없었다. 오답 위치로 사후에 제목 한 줄과 상단 블록을 재판독했을 때 기울인 자기소개서 한 줄만 정답 제목과 일치했다. 이 사후 진단으로 평가 규칙을 수정하지 않았다.</p>
+<h2>비용과 실행 범위</h2>
+<p>CPU에서 공통 77 경로를 마친 시점과 제목 특징 추출·두 모델 실행을 더한 시점을 같은 요청 안에서 측정했다. JPEG·축소·기울임 30묶음 합계가 65.70초에서 66.47초로 약 1.18% 증가했다. 원본 묶음의 중앙값은 281.4 → 378.7ms로 증가했다. PDF 준비와 가중치 초기화는 제외했다. 원본 재실행 판정은 일치했다.</p>
+<p>검수 대기와 미표시를 구분하며 자동 등록은 사용하지 않는다. 기울임과 미표시 기준을 충족하지 못해 78은 실험 경로로 유지한다. 실행 명령은 docs/replay78.md, 잠금 기준과 원시 결과는 records/78에 있다.</p><details id="replay"><summary>실행 방법과 의존성 보기</summary><h1>78단계 검산과 실제 실행</h1>
+<h2>저장 자료 검산</h2>
+<p>ZIP을 푼 후 Python 3.10 이상에서 실행한다. Windows는 CHECK-78.cmd도 가능하다.</p>
+<pre><code class="language-bash">cd ~/Downloads/credit78
+python3 -BS check78.py
+python3 -BS -m stage78.budget skew &gt; waiting78.json
+</code></pre>
+<p>기록의 지문을 확인한 다음 판정과 통계를 재계산한다. 인터넷과 GPU는 필요 없다. OCR이나 모델은 실행하지 않는다. 검수 우선순위는 review_now, 대기는 waiting이다. 자동 등록은 꺼져 있다.</p>
+<h2>실제 PDF 추론</h2>
+<p>측정 환경은 Linux x86-64, Python 3.12, PyTorch 2.11 CPU, PyMuPDF 1.26.6, OpenCV 5.1, Tesseract 5.5.0이다. tesseract 실행 파일과 libtesseract 5, kor·eng 언어 데이터를 준비한다. 리눅스에서 언어 자료가 사용자 경로에 있으면 TESSDATA_PREFIX에 두 traineddata 파일이 들어 있는 폴더를 지정한다. 시스템 라이브러리를 찾지 못하면 기존 명령행 방식으로 동작하므로 속도 비교 시 backend를 확인한다. 다른 언어 모델에서는 판독이 달라질 수 있다. ZIP에는 분할 가중치가 있다. Git에서 재현할 때는 docs/replay65.md와 docs/replay67.md를 먼저 확인한다.</p>
+<pre><code class="language-bash">python3.12 -m venv .cpu
+source .cpu/bin/activate
+python -m pip install -r docs/intake-requirements.txt PyMuPDF==1.26.6 opencv-python-headless==5.1.0.95
+export OMP_THREAD_LIMIT=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2
+tesseract --list-langs
+python -Bu -m stage78.replay
+python -B -m pytest -p no:cacheprovider tests/test_stage78.py -q
+</code></pre>
+<p>최초 실행에서 공개 PDF를 내려받는다. 파일이나 렌더링 지문이 달라지면 중단한다. replay는 기존 부산·천안 회귀 5건과 77단계 JPEG 13묶음을 다시 판독한다. 마지막에 6번 묶음 5쪽 12위, 9번 묶음 2쪽 11위와 한도 13이 출력되는지 확인한다. 두 건 모두 분할 오류가 남아 검수 대상이다.</p>
+<h2>직접 쪽수 대조</h2>
+<pre><code class="language-bash">python -B -m stage78.manual 4 original
+</code></pre>
+<p>local/packet78-4-original.pdf를 열어 먼저 각 문서의 길이를 적는다. 아래 1 1 1 2는 형식 예시이므로 본인의 쪽수로 바꾼다. 문서와 검산 기록의 지문을 대조한다. 기존 기록이 있으면 새 이름을 쓴다.</p>
+<pre><code class="language-bash">python -BS -m stage72.blind local/packet78-4-original.pdf counts78.json --lengths 1 1 1 2
+python -B -m stage78.engine local/packet78-4-original.pdf &gt; answer78.json 2&gt; warnings78.log
+python -BS -m stage72.blind local/packet78-4-original.pdf counts78.json --result answer78.json
+</code></pre>
+<p>answer78.json의 old와 guard는 77단계 결과다. new는 78 제안이다. 두 경로는 OCR과 기존 분할 결과를 공유한다. differences가 비어 있어도 marked의 경계는 사람의 검수가 필요하다.</p>
+<h2>새 기관 전체 평가</h2>
+<pre><code class="language-bash">python -Bu -m stage78.bench local local/run78.jsonl
+python -BS audit78.py local/run78.jsonl local/report78
+python -B -m stage78.probe local &gt; local/probe78.csv
+</code></pre>
+<p>출력은 매번 새 경로로 지정한다. 10개 묶음에 6개 조건을 적용해 60행을 남긴다. 77 경로를 마친 시점과 추가 모델 적용을 마친 시점을 한 번의 PDF 처리 안에서 기록한다. audit78은 훈련이나 원문 없이 두 모델을 다시 계산한다. probe는 배포 자료의 outside.csv로 사후 진단하므로 실제 추론 결과와 구분한다.</p>
+<h2>두 모델을 다시 학습할 때</h2>
+<pre><code class="language-bash">python -Bu -m stage78.train local/refit78
+</code></pre>
+<p>records/78/ink.jsonl의 제목 영역 통계와 이전 기록으로 CPU에서 학습한다. 두 모델의 가중치는 local/refit78/model.json, 손실과 기준 선택 기록은 training.json에 저장한다. 파일을 교체할 필요가 없다. 원문부터 특징을 다시 만들려면 아래 명령을 따로 실행한다.</p>
+<pre><code class="language-bash">python -Bu -m stage78.data local local/ink78.jsonl
+python -B -c &quot;from pathlib import Path as P; print(P('local/ink78.jsonl').read_bytes()==P('records/78/ink.jsonl').read_bytes())&quot;
+</code></pre>
+<p>과거 공개 서식 다운로드가 필요하다. 발행기관이 파일을 변경하면 중단된다. 과거 영상 중복 검사 방법은 docs/replay73.md 마지막 절의 stage73.screen을 stage78.screen으로 바꾸고 local/74 local/75 local/76 local/77 local/78을 차례로 덧붙인다.</p>
+<h2>자료 읽는 법</h2>
+<ul>
+<li>records/78/plan.json과 protocol.md에서 발행처, 원본 URL, 지문, 판단 근거와 범위를 확인한다. candidates.txt에는 제외한 철원군도 포함한다.</li>
+<li>comparison.csv의 guard는 77, new는 78이다. unmarked는 검수 표시가 없는 오류다. dev76과 dev77은 각각 개발용이다.</li>
+<li>priority.csv에서 outside는 대기 오류와 표시 없는 오류의 합이다. inside는 검수자가 확인할 수 있는 오류 수다. 실제로 수정한 수와 구별한다.</li>
+<li>budgets.csv의 p20에서 unmarked는 우선 검수 밖 오류다. risk_only와 title_only는 기존 순위에 오류 점수 또는 제목 불일치만 더한다. rank_only는 두 항을 더하고 제안과 표시를 유지한다. alerts_rank는 표시 변경까지, split_only는 기존 점수에 검수 표시와 분할 변경만 적용한다.</li>
+<li>titles.csv의 unnumbered=1은 수작업으로 구분한 번호 없는 쪽이다. 제목 단독 분류는 점수 0.5, 실제 분할 변경에는 0.98과 추가 보호 조건을 쓴다.</li>
+<li>boundaries.csv에서 baseline_rank, rank_only, new_rank는 기존·순위만 변경·최종 검수 순번이다. 빈 순위는 표시가 없다는 뜻이다. probe.csv의 match는 정답 제목이 강제 판독 문자열 앞부분에 포함됐는지 표시한다.</li>
+</ul></details></html>

@@ -1,0 +1,16 @@
+group,method,capacity,errors,flagged,inside,waiting,unflagged,outside,last_error_rank
+original,guard,12,4,23,4,0,0,0,8
+original,rank_only,12,4,23,4,0,0,0,7
+original,new,12,3,23,3,0,0,0,7
+reordered,guard,12,4,20,4,0,0,0,8
+reordered,rank_only,12,4,20,4,0,0,0,6
+reordered,new,12,4,20,4,0,0,0,6
+jpeg,guard,12,2,39,2,0,0,0,5
+jpeg,rank_only,12,2,39,2,0,0,0,5
+jpeg,new,12,2,39,2,0,0,0,5
+low,guard,12,6,38,6,0,0,0,9
+low,rank_only,12,6,38,6,0,0,0,9
+low,new,12,3,38,3,0,0,0,9
+skew,guard,12,4,41,4,0,0,0,10
+skew,rank_only,12,4,41,4,0,0,0,7
+skew,new,12,4,41,4,0,0,0,7

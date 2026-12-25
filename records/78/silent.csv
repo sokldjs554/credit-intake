@@ -1,0 +1,2 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,before_priority,title,risk,capacity,baseline_rank,rank_only,new_rank,unnumbered
+jpeg,6,대구예술대학교,4,1,0,0,0,0,0,0,0,0,0,0.0892253,0.12657202,0.026982,0.578338,keep,,0,0.03594046,0.1204709,0.03039611,7,,,,1

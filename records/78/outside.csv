@@ -1,0 +1,5 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,before_priority,title,risk,capacity,baseline_rank,rank_only,new_rank,unnumbered
+jpeg,6,대구예술대학교,4,1,0,0,0,0,0,0,0,0,0,0.0892253,0.12657202,0.026982,0.578338,keep,,0,0.03594046,0.1204709,0.03039611,7,,,,1
+low,6,대구예술대학교,3,1,0,0,1,0,1,0,0,0,0,0.1575821,0.35083571,0.061224,0.6104,keep,unresolved_title|scan_heading|heading_conflict|possible_start,,0.1291775,0.18128314,0.13101664,7,12,8,8,1
+skew,6,대구예술대학교,3,1,0,0,1,0,1,1,0,0,0,0.0945683,0.49841098,0.138084,0.642395,keep,unresolved_title|scan_heading|heading_conflict|possible_start,,0.25771196,0.17885118,0.15127343,7,6,10,10,1
+skew,6,대구예술대학교,4,1,0,0,1,0,1,0,0,0,0,0.0692703,0.11870163,0.048017,0.728318,keep,scan_gap,,0.04468801,0.08160248,0.03321238,7,16,16,16,1

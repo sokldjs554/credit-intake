@@ -1,0 +1,5 @@
+group,packet,right,target,title_score,risk_score,old_rank,new_rank,line_match,block_match
+jpeg,6,4,학업계획서,0.1204709,0.03039611,,,False,False
+low,6,3,자기소개서,0.18128314,0.13101664,12,8,False,False
+skew,6,3,자기소개서,0.17885118,0.15127343,6,10,True,False
+skew,6,4,학업계획서,0.08160248,0.03321238,16,16,False,False
