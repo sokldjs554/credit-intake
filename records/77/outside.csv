@@ -1,0 +1,3 @@
+group,packet,issuer,right,y,raw,guard,guard_flag,new,new_flag,guard_p20,new_p20,plain,layout,start,priority,start_score,inside_score,reason,flags,decision,before_priority,trigger,code,roster,standalone,parent,calls,capacity,baseline_rank,rank_only,new_rank
+jpeg,6,울산양산경영자총협회,5,1,0,0,1,0,1,0,0,0,0,0.0300488,0.01466324,0.00754,0.766004,keep,possible_enclosure,,0.01466324,,,False,False,False,0,13,26,26,27
+jpeg,9,경인여자대학교,2,1,0,0,1,0,1,0,0,0,0,0.054334,0.01469781,0.002165,0.986987,keep,possible_form,,0.01469781,,,False,False,False,0,13,25,25,26
