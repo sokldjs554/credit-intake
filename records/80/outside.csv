@@ -1,0 +1,9 @@
+group,packet,issuer,method,right,y,split,error,marked,rank,inside,outside,lost,fixed,relation,single,context,priority,reason,flags
+original,6,덕성여자대학교,80,4,1,0,1,0,,0,1,0,0,none,0.54585395,0.90961915,0.89026719,keep,
+repeat,6,덕성여자대학교,80,4,1,0,1,0,,0,1,0,0,none,0.54585395,0.90961915,0.89026719,keep,
+reordered,1,삼육보건대학교,80,4,1,0,1,1,8,0,1,0,0,none,0.06644764,0.33646009,0.34900226,keep,head_conflict|visual_heading
+reordered,4,신경주대학교,80,2,1,0,1,0,,0,1,0,0,none,0.4458329,0.29653617,0.87603166,keep,
+reordered,6,덕성여자대학교,80,3,1,0,1,0,,0,1,0,0,none,0.54585395,0.8249742,0.87054798,keep,
+low,6,덕성여자대학교,80,4,1,0,1,1,8,0,1,0,0,none,0.72531478,0.94426768,0.93265627,keep,independent_title
+skew,6,덕성여자대학교,80,4,1,0,1,1,10,0,1,0,0,none,0.74173608,0.93868016,0.88183669,keep,scan_gap
+skew,8,안동대학교,80,5,1,0,1,1,8,0,1,0,0,none,0.93665087,0.94802912,1.13563639,keep,unresolved_title|prior_warning|scan_heading|head_conflict|heading_conflict|possible_start|context_start
