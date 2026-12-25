@@ -1,0 +1,620 @@
+{
+  "docs": {
+    "A009_17": {
+      "issuer": "삼육보건대학교",
+      "source": "A009",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "입학지원서",
+      "kind": "application",
+      "pixels": [
+        "859a1498fff181a5562604d24a309154074ae63d9d342cf905c4aefa40e0424c"
+      ],
+      "max_prior": 0.476854
+    },
+    "A009_18": {
+      "issuer": "삼육보건대학교",
+      "source": "A009",
+      "first": 18,
+      "last": 20,
+      "pages": 3,
+      "title": "자기소개서및학업계획서",
+      "kind": "other",
+      "pixels": [
+        "12b87a56df773cb06b3083f4d4ba0d72f5d565cfe19e58f202d0b416177f4a79",
+        "64bb584846701e632fb4399f4d6ae49adb9d9016e3f64f0aac422db2142189f2",
+        "43158a173c67cb65aac0ea06bcf6de36da27ca2f9ea5e4ba12d2069c66165231"
+      ],
+      "max_prior": 0.570817
+    },
+    "A010_10": {
+      "issuer": "수원여자대학교",
+      "source": "A010",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "자기소개포함입학원서",
+      "kind": "application",
+      "pixels": [
+        "73e3e60828fb4d667301948ad89180f40920e8d5e60841816fc5bf893f918681",
+        "2bbf1b5388b7f3722d14b7eb95788c5e07c800300afb812bf178e612b9284b62"
+      ],
+      "max_prior": 0.501424
+    },
+    "A010_12": {
+      "issuer": "수원여자대학교",
+      "source": "A010",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "외국고교학력조회의뢰서",
+      "kind": "other",
+      "pixels": [
+        "a3c7fb64de7902d6a74cf3b37dbc788c6d0df685f2368b1ced766c1767ef8f45"
+      ],
+      "max_prior": 0.507131
+    },
+    "A010_13": {
+      "issuer": "수원여자대학교",
+      "source": "A010",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "유학경비부담재정보증서약서",
+      "kind": "other",
+      "pixels": [
+        "a24c8de596f6b89c4030c41fe4294da9057e01c9949aab4a1277c41aaca26668"
+      ],
+      "max_prior": 0.301733
+    },
+    "A011_18": {
+      "issuer": "한국교원대학교",
+      "source": "A011",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "입학원서",
+      "kind": "application",
+      "pixels": [
+        "e518f0eb0dcf2ad948b1e12cf60247ea2bc8a1ee59b7618f36586a282dec415d"
+      ],
+      "max_prior": 0.448671
+    },
+    "A011_19": {
+      "issuer": "한국교원대학교",
+      "source": "A011",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "학력조회동의서",
+      "kind": "other",
+      "pixels": [
+        "1a8607049dd01c9705538769047b5ad62118e6e2bdd889e7534f49cfc245398f"
+      ],
+      "max_prior": 0.440257
+    },
+    "A011_20": {
+      "issuer": "한국교원대학교",
+      "source": "A011",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "유학경비부담서약서",
+      "kind": "other",
+      "pixels": [
+        "09f892d975ff89cf4e5158bb2317e42789dcb3bd8b84fc261d4b29eb139124c6"
+      ],
+      "max_prior": 0.411507
+    },
+    "A011_21": {
+      "issuer": "한국교원대학교",
+      "source": "A011",
+      "first": 21,
+      "last": 22,
+      "pages": 2,
+      "title": "사실증명발급신청서",
+      "kind": "application",
+      "pixels": [
+        "c9fac5d6c1faa5b3207e945513b9e01564472c4b3c029d9c0271ab81d946c98a",
+        "5d5cb0f7da368b54cd6a7854a6e0d0654b1471f603e537f71ea5eb4ee4acd9e6"
+      ],
+      "max_prior": 0.481887
+    },
+    "A011_23": {
+      "issuer": "한국교원대학교",
+      "source": "A011",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "등록포기및등록금반환신청서",
+      "kind": "application",
+      "pixels": [
+        "a6234b85697318737dc030365dec383c7c89993afb87a0cc7eb0e6a7aa062409"
+      ],
+      "max_prior": 0.482361
+    },
+    "A014_14": {
+      "issuer": "신경주대학교",
+      "source": "A014",
+      "first": 14,
+      "last": 15,
+      "pages": 2,
+      "title": "입학원서",
+      "kind": "application",
+      "pixels": [
+        "3694b88309a6e74657f070686df60ed3e5b6dd006dadc7c414002d106092a271",
+        "d9d1bac2aee7f356fe2e2a5f0f76c3b74e0f9a20a09b41bc75c528e5b3f43536"
+      ],
+      "max_prior": 0.450417
+    },
+    "A014_16": {
+      "issuer": "신경주대학교",
+      "source": "A014",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "자기소개서및학업계획서",
+      "kind": "other",
+      "pixels": [
+        "4abbd288fcd8233ffac9c7055b086cd635e3e7f82422ce2ab7d8e46702aa6d0f"
+      ],
+      "max_prior": 0.41597
+    },
+    "B005_15": {
+      "issuer": "위덕대학교",
+      "source": "B005",
+      "first": 15,
+      "last": 16,
+      "pages": 2,
+      "title": "자기소개서및학업계획서",
+      "kind": "other",
+      "pixels": [
+        "2c89f7393737e1a0fe9560efc0a3d0cc3f1e1c9ecc2fb1a613f6ce6222cc197a",
+        "1142e1f41c94ef07c32e0918e6c35c4b87448e39f1742b14e9768051d8161142"
+      ],
+      "max_prior": 0.555475
+    },
+    "B005_17": {
+      "issuer": "위덕대학교",
+      "source": "B005",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "개인정보수집이용제공동의서",
+      "kind": "other",
+      "pixels": [
+        "e45b7dde09d16b2f5ed1febd75311c24f3bc2c4d7f487f0b74aebbb5c850c1a4"
+      ],
+      "max_prior": 0.472971
+    },
+    "B009_20": {
+      "issuer": "덕성여자대학교",
+      "source": "B009",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "신입학특별전형원서",
+      "kind": "application",
+      "pixels": [
+        "67ca55a14cc313b1e9b882c14286c6c400a9e2c1dfa6ee53e7b49b41b1f1071d"
+      ],
+      "max_prior": 0.455173
+    },
+    "B009_21": {
+      "issuer": "덕성여자대학교",
+      "source": "B009",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "편입학특별전형원서",
+      "kind": "application",
+      "pixels": [
+        "00fedb60f071c76584c622ddd867899d5e9cbb6439d03a850f23810d2dbe9593"
+      ],
+      "max_prior": 0.838251
+    },
+    "B009_22": {
+      "issuer": "덕성여자대학교",
+      "source": "B009",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "자기소개서및학업계획서",
+      "kind": "other",
+      "pixels": [
+        "00fbf510c2591114fa8ed82e311384ed7f4d454227c7ddf6b7d0b7c6fbc4868a"
+      ],
+      "max_prior": 0.513775
+    },
+    "B009_23": {
+      "issuer": "덕성여자대학교",
+      "source": "B009",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "학력조회",
+      "kind": "other",
+      "pixels": [
+        "631c904000ae78b70515e36b5bbbeeb2aa6cb45d3e668a66d25c4b1621a27b0f"
+      ],
+      "max_prior": 0.400607
+    },
+    "B009_24": {
+      "issuer": "덕성여자대학교",
+      "source": "B009",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "유학경비부담서약서",
+      "kind": "other",
+      "pixels": [
+        "685b35438e1a574db31b62df8cc177626a70aca4680c0f38c132a2d47b669f52"
+      ],
+      "max_prior": 0.470736
+    },
+    "B015_20": {
+      "issuer": "가톨릭꽃동네대학교",
+      "source": "B015",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "수험표",
+      "kind": "other",
+      "pixels": [
+        "baf7d010a334922bc9e9936affef44720bebab41d2d2255ec4a1a54723650e37"
+      ],
+      "max_prior": 0.315705
+    },
+    "B015_21": {
+      "issuer": "가톨릭꽃동네대학교",
+      "source": "B015",
+      "first": 21,
+      "last": 22,
+      "pages": 2,
+      "title": "자기소개서및학업계획서",
+      "kind": "other",
+      "pixels": [
+        "a4762f7fb659124e06d925b743fb264e1b22370a7f89377e7e5611699ffe2a5f",
+        "fe27d0d9d02f07d412d3e8357e77f1117ea4b00d3afa9920e6cb18e82806a120"
+      ],
+      "max_prior": 0.525213
+    },
+    "B015_23": {
+      "issuer": "가톨릭꽃동네대학교",
+      "source": "B015",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "추천서",
+      "kind": "other",
+      "pixels": [
+        "771131248cbf78c90184a68c6dc77024d4d833735453b469ddee60e21daca0a6"
+      ],
+      "max_prior": 0.467366
+    },
+    "B015_24": {
+      "issuer": "가톨릭꽃동네대학교",
+      "source": "B015",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "재정보증서",
+      "kind": "other",
+      "pixels": [
+        "9f69773772243107197c02cc2ff8352cace3e278e524649e0f8ec0b8f6afd777"
+      ],
+      "max_prior": 0.355089
+    },
+    "B015_25": {
+      "issuer": "가톨릭꽃동네대학교",
+      "source": "B015",
+      "first": 25,
+      "last": 25,
+      "pages": 1,
+      "title": "재학기간기록표",
+      "kind": "other",
+      "pixels": [
+        "a3b62cfe0980c505c3035455b08bdff5f1c123ea557c47e68abf7ead74c91153"
+      ],
+      "max_prior": 0.624034
+    },
+    "B017_15": {
+      "issuer": "안동대학교",
+      "source": "B017",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "재외국민입학지원서",
+      "kind": "application",
+      "pixels": [
+        "290f835c86053a62c4cb10293f9b46138cf6c4f3685bf6730097cd59d7650cc1"
+      ],
+      "max_prior": 0.430841
+    },
+    "B017_16": {
+      "issuer": "안동대학교",
+      "source": "B017",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "외국인입학지원서",
+      "kind": "application",
+      "pixels": [
+        "aa464e0e07001ebe7c4719e110ecf98056e28180a482a6d268776ea13546c7fb"
+      ],
+      "max_prior": 0.566253
+    },
+    "B017_17": {
+      "issuer": "안동대학교",
+      "source": "B017",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "외국인중문입학지원서",
+      "kind": "application",
+      "pixels": [
+        "1c611136ac7124348556f818a19c2daaaf0c334c4c46822cd71cf7664fd7e174"
+      ],
+      "max_prior": 0.768306
+    },
+    "B017_18": {
+      "issuer": "안동대학교",
+      "source": "B017",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "추가기재사항",
+      "kind": "other",
+      "pixels": [
+        "8a7c4c618c85337dbd69ea74bcecb3a59ff7b54bade010aa231e8eaaf0b2d4cf"
+      ],
+      "max_prior": 0.326153
+    },
+    "B017_19": {
+      "issuer": "안동대학교",
+      "source": "B017",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "14fe1ce410377c1626aa0f24eb2e50cab24b22fe3eae6d228825bb07b7c9b997"
+      ],
+      "max_prior": 0.333051
+    },
+    "B019_15": {
+      "issuer": "신한대학교",
+      "source": "B019",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "학력조회동의서",
+      "kind": "other",
+      "pixels": [
+        "2ba3baf2a0cf50897b9b43d6a85aa4f4aef112f3fe70dbfa60fef05e9cef2e97"
+      ],
+      "max_prior": 0.487399
+    },
+    "B019_16": {
+      "issuer": "신한대학교",
+      "source": "B019",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "90b0c8105aa24b4240d34a3615de213576c73553ebdd10af12034691816991a2"
+      ],
+      "max_prior": 0.482367
+    },
+    "B019_17": {
+      "issuer": "신한대학교",
+      "source": "B019",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "재정보증인서약서",
+      "kind": "other",
+      "pixels": [
+        "0a5d7ef1d886ccab42e6012d8cdf30e448e61d28ea483246b8d26d28c836fbc8"
+      ],
+      "max_prior": 0.371521
+    },
+    "B019_18": {
+      "issuer": "신한대학교",
+      "source": "B019",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "유학경비부담서약서",
+      "kind": "other",
+      "pixels": [
+        "dec61363b652149e3928414c66e5e95c60cc6c4c61e386b4fbc17b175b15235c"
+      ],
+      "max_prior": 0.424515
+    },
+    "B032_11": {
+      "issuer": "예천문화관광재단",
+      "source": "B032",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "지원자제출서류목록표",
+      "kind": "other",
+      "pixels": [
+        "ba69683edb8a9e296f89979ee55cd77fdaebb583f27fa6cbfd8b131f562e73e5"
+      ],
+      "max_prior": 0.36851
+    },
+    "B032_12": {
+      "issuer": "예천문화관광재단",
+      "source": "B032",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "입사지원서",
+      "kind": "application",
+      "pixels": [
+        "e4f124d59844b74cf5ee194704dc3a84981298a686396bef5815240607e203db",
+        "2e4291c4c48a148ae304801c20b8ddc1fd52cf1ce3a019f63d4def93ab32b3de"
+      ],
+      "max_prior": 0.448964
+    },
+    "B032_14": {
+      "issuer": "예천문화관광재단",
+      "source": "B032",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "c7eeca6f1b2a07170afbff1711c87bc8b20a95a0c76e44a270bcac4608b19594"
+      ],
+      "max_prior": 0.363511
+    },
+    "B032_15": {
+      "issuer": "예천문화관광재단",
+      "source": "B032",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "직무수행계획서",
+      "kind": "other",
+      "pixels": [
+        "7e2c163ff343c06f7e1cfab17f3b37072e2dfb035c2b5226f742216a24f7265b"
+      ],
+      "max_prior": 0.381504
+    },
+    "B032_16": {
+      "issuer": "예천문화관광재단",
+      "source": "B032",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "개인정보수집이용동의서",
+      "kind": "other",
+      "pixels": [
+        "5a6f9b72deb1bdd0f4a47ecf6a6f5e0ba6879fa69dd9f72449dbf7217054ce56"
+      ],
+      "max_prior": 0.526075
+    }
+  },
+  "sources": {
+    "A009": {
+      "url": "https://exam.shu.ac.kr/ajaxfile/CmnFileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=1&SITE_NO=4&BBS_SEQ=36172&FILE_SEQ=2",
+      "sha256": "396c2e03f84a64170f259b1d12b93c10d4dbf77b3db43a173ce824219cf44299"
+    },
+    "A010": {
+      "url": "https://entr.swwu.ac.kr/download/viewer/ccb4d0f9-ac9d-49a6-8ad5-57e2d6cf05f1.pdf",
+      "sha256": "b28720c38de40f26f3a6422a7e4f672d85434a58dc615ad03c1e179f91bdd324"
+    },
+    "A011": {
+      "url": "https://knue.ac.kr/DATA/contents/main/20260430041113671_cfbq.pdf",
+      "sha256": "52ddfc4356fbc1706099e9b90d6d6b60efce364611bad78f4b95cca60c9947c9"
+    },
+    "A014": {
+      "url": "https://sgu.ac.kr/index.php/downloads/admission-notices/224/0",
+      "sha256": "e2a3eca08ab600b6063270b1e88c8426ee6e163245f7bc1d355b864de4c5862d"
+    },
+    "B005": {
+      "url": "https://ipsi.uu.ac.kr/pdf/0201.pdf",
+      "sha256": "d9f6d074ac339fc2cf298024f880bd266985a8b80bba324931fa4e9765874053"
+    },
+    "B009": {
+      "url": "https://aah-e.net/showcase/2023/Dwu4.pdf",
+      "sha256": "91eb431bf0995aeb5f6bdbf9c001c89bba5325c45e31322261120e15e980ba96"
+    },
+    "B015": {
+      "url": "https://klech.org/files/5976",
+      "sha256": "a1415c70edd609bde51900925a6e48a454fd243a3f6b0869979f284636ab41bf"
+    },
+    "B017": {
+      "url": "https://ipsi.gknu.ac.kr/bbs/bbs_download.php?type=0&download=h&seq=0&mv_data=aWR4PTIyNTIyJnN0YXJ0UGFnZT0xOTAmbGlzdE5vPTE5NiZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1na24xNzQzNjQ0MjY1JnNpdGVfY29kZT1na251JmNvZGU9aXBzaW5vdGljZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPQ==%7C%7C",
+      "sha256": "049d80c298269af3134b5c0a66b715d17ab551d133a42aa68fd29c9608e25fdf"
+    },
+    "B019": {
+      "url": "http://16630114.s21i.faiusr.com/61/ABUIABA9GAAghdO6sgYor9uD4wc.pdf",
+      "sha256": "27d14ba8b6c63777d558dee545a24b0446462615491dccdeff8ceca063c715e3"
+    },
+    "B032": {
+      "url": "https://cnc.cacf.or.kr/main/html/sub04/0405.html?mode=D&no=82c1c4f0592976f4879f665be408f3a2&file_id=875",
+      "sha256": "357492a00104eede449b55205a9e1a13af631257e6fd9fd25377da15fc84c74b"
+    }
+  },
+  "packets": [
+    [
+      "A009_17",
+      "A009_18"
+    ],
+    [
+      "A010_10",
+      "A010_12",
+      "A010_13"
+    ],
+    [
+      "A011_18",
+      "A011_19",
+      "A011_20",
+      "A011_21",
+      "A011_23"
+    ],
+    [
+      "A014_14",
+      "A014_16"
+    ],
+    [
+      "B005_15",
+      "B005_17"
+    ],
+    [
+      "B009_20",
+      "B009_21",
+      "B009_22",
+      "B009_23",
+      "B009_24"
+    ],
+    [
+      "B015_20",
+      "B015_21",
+      "B015_23",
+      "B015_24",
+      "B015_25"
+    ],
+    [
+      "B017_15",
+      "B017_16",
+      "B017_17",
+      "B017_18",
+      "B017_19"
+    ],
+    [
+      "B019_15",
+      "B019_16",
+      "B019_17",
+      "B019_18"
+    ],
+    [
+      "B032_11",
+      "B032_12",
+      "B032_14",
+      "B032_15",
+      "B032_16"
+    ]
+  ],
+  "issuers": [
+    "삼육보건대학교",
+    "수원여자대학교",
+    "한국교원대학교",
+    "신경주대학교",
+    "위덕대학교",
+    "덕성여자대학교",
+    "가톨릭꽃동네대학교",
+    "안동대학교",
+    "신한대학교",
+    "예천문화관광재단"
+  ]
+}

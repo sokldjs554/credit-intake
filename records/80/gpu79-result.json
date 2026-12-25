@@ -1,0 +1,101 @@
+{
+  "stage": 79,
+  "device": "cuda",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpu": "Tesla T4",
+  "train": 2813,
+  "dev": 825,
+  "scope": "boundary heads only, cached features",
+  "precision": "float64",
+  "warmup": 25,
+  "repetitions": 100,
+  "single": {
+    "best_epoch": 20,
+    "dev_loss": 0.16744570129163805,
+    "train_seconds": 0.7657515139999873,
+    "max_abs_diff": 4.9938021946804856e-09,
+    "decision_diff": 0,
+    "match": true,
+    "timing": [
+      {
+        "batch": 1,
+        "p50_ms": 0.11054800000000001,
+        "p95_ms": 0.145925
+      },
+      {
+        "batch": 71,
+        "p50_ms": 0.223029,
+        "p95_ms": 0.25088
+      }
+    ],
+    "test": {
+      "original": {
+        "correct": 65,
+        "n": 71
+      },
+      "reordered": {
+        "correct": 64,
+        "n": 71
+      },
+      "jpeg": {
+        "correct": 65,
+        "n": 71
+      },
+      "low": {
+        "correct": 65,
+        "n": 71
+      },
+      "skew": {
+        "correct": 63,
+        "n": 71
+      }
+    }
+  },
+  "context": {
+    "best_epoch": 15,
+    "dev_loss": 0.2269566698754086,
+    "train_seconds": 0.13555769999999256,
+    "max_abs_diff": 4.981161261241596e-09,
+    "decision_diff": 0,
+    "match": true,
+    "timing": [
+      {
+        "batch": 1,
+        "p50_ms": 0.10719400000000001,
+        "p95_ms": 0.141782
+      },
+      {
+        "batch": 71,
+        "p50_ms": 0.17100300000000002,
+        "p95_ms": 0.18328
+      }
+    ],
+    "test": {
+      "original": {
+        "correct": 63,
+        "n": 71
+      },
+      "reordered": {
+        "correct": 63,
+        "n": 71
+      },
+      "jpeg": {
+        "correct": 61,
+        "n": 71
+      },
+      "low": {
+        "correct": 55,
+        "n": 71
+      },
+      "skew": {
+        "correct": 57,
+        "n": 71
+      }
+    }
+  },
+  "peak_allocated_mib": 27.6640625,
+  "both_match": true,
+  "input_sha256": "8352cba278bd1bd867c85ba099cb4a93a13673aca5ac824293ffa37220a37298"
+}
