@@ -81,5 +81,19 @@ python -B -c "from pathlib import Path as P; print(P('local/visual79.jsonl').rea
 - records/79/plan.json은 발행처, 원문 URL, 문서 쪽 범위와 지문을 담는다. protocol.md는 평가 전에 정한 기준이다.
 - comparison.csv의 guard는 78, new는 79다. unmarked는 표시 없는 오답이다. priority.csv의 outside는 대기와 미표시 오답의 합이다. budgets.csv에서 p20의 unmarked도 이 합을 뜻한다.
 - rank_only는 기존 분할과 표시를 유지한 순위 변경, alerts_rank는 새 표시까지, raw는 각도 보정 제외, single은 단일 쪽 모델만 사용한다. single에서도 제목 연속 규칙은 유지한다.
-- titles.csv는 시작 점수 0.5로 본 각 모델 단독 결과다. title과 restored는 같은 78 분류기의 보정 전후, raw와 context는 문맥 모델의 보정 전후다.
+- titles.csv는 시작 점수 0.5로 본 각 모델 단독 결과다. title과 restored는 같은 78 분류기의 보정 전후, window_raw와 context는 문맥 모델의 보정 전후다.
 - dev76·77·78은 모두 개발용이다. regression.csv는 78의 한도 밖 오류다. training.json의 before·after는 한도 밖 오류, 분할 오류, 정답 손실, 검수 표시, 미표시 오답 순이다.
+
+## 추가 분리한 7개 기관
+
+~~~bash
+python3 -BS check79b.py
+python3 -BS -m stage79b.budget skew
+python -B -m stage79b.manual 3 original
+python -B -m stage79b.engine local/packet79b-3-original.pdf > answer79b.json 2> warnings79b.log
+python -Bu -m stage79b.bench local local/run79b.jsonl
+python -BS audit79b.py local/run79b.jsonl local/report79b
+python -BS -m stage79b.select_weight
+~~~
+
+첫 두 명령은 저장 결과를 다시 집계한다. 실제 추론은 위와 같은 CPU 환경에서 실행한다. 비교 표는 records/79b/comparison.csv, 첫 14곳에 다시 적용한 개발 결과는 dev_comparison.csv다. 가중치 검산은 76~79 자료만 쓴다. 전체 대조용 영상 서명 재구성에는 stage79b.screen과 마지막 인자 local/79b를 추가한다.

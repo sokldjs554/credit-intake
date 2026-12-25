@@ -1,5 +1,7 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
+[79단계 검수와 문맥 실험](docs/domestic79.md) · [재현 방법](docs/replay79.md) · [7곳 추가 검증](records/79b/comparison.csv) · [Kaggle 노트북](gpu79.ipynb)
+
 신청서 뒤에 약관이 붙고, 그 뒤에 같은 제목의 고객용 사본이 나오면 어디까지가 한 건일까? 문서를 잘못 자르면 이후 OCR이 금액을 정확히 읽어도 다른 신청 건에 연결할 수 있다. 이 프로젝트는 병합 PDF에서 문서 범위와 항목의 출처를 확인하고, 충돌하는 값은 검수로 넘긴다.
 
 [국내 미학습 서식 결과](docs/domestic51.md) · [재현 방법](docs/replay51.md) · [검수 화면 실행](docs/review-app.md) · [전체 개발 기록](DEVELOPMENT-HISTORY.md)

@@ -1,0 +1,13 @@
+group,packet,issuer,right,method,y,split,error,marked,rank,priority,inside,reason,flags
+reordered,2,극동대학교,6,78,0,1,1,1,18,0.21007129,0,keep,unresolved_title|prior_warning|head_conflict|primary_disagreement|changed|sequence_conflict|primary_conflict
+reordered,2,극동대학교,6,79,0,1,1,1,17,0.21791794,0,keep,unresolved_title|prior_warning|head_conflict|primary_disagreement|changed|sequence_conflict|primary_conflict
+reordered,2,극동대학교,6,79b,0,1,1,1,17,0.21791794,0,keep,unresolved_title|prior_warning|head_conflict|primary_disagreement|changed|sequence_conflict|primary_conflict
+jpeg,2,극동대학교,7,78,0,1,1,1,16,0.1659962,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict
+jpeg,2,극동대학교,7,79,0,1,1,1,17,0.17377956,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict
+jpeg,2,극동대학교,7,79b,0,1,1,1,17,0.17377956,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict
+low,2,극동대학교,7,78,0,1,1,1,17,0.15877399,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed
+low,2,극동대학교,7,79,0,1,1,1,16,0.17131163,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed
+low,2,극동대학교,7,79b,0,1,1,1,17,0.17131163,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed
+skew,2,극동대학교,7,78,0,1,1,1,11,0.28441711,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed
+skew,2,극동대학교,7,79,0,1,1,1,13,0.29117212,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed
+skew,2,극동대학교,7,79b,0,1,1,1,13,0.29117212,0,keep,unresolved_title|prior_warning|scan_heading|head_conflict|sequence_conflict|primary_conflict|proposal_changed

@@ -1,0 +1,12 @@
+{
+  "repeat": true,
+  "regression": true,
+  "scan_ms": {
+    "78": 56476.693,
+    "79": 60013.091,
+    "79b": 60013.978
+  },
+  "quality": true,
+  "eligible": false,
+  "automatic_registration": false
+}

@@ -77,3 +77,22 @@ def test_deskew_pixels():
         a,b,c=scan(doc.tobytes())
     assert not a['applied'] and b['applied'] and c['applied']
     assert abs(b['angle']+1.5)<.3 and abs(c['angle']-1.5)<.3
+
+def test_sparse_veto_keeps_review(sample):
+    from stage79b.policy import refine
+    targets=[]
+    for r in sample:
+        if r['group']=='repeat':
+            continue
+        for a,b in zip(r['new'],refine(dict(r,first79=r['new'])),strict=True):
+            if b['reason']=='sparse_veto':
+                assert a['split'] and not b['split'] and b['review'] and b['decision'] is None
+                targets.append(r['group'])
+    assert targets==['original','reordered','jpeg','low','skew']
+
+def test_confirmation_is_new():
+    from stage79b.plan import spec as second
+    s=second()
+    assert not set(s['issuers']) & set(spec()['issuers'])
+    assert len(s['issuers'])==7 and len(s['docs'])==38
+    assert sum(d['pages'] for d in s['docs'].values())==45
