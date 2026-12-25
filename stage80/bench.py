@@ -29,7 +29,7 @@ def run(root,out):
             b=result['79b']
             same=all(b[k]==r[k] for k in ('ink','visual','signals74','calls','z','window'))
             print(json.dumps(dict(group=v,packet=i,pdf_hash=sha256(pdf).hexdigest(),elapsed_ms=times,
-                order=order,parity=same,control=b['new'],**r),separators=(',',':')),file=f,flush=True)
+                bench_order=order,parity=same,control=b['new'],**r),separators=(',',':')),file=f,flush=True)
             print(v,i,same,round(times['79b']),round(times['80']),flush=True)
 if __name__=='__main__':
     run(*map(Path,sys.argv[1:]))
