@@ -1,0 +1,702 @@
+{
+  "development": {
+    "117": {
+      "n": 211,
+      "starts": 75,
+      "proposal": {
+        "errors": 14,
+        "over": 12,
+        "miss": 2,
+        "alerts": 43,
+        "unnecessary": 29,
+        "silent": 0,
+        "outside": 6,
+        "priority": 23,
+        "within20": false
+      },
+      "decision121": {
+        "errors": 10,
+        "over": 8,
+        "miss": 2,
+        "alerts": 46,
+        "unnecessary": 36,
+        "silent": 0,
+        "outside": 4,
+        "priority": 24,
+        "within20": false
+      },
+      "locked": 10,
+      "fixed": 4,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 0
+    },
+    "118": {
+      "n": 156,
+      "starts": 40,
+      "proposal": {
+        "errors": 22,
+        "over": 9,
+        "miss": 13,
+        "alerts": 56,
+        "unnecessary": 42,
+        "silent": 8,
+        "outside": 17,
+        "priority": 23,
+        "within20": false
+      },
+      "decision121": {
+        "errors": 16,
+        "over": 4,
+        "miss": 12,
+        "alerts": 50,
+        "unnecessary": 39,
+        "silent": 5,
+        "outside": 8,
+        "priority": 22,
+        "within20": false
+      },
+      "locked": 26,
+      "fixed": 6,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 3
+    },
+    "119": {
+      "n": 320,
+      "starts": 190,
+      "proposal": {
+        "errors": 34,
+        "over": 2,
+        "miss": 32,
+        "alerts": 115,
+        "unnecessary": 81,
+        "silent": 0,
+        "outside": 18,
+        "priority": 41,
+        "within20": false
+      },
+      "decision121": {
+        "errors": 24,
+        "over": 2,
+        "miss": 22,
+        "alerts": 86,
+        "unnecessary": 62,
+        "silent": 0,
+        "outside": 9,
+        "priority": 38,
+        "within20": false
+      },
+      "locked": 46,
+      "fixed": 11,
+      "lost": 1,
+      "newly_silent": 0,
+      "marked": 0
+    },
+    "120": {
+      "n": 245,
+      "starts": 125,
+      "proposal": {
+        "errors": 21,
+        "over": 1,
+        "miss": 20,
+        "alerts": 81,
+        "unnecessary": 61,
+        "silent": 1,
+        "outside": 18,
+        "priority": 17,
+        "within20": false
+      },
+      "decision121": {
+        "errors": 32,
+        "over": 5,
+        "miss": 27,
+        "alerts": 78,
+        "unnecessary": 47,
+        "silent": 1,
+        "outside": 28,
+        "priority": 15,
+        "within20": false
+      },
+      "locked": 48,
+      "fixed": 1,
+      "lost": 12,
+      "newly_silent": 0,
+      "marked": 0
+    },
+    "120b": {
+      "n": 278,
+      "starts": 95,
+      "proposal": {
+        "errors": 44,
+        "over": 31,
+        "miss": 13,
+        "alerts": 101,
+        "unnecessary": 72,
+        "silent": 15,
+        "outside": 39,
+        "priority": 28,
+        "within20": false
+      },
+      "decision121": {
+        "errors": 27,
+        "over": 13,
+        "miss": 14,
+        "alerts": 106,
+        "unnecessary": 82,
+        "silent": 3,
+        "outside": 17,
+        "priority": 26,
+        "within20": false
+      },
+      "locked": 65,
+      "fixed": 21,
+      "lost": 4,
+      "newly_silent": 0,
+      "marked": 12
+    }
+  },
+  "all": {
+    "n": 229,
+    "starts": 60,
+    "proposal": {
+      "errors": 53,
+      "over": 32,
+      "miss": 21,
+      "alerts": 90,
+      "unnecessary": 56,
+      "silent": 19,
+      "outside": 42,
+      "priority": 31,
+      "within20": false,
+      "exact": 45
+    },
+    "decision121": {
+      "errors": 41,
+      "over": 18,
+      "miss": 23,
+      "alerts": 99,
+      "unnecessary": 68,
+      "silent": 10,
+      "outside": 34,
+      "priority": 31,
+      "within20": false,
+      "exact": 50
+    },
+    "locked": 60,
+    "fixed": 16,
+    "lost": 4,
+    "newly_silent": 3,
+    "marked": 12,
+    "docs": 92
+  },
+  "budget_counterfactual": {
+    "10": {
+      "alerts": 10,
+      "ignored_locked": 52,
+      "missed": 39
+    },
+    "20": {
+      "alerts": 31,
+      "ignored_locked": 34,
+      "missed": 34
+    },
+    "30": {
+      "alerts": 47,
+      "ignored_locked": 25,
+      "missed": 26
+    },
+    "40": {
+      "alerts": 67,
+      "ignored_locked": 13,
+      "missed": 20
+    },
+    "50": {
+      "alerts": 79,
+      "ignored_locked": 6,
+      "missed": 16
+    }
+  },
+  "cohort": {
+    "fresh": {
+      "n": 154,
+      "starts": 25,
+      "proposal": {
+        "errors": 50,
+        "over": 32,
+        "miss": 18,
+        "alerts": 77,
+        "unnecessary": 46,
+        "silent": 19,
+        "outside": 41,
+        "priority": 23,
+        "within20": false,
+        "exact": 6
+      },
+      "decision121": {
+        "errors": 37,
+        "over": 18,
+        "miss": 19,
+        "alerts": 80,
+        "unnecessary": 53,
+        "silent": 10,
+        "outside": 31,
+        "priority": 23,
+        "within20": false,
+        "exact": 12
+      },
+      "locked": 53,
+      "fixed": 15,
+      "lost": 2,
+      "newly_silent": 3,
+      "marked": 12,
+      "docs": 47
+    },
+    "related": {
+      "n": 75,
+      "starts": 35,
+      "proposal": {
+        "errors": 3,
+        "over": 0,
+        "miss": 3,
+        "alerts": 13,
+        "unnecessary": 10,
+        "silent": 0,
+        "outside": 1,
+        "priority": 8,
+        "within20": true,
+        "exact": 39
+      },
+      "decision121": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "alerts": 19,
+        "unnecessary": 15,
+        "silent": 0,
+        "outside": 3,
+        "priority": 8,
+        "within20": false,
+        "exact": 38
+      },
+      "locked": 7,
+      "fixed": 1,
+      "lost": 2,
+      "newly_silent": 0,
+      "marked": 0,
+      "docs": 45
+    }
+  },
+  "condition": {
+    "jpeg": {
+      "n": 49,
+      "starts": 12,
+      "proposal": {
+        "errors": 12,
+        "over": 7,
+        "miss": 5,
+        "alerts": 19,
+        "unnecessary": 13,
+        "silent": 6,
+        "outside": 9,
+        "priority": 7,
+        "within20": false,
+        "exact": 9
+      },
+      "decision121": {
+        "errors": 9,
+        "over": 4,
+        "miss": 5,
+        "alerts": 24,
+        "unnecessary": 17,
+        "silent": 2,
+        "outside": 6,
+        "priority": 7,
+        "within20": false,
+        "exact": 10
+      },
+      "locked": 13,
+      "fixed": 3,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 4,
+      "docs": 19
+    },
+    "low": {
+      "n": 49,
+      "starts": 12,
+      "proposal": {
+        "errors": 13,
+        "over": 9,
+        "miss": 4,
+        "alerts": 21,
+        "unnecessary": 12,
+        "silent": 4,
+        "outside": 10,
+        "priority": 7,
+        "within20": false,
+        "exact": 10
+      },
+      "decision121": {
+        "errors": 9,
+        "over": 5,
+        "miss": 4,
+        "alerts": 24,
+        "unnecessary": 16,
+        "silent": 1,
+        "outside": 8,
+        "priority": 7,
+        "within20": false,
+        "exact": 12
+      },
+      "locked": 13,
+      "fixed": 4,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 3,
+      "docs": 19
+    },
+    "original": {
+      "n": 49,
+      "starts": 12,
+      "proposal": {
+        "errors": 9,
+        "over": 6,
+        "miss": 3,
+        "alerts": 17,
+        "unnecessary": 11,
+        "silent": 3,
+        "outside": 7,
+        "priority": 6,
+        "within20": false,
+        "exact": 11
+      },
+      "decision121": {
+        "errors": 7,
+        "over": 4,
+        "miss": 3,
+        "alerts": 18,
+        "unnecessary": 13,
+        "silent": 2,
+        "outside": 6,
+        "priority": 6,
+        "within20": false,
+        "exact": 12
+      },
+      "locked": 11,
+      "fixed": 2,
+      "lost": 0,
+      "newly_silent": 1,
+      "marked": 2,
+      "docs": 19
+    },
+    "reordered": {
+      "n": 33,
+      "starts": 12,
+      "proposal": {
+        "errors": 8,
+        "over": 3,
+        "miss": 5,
+        "alerts": 13,
+        "unnecessary": 7,
+        "silent": 2,
+        "outside": 7,
+        "priority": 5,
+        "within20": false,
+        "exact": 5
+      },
+      "decision121": {
+        "errors": 7,
+        "over": 2,
+        "miss": 5,
+        "alerts": 10,
+        "unnecessary": 7,
+        "silent": 4,
+        "outside": 7,
+        "priority": 4,
+        "within20": false,
+        "exact": 7
+      },
+      "locked": 9,
+      "fixed": 2,
+      "lost": 1,
+      "newly_silent": 2,
+      "marked": 0,
+      "docs": 16
+    },
+    "skew": {
+      "n": 49,
+      "starts": 12,
+      "proposal": {
+        "errors": 11,
+        "over": 7,
+        "miss": 4,
+        "alerts": 20,
+        "unnecessary": 13,
+        "silent": 4,
+        "outside": 9,
+        "priority": 6,
+        "within20": false,
+        "exact": 10
+      },
+      "decision121": {
+        "errors": 9,
+        "over": 3,
+        "miss": 6,
+        "alerts": 23,
+        "unnecessary": 15,
+        "silent": 1,
+        "outside": 7,
+        "priority": 7,
+        "within20": false,
+        "exact": 9
+      },
+      "locked": 14,
+      "fixed": 5,
+      "lost": 3,
+      "newly_silent": 0,
+      "marked": 3,
+      "docs": 19
+    }
+  },
+  "issuer": {
+    "강원문화재단": {
+      "n": 28,
+      "starts": 0,
+      "proposal": {
+        "errors": 3,
+        "over": 3,
+        "miss": 0,
+        "alerts": 4,
+        "unnecessary": 1,
+        "silent": 0,
+        "outside": 0,
+        "priority": 4,
+        "within20": true,
+        "exact": 1
+      },
+      "decision121": {
+        "errors": 0,
+        "over": 0,
+        "miss": 0,
+        "alerts": 4,
+        "unnecessary": 4,
+        "silent": 0,
+        "outside": 0,
+        "priority": 4,
+        "within20": true,
+        "exact": 4
+      },
+      "locked": 4,
+      "fixed": 3,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 0,
+      "docs": 4
+    },
+    "녹색에너지연구원": {
+      "n": 16,
+      "starts": 0,
+      "proposal": {
+        "errors": 7,
+        "over": 7,
+        "miss": 0,
+        "alerts": 12,
+        "unnecessary": 9,
+        "silent": 4,
+        "outside": 7,
+        "priority": 0,
+        "within20": false,
+        "exact": 0
+      },
+      "decision121": {
+        "errors": 4,
+        "over": 4,
+        "miss": 0,
+        "alerts": 16,
+        "unnecessary": 12,
+        "silent": 0,
+        "outside": 4,
+        "priority": 0,
+        "within20": false,
+        "exact": 0
+      },
+      "locked": 6,
+      "fixed": 3,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 4,
+      "docs": 4
+    },
+    "대전디자인진흥원": {
+      "n": 20,
+      "starts": 0,
+      "proposal": {
+        "errors": 6,
+        "over": 6,
+        "miss": 0,
+        "alerts": 6,
+        "unnecessary": 4,
+        "silent": 4,
+        "outside": 5,
+        "priority": 4,
+        "within20": false,
+        "exact": 0
+      },
+      "decision121": {
+        "errors": 2,
+        "over": 2,
+        "miss": 0,
+        "alerts": 8,
+        "unnecessary": 6,
+        "silent": 0,
+        "outside": 1,
+        "priority": 4,
+        "within20": false,
+        "exact": 3
+      },
+      "locked": 7,
+      "fixed": 4,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 4,
+      "docs": 4
+    },
+    "서울장학재단": {
+      "n": 40,
+      "starts": 5,
+      "proposal": {
+        "errors": 11,
+        "over": 7,
+        "miss": 4,
+        "alerts": 18,
+        "unnecessary": 14,
+        "silent": 7,
+        "outside": 8,
+        "priority": 5,
+        "within20": false,
+        "exact": 0
+      },
+      "decision121": {
+        "errors": 7,
+        "over": 3,
+        "miss": 4,
+        "alerts": 19,
+        "unnecessary": 15,
+        "silent": 3,
+        "outside": 5,
+        "priority": 5,
+        "within20": false,
+        "exact": 0
+      },
+      "locked": 14,
+      "fixed": 4,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 4,
+      "docs": 10
+    },
+    "용인시": {
+      "n": 15,
+      "starts": 10,
+      "proposal": {
+        "errors": 1,
+        "over": 0,
+        "miss": 1,
+        "alerts": 3,
+        "unnecessary": 2,
+        "silent": 0,
+        "outside": 1,
+        "priority": 0,
+        "within20": true,
+        "exact": 13
+      },
+      "decision121": {
+        "errors": 3,
+        "over": 0,
+        "miss": 3,
+        "alerts": 7,
+        "unnecessary": 4,
+        "silent": 0,
+        "outside": 3,
+        "priority": 0,
+        "within20": false,
+        "exact": 10
+      },
+      "locked": 2,
+      "fixed": 0,
+      "lost": 2,
+      "newly_silent": 0,
+      "marked": 0,
+      "docs": 15
+    },
+    "울산광역시남구": {
+      "n": 60,
+      "starts": 25,
+      "proposal": {
+        "errors": 2,
+        "over": 0,
+        "miss": 2,
+        "alerts": 10,
+        "unnecessary": 8,
+        "silent": 0,
+        "outside": 0,
+        "priority": 8,
+        "within20": true,
+        "exact": 26
+      },
+      "decision121": {
+        "errors": 1,
+        "over": 0,
+        "miss": 1,
+        "alerts": 12,
+        "unnecessary": 11,
+        "silent": 0,
+        "outside": 0,
+        "priority": 8,
+        "within20": true,
+        "exact": 28
+      },
+      "locked": 5,
+      "fixed": 1,
+      "lost": 0,
+      "newly_silent": 0,
+      "marked": 0,
+      "docs": 30
+    },
+    "충청대학교": {
+      "n": 50,
+      "starts": 20,
+      "proposal": {
+        "errors": 23,
+        "over": 9,
+        "miss": 14,
+        "alerts": 37,
+        "unnecessary": 18,
+        "silent": 4,
+        "outside": 21,
+        "priority": 10,
+        "within20": false,
+        "exact": 5
+      },
+      "decision121": {
+        "errors": 24,
+        "over": 9,
+        "miss": 15,
+        "alerts": 33,
+        "unnecessary": 16,
+        "silent": 7,
+        "outside": 21,
+        "priority": 10,
+        "within20": false,
+        "exact": 5
+      },
+      "locked": 22,
+      "fixed": 1,
+      "lost": 2,
+      "newly_silent": 3,
+      "marked": 0,
+      "docs": 25
+    }
+  }
+}
