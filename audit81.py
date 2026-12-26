@@ -61,15 +61,15 @@ def stress(t,dev):
                  after=c['split'],review=int(c['review']),previous_rank=before.get(key,''),
                  unsafe_rank=failed.get(key,''),protected_rank=stable.get(key,''),flags='|'.join(c['flags'])))
 
-def audit(v,items,t):
+def audit(v,items,t,methods=None):
     batch=[r for r,docs in items]
     base=protected(batch,'prior81')
     cap=base['capacity']
     pinned=ranks(base['review_now'])
-    for key,name in [('prior81','80'),('bare','81_no_notice'),('new','81')]:
+    for key,name in methods or [('prior81','80'),('bare','81_no_notice'),('new','81')]:
         q=protected(batch,key)
         idx=ranks(q['review_now']+q['waiting'])
-        if cap!=9 or not all(idx.get(k)==p for k,p in pinned.items()):
+        if cap!=sum(len(r['z']) for r in batch)//5 or not all(idx.get(k)==p for k,p in pinned.items()):
             raise ValueError('protected review moved')
         if key=='new':
             t['queue'].extend(q['review_now']+q['waiting'])
@@ -97,8 +97,8 @@ def audit(v,items,t):
                 truth=int(j-1 in bounds)
                 err=int(e['split']!=truth)
                 p=idx.get((i,j),0)
-                title=(r['title81'] if key=='new' else r['first_title'])[j-1]
-                listing=[str(u['page']) for u in r['list81'] if u['title']==title] if key=='new' else []
+                title=(r['title81'] if key!='bare' else r['first_title'])[j-1]
+                listing=[str(u['page']) for u in r['list81'] if u['title']==title] if key!='bare' else []
                 x=dict(group=v,method=name,packet=i,issuer=issuer,right=j,y=truth,split=e['split'],
                        error=err,marked=int(e['review']),rank=p or '',inside=int(0<p<=cap),
                        outside=err*int(not 0<p<=cap),silent=err*int(not p),
