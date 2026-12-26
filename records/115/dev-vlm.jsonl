@@ -1,0 +1,6 @@
+{"packet": 1, "right": 2, "raw": "B", "answer": 0, "ms": 12607.0, "digest": "3e75d1d6ec1a00ce3b8041eff867f9933f886f1de83ca1210fe32b3f376e2f44"}
+{"packet": 1, "right": 8, "raw": "A", "answer": 1, "ms": 6583.34, "digest": "fcefdf732f2ff9bfd75d181706b017b9b81b5223fa85417b5b9d13ac1ec992a5"}
+{"packet": 2, "right": 2, "raw": "B", "answer": 0, "ms": 7068.22, "digest": "510329671690b7a150caf984a283d7520d33d210b9376991fdc5e31fbe088842"}
+{"packet": 2, "right": 6, "raw": "B", "answer": 0, "ms": 7299.86, "digest": "15757692d739ab9f1b29d3ff4be3787337bf5fb57e4ebcfbf0c505c441f24dd7"}
+{"packet": 3, "right": 2, "raw": "B", "answer": 0, "ms": 7693.73, "digest": "5b9d86466e9cea9cfdd7df8137d1293a3701f04f4344d110dddc8755d4c41b43"}
+{"packet": 3, "right": 9, "raw": "B", "answer": 0, "ms": 7287.32, "digest": "aa2720fa868cd71c7ecfff1016f0b4349c8581b47045af83cc82155b89ce4e49"}

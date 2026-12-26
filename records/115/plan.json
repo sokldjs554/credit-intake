@@ -1,0 +1,421 @@
+{
+  "docs": {
+    "x169_15": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "입찰참가신청서",
+      "kind": "application",
+      "pixels": [
+        "512a5a4329ce1f8110cc5552288eaf3d5979cbef72418f01b7347efc37eb1995"
+      ],
+      "max_prior": 0.42567
+    },
+    "x169_16": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "입찰보증",
+      "kind": "other",
+      "pixels": [
+        "19ddd430d8905767aadb9ad3b0345635beb74cf0790cba9f3c2d132c465db69d"
+      ],
+      "max_prior": 0.449748
+    },
+    "x169_17": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "사용인감",
+      "kind": "other",
+      "pixels": [
+        "b0f5477346965082a5cddc7be978cef65f6a908777bb6ebe77a6472470fb5dac"
+      ],
+      "max_prior": 0.452867
+    },
+    "x169_18": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "위임장",
+      "kind": "other",
+      "pixels": [
+        "90289cbfdd202a22f39b8fb15b5eed4f6d90ba536910d7cef220c4b945d0921a"
+      ],
+      "max_prior": 0.314137
+    },
+    "x169_29": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 29,
+      "last": 29,
+      "pages": 1,
+      "title": "자기평가서",
+      "kind": "other",
+      "pixels": [
+        "3177af060b03507baa53c24049ce727f0e1083e8e2be09c58e9ae4ba990c0c91"
+      ],
+      "max_prior": 0.473853
+    },
+    "x169_30": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 30,
+      "last": 30,
+      "pages": 1,
+      "title": "가격제안서",
+      "kind": "other",
+      "pixels": [
+        "86ceb9343071918c360244e99b5e631a148186dcb6a5e71d271f8d03b9dbb589"
+      ],
+      "max_prior": 0.439635
+    },
+    "x169_31": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 31,
+      "last": 31,
+      "pages": 1,
+      "title": "산출내역서",
+      "kind": "other",
+      "pixels": [
+        "1a00543c6c28e4eaa72677a294f9296a68da77c3f193305e408046f0f02128db"
+      ],
+      "max_prior": 0.649183
+    },
+    "x169_32": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 32,
+      "last": 32,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "ac3cc149da6430d242a59171c7ea902eba28aac40841e4bc831a621b70bd66ca"
+      ],
+      "max_prior": 0.378512
+    },
+    "x169_33": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 33,
+      "last": 34,
+      "pages": 2,
+      "title": "청렴계약이행서약서",
+      "kind": "other",
+      "pixels": [
+        "d74d296dea980310b50de32afbc0748be06db9e2f2a0ad9421efd1a8f2d8d01b",
+        "c47140f52e4925ccdf7212547e0ec6584d848a8b9cc3b3caf910224dc3875429"
+      ],
+      "max_prior": 0.410781
+    },
+    "x169_35": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 35,
+      "last": 35,
+      "pages": 1,
+      "title": "보안서약서",
+      "kind": "other",
+      "pixels": [
+        "8e7383c85eb31e747584c8daa8d2208b38e99a0f69c632de41807e4a59b103d8"
+      ],
+      "max_prior": 0.361859
+    },
+    "x169_36": {
+      "issuer": "수문통골목형상점가유망골목상권기획자",
+      "source": "x169",
+      "first": 36,
+      "last": 36,
+      "pages": 1,
+      "title": "신인도확인서",
+      "kind": "other",
+      "pixels": [
+        "9d50c21a5cbe567c59ae3aebaba1f98a3247fb1bda1095019c026932727d8de4"
+      ],
+      "max_prior": 0.374686
+    },
+    "x361_18": {
+      "issuer": "과학기술정보통신부",
+      "source": "x361",
+      "first": 18,
+      "last": 21,
+      "pages": 4,
+      "title": "아연전지제안요구서",
+      "kind": "other",
+      "pixels": [
+        "ce68bf9b7dc53212354fb9300abdfca50139f2e40fe07dd23f2780357a73e827",
+        "ca70d2f1983749e6394db3f4a1ff445511970203346b392233c3b042302a2708",
+        "e07a6e6374ca8deba2af4df2429d0ad32685a560848a6e5db9ad6bfd9b817e83",
+        "c8a029d2e0ea821777ee952800e5f6319eab73c15c4d3c2b1bf19db48c0f1cb5"
+      ],
+      "max_prior": 0.534575
+    },
+    "x361_22": {
+      "issuer": "과학기술정보통신부",
+      "source": "x361",
+      "first": 22,
+      "last": 25,
+      "pages": 4,
+      "title": "나트륨이온전지제안요구서",
+      "kind": "other",
+      "pixels": [
+        "e274d435beaffa49d171a3b31c78d79231485a47ddfe416294f3934fc77c4f5c",
+        "d16e40d58817d58a353cc74f2ff595c5e4d33f34bc4c8218fb5363ad9a4afa54",
+        "8ff6d3a134e1c26e2e6ae599053797e8872a1df90d4028bffe137eb91035ce0d",
+        "b202a0724bd2e622a48d8680372c1281b060a81387e82e7929440c67f6f71b1e"
+      ],
+      "max_prior": 0.525217
+    },
+    "x338_5": {
+      "issuer": "서강대학교판교캠퍼스사업단",
+      "source": "x338",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "03ed488c1aaf3d98046281f86eab446b854958854f6cd71dafbbf36f17d1f7d2"
+      ],
+      "max_prior": 0.5376
+    },
+    "x338_6": {
+      "issuer": "서강대학교판교캠퍼스사업단",
+      "source": "x338",
+      "first": 6,
+      "last": 9,
+      "pages": 4,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "12cdc59012ce3a765601a130a6c4a73f38142bc8ee1f45e925375a93eb3c67c9",
+        "6c98847e0d75f0bbbeab1b497932671aba560913e51a25a33a0882a81edfd9ce",
+        "523493eb06bd89cb2631b94980672bf47fad4f043b042cb647fd8ffe1bd94dfe",
+        "df71af08e0d712cec5c3698674f3049cdc498ecdd9e2f9cfab52db56d75c4ba1"
+      ],
+      "max_prior": 0.554042
+    },
+    "x338_10": {
+      "issuer": "서강대학교판교캠퍼스사업단",
+      "source": "x338",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "5c5c36cb7264d603a325942df9303447865a4fbf28fe01a85ab0c8143e09055f"
+      ],
+      "max_prior": 0.474819
+    },
+    "x334_4": {
+      "issuer": "수협중앙회",
+      "source": "x334",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "93e9a731685aa42327165d3dacba2fb8cd745aee8f49138fd5e2b09f9ae96b29"
+      ],
+      "max_prior": 0.412765
+    },
+    "x334_5": {
+      "issuer": "수협중앙회",
+      "source": "x334",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "883d2aed5cf3022ecf4bb3cf5f22683b409a8e4b38decab9cfc6ba17ef9c36e3"
+      ],
+      "max_prior": 0.466626
+    },
+    "x334_6": {
+      "issuer": "수협중앙회",
+      "source": "x334",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "참가서약서",
+      "kind": "other",
+      "pixels": [
+        "deb1757a492e72e259883d56e951c7241ed35f316d42819863bd7de25e09f961"
+      ],
+      "max_prior": 0.473195
+    },
+    "x334_7": {
+      "issuer": "수협중앙회",
+      "source": "x334",
+      "first": 7,
+      "last": 9,
+      "pages": 3,
+      "title": "참가결과보고서",
+      "kind": "other",
+      "pixels": [
+        "ee7936569cf07f1311828db8ce1e61a95a0e9f155d20a1ad94a7906a0267d040",
+        "5d0d29b5774cd420c2ad93f196959c0f91a24452c20e707b01feff1f26cbc9f1",
+        "25e6a5dd4fa747acb948e48b35824b2ee5fb3e5925187e11b011dfc827018fb0"
+      ],
+      "max_prior": 0.425761
+    },
+    "x334_10": {
+      "issuer": "수협중앙회",
+      "source": "x334",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "지원금신청서",
+      "kind": "application",
+      "pixels": [
+        "65c1277a538d6d76c0089fcc1d6232ca5651f679f89764937a64d6ad54a14073"
+      ],
+      "max_prior": 0.463969
+    },
+    "x196_14": {
+      "issuer": "서울대학교",
+      "source": "x196",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "수학및연구확인서",
+      "kind": "other",
+      "pixels": [
+        "f9a0d8a3b937f2c388d37bf89f4e7ec20b316563a53c90e34368db2cb325d075"
+      ],
+      "max_prior": 0.403116
+    },
+    "x196_15": {
+      "issuer": "서울대학교",
+      "source": "x196",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "참여연구원확인서",
+      "kind": "other",
+      "pixels": [
+        "7bed8cac395813fa1a7a6279490be47cc63266367c4fa1f411891bc5ad553a82"
+      ],
+      "max_prior": 0.417429
+    },
+    "x196_16": {
+      "issuer": "서울대학교",
+      "source": "x196",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "전일제연구생확인서",
+      "kind": "other",
+      "pixels": [
+        "89f63b3113806537b1ee99d20b10a811c02cf426700f7ac451cf92c0796dd8db"
+      ],
+      "max_prior": 0.393532
+    },
+    "x196_19": {
+      "issuer": "서울대학교",
+      "source": "x196",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "3af23201a5edc16ce5293c2fd74bc21fec8580367175e6f8306bacc621379b64"
+      ],
+      "max_prior": 0.446546
+    },
+    "x196_20": {
+      "issuer": "서울대학교",
+      "source": "x196",
+      "first": 20,
+      "last": 20,
+      "pages": 1,
+      "title": "입주신고서",
+      "kind": "other",
+      "pixels": [
+        "e8569b6b9b42dc027e4d02026490de14833673f610f6a8829e103ac8cdb15091"
+      ],
+      "max_prior": 0.316955
+    }
+  },
+  "sources": {
+    "x169": {
+      "url": "https://g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00279812&fileSeq=1&fileType=BFDTL",
+      "sha256": "df12a7ffdb409f54b5729f2ea762c9e7de0c325451fb7c9c39bd4cb032ed44cc"
+    },
+    "x361": {
+      "url": "https://grant-documents.thevc.kr/205888_2024%EB%85%84+%ED%95%9C%EA%B3%84%EB%8F%8C%ED%8C%8C%ED%98%95+4%EB%8C%80+%EC%B0%A8%EC%84%B8%EB%8C%80+%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80+%ED%95%B5%EC%8B%AC%EC%9B%90%EC%B2%9C%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85+%EC%8B%A0%EA%B7%9C%EA%B3%BC%EC%A0%9C+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "faae8388504c34f533a103de5ce99f69f37a5f1dae59a98b2f5348930c9013b7"
+    },
+    "x338": {
+      "url": "https://grant-documents.thevc.kr/287653_20260120_%ED%8C%90%EA%B5%90+%EC%A0%9C2TV+G1-1BL+%EC%8B%A0%EA%B7%9C+%EC%9E%85%EC%A3%BC%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0_%EB%B9%84%EC%95%84%EC%9D%B4%EB%84%B7.pdf",
+      "sha256": "9cb1b17cc3db9c46392ce997c8b867a0417c7d570bbd5016d1d606f9b39d25d3"
+    },
+    "x334": {
+      "url": "https://grant-documents.thevc.kr/243892_2025%EB%85%84+%EA%B5%AD%EC%A0%9C%EB%B0%95%EB%9E%8C%ED%9A%8C+%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4+%EB%AA%A8%EC%A7%91(1%EC%B0%A8)+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "58eaa1c25c609f69ee28a8c53c2e83404c1738fc6bf1179bdf292ea23b6170de"
+    },
+    "x196": {
+      "url": "https://eng.snu.ac.kr/communication/notice/notice?bbsidx=8202&fileidx=7217&md=preview",
+      "sha256": "3a2c4b8a320b4d7e27310b53d84e9dfc44184e6c944bfd0eab70a6c4b6454d65"
+    }
+  },
+  "packets": [
+    [
+      "x169_15",
+      "x169_16",
+      "x169_17",
+      "x169_18",
+      "x169_29",
+      "x169_30",
+      "x169_31",
+      "x169_32",
+      "x169_33",
+      "x169_35",
+      "x169_36"
+    ],
+    [
+      "x361_18",
+      "x361_22"
+    ],
+    [
+      "x338_5",
+      "x338_6",
+      "x338_10"
+    ],
+    [
+      "x334_4",
+      "x334_5",
+      "x334_6",
+      "x334_7",
+      "x334_10"
+    ],
+    [
+      "x196_14",
+      "x196_15",
+      "x196_16",
+      "x196_19",
+      "x196_20"
+    ]
+  ],
+  "issuers": [
+    "수문통골목형상점가유망골목상권기획자",
+    "과학기술정보통신부",
+    "서강대학교판교캠퍼스사업단",
+    "수협중앙회",
+    "서울대학교"
+  ]
+}
