@@ -29,14 +29,26 @@ def metrics(a,d):
       exact=sum(e['exact'] for e in d),docs=len(d),multi_exact=sum(e['exact']for e in d if e['pages']>1),
       multi=sum(e['pages']>1 for e in d))
 
-def audit(path):
+def audit(path,plan=jobs,supplement=None,extended=False):
+    from stage86b.policy import recover
+    names=['82b','85']+(['86b'] if extended else [])
+    sectors=['finance','municipal'] if plan==jobs else ['bank_and_support','startup']
+    def read(f):
+        if supplement is None:yield from map(json.loads,f)
+        else:
+            with supplement.open() as extra:
+                for a,b in zip(map(json.loads,f),map(json.loads,extra),strict=True):
+                    if {k:a[k] for k in ['packet','group']}!={k:b[k] for k in ['packet','group']}:raise ValueError('wrong replay')
+                    yield dict(a,**b)
     groups=defaultdict(list)
     original={}
     with path.open() as f:
-        for (v,i,s,g),r in zip(jobs(),map(json.loads,f),strict=True):
+        for (v,i,s,g),r in zip(plan(),read(f),strict=True):
             if (r['group'],r['packet'])!=(v,i):raise ValueError('out of order')
             if process(r,r['p84'],r['signs'])!=r['trial']:raise ValueError('policy mismatch')
+            if extended and r['final']!=recover(r,r['observations']):raise ValueError('crop mismatch')
             if v=='repeat':
+                if extended and r['final']!=original[i]['final']:raise ValueError('repeat mismatch')
                 if any(original[i][k]!=r[k] for k in ('p84','trial','new','signs')):raise ValueError('repeat mismatch')
                 continue
             if v=='original':original[i]=r
@@ -48,11 +60,15 @@ def audit(path):
         after=queues(inbox(batch))
         for r,g in items:
             i=r['packet']
-            meta=dict(group=v,packet=i,issuer=g[0]['issuer'],sector='finance' if i<=3 else 'municipal')
+            meta=dict(group=v,packet=i,issuer=g[0]['issuer'],sector=sectors[int(i>(3 if plan==jobs else 2))])
             gold=sum(([1]+[0]*(d['pages']-1) for d in g),[])[1:]
             b,t=r['total85_ms']
             timing.append(dict(**meta,baseline_ms=b,added_ms=t,total_ms=b+t))
-            for name,arr,q in [('82b',r['new'],prior),('85',r['trial'],after)]:
+            methods=[('82b',r['new'],prior),('85',r['trial'],after)]
+            if extended:
+                timing[-1].update(crops=len(r['observations']),extra_ms86=r['extra_ms86'])
+                methods.append(('86b',r['final'],after))
+            for name,arr,q in methods:
                 for j,(e,a,y,p) in enumerate(zip(arr,r['new'],gold,r['p84'],strict=True),2):
                     chosen=q.get((i,j),{})
                     now=chosen.get('status')=='review_now'
@@ -66,9 +82,9 @@ def audit(path):
                 pred=set(spans([e['split'] for e in arr]))
                 for d,z in zip(g,spans(gold),strict=True):
                     docs.append(dict(**meta,method=name,title=d['title'],first=z[0],pages=d['pages'],exact=int(z in pred)))
-    for key,values in [('all',['all']),('group',list(groups)),('sector',['finance','municipal']),('issuer',s['issuers'])]:
+    for key,values in [('all',['all']),('group',list(groups)),('sector',sectors),('issuer',s['issuers'])]:
         for val in values:
-            for m in ('82b','85'):
+            for m in names:
                 def filt(rows):return [a for a in rows if a['method']==m and a.get(key,'all')==val]
                 totals.append(dict(by=key,value=val,method=m,**metrics(filt(pairs),filt(docs))))
     return dict(total=totals,boundaries=pairs,documents=docs,timing=timing)
