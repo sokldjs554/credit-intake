@@ -1,0 +1,353 @@
+{
+  "docs": {
+    "W033_1": {
+      "issuer": "한국지방재정공제회",
+      "source": "W033",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "공제금청구서",
+      "kind": "other",
+      "pixels": [
+        "d35b1395b507a06944a3a9aba87231b9f665ae53ec513033a74cf7edcc0c3cca"
+      ],
+      "max_prior": 0.474242
+    },
+    "W033_2": {
+      "issuer": "한국지방재정공제회",
+      "source": "W033",
+      "first": 2,
+      "last": 4,
+      "pages": 3,
+      "title": "개인신용정보처리동의서",
+      "kind": "other",
+      "pixels": [
+        "1c2f0206d66376d4630ef8dd2baad5cac45a6f1c843921cfddfc70291b8be87d",
+        "c5d838fb64d680fe90c7915db770aa207718636b9a69e6912577abdf1cafb305",
+        "f536f9ae43e87c118d6e8f8061ececfe9c9edaaad36169e8b58baa51f98da068"
+      ],
+      "max_prior": 0.396587
+    },
+    "W033_5": {
+      "issuer": "한국지방재정공제회",
+      "source": "W033",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "위임장",
+      "kind": "other",
+      "pixels": [
+        "f3c47ba4ed1c2a0cb5642b296cfcd2324780ce66f9093e84cb432b4b5fd2488c"
+      ],
+      "max_prior": 0.401534
+    },
+    "E030_1": {
+      "issuer": "한국산업은행",
+      "source": "E030",
+      "first": 1,
+      "last": 14,
+      "pages": 14,
+      "title": "오픈뱅킹서비스이용약관",
+      "kind": "other",
+      "pixels": [
+        "cbb238f48dc9c8d2d50cc1f9f3ec1ec2b8b9891901b30b9c1b287bc9e1f5573f",
+        "50c97956988d5903ff74221740eac9469b000b010b76bbaa411edf4620279b57",
+        "1f26d097f007453b2d54d3e20c7726f46b8ab5f6545b842db1a23931a19914bf",
+        "3c4309e8bfe6570ca094fb7e817bfca4fd1799a37fc5a30b5f2979558ad59535",
+        "947ccc98b92cfa201336c3cd2c540533b4a0e1e5f2b0ef8e7c49db366f1a27c1",
+        "d3644739ac6424fc5ef804ff2b9f5913452c278ca6f8fdb231f3149b7a5be9f7",
+        "10fb964e2e31b4318da329af5173c5062ae8586419549519891b779af805fe19",
+        "296cf54366ef19d6b6dc37df849f24b5ffbf86db1088b24c7a7c238a9a8bdc5c",
+        "2ee3564a7f95a28ef35537d70134d2c121bda49637bc67d5b889486728020083",
+        "ca55563f5a2b28db8add786728080c6f99a8111bb54e09efd8d620a0f67c3fe4",
+        "3f63db56e50b650be66d869a1a1c2fc6783766ebb7d9881beff1da4d6ce08a11",
+        "d527835e59bcc89079df8571caaadfaeeccd84d2317dc88b55fdf96d791f60c3",
+        "d57d544fdd5dfc45cc484b61ab5afce839c315aecf881286b8f428dec91c58e2",
+        "2357ff87c354c8a95e233e86c54044065253adc6a8e22ffa8039136711a06214"
+      ],
+      "max_prior": 0.495861
+    },
+    "J016_1": {
+      "issuer": "한화손해보험",
+      "source": "J016",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "보험금청구서일체형",
+      "kind": "other",
+      "pixels": [
+        "70ebf51134451d2d18c4d18ccca488f5f8c77e2e985fb6d53c57462013ac33ab",
+        "9161091d2383e4b1d48d69d6046543500cef49007746997db37417c87869f086"
+      ],
+      "max_prior": 0.375252
+    },
+    "K006_4": {
+      "issuer": "남원시",
+      "source": "K006",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "이차보전금신청서",
+      "kind": "application",
+      "pixels": [
+        "78d764434501a6f1bcd0dc90f07b8503e5df4344088d26babf012e5e02a86c9f"
+      ],
+      "max_prior": 0.524688
+    },
+    "K006_5": {
+      "issuer": "남원시",
+      "source": "K006",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "7195084f4ecf0892b8ffdaa43265a1a5f14082872f82137d5fb4aadfbd045760"
+      ],
+      "max_prior": 0.559438
+    },
+    "K006_6": {
+      "issuer": "남원시",
+      "source": "K006",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "자금신청업체현황",
+      "kind": "other",
+      "pixels": [
+        "d692f82f9d011050ea5e4b21a95b92d2c2da1f7f20df4f51a9cbe0f17a9ab1e1"
+      ],
+      "max_prior": 0.382203
+    },
+    "K006_7": {
+      "issuer": "남원시",
+      "source": "K006",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "대출상담확인서",
+      "kind": "other",
+      "pixels": [
+        "ec5e785dc3a677978ff1193e70bcd4fbb279fdf0914a32c31756240fe12243a2"
+      ],
+      "max_prior": 0.382224
+    },
+    "K006_8": {
+      "issuer": "남원시",
+      "source": "K006",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "융자상환기간연장신청서",
+      "kind": "application",
+      "pixels": [
+        "ab1aebaf69f1fd6876d1cd8f630be172d0ef34bdd12a01104ccc762680554b13"
+      ],
+      "max_prior": 0.548751
+    },
+    "M042_12": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "중소기업운전자금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "4450e2d2d13078686a1b6bd8d8fa0b49286c257c2d6b62d641e9addcb5783df6",
+        "93c3a77e27529a13564d8407ecff927a3696323ce4aa26d032ffc41f45a28fdf"
+      ],
+      "max_prior": 0.899092
+    },
+    "M042_15": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "기업정보동의서",
+      "kind": "other",
+      "pixels": [
+        "9774179539add01c22cb79fe629da7117ade2984c0896835225238897fbf2c72"
+      ],
+      "max_prior": 0.603877
+    },
+    "M042_16": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 16,
+      "last": 17,
+      "pages": 2,
+      "title": "재해중소기업확인증",
+      "kind": "other",
+      "pixels": [
+        "6c72111f0ad2b51350999db9faf9bd685bf8588157fd47ac8a2f77d51d74cf06",
+        "0ee72e2fcdcd9d0247d17daed0e41d43fb7895cfa9b8db0a6cc2d03725fe9d63"
+      ],
+      "max_prior": 0.84751
+    },
+    "M042_18": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "기술인증획득기업",
+      "kind": "other",
+      "pixels": [
+        "188c86578ae5a1317ad0a6ebf66588ab38b1b6ac62662ee36b4674d0f6b07191"
+      ],
+      "max_prior": 0.412831
+    },
+    "M042_19": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 19,
+      "last": 20,
+      "pages": 2,
+      "title": "융자제외대상업종",
+      "kind": "other",
+      "pixels": [
+        "32ab346daf4fb96156a48f259fec410313d95c862b5f0d102ac24d36e0c963fb",
+        "1fc5dcf39eb6055621f23eace58b69c9b682ccd6eea2df01001d97c566217dd0"
+      ],
+      "max_prior": 0.780265
+    },
+    "M042_21": {
+      "issuer": "영덕군",
+      "source": "M042",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "대출상담확인서",
+      "kind": "other",
+      "pixels": [
+        "2829edfa255382e7137e81a808e18f282676ad2a01f453f06b7a39b914d5c11a"
+      ],
+      "max_prior": 0.466778
+    },
+    "M019_1": {
+      "issuer": "서울특별시중구",
+      "source": "M019",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "중소기업육성기금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "3eb4a245031011674e42ecf30375ac33b483d722907110a6455d8698109b13ac"
+      ],
+      "max_prior": 0.457777
+    },
+    "M019_2": {
+      "issuer": "서울특별시중구",
+      "source": "M019",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "87fcf6ccd06379da68f69bd20e14701f474346af971d54685de266135d91853b",
+        "ad00ce0cc0b5a3a9c89736e88b8d125776e06bc2bcea5c8b166dbf2c0aef61be"
+      ],
+      "max_prior": 0.465825
+    },
+    "M019_4": {
+      "issuer": "서울특별시중구",
+      "source": "M019",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인정보수집이용동의서",
+      "kind": "other",
+      "pixels": [
+        "4fb6cfde19ed63f53dca3c12072658614192177d1bec62d9559fe1fee74fe0d7"
+      ],
+      "max_prior": 0.396328
+    },
+    "M019_5": {
+      "issuer": "서울특별시중구",
+      "source": "M019",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "55a6b869d884b33e7ea954a5fa0158b514d59318a6306bdc0f01eb400c78ad48",
+        "bf0a67da8dc8e3ba75c44e5c577bf71721d6d19173e0040828562f99a4249b81"
+      ],
+      "max_prior": 0.420153
+    }
+  },
+  "sources": {
+    "W033": {
+      "url": "https://www.usc.go.kr/design/ko/file/process_down_3.pdf",
+      "sha256": "adbda07c1c21e299ca9ea493c0e9aae87095cacc2aac3c151b2775ff47c26af4"
+    },
+    "E030": {
+      "url": "https://kdb.co.kr/fileView?fileId=745263D8-2DAE-648B-E55E-940DC4BC50FD&groupId=841C001C-B237-C4B0-2224-D493FFFCBE7D",
+      "sha256": "87a0d5f9a28327d511ad84b39dbbeb7f4073f7aaa8a92f658409f009d98b4a25"
+    },
+    "J016": {
+      "url": "https://chia-mall.com/s_customer/images/indemnity/hanwha.pdf",
+      "sha256": "0e89625af56800244fa3ea9478d921a4cf526bd1ac733b17d8e7b10343cd96eb"
+    },
+    "K006": {
+      "url": "https://catchreal.ai/support-announcements/files/2026/06/9633ab8f-e174-4f98-ba13-114d032b0d13-2026.pdf",
+      "sha256": "686782b61bc424a14aab4b76c7f832ee4c691fc2747310d23ae8fe0561dac8f1"
+    },
+    "M042": {
+      "url": "https://grant-documents.thevc.kr/286790_2026%EB%85%84%EB%8F%84-%EC%98%81%EB%8D%95%EA%B5%B0-%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-%EC%9A%B4%EC%A0%84%EC%9E%90%EA%B8%88-%EC%A7%80%EC%9B%90-%EA%B3%84%ED%9A%8D-%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "f2694df3cbeee18d0d1efb656fce6503ef58a67d7048e3bb6d569544f140569d"
+    },
+    "M019": {
+      "url": "https://grant-documents.thevc.kr/228791_%EB%B6%99%EC%9E%84%2B2.%2B%EC%9C%B5%EC%9E%90%EC%8B%A0%EC%B2%AD%EC%84%9C%2C%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C%2C%2B%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%88%98%EC%A7%91%EB%8F%99%EC%9D%98%EC%84%9C%2C%2B%EC%84%9C%EC%95%BD%EC%84%9C%2B%EB%93%B1.pdf",
+      "sha256": "9dfa0e04f7c23a2c3b653e1950a1980209bbc60cb61d6f63a4afd8484121fc48"
+    }
+  },
+  "packets": [
+    [
+      "W033_1",
+      "W033_2",
+      "W033_5"
+    ],
+    [
+      "E030_1"
+    ],
+    [
+      "J016_1"
+    ],
+    [
+      "K006_4",
+      "K006_5",
+      "K006_6",
+      "K006_7",
+      "K006_8"
+    ],
+    [
+      "M042_12",
+      "M042_15",
+      "M042_16",
+      "M042_18",
+      "M042_19",
+      "M042_21"
+    ],
+    [
+      "M019_1",
+      "M019_2",
+      "M019_4",
+      "M019_5"
+    ]
+  ],
+  "issuers": [
+    "한국지방재정공제회",
+    "한국산업은행",
+    "한화손해보험",
+    "남원시",
+    "영덕군",
+    "서울특별시중구"
+  ]
+}
