@@ -5,7 +5,7 @@ from stage81.queue import protected
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('stage',choices=['81','81b'])
+    p.add_argument('stage',choices=['81','81b','81c'])
     p.add_argument('condition',choices=['original','reordered','jpeg','low','skew'])
     p.add_argument('--input',type=Path)
     a=p.parse_args()

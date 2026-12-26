@@ -1,0 +1,6 @@
+group,right,y,split,marked_before,marked_after,flags
+original,4,1,0,0,1,after_summary
+reordered,3,1,0,0,1,after_summary
+jpeg,4,1,0,1,1,small_margin|prior_warning|scan_heading|weak_anchor|after_summary
+low,4,1,0,1,1,prior_warning|scan_heading|after_summary
+skew,4,1,0,1,1,prior_warning|scan_heading

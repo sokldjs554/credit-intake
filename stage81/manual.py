@@ -17,7 +17,8 @@ def prepare(root,stage,packet,condition):
     from stage81.plan import spec as main
     from stage80b.plan import spec as dev
     from stage81b.plan import spec as extra
-    s={'80b':dev,'81':main,'81b':extra}[stage]()
+    from stage81c.plan import spec as final
+    s={'80b':dev,'81':main,'81b':extra,'81c':final}[stage]()
     if not 1<=packet<=len(s['packets']):
         raise ValueError('invalid packet number')
     data,notice=inputs(s,s['packets'][packet-1],root/stage,condition)
@@ -28,7 +29,7 @@ def prepare(root,stage,packet,condition):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('stage',choices=['80b','81','81b'])
+    p.add_argument('stage',choices=['80b','81','81b','81c'])
     p.add_argument('packet',type=int)
     p.add_argument('condition',choices=['original','jpeg','low','skew'])
     p.add_argument('--root',type=Path,default=Path('local'))

@@ -105,3 +105,25 @@ def test_tamper():
     r['new'][0]['split']^=1
     with pytest.raises(ValueError):
         validate(r)
+
+def test_body_warning_only():
+    from stage81c.policy import observe,warn
+    r=example()
+    x=warn(dict(r,body=observe(['사업계획 요약서','1. 운영 여건']),stage81b=r['prior81']))[0]
+    assert not x['split'] and x['review'] and x['decision'] is None
+    assert x['flags']==['after_summary']
+    y=warn(dict(r,body=observe(['사업계획서','2. 운영 여건']),stage81b=r['prior81']))[0]
+    assert not y['review']
+
+def test_dev_silent_cases():
+    from audit81c import check,R as last
+    for r in rows(last/'dev.jsonl'):
+        check(r)
+        j=1 if r['group']=='reordered' else 2
+        if r['group'] in ('original','reordered'):
+            assert not r['stage81b'][j]['review']
+            assert r['new'][j]['review'] and not r['new'][j]['split']
+
+def test_history_disjoint():
+    from stage81c.plan import spec as last
+    assert set(last()['issuers']).isdisjoint(set(spec()['issuers'])|set(extra()['issuers']))
