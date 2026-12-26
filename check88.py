@@ -47,6 +47,10 @@ def main():
     flow=json.loads((R/'88/flow.json').read_bytes())
     expect(not flow['external_registration'] and len(flow['faults'])==11,'flow')
     expect(flow['faults']['concurrent']['rows']==1,'duplicates')
+    from stage87.audit import summarize
+    gpu=json.loads((R/'87/gpu87-result.json').read_bytes())
+    expect(summarize(gpu)==(R/'87/gpu87.csv').read_text(),'T4 measurements')
+    print('T4 records checked against frozen CPU logits and 2000 latency samples.')
     print('Saved decisions verified. No new inference or registration performed.')
     if len(sys.argv)>1:print(validate_gpu(json.loads(Path(sys.argv[1]).read_bytes())))
 

@@ -109,3 +109,19 @@ def test_title_must_have_fields():
     pages=read(sample())
     pages[2]=pages[2][:1]
     assert not schema_review(pages,[0]*5)[0][1]
+
+
+def test_t4_evidence():
+    from stage87.audit import summarize
+    d=json.loads((R/'87/gpu87-result.json').read_bytes())
+    assert summarize(d)==(R/'87/gpu87.csv').read_text()
+
+
+@pytest.mark.parametrize('key,value',[('correct',425),('flips',1),('max_diff',.01),
+                                      ('p50_us',0),('p95_us',0),('ns',[1]*499)])
+def test_t4_corrupt_record(key,value):
+    from stage87.audit import summarize
+    d=json.loads((R/'87/gpu87-result.json').read_bytes())
+    d['trt_fp16_allowed']['32'][key]=value
+    with pytest.raises(ValueError):
+        summarize(d)

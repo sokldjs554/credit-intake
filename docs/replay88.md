@@ -64,8 +64,9 @@ python -BS -m stage88.replay local/reruns local/regression88
 
 ## Kaggle T4
 
-records/87/gpu87.ipynb를 Import Notebook으로 가져와 GPU T4, Internet On, Run All을 선택한다. 별도 데이터셋은 필요하지 않다. 개발용 특징 485개와 ONNX FP32가 들어 있다. 모델 단독 PyTorch CUDA와 TensorRT FP16 허용 엔진을 측정한다. 모든 평가 경계에 대한 예측과 속도 측정용 배치 반복을 구분한다. TensorRT 설치나 빌드가 실패하면 trt_error를 확인한다. GPU 결과는 사용자가 실행한 뒤 다음 명령으로 통계와 지문을 대조한다.
+records/87/gpu87.ipynb를 Import Notebook으로 가져와 GPU T4, Internet On, Run All을 선택한다. 별도 데이터셋은 필요하지 않다. 개발용 특징 485개와 ONNX FP32가 들어 있다. 모델 단독 PyTorch CUDA와 TensorRT FP16 허용 엔진을 측정한다. 모든 평가 경계에 대한 예측과 속도 측정용 배치 반복을 구분한다. TensorRT 설치나 빌드가 실패하면 trt_error를 확인한다. 지원자가 실행한 결과가 records/87/gpu87-result.json에 있다. 첫 명령으로 기록을 검산하고 두 번째 명령으로 지연시간 표를 다시 만든다. 새로 실행한 결과를 비교할 때는 첫 명령의 파일 경로를 교체한다.
 
 ```bash
-python3 -BS check88.py gpu87-result.json
+python3 -BS check88.py records/87/gpu87-result.json
+python3 -BS -m stage87.audit
 ```
