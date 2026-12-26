@@ -1,6 +1,8 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
-[최신 · 111~118단계 분할 학습과 검수 해제 검증](docs/review118.md) · [재현](docs/replay118.md) · [채택 판정](records/118/decision.json)
+[최신 · 119단계 사전학습 영상 모델과 VLM 선택지 편향 검증](docs/review119.md) · [재현](docs/replay119.md) · [기관별 비교](records/119/final/result.json)
+
+[이전 · 111~118단계 분할 학습과 검수 해제 검증](docs/review118.md) · [재현](docs/replay118.md) · [채택 판정](records/118/decision.json)
 
 [이전 · 106~110단계 과분할 복원과 검수 한도 검증](docs/review110.md) · [신규 3기관 평가](records/110/external/result.json) · [단건 보호 검산](records/110/stress.json)
 
