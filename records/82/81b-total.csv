@@ -1,0 +1,5 @@
+method,edges,budget,error,outside,silent,marked,inside,fixed,lost,exact,docs,multi,multi_n,over,missed,pushed,caught
+81b,275,55,17,8,2,134,55,0,0,152,180,29,40,3,14,0,0
+81c,275,55,17,8,0,136,55,0,0,152,180,29,40,3,14,0,0
+82,275,55,10,3,0,136,55,7,0,164,180,36,40,1,9,0,0
+82_trial,275,55,10,3,0,136,55,7,0,164,180,36,40,1,9,0,0

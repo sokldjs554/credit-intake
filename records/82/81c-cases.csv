@@ -1,0 +1,9 @@
+group,method,packet,issuer,right,y,split,error,marked,rank,inside,outside,silent,fixed,lost,heading,notice_pages,flags,trial_rank
+original,82,2,한국직업능력연구원,3,0,0,0,1,2,1,0,0,1,0,,,contradictory_markers|head_conflict|primary_conflict|proposal_changed|auxiliary_conflict|heading_conflict|same_form_instructions,2
+repeat,82,2,한국직업능력연구원,3,0,0,0,1,2,1,0,0,1,0,,,contradictory_markers|head_conflict|primary_conflict|proposal_changed|auxiliary_conflict|heading_conflict|same_form_instructions,2
+reordered,82,2,한국직업능력연구원,2,0,0,0,1,2,1,0,0,1,0,,,contradictory_markers|head_conflict|primary_conflict|proposal_changed|auxiliary_conflict|heading_conflict|same_form_instructions,2
+jpeg,82,1,인도네시아한국교육원,5,1,0,1,1,1,1,0,0,0,0,,,weak_text|prior_warning|gap|context_start|two_heads_disagree,1
+jpeg,82,2,한국직업능력연구원,3,0,0,0,1,8,0,0,0,1,0,,,contradictory_markers|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict|same_form_instructions,8
+low,82,1,인도네시아한국교육원,4,1,0,1,1,2,1,0,0,0,0,,,prior_warning|scan_heading|independent_title|context_start|two_heads_disagree,2
+low,82,2,한국직업능력연구원,3,0,0,0,1,8,0,0,0,1,0,,,contradictory_markers|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict|same_form_instructions,8
+skew,82,2,한국직업능력연구원,3,0,0,0,1,9,0,0,0,1,0,,,contradictory_markers|head_conflict|sequence_conflict|primary_conflict|proposal_changed|auxiliary_conflict|same_form_instructions,9

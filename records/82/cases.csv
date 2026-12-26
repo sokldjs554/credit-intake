@@ -1,0 +1,11 @@
+group,method,packet,issuer,right,y,split,error,marked,rank,inside,outside,silent,fixed,lost,heading,notice_pages,flags,trial_rank
+original,82,1,인천광역시연수구의회,4,0,0,0,1,2,1,0,0,1,0,,,unresolved_title|after_signature|head_conflict|primary_disagreement|changed|primary_conflict|heading_conflict|possible_continuation|named_instructions,2
+repeat,82,1,인천광역시연수구의회,4,0,0,0,1,2,1,0,0,1,0,,,unresolved_title|after_signature|head_conflict|primary_disagreement|changed|primary_conflict|heading_conflict|possible_continuation|named_instructions,2
+reordered,82,1,인천광역시연수구의회,2,0,0,0,1,1,1,0,0,1,0,,,unresolved_title|after_signature|head_conflict|primary_disagreement|changed|primary_conflict|heading_conflict|possible_continuation|named_instructions,1
+jpeg,82,1,인천광역시연수구의회,4,0,0,0,1,7,1,0,0,1,0,,,model_disagreement|unresolved_title|scan_heading|head_conflict|primary_disagreement|changed|primary_conflict|possible_continuation|named_instructions,7
+low,82,1,인천광역시연수구의회,4,0,0,0,1,5,1,0,0,1,0,,,unresolved_title|scan_heading|head_conflict|primary_disagreement|changed|primary_conflict|possible_continuation|named_instructions,5
+low,82,4,정부서울청사관리소,2,1,0,1,1,4,1,0,0,0,0,,,unresolved_title|after_signature|scan_heading|head_conflict|sequence_conflict|auxiliary_conflict|heading_conflict|independent_title,4
+low,82,6,서울특별시동부교육지원청,9,1,0,1,1,11,1,0,0,0,0,,,head_conflict,11
+skew,82,1,인천광역시연수구의회,4,0,0,0,1,1,1,0,0,1,0,,,unresolved_title|scan_heading|head_conflict|primary_disagreement|changed|sequence_conflict|primary_conflict|heading_conflict|possible_continuation|named_instructions,1
+skew,82,2,국립수산과학원,13,0,1,1,1,5,1,0,0,0,0,,,model_disagreement|unresolved_title|small_margin|override|prior_warning|scan_heading|head_conflict|primary_disagreement|primary_conflict|heading_conflict|weak_anchor|consent_scope,5
+skew,82,4,정부서울청사관리소,2,1,0,1,1,9,1,0,0,0,0,,,after_signature|head_conflict|sequence_conflict|scan_gap|heading_conflict,9
