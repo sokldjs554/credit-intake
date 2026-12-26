@@ -1,0 +1,38 @@
+{
+  "source_sha256": "09c8871e3f6522d0f05cfed252002fd87939f7ef21771d17d7abc19eecf9e743",
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "matched": 8,
+  "peak_allocated_gib": 7.2057,
+  "gpu_median_ms": 478.7725,
+  "gpu_sum_ms": 3819.894,
+  "cpu_median_ms": 16536.803,
+  "median_ratio": 34.54,
+  "correct": 0,
+  "wrong": 0,
+  "unknown": 8,
+  "normalized_matches": 8,
+  "original_edges": 62,
+  "review_cap": 12,
+  "before": {
+    "inside": 3,
+    "outside": 1
+  },
+  "after": {
+    "inside": 3,
+    "outside": 1
+  },
+  "ranking_matches_cpu": true,
+  "selected_errors": 3,
+  "counterfactual_outside_histogram": {
+    "1": 6561
+  },
+  "remaining": [
+    [
+      "공공상생연대기금",
+      9,
+      50,
+      50
+    ]
+  ]
+}
