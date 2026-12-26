@@ -1,0 +1,375 @@
+{
+  "docs": {
+    "x530_1": {
+      "issuer": "평택산업진흥원",
+      "source": "x530",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "지원공고본문",
+      "kind": "other",
+      "pixels": [
+        "f35daa13cdd5fca950642469797c6d92b79a9f9dc899ad30b36c56163106dfae",
+        "edacdcd23ff18296544cf9892e4681bb00d0f0b70b440f2207626535973b4cfa",
+        "7376b21bded7d58d736409c5cee832758c416f8655edd5f0ba09131052868bb8",
+        "16e556fe2ed338fdebe636b9f0624bdea97e9ba712fc89edb0dc9554a5c459c1",
+        "14d1159ec0062449ac057b2d2e5cb4cee06da3dfc60ca0c6e0d13f7f869d98a3",
+        "199730714cf239280371dee8df762ff4b647c81423540f2488ca673ac86b513a"
+      ],
+      "max_prior": 0.459402
+    },
+    "x530_7": {
+      "issuer": "평택산업진흥원",
+      "source": "x530",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "지원제외업종",
+      "kind": "other",
+      "pixels": [
+        "e5679138078dfeeae93d898c1f321ce16c71758dfc4bd0cd4ab9b472ec59001b"
+      ],
+      "max_prior": 0.442931
+    },
+    "x530_8": {
+      "issuer": "평택산업진흥원",
+      "source": "x530",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "참여제한",
+      "kind": "other",
+      "pixels": [
+        "e1f3109a3a0c6743cd9ccb85401ac1d92d270705603ec9fd942d8d106090db7a"
+      ],
+      "max_prior": 0.49215
+    },
+    "x495_1": {
+      "issuer": "한국장학재단",
+      "source": "x495",
+      "first": 1,
+      "last": 10,
+      "pages": 10,
+      "title": "창업기숙사입주신청매뉴얼",
+      "kind": "other",
+      "pixels": [
+        "68a2954f7c5c343cadf9af9af49cd5abeceab761445b69b78acca8b67689b23e",
+        "148d673cbf4d6145eb901cebeeec664517b373a77612ad1157a4f395757fa249",
+        "c968998c5baf68657bb9c9c6ee5168814f07a96c3f497b84de005091ffeadfef",
+        "a057ab2b4a6dd736c4acd067756d61c1634c648818832d209b910eafa93d319c",
+        "13c8d809a20e74af506c2af94acd2edb2395c9919fc9814a1462f11b48a4b302",
+        "370ee9727fcecb7ddc718737a5cb7c44510d2eab2ae995ee79cb116d70515048",
+        "ef4dbc4cfed2d19127648a579cd2b44f4a396c74bd57921f7f7098f8aa763fe6",
+        "16163f966156ab247d2c982db01dde5558f19f90335687a06d9325f0822a79de",
+        "db42f5ef4590e28dab78d45bfa3c11a9fc80df00c9c9e1dce0c657e9dd1fe5ce",
+        "efd79977eae910fc5991a9cce6fb0769c9e6a0cee789fc9a8d0c9bf05f322c46"
+      ],
+      "max_prior": 0.539701
+    },
+    "x046_6": {
+      "issuer": "강원대학교춘천교학처",
+      "source": "x046",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "여성장학금신청서",
+      "kind": "application",
+      "pixels": [
+        "9a77324a0644d1afbb2d7357730d6bc1b0968699229347caf8d78c0d431611dc"
+      ],
+      "max_prior": 0.396849
+    },
+    "x046_7": {
+      "issuer": "강원대학교춘천교학처",
+      "source": "x046",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "학습소수자장학금신청서",
+      "kind": "application",
+      "pixels": [
+        "f5b9bed944303fdb5f98139fb570e4238568b3feaa196d3419f24170d9d4b13a"
+      ],
+      "max_prior": 0.407482
+    },
+    "x046_8": {
+      "issuer": "강원대학교춘천교학처",
+      "source": "x046",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "추천서",
+      "kind": "other",
+      "pixels": [
+        "467759e804e5c0280a9f4b053aa29a84e2b225319e33cfb3623f7cf0650912a3"
+      ],
+      "max_prior": 0.497485
+    },
+    "x022_12": {
+      "issuer": "과천시",
+      "source": "x022",
+      "first": 12,
+      "last": 20,
+      "pages": 9,
+      "title": "영농계획서",
+      "kind": "other",
+      "pixels": [
+        "b7985094bd8befe19ee8b5a32ceb093a7afdceb097d46500a7eee10811525da1",
+        "6e5260cc90910410b9159952c32d20ab3f6c88209f1b75a546bcb186a0c73320",
+        "4a2c11a2d9758aaf5e12c113182aa1d618b95266ae2bb07b380221c520c392f9",
+        "677897e6110c78e6e681eef2819e80375a62ea511826b1bc5717d1ab37d61c2f",
+        "778bce3c73b97800d46af1dce51d95b0f9f352f6c700e76c688fcd1e37927d85",
+        "1cf66b761f30bebc374cf969fce7c1553cbca001217b144119655428aaaa5606",
+        "f9eb2eb387dc973eeaf3f0a2d41624c9eaf2976c1d97087d429c03db7c5be66c",
+        "0b712108b81d850ca085351d6d65183fa8809edac2fc07d4ad511840d79cbeae",
+        "fabc9ea7ddde82484eeffb94bb1ec2db23a184b5b227e113aac9763ba60a733d"
+      ],
+      "max_prior": 0.460057
+    },
+    "x022_21": {
+      "issuer": "과천시",
+      "source": "x022",
+      "first": 21,
+      "last": 22,
+      "pages": 2,
+      "title": "영농정착지원금사용기준",
+      "kind": "other",
+      "pixels": [
+        "75b69d7ee87c6d2afb654ad63a1871550a9ff5824e237ffc407569b900478500",
+        "1810378681bee0ed5c834608b0c94aed5be97b6e7e6af523f84e9e6f79acf120"
+      ],
+      "max_prior": 0.479259
+    },
+    "x022_23": {
+      "issuer": "과천시",
+      "source": "x022",
+      "first": 23,
+      "last": 25,
+      "pages": 3,
+      "title": "후계농업경영인육성자금기준",
+      "kind": "other",
+      "pixels": [
+        "1f5863d1250dc2c1483f39c08d1bdb0baf0a720852795d8cfda83e6f58427c26",
+        "133693f246fbbc82dd03c089d6d4e5462a8f4520adc21067351aaa4350e93409",
+        "688a46c9a709295857464744cc6caeab0330978a3fdceef748d9656e18362e47"
+      ],
+      "max_prior": 0.389002
+    },
+    "x272_1": {
+      "issuer": "부산테크노파크",
+      "source": "x272",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "기업지원신청서",
+      "kind": "application",
+      "pixels": [
+        "525296fa4c54d231c48515c545f253ac3e21c5226f60161a7b341ac2234ad87b"
+      ],
+      "max_prior": 0.550318
+    },
+    "x272_2": {
+      "issuer": "부산테크노파크",
+      "source": "x272",
+      "first": 2,
+      "last": 5,
+      "pages": 4,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "8c218e430c127737d8448bc30f3a723074f151f296eb4157fd33f4654b62d57d",
+        "0035d6343bd199fe7bdaa5d7957dad2443cd4c5232a761b28d4675a8a22e50da",
+        "75ee9f3ba41e0af41d1356d0f9b68c812ccf8a30a69c7a707a96380233deaf4d",
+        "f323e41861631ceec0bf96888c05075d3f21dc744db46992db7d8a63259ec222"
+      ],
+      "max_prior": 0.654627
+    },
+    "x272_6": {
+      "issuer": "부산테크노파크",
+      "source": "x272",
+      "first": 6,
+      "last": 7,
+      "pages": 2,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "3577ea4b701dc903c17e5be75182347d22043a088cc1eb571e03b7c458a256d2",
+        "0f14c7d880d4cc278dff806024297c98d5c9bcf5eea857525a565f43f25a026a"
+      ],
+      "max_prior": 0.451369
+    },
+    "x272_8": {
+      "issuer": "부산테크노파크",
+      "source": "x272",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "참여확약서",
+      "kind": "other",
+      "pixels": [
+        "f14a095c6ac2b119ee5d24b9d8179a4d3ae1bdf174190d20ed53ac3118457d1b"
+      ],
+      "max_prior": 0.633948
+    },
+    "x272_9": {
+      "issuer": "부산테크노파크",
+      "source": "x272",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "신청자격적정성확인서",
+      "kind": "other",
+      "pixels": [
+        "e084062a4ddf8b4cdbe3e6a8f495c88ac8fbc28d7e8aca84dd456d6df1ace6ea"
+      ],
+      "max_prior": 0.584431
+    },
+    "x034_1": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "지원자금융자신청서",
+      "kind": "application",
+      "pixels": [
+        "eded8e29be6bb300f6c848f5b384703c61beae353ab0af737c405df074d8493a"
+      ],
+      "max_prior": 0.540095
+    },
+    "x034_2": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "개인신용정보동의서",
+      "kind": "other",
+      "pixels": [
+        "94cd0a95d1bd74a1a483fbbc8a2ed191e2a74f185b4340140e988cf4002c6174"
+      ],
+      "max_prior": 0.621241
+    },
+    "x034_3": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "국산식재료구매실적",
+      "kind": "other",
+      "pixels": [
+        "4418bcfe1c8ac9b722d8bc0f866165d02b2f8741e290f4189f8afc1fd0fbd5eb"
+      ],
+      "max_prior": 0.455608
+    },
+    "x034_4": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "출하확인서",
+      "kind": "other",
+      "pixels": [
+        "aa0f05dbaecdd26dbe0bcd97552767199b9f451f684c4741a1af50d80253dcd5"
+      ],
+      "max_prior": 0.411175
+    },
+    "x034_5": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "현지대표농가확인서",
+      "kind": "other",
+      "pixels": [
+        "d198fcb0f5ba581ca073620232766d596cb7254c252ac2c4396f491549948173"
+      ],
+      "max_prior": 0.477457
+    },
+    "x034_6": {
+      "issuer": "한국농수산식품유통공사",
+      "source": "x034",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "출하농가연명부",
+      "kind": "other",
+      "pixels": [
+        "d0663b486fc5ff72ac14f085ac721086b8e0454505fb62975c622af6d5a4eefe"
+      ],
+      "max_prior": 0.544354
+    }
+  },
+  "sources": {
+    "x530": {
+      "url": "https://grant-documents.thevc.kr/293652_%5B%EA%B3%B5%EA%B3%A0%5D+2026%EB%85%84+%EF%BD%A2%EA%B8%B0%EC%97%85+%EC%A0%84%EC%8B%9C%ED%9A%8C+%EC%B0%B8%EA%B0%80+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85%EF%BD%A3+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "2bb15d1ae9b108ebf39af60a2a14337d8fde75e7026a8f28925c8aa0f9a5a646"
+    },
+    "x495": {
+      "url": "https://grant-documents.thevc.kr/285098_2026%EB%85%84+%EC%B0%BD%EC%97%85%EA%B8%B0%EC%88%99%EC%82%AC+%EC%9E%85%EC%A3%BC+%EC%8B%A0%EC%B2%AD+%EB%A7%A4%EB%89%B4%EC%96%BC+(%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80).pdf",
+      "sha256": "f3be0eea81b5297c4715fc9e6222a85b61a62ce113c2957512115c4a29e3f344"
+    },
+    "x046": {
+      "url": "https://ee.kangwon.ac.kr/ee/community/notice02.do?mode=download&articleNo=575700&attachNo=628266",
+      "sha256": "7afe7d7fab69e8c8df79d2d1751786a01d08d68f12301f81a43c0194af6547e5"
+    },
+    "x022": {
+      "url": "https://grant-documents.thevc.kr/283294_2026%EB%85%84%EB%8F%84+%EC%B2%AD%EB%85%84%EB%86%8D%EC%97%85%EC%9D%B8+%EC%98%81%EB%86%8D%EC%A0%95%EC%B0%A9%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EB%8C%80%EC%83%81%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "57db96e883fcec44dc9d9891307ef465fe5143f9318c22fa50d6ecaaae9ca7f2"
+    },
+    "x272": {
+      "url": "https://grant-documents.thevc.kr/226050_(%EB%A7%88%EC%BC%80%ED%8C%85+%EC%8B%A0%EC%B2%AD%EC%84%9C)+2024%EB%85%84+%ED%95%AD%EA%B3%B5%EB%B6%80%ED%92%88%EC%82%B0%EC%97%85+%EA%B8%B0%EC%88%A0%EA%B3%A0%EB%8F%84%ED%99%94%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+1%EC%B0%A8+%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "ca25fbacb01fde8cf49fb73dfaa5b3eb9a1f33207243d299536117f624d1f415"
+    },
+    "x034": {
+      "url": "https://grant-documents.thevc.kr/228335_2024%EB%85%84+%EC%99%B8%EC%8B%9D%EC%97%85%EC%B2%B4%EC%A7%80%EC%9B%90%EC%9E%90%EA%B8%88+%EC%9C%B5%EC%9E%90%EC%8B%A0%EC%B2%AD%EC%84%9C(%EC%96%91%EC%8B%9D).pdf",
+      "sha256": "78601957e8e83481d56468943431fbec9b3e0134af5960079922700972af2d89"
+    }
+  },
+  "packets": [
+    [
+      "x530_1",
+      "x530_7",
+      "x530_8"
+    ],
+    [
+      "x495_1"
+    ],
+    [
+      "x046_6",
+      "x046_7",
+      "x046_8"
+    ],
+    [
+      "x022_12",
+      "x022_21",
+      "x022_23"
+    ],
+    [
+      "x272_1",
+      "x272_2",
+      "x272_6",
+      "x272_8",
+      "x272_9"
+    ],
+    [
+      "x034_1",
+      "x034_2",
+      "x034_3",
+      "x034_4",
+      "x034_5",
+      "x034_6"
+    ]
+  ],
+  "issuers": [
+    "평택산업진흥원",
+    "한국장학재단",
+    "강원대학교춘천교학처",
+    "과천시",
+    "부산테크노파크",
+    "한국농수산식품유통공사"
+  ]
+}

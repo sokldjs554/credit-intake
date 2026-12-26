@@ -93,3 +93,44 @@ def test_unseen():
     assert not set(a['issuers']).intersection(b['issuers'])
     assert not ({p for d in a['docs'].values() for p in d['pixels']} &
                 {p for d in b['docs'].values() for p in d['pixels']})
+
+
+def proposal():
+    return dict(packet=1,right=2,old=0,split=0,before_flag=False,protected=False,flag=False,
+                release=False,risk=.19,low=.05,high=.08,automatic_registration=False)
+
+
+def test_visual_recovers_outside_prior_queue():
+    from stage116.policy import combine
+    x=proposal()
+    scores={(1,2):dict(vmin=.93,v=.96,vmax=.99,cover=.8,end=.9)}
+    y=combine([x],scores)[1,2]
+    assert y['split']==1 and y['flag'] and y['overflow'] and not y['automatic_registration']
+    scores[1,2]['end']=.4
+    y=combine([x],scores)[1,2]
+    assert y['flag'] and y['split']==0
+
+
+def test_visual_preserves_review_on_join():
+    from stage116.policy import combine
+    x=dict(proposal(),old=1,split=1,before_flag=True,flag=True)
+    z={(1,2):dict(vmin=0,v=.05,vmax=.08,cover=.11,end=.23)}
+    y=combine([x],z)[1,2]
+    assert y['split']==0 and y['flag'] and y['reason']=='visual_link'
+
+
+def test_visual_veto_release():
+    from stage116.policy import combine
+    x=dict(proposal(),before_flag=True,release=True)
+    z={(1,2):dict(vmin=.78,v=.8,vmax=.9,cover=.5,end=.4)}
+    y=combine([x],z)[1,2]
+    assert not y['release'] and y['flag']
+    with pytest.raises(ValueError):
+        combine([x,x],z)
+    with pytest.raises(ValueError):
+        combine([x],{(1,2):dict(z[1,2],cover=float('nan'))})
+
+
+def test_trained_weights():
+    assert len(visual.load())==3
+    assert len(model.load())==5
