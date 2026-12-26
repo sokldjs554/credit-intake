@@ -20,7 +20,7 @@ def prepare(root,stage,i,condition):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('stage',choices=['81b','81c','82'])
+    p.add_argument('stage',choices=['81b','81c','82','82b'])
     p.add_argument('packet',type=int)
     p.add_argument('condition',choices=['original','jpeg','low','skew'])
     p.add_argument('--root',type=Path,default=Path('local'))
