@@ -1,0 +1,11 @@
+group,method,packet,issuer,right,y,split,error,marked,rank,inside,outside,silent,fixed,lost,heading,notice_pages,flags,route,cue
+jpeg,82b,2,국립수산과학원,5,0,0,0,1,11,1,0,0,0,0,,,scan_gap|two_heads_disagree,list,
+jpeg,82b,3,국립한국해양대학교,9,0,0,0,1,3,1,0,0,0,0,,,possible_start|scan_heading|sequence_conflict|consent_scope|possible_start|independent_title|context_start|two_heads_disagree,short,
+low,82b,2,국립수산과학원,5,0,0,0,1,8,1,0,0,0,0,,,scan_gap|two_heads_disagree,list,
+low,82b,3,국립한국해양대학교,9,0,0,0,1,7,1,0,0,0,0,,,possible_start|scan_heading|consent_scope|possible_start|independent_title|two_heads_disagree,short,
+low,82b,4,정부서울청사관리소,2,1,1,0,1,4,1,0,0,1,0,,,unresolved_title|after_signature|scan_heading|head_conflict|sequence_conflict|auxiliary_conflict|heading_conflict|independent_title|crop_list,list,이력서
+low,82b,6,서울특별시동부교육지원청,9,1,1,0,1,11,1,0,0,1,0,,,head_conflict|crop_short,short,위임장
+skew,82b,2,국립수산과학원,5,0,0,0,1,17,0,0,0,0,0,,,prior_warning|head_conflict|scan_gap,list,
+skew,82b,2,국립수산과학원,13,0,0,0,1,5,1,0,0,1,0,,,model_disagreement|unresolved_title|small_margin|override|prior_warning|scan_heading|head_conflict|primary_disagreement|primary_conflict|heading_conflict|weak_anchor|consent_scope|crop_continuation,continuation,consent_subsection
+skew,82b,3,국립한국해양대학교,9,0,0,0,1,11,1,0,0,0,0,,,possible_start|scan_heading|consent_scope|possible_start|two_heads_disagree,short,
+skew,82b,4,정부서울청사관리소,2,1,1,0,1,9,1,0,0,1,0,,,after_signature|head_conflict|sequence_conflict|scan_gap|heading_conflict|crop_list,list,이력서

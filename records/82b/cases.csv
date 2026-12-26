@@ -1,0 +1,13 @@
+group,method,packet,issuer,right,y,split,error,marked,rank,inside,outside,silent,fixed,lost,heading,notice_pages,flags,route,cue
+reordered,82b,3,국립정신건강센터,12,1,0,1,1,1,1,0,0,0,0,,,model_disagreement|possible_start|after_signature|small_margin|policy_disagreement|prior_warning|annex_check|head_conflict|sequence_conflict|heading_conflict|weak_anchor|context_start|two_heads_disagree|number_transition|number_reset,,
+jpeg,82b,1,부산고등검찰청,8,0,0,0,1,3,1,0,0,0,0,,,possible_start|scan_heading|head_conflict|sequence_conflict|consent_scope|possible_start,short,
+jpeg,82b,2,국립과학수사연구원,12,0,0,0,1,8,0,0,0,0,0,,,two_heads_disagree,short,
+jpeg,82b,2,국립과학수사연구원,17,0,0,0,1,1,1,0,0,0,0,,,possible_start|small_margin|scan_heading|sequence_conflict|consent_scope|possible_start,short,
+low,82b,1,부산고등검찰청,8,0,0,0,1,4,1,0,0,0,0,,,possible_start|scan_heading|head_conflict|sequence_conflict|consent_scope|possible_start,short,
+low,82b,2,국립과학수사연구원,12,0,0,0,1,8,0,0,0,0,0,,,two_heads_disagree,short,
+low,82b,2,국립과학수사연구원,17,0,0,0,1,2,1,0,0,0,0,,,possible_start|small_margin|scan_heading|sequence_conflict|consent_scope|possible_start,short,
+low,82b,3,국립정신건강센터,10,0,0,0,1,3,1,0,0,0,0,,,possible_start|scan_heading|sequence_conflict|consent_scope|possible_start|two_heads_disagree,short,
+skew,82b,1,부산고등검찰청,8,0,0,0,1,1,1,0,0,0,0,,,possible_continuation|small_margin|override|prior_warning|scan_heading|head_conflict|primary_disagreement|sequence_conflict|primary_conflict|consent_scope|possible_start,short,
+skew,82b,2,국립과학수사연구원,12,0,0,0,1,8,0,0,0,0,0,,,two_heads_disagree,short,
+skew,82b,2,국립과학수사연구원,17,0,0,0,1,9,0,0,0,1,0,,,prior_warning|scan_heading|consent_scope|crop_continuation,continuation,consent_subsection
+skew,82b,3,국립정신건강센터,10,0,0,0,1,3,1,0,0,0,0,,,possible_start|scan_heading|sequence_conflict|consent_scope|possible_start|two_heads_disagree,short,

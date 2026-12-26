@@ -10,6 +10,8 @@ def prepare(root,stage,i,condition):
     if not 1<=i<=len(plan['packets']):
         raise ValueError('packet out of range')
     g=plan['packets'][i-1]
+    if condition=='reordered':
+        g=g[1:]+g[:1]
     k=plan['docs'][g[0]]['source']
     ensure(root/stage,k,plan['sources'][k])
     pdf,notice=inputs(plan,g,root/stage,condition)
@@ -22,7 +24,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('stage',choices=['81b','81c','82','82b'])
     p.add_argument('packet',type=int)
-    p.add_argument('condition',choices=['original','jpeg','low','skew'])
+    p.add_argument('condition',choices=['original','reordered','jpeg','low','skew'])
     p.add_argument('--root',type=Path,default=Path('local'))
     a=p.parse_args()
     prepare(a.root,a.stage,a.packet,a.condition)
