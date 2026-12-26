@@ -1,0 +1,6 @@
+﻿condition,issuer,truth,before,error,fixed,lost,prior78,start,trigger,sparse,packet,right,old,split,rollback,old_flag,old_priority,risk,old_rank,reason,mandatory,automatic_registration,rank,priority,flag,overflow,removed
+original,한국은행대구경북본부,1,0,0,0,0,1,0.9982999,keep,False,4,2,1,1,False,False,False,0.02774549089372158,,unchanged,False,False,,False,False,False,False
+reordered,한국은행대구경북본부,1,0,0,0,0,1,0.9987799,keep,False,4,2,1,1,False,False,False,0.026727065443992615,,unchanged,False,False,,False,False,False,False
+jpeg,한국은행대구경북본부,1,0,0,0,0,1,0.9994343,keep,False,4,2,1,1,False,False,False,0.022313855588436127,,unchanged,False,False,,False,False,False,False
+low,한국은행대구경북본부,1,0,0,0,0,1,0.9994235,keep,False,4,2,1,1,False,False,False,0.021823175251483917,,unchanged,False,False,,False,False,False,False
+skew,한국은행대구경북본부,1,0,0,0,0,1,0.9927608,keep,False,4,2,1,1,False,False,False,0.10307224094867706,,unchanged,False,False,,False,False,False,False

@@ -1,0 +1,57 @@
+{
+  "dev94": {
+    "protected_alerts": 87,
+    "protected_silent": 0,
+    "edges": 299,
+    "alerts": 43,
+    "alerts_before": 87,
+    "errors": 7,
+    "overflow": 11,
+    "silent_before": 0,
+    "silent": 2
+  },
+  "dev100": {
+    "protected_alerts": 38,
+    "protected_silent": 0,
+    "edges": 185,
+    "alerts": 30,
+    "alerts_before": 38,
+    "errors": 0,
+    "overflow": 12,
+    "silent_before": 0,
+    "silent": 0
+  },
+  "dev105": {
+    "protected_alerts": 41,
+    "protected_silent": 0,
+    "edges": 142,
+    "alerts": 23,
+    "alerts_before": 41,
+    "errors": 0,
+    "overflow": 0,
+    "silent_before": 0,
+    "silent": 0
+  },
+  "external": {
+    "protected_alerts": 28,
+    "protected_silent": 0,
+    "edges": 92,
+    "alerts": 14,
+    "alerts_before": 28,
+    "errors": 1,
+    "overflow": 1,
+    "silent_before": 0,
+    "silent": 0
+  },
+  "branch": {
+    "protected_alerts": 0,
+    "protected_silent": 0,
+    "edges": 5,
+    "alerts": 0,
+    "alerts_before": 0,
+    "errors": 0,
+    "overflow": 0,
+    "silent_before": 0,
+    "silent": 0
+  }
+}

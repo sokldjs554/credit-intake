@@ -1,0 +1,132 @@
+{
+  "methods": {
+    "raw": {
+      "correct": 4,
+      "wrong": 2,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 6
+      }
+    },
+    "prior": {
+      "correct": 3,
+      "wrong": 3,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 5,
+        "START": 1
+      }
+    },
+    "paired": {
+      "correct": 3,
+      "wrong": 2,
+      "hold": 1,
+      "answers": {
+        "CONTINUE": 5,
+        "UNKNOWN": 1
+      }
+    },
+    "all_start": {
+      "correct": 2,
+      "wrong": 4,
+      "hold": 0,
+      "answers": {
+        "START": 6
+      }
+    },
+    "all_continue": {
+      "correct": 4,
+      "wrong": 2,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 6
+      }
+    }
+  },
+  "pairs": [
+    {
+      "packet": 1,
+      "right": 2,
+      "truth": 0,
+      "scores": [
+        -1.3750000282313277,
+        -0.37499997654253175
+      ],
+      "raw": "CONTINUE",
+      "prior": "CONTINUE",
+      "paired": "CONTINUE",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    },
+    {
+      "packet": 1,
+      "right": 8,
+      "truth": 1,
+      "scores": [
+        -1.249999983722382,
+        -0.37500000850141024
+      ],
+      "raw": "CONTINUE",
+      "prior": "CONTINUE",
+      "paired": "CONTINUE",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    },
+    {
+      "packet": 2,
+      "right": 2,
+      "truth": 1,
+      "scores": [
+        -1.1250000333258263,
+        -0.37499994309088547
+      ],
+      "raw": "CONTINUE",
+      "prior": "CONTINUE",
+      "paired": "CONTINUE",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    },
+    {
+      "packet": 2,
+      "right": 6,
+      "truth": 0,
+      "scores": [
+        -0.9999999950195052,
+        0.0
+      ],
+      "raw": "CONTINUE",
+      "prior": "START",
+      "paired": "UNKNOWN",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    },
+    {
+      "packet": 3,
+      "right": 2,
+      "truth": 0,
+      "scores": [
+        -1.499999981993993,
+        -0.3749999965372455
+      ],
+      "raw": "CONTINUE",
+      "prior": "CONTINUE",
+      "paired": "CONTINUE",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    },
+    {
+      "packet": 3,
+      "right": 9,
+      "truth": 0,
+      "scores": [
+        -1.2499999850859742,
+        -0.24999998802564535
+      ],
+      "raw": "CONTINUE",
+      "prior": "CONTINUE",
+      "paired": "CONTINUE",
+      "all_start": "START",
+      "all_continue": "CONTINUE"
+    }
+  ]
+}

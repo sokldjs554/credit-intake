@@ -73,40 +73,45 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(413)
         if not server.capacity.acquire(blocking=False):
             return self.reply(503)
-        claimed=False
         try:
-            pdf=self.rfile.read(int(size))
-            if len(pdf)!=int(size):
-                return self.reply(400)
-            source=digest(pdf)
-            old=server.ledger.claim(key,source)
-            if old:
-                return self.reply(old[0],**old[1])
-            claimed=True
+            status,payload=self.process_review(key,int(size))
+        finally:
+            server.capacity.release()
+        # The client can retry as soon as the first response byte is visible.
+        if status==201 and key in server.disconnect_once:
+            server.disconnect_once.remove(key)
+            self.connection.shutdown(socket.SHUT_RDWR)
+            return
+        self.reply(status,**payload)
+
+    def process_review(self,key,size):
+        server=self.server
+        pdf=self.rfile.read(size)
+        if len(pdf)!=size:
+            return 400,{}
+        source=digest(pdf)
+        old=server.ledger.claim(key,source)
+        if old:
+            return old
+        try:
             future=server.pool.submit(analyze,pdf)
             try:
                 analysis=future.result(timeout=server.deadline)
             except TimeoutError:
                 future.cancel()
-                return self.reply(504)
+                return 504,{}
             except Exception:
-                return self.reply(500)
+                return 500,{}
             if analysis is None:
-                return self.reply(422)
+                return 422,{}
             receipt=digest(json.dumps(analysis,sort_keys=True).encode())
             try:
                 server.ledger.commit(key,source,receipt)
             except sqlite3.Error:
-                return self.reply(503)
-            if key in server.disconnect_once:
-                server.disconnect_once.remove(key)
-                self.connection.shutdown(socket.SHUT_RDWR)
-                return
-            self.reply(201,receipt=receipt,review=analysis,replay=False)
+                return 503,{}
+            return 201,dict(receipt=receipt,review=analysis,replay=False)
         finally:
-            if claimed:
-                server.ledger.release(key)
-            server.capacity.release()
+            server.ledger.release(key)
 
 @contextmanager
 def local(path):
