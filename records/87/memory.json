@@ -1,0 +1,46 @@
+{
+  "boundary.onnx": [
+    {
+      "before_kib": 39744,
+      "peak_kib": 46816
+    },
+    {
+      "before_kib": 39848,
+      "peak_kib": 46988
+    },
+    {
+      "before_kib": 39828,
+      "peak_kib": 46896
+    },
+    {
+      "before_kib": 39516,
+      "peak_kib": 46584
+    },
+    {
+      "before_kib": 39800,
+      "peak_kib": 46940
+    }
+  ],
+  "boundary-int8.onnx": [
+    {
+      "before_kib": 39776,
+      "peak_kib": 47344
+    },
+    {
+      "before_kib": 39532,
+      "peak_kib": 46972
+    },
+    {
+      "before_kib": 39752,
+      "peak_kib": 47376
+    },
+    {
+      "before_kib": 39696,
+      "peak_kib": 47320
+    },
+    {
+      "before_kib": 39628,
+      "peak_kib": 47196
+    }
+  ]
+}

@@ -29,10 +29,15 @@ def metrics(a,d):
       exact=sum(e['exact'] for e in d),docs=len(d),multi_exact=sum(e['exact']for e in d if e['pages']>1),
       multi=sum(e['pages']>1 for e in d))
 
-def audit(path,plan=jobs,supplement=None,extended=False):
+def audit(path,plan=jobs,supplement=None,extended=False,safe=False):
     from stage86b.policy import recover
     names=['82b','85']+(['86b'] if extended else [])
     sectors=['finance','municipal'] if plan==jobs else ['bank_and_support','startup']
+    if safe:
+        from stage86c.policy import decide,queue
+        from stage86c.plan import jobs as newest
+        names.append('86c')
+        if plan==newest:sectors=['guarantee']
     def read(f):
         if supplement is None:yield from map(json.loads,f)
         else:
@@ -47,7 +52,9 @@ def audit(path,plan=jobs,supplement=None,extended=False):
             if (r['group'],r['packet'])!=(v,i):raise ValueError('out of order')
             if process(r,r['p84'],r['signs'])!=r['trial']:raise ValueError('policy mismatch')
             if extended and r['final']!=recover(r,r['observations']):raise ValueError('crop mismatch')
+            if safe and r['safe']!=decide(r,r['checks']):raise ValueError('protected policy mismatch')
             if v=='repeat':
+                if safe and r['safe']!=original[i]['safe']:raise ValueError('safe repeat mismatch')
                 if extended and r['final']!=original[i]['final']:raise ValueError('repeat mismatch')
                 if any(original[i][k]!=r[k] for k in ('p84','trial','new','signs')):raise ValueError('repeat mismatch')
                 continue
@@ -58,6 +65,7 @@ def audit(path,plan=jobs,supplement=None,extended=False):
         batch=[r for r,_ in items]
         prior=queues(protected(batch))
         after=queues(inbox(batch))
+        if safe:kept=queues(queue(batch))
         for r,g in items:
             i=r['packet']
             meta=dict(group=v,packet=i,issuer=g[0]['issuer'],sector=sectors[int(i>(3 if plan==jobs else 2))])
@@ -68,6 +76,10 @@ def audit(path,plan=jobs,supplement=None,extended=False):
             if extended:
                 timing[-1].update(crops=len(r['observations']),extra_ms86=r['extra_ms86'])
                 methods.append(('86b',r['final'],after))
+            if safe:
+                timing[-1].update(second=len(r['checks']),extra_ms86c=r['extra_ms86c'],
+                    full_ms=b+t+r['extra_ms86']+r['extra_ms86c'])
+                methods.append(('86c',r['safe'],kept))
             for name,arr,q in methods:
                 for j,(e,a,y,p) in enumerate(zip(arr,r['new'],gold,r['p84'],strict=True),2):
                     chosen=q.get((i,j),{})

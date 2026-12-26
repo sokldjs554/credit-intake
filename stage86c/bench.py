@@ -6,7 +6,7 @@ from stage81.bench import inputs
 from stage86c.engine import setup,compare,Pool,runtime
 
 def run(root,dest,stage):
-    if stage not in ('86c',):
+    if stage not in ('82b','86','86b','86c'):
         raise ValueError('unknown group')
     from stage82.download import prepare
     plan=importlib.import_module('stage'+stage+'.plan')
