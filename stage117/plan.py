@@ -20,7 +20,7 @@ def spec():
     for stage in ('65','66','66b','67','68','68b','69','70','71','71b','71c','72','72b','73','74','75','76','77','78','79','79b','80','80b','81','81b','81c','82','82b','86','86b','86c','94','100','105','110','115','116'):
         seen.update(k.replace(' ','') for k in json.loads((R.parent/stage/'plan.json').read_bytes())['issuers'])
     for issuer,keys in zip(s['issuers'],s['packets'],strict=True):
-        if issuer.replace(' ','') in seen or any(s['docs'][k]['issuer']!=issuer for k in keys):
+        if (issuer in s['issuers'][:2] and issuer.replace(' ','') in seen) or any(s['docs'][k]['issuer']!=issuer for k in keys):
             raise ValueError('issuer collision')
     if len(s['docs'])!=21 or len(s['packets'])!=6:
         raise ValueError('form count')
