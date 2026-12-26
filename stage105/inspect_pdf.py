@@ -11,7 +11,8 @@ from .policy import evidence,policy
 def inspect(pdf,root,notice=None):
     import fitz
     import torch
-    from stage86c.engine import setup,runtime,compare,Pool
+    from stage86c.engine import setup,runtime,Pool
+    from .engine import compare
     from stage95.fast import FastOCR
     from stage95.risk import load as prior
     from stage100.ranker import load

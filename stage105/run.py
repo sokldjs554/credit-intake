@@ -33,7 +33,8 @@ def predict(trace, out):
 def collect(spec,root,folder,out):
     import fitz,torch
     from stage81.bench import inputs
-    from stage86c.engine import setup,runtime,compare,Pool
+    from stage86c.engine import setup,runtime,Pool
+    from .engine import compare
     from stage95.fast import FastOCR
     from stage82.download import prepare
     torch.set_num_threads(1)

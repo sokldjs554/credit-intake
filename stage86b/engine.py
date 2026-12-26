@@ -20,5 +20,5 @@ def refine(pdf,r,pool):
                 obs[index]=cue(mode,title(pool.readers[0],crop,11)) if crop.size else ''
     return dict(r,observations=obs,final=recover(r,obs),extra_ms86=(tick()-t)/1e6)
 
-def compare(pdf,models,pool,head,notice=None,*,observe=None):
-    return refine(pdf,first(pdf,models,pool,head,notice,observe=observe),pool)
+def compare(pdf,models,pool,head,notice=None):
+    return refine(pdf,first(pdf,models,pool,head,notice),pool)
