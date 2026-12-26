@@ -1,0 +1,506 @@
+{
+  "docs": {
+    "x771_5": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "참가비지원신청서",
+      "kind": "application",
+      "pixels": [
+        "8f93a9be3c860557908b5b4d02a23f0b2c2f96417b7205d227ffe72a0e45f64c"
+      ],
+      "max_prior": 0.539396
+    },
+    "x771_6": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "추진계획서",
+      "kind": "other",
+      "pixels": [
+        "43398c060c8fc3f9a84c8a1aaa6267af674bd6018ae78aac52dc33a632f39d9d"
+      ],
+      "max_prior": 0.455148
+    },
+    "x771_7": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "청렴이행서약",
+      "kind": "other",
+      "pixels": [
+        "f9682cc1cd67163bcd8757af9761cde0597f086eb84bf108ccfdad0841c90cb2",
+        "bfd4d2ef7ca44c66a17524383450add049e9b3e205f2218fe058a9cc5646e751"
+      ],
+      "max_prior": 0.483174
+    },
+    "x771_9": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "4f50097407be22b003b6d08bb7aa997fcd23153f0d4bc852eb8ca34a1a8cfb3a"
+      ],
+      "max_prior": 0.477324
+    },
+    "x771_10": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "보조금지급신청서",
+      "kind": "application",
+      "pixels": [
+        "ab57e796d2943e8ffc0ea6371899349cf9e91401b2fe8ae7057ae43d5530a280"
+      ],
+      "max_prior": 0.495986
+    },
+    "x771_11": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "청구서",
+      "kind": "other",
+      "pixels": [
+        "b7381796ff169f7dc4b4630ba2705a7473873617dceec293efc697be6e9ac56a"
+      ],
+      "max_prior": 0.337389
+    },
+    "x771_12": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 12,
+      "last": 13,
+      "pages": 2,
+      "title": "결과보고서",
+      "kind": "other",
+      "pixels": [
+        "6391301fd3e2562230e85283fc9a5299c4bc1b618a41c6a40519b06492954ec3",
+        "c4418a6d0b702d41c4aac8f150605de9c24f763530bb909c1470bfad8a00fada"
+      ],
+      "max_prior": 0.470309
+    },
+    "x771_14": {
+      "issuer": "대구광역시달성군",
+      "source": "x771",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "지방보조사업관리카드",
+      "kind": "other",
+      "pixels": [
+        "1a005a0d1d1adfcd15af25c0581d96998bdc15dc957c748935c5157ddaa1befa"
+      ],
+      "max_prior": 0.459084
+    },
+    "x782_4": {
+      "issuer": "강원특별자치도경제진흥원",
+      "source": "x782",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "13a41db51801e94447067d3364626eb88f7c9483179fcd89cefacdfacab00854"
+      ],
+      "max_prior": 0.486804
+    },
+    "x782_5": {
+      "issuer": "강원특별자치도경제진흥원",
+      "source": "x782",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "추진계획서",
+      "kind": "other",
+      "pixels": [
+        "c205bd4d72ba669dff206d282a2d5d7a1ac7e401bc0ccf4ab64160c4fe02ca0c"
+      ],
+      "max_prior": 0.571458
+    },
+    "x782_6": {
+      "issuer": "강원특별자치도경제진흥원",
+      "source": "x782",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "제품설명서",
+      "kind": "other",
+      "pixels": [
+        "48b485a6f022f5b7b1d9f4e30e4c18320ffda233117d9cf87a8e4f66fee0cba1"
+      ],
+      "max_prior": 0.45724
+    },
+    "x782_7": {
+      "issuer": "강원특별자치도경제진흥원",
+      "source": "x782",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "정보제공동의서",
+      "kind": "other",
+      "pixels": [
+        "fa9ca6ab25c9d01ba924aed5fa3cfdcd2c7d746f8d89ed9846d0e7053ea2a73b"
+      ],
+      "max_prior": 0.500449
+    },
+    "x176_10": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "참여신청서",
+      "kind": "application",
+      "pixels": [
+        "05ebbfcc29cfbd3c942b365db32f5e75a29bd15a5941c6461a6238d420ec79cb"
+      ],
+      "max_prior": 0.4694
+    },
+    "x176_11": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "사업장동의서",
+      "kind": "other",
+      "pixels": [
+        "c25afb36e65a019fec4fc06f4fa5a550fc3eeb5c35ed3c668e3234f34e919dd3"
+      ],
+      "max_prior": 0.550934
+    },
+    "x176_12": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "청렴이행서약서",
+      "kind": "other",
+      "pixels": [
+        "0acb8a2c64f53bd6964d0c6c3b28edb9b77ebcaec6681edff49c5de7680e0134"
+      ],
+      "max_prior": 0.507652
+    },
+    "x176_13": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "노동자동의서",
+      "kind": "other",
+      "pixels": [
+        "aedc6207173dc192d619e4a6ceb42e5783a0b7d048c88802036fd726c321136f"
+      ],
+      "max_prior": 0.471791
+    },
+    "x176_14": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "지원금신청서",
+      "kind": "application",
+      "pixels": [
+        "74542dd29dd2ab9eddd9841e92e582411ef069ff38ab7b26ae39b74f89dd7d76"
+      ],
+      "max_prior": 0.478087
+    },
+    "x176_15": {
+      "issuer": "제주특별자치도경제통상진흥원",
+      "source": "x176",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "출근부",
+      "kind": "other",
+      "pixels": [
+        "407fe6b5c63de765b8fa91be0877c17ff2a625dfca0c1fbc10a5128e383b25a1"
+      ],
+      "max_prior": 0.364274
+    },
+    "x306_1": {
+      "issuer": "중소기업기술정보진흥원",
+      "source": "x306",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "통합관리동의서",
+      "kind": "other",
+      "pixels": [
+        "591aa17a76b283066adb7c23159ac85b14ff7b22cc6b01fe59b635751b97cfd4"
+      ],
+      "max_prior": 0.550335
+    },
+    "x306_2": {
+      "issuer": "중소기업기술정보진흥원",
+      "source": "x306",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "기업정보제공동의서",
+      "kind": "other",
+      "pixels": [
+        "206f34f7d124583d54b464891d99387b769e153c159cf45f3ae77b7177f0d17a"
+      ],
+      "max_prior": 0.506858
+    },
+    "x306_3": {
+      "issuer": "중소기업기술정보진흥원",
+      "source": "x306",
+      "first": 3,
+      "last": 6,
+      "pages": 4,
+      "title": "스마트공장개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "de0779077515d3b95f9959552b58db144a67df222245db93f9043551dcc37d96",
+        "4bc2f4df25be3d05a000e7895f3ef667ef2fa79158672338f723cb3453812291",
+        "9708c5f407586f1d980f779abbbafb453590acc59a96c14fa5aabd618d12f05b",
+        "c9dbe3dc30baf4a965d356c193de492c15f97efcd20632fad951513e9b1e0b3a"
+      ],
+      "max_prior": 0.61129
+    },
+    "x141_1": {
+      "issuer": "양주시",
+      "source": "x141",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "참가신청서",
+      "kind": "application",
+      "pixels": [
+        "ff5fe74661b4d3299e0b03de91f4f256a7ee69e70bcad70d14f2ccc6c97e6bf8"
+      ],
+      "max_prior": 0.434309
+    },
+    "x141_2": {
+      "issuer": "양주시",
+      "source": "x141",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "아이디어공유동의서",
+      "kind": "other",
+      "pixels": [
+        "6523bed8a57befddb0f8007f2b561bb586e3b790d2554e8d686d39539692ad6a"
+      ],
+      "max_prior": 0.475959
+    },
+    "x141_4": {
+      "issuer": "양주시",
+      "source": "x141",
+      "first": 4,
+      "last": 12,
+      "pages": 9,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "ee615ed8f03052461664e012041f4f92e36c6871b7bafac117e76d214fae9d6f",
+        "cce2dbff0391d53d2979c6e6ac1378bb5dceb45774b72d6e6bc8188a9c1b20cc",
+        "63aa1fd288f95ccd60322dbcb1b95d983b9813ceae33020baa09fe904fa18f97",
+        "eada685116e4d749e1cb17ad8a510d6ccce96353da59e6ffb67ff0cea64da153",
+        "6a8ab754436427cdd00f14797f233ae3f42e08b09829fdb2ad39b9b955b7350c",
+        "bc9ae7c795a49adabdfa93392251ce04c9032a763f048dd9dccf37397e2c0a5f",
+        "ddd6e2d07bc49fb41f0813e99f29ec21c295fceffe47e4cf971b247f8ec057ee",
+        "45ca6b638475183634e4255622e53687bd97c7d692747664600c67a408e68a6d",
+        "b2c38df121f4106ffefad82fb13f7de47abdfed76de6519b84a948f133617289"
+      ],
+      "max_prior": 0.793829
+    },
+    "x450_17": {
+      "issuer": "인천대학교",
+      "source": "x450",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "입학원서",
+      "kind": "application",
+      "pixels": [
+        "a0bfa8b7039c8c18eee28c5b14fb840b2ccb99a66f3f5a5e04dbfc87dccfb2f8"
+      ],
+      "max_prior": 0.440858
+    },
+    "x450_18": {
+      "issuer": "인천대학교",
+      "source": "x450",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "입학심사신청서",
+      "kind": "application",
+      "pixels": [
+        "a74a0ea142841e24b5a15c8a6a4068ccf7ee078db8aa78d2652fd4d05e6edb0d"
+      ],
+      "max_prior": 0.489791
+    },
+    "x450_19": {
+      "issuer": "인천대학교",
+      "source": "x450",
+      "first": 19,
+      "last": 19,
+      "pages": 1,
+      "title": "서식3학력조회",
+      "kind": "other",
+      "pixels": [
+        "f2172c15c4460b8dcdd00f791e3448f2bc6984575c832a23e6310705f570a220"
+      ],
+      "max_prior": 0.381013
+    },
+    "x536_5": {
+      "issuer": "창업진흥원",
+      "source": "x536",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "청렴실천선언문",
+      "kind": "other",
+      "pixels": [
+        "44abd8cee4e7db922c363f97006be2ece05655385af471eec95c4182730d30ef"
+      ],
+      "max_prior": 0.57432
+    },
+    "x536_6": {
+      "issuer": "창업진흥원",
+      "source": "x536",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "창업유지동의서",
+      "kind": "other",
+      "pixels": [
+        "94bfd1691839e0b36606c44ec26e3d0c3e22b66cd6dcad5be71b0a170da0c0af"
+      ],
+      "max_prior": 0.470035
+    },
+    "x536_7": {
+      "issuer": "창업진흥원",
+      "source": "x536",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "창업기업증빙",
+      "kind": "other",
+      "pixels": [
+        "5311f78acfa4d1ae82fc6c10fc04dae327ef5677c8f40fb2d7dbec7a9a537273"
+      ],
+      "max_prior": 0.681718
+    },
+    "x536_8": {
+      "issuer": "창업진흥원",
+      "source": "x536",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "공동대표신분증사본서식",
+      "kind": "other",
+      "pixels": [
+        "0348f3d9324051003249fe4dbc825f6918aea56d345eea1001ab47b4672ece92"
+      ],
+      "max_prior": 0.786174
+    }
+  },
+  "sources": {
+    "x771": {
+      "url": "https://grant-documents.thevc.kr/288751_2026%EB%85%84+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%EC%A0%84%EC%8B%9C%ED%9A%8C+%EC%B0%B8%EA%B0%80%EB%B9%84+%EC%A7%80%EC%9B%90+%EC%B0%B8%EC%97%AC%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "65d4e15d6a8f6574a97b6f92a8d4b0eed5321ad49e20253ca4ba49a414e00353"
+    },
+    "x782": {
+      "url": "https://grant-documents.thevc.kr/download/308303_%EB%B6%99%EC%9E%84.+%EC%A0%9C140%ED%9A%8C+%EC%A4%91%EA%B5%AD%EC%88%98%EC%B6%9C%EC%9E%85%EC%83%81%ED%92%88%EA%B5%90%EC%97%AD%ED%9A%8C+%EC%B0%B8%EA%B0%80%EA%B8%B0%EC%97%85+%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0%EC%84%9C%EC%8B%9D+%ED%8F%AC%ED%95%A8%2B.pdf",
+      "sha256": "aac4119842683eacd6b9775cf06dab757951e800b65bb3b63cf64a77e69cdb0f"
+    },
+    "x176": {
+      "url": "https://api.catchreal.ai/api/bizinfo/files/2026/08/5602470f-a8f5-4713-a9d3-f8d9cc293bdc-2-2026.pdf",
+      "sha256": "92aa61d024926351be717e60acc127455ff216922e27f36847192cd921f8a054"
+    },
+    "x306": {
+      "url": "https://grant-documents.thevc.kr/239174_2025%EB%85%84+%EC%A0%95%EB%B3%B4%ED%99%9C%EC%9A%A9+%EB%8F%99%EC%9D%98%EC%84%9C+%EC%96%91%EC%8B%9D.pdf",
+      "sha256": "dce833380f527c0923d601e7a100d5fd27c6475fb59eec00a9800d03991326ae"
+    },
+    "x141": {
+      "url": "https://grant-documents.thevc.kr/262114_%5B%EC%84%9C%EC%8B%9D%5D+2025%EB%85%84+%EC%B2%AD%EB%85%84%EC%B0%BD%EC%97%85+%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C+%EC%B0%B8%EA%B0%80%EC%8B%A0%EC%B2%AD%EC%84%9C+%EB%B0%8F+%EC%82%AC%EC%97%85%EA%B3%84%ED%9A%8D%EC%84%9C.pdf",
+      "sha256": "91aee1f77673335e4329fd7ad8def9befcd53a35aa3e4ff65d8d30f541b9e11c"
+    },
+    "x450": {
+      "url": "https://inu.ac.kr/bbs/global/3153/363942/download",
+      "sha256": "a793947fd384d32a5a667ddb5ff7b65ce6b5f882ee73482d932957e53b28d9f2"
+    },
+    "x536": {
+      "url": "https://grant-documents.thevc.kr/207614_3+K-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85+%EC%84%BC%ED%84%B0+%EC%B0%BD%EC%97%85%EA%B8%B0%EC%97%85+%EC%A6%9D%EB%B9%99%EC%84%9C%EB%A5%98+%EC%96%91%EC%8B%9D.pdf",
+      "sha256": "4db3b99c870cebdcd80fae93153e8c7b9e63dc1f1c87fb8cb203267b961f688b"
+    }
+  },
+  "packets": [
+    [
+      "x771_5",
+      "x771_6",
+      "x771_7",
+      "x771_9",
+      "x771_10",
+      "x771_11",
+      "x771_12",
+      "x771_14"
+    ],
+    [
+      "x782_4",
+      "x782_5",
+      "x782_6",
+      "x782_7"
+    ],
+    [
+      "x176_10",
+      "x176_11",
+      "x176_12",
+      "x176_13",
+      "x176_14",
+      "x176_15"
+    ],
+    [
+      "x306_1",
+      "x306_2",
+      "x306_3"
+    ],
+    [
+      "x141_1",
+      "x141_2",
+      "x141_4"
+    ],
+    [
+      "x450_17",
+      "x450_18",
+      "x450_19"
+    ],
+    [
+      "x536_5",
+      "x536_6",
+      "x536_7",
+      "x536_8"
+    ]
+  ],
+  "issuers": [
+    "대구광역시달성군",
+    "강원특별자치도경제진흥원",
+    "제주특별자치도경제통상진흥원",
+    "중소기업기술정보진흥원",
+    "양주시",
+    "인천대학교",
+    "창업진흥원"
+  ]
+}
