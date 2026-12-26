@@ -7,7 +7,7 @@ import torch
 from stage81.bench import inputs
 from stage82.download import prepare
 from stage105.run import collect
-from stage115.run import predict as base
+from .baseline import save as base
 from .model import load,predict
 
 
@@ -30,5 +30,5 @@ if __name__=='__main__':
     dest.mkdir(parents=True,exist_ok=True)
     if sys.argv[1]=='119':
         collect(spec,root,folder,dest/'trace.jsonl')
-        base(dest/'trace.jsonl',dest/'baseline.jsonl',True)
+        base(dest/'trace.jsonl',dest/'legacy.jsonl')
     visual(spec,folder,dest/'visual.jsonl',weight)

@@ -33,4 +33,4 @@ def jobs():
         for i,g in enumerate(s['packets'],1):
             if len(g)==1 and v=='reordered':
                 continue
-            yield v,i,s,g[1:]+g[:3] if v=='reordered' else g
+            yield v,i,s,g[1:]+g[:1] if v=='reordered' else g
