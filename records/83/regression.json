@@ -1,0 +1,158 @@
+[
+  {
+    "group": "original",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "original",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "original",
+    "packet": 3,
+    "n": 11,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "repeat",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "repeat",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "repeat",
+    "packet": 3,
+    "n": 11,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "reordered",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "reordered",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "reordered",
+    "packet": 3,
+    "n": 11,
+    "before": 1,
+    "after": 0,
+    "changes": [
+      {
+        "right": 12,
+        "actual": 1,
+        "before": 0,
+        "after": 1,
+        "review": true,
+        "left_code": "별지9",
+        "right_code": "별지1",
+        "context": 0.97480876,
+        "single": 0.96500248
+      }
+    ]
+  },
+  {
+    "group": "jpeg",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "jpeg",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "jpeg",
+    "packet": 3,
+    "n": 11,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "low",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "low",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "low",
+    "packet": 3,
+    "n": 11,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "skew",
+    "packet": 1,
+    "n": 10,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "skew",
+    "packet": 2,
+    "n": 16,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  },
+  {
+    "group": "skew",
+    "packet": 3,
+    "n": 11,
+    "before": 0,
+    "after": 0,
+    "changes": []
+  }
+]
