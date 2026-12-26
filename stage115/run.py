@@ -34,7 +34,10 @@ def predict(src,dest,separate=False):
     with src.open() as f,dest.open('x') as out:
         for group,stream in groupby(map(json.loads,f),key=lambda r:r['group']):
             packets=list(stream)
-            for block in ([packets[:2],packets[2:]] if separate else [packets]):
+            groups=([r for r in packets if r['packet']<=2],[r for r in packets if r['packet']>2]) if separate else [packets]
+            for block in groups:
+                if not block:
+                    continue
                 for batch,single in [(block,False)]+[([r],True) for r in block]:
                     print(json.dumps(infer(batch,models,single)),file=out)
 

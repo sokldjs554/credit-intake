@@ -11,7 +11,7 @@ from .model import load as boundary
 from .run import infer
 
 
-def inspect(pdf,root,notice=None):
+def inspect(pdf,root,notice=None,*,with_trace=False):
     import fitz
     import torch
     from stage86c.engine import setup,runtime,Pool
@@ -28,6 +28,8 @@ def inspect(pdf,root,notice=None):
     if len(text)!=len(row['safe'])+1:
         raise ValueError('page count')
     items=infer([row],(boundary(),load(),prior()),True)['rows'] if row['safe'] else []
+    if with_trace:
+        return row,items
     return dict(mode='candidate_single',automatic_registration=False,pages=len(text),
                 capacity=len(items)//5,baseline_review=sum(x['before_flag'] for x in items),
                 review=sum(x['flag'] for x in items),overflow=sum(x['overflow'] for x in items),

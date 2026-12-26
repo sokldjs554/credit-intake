@@ -12,8 +12,8 @@ from .policy import combine
 R=plan.R
 
 
-def compute(name,directory):
-    spec=plan if name=='new' else previous if name=='trial' else SPECS[name]
+def compute(name,directory,*,test_plan=plan,judge=None):
+    spec=test_plan if name=='new' else previous if name=='trial' else SPECS[name]
     source=directory if name=='new' else previous.R/('new' if name=='trial' else name)
     frames={}
     for v,(cond,i,s,g) in zip(read(directory/'visual.jsonl'),spec.jobs(),strict=True):
@@ -28,7 +28,7 @@ def compute(name,directory):
         if mode=='single' and len(packets)!=1:
             raise ValueError('wrong group size')
         visual={(i,j):a for i in packets for j,a in enumerate(frames[v,i][0],2)}
-        items=combine(batch['rows'],visual)
+        items=combine(batch['rows'],visual) if judge is None else judge(batch,visual,packets)
         for i in packets:
             todo.remove((v,i,mode))
             _,s,g=frames[v,i]
@@ -52,8 +52,8 @@ def compute(name,directory):
     return rows,docs
 
 
-def report(name,directory,write=False):
-    rows,docs=compute(name,directory)
+def report(name,directory,write=False,outdir=None,**kwargs):
+    rows,docs=compute(name,directory,**kwargs)
     result={}
     for cohort in sorted({x['cohort'] for x in rows}):
         out=result[cohort]={}
@@ -67,7 +67,7 @@ def report(name,directory,write=False):
                   z['old']['alerts'],z['split']['alerts'],z['split']['silent'],z['removed_errors'])
     for f,txt in [('result.json',json.dumps(result,ensure_ascii=False,indent=2)+'\n'),
                   ('boundaries.csv','\ufeff'+table(rows)),('documents.csv','\ufeff'+table(docs))]:
-        path=directory/f
+        path=(outdir or directory)/f
         if write:
             with path.open('xb') as fp:fp.write(txt.encode())
         elif path.read_bytes()!=txt.encode():

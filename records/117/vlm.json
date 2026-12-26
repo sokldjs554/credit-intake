@@ -1,0 +1,215 @@
+{
+  "primary": {
+    "pairs": 6,
+    "starts": 1,
+    "normal": {
+      "correct": 6,
+      "wrong": 0,
+      "held": 0,
+      "true_start": 1,
+      "true_continue": 5
+    },
+    "swap": {
+      "correct": 5,
+      "wrong": 1,
+      "held": 0,
+      "true_start": 0,
+      "true_continue": 5
+    },
+    "agreed": {
+      "correct": 5,
+      "wrong": 0,
+      "held": 1,
+      "true_start": 0,
+      "true_continue": 5
+    }
+  },
+  "other": {
+    "pairs": 11,
+    "starts": 7,
+    "normal": {
+      "correct": 11,
+      "wrong": 0,
+      "held": 0,
+      "true_start": 7,
+      "true_continue": 4
+    },
+    "swap": {
+      "correct": 4,
+      "wrong": 7,
+      "held": 0,
+      "true_start": 0,
+      "true_continue": 4
+    },
+    "agreed": {
+      "correct": 4,
+      "wrong": 0,
+      "held": 7,
+      "true_start": 0,
+      "true_continue": 4
+    }
+  },
+  "all": {
+    "pairs": 17,
+    "starts": 8,
+    "normal": {
+      "correct": 17,
+      "wrong": 0,
+      "held": 0,
+      "true_start": 8,
+      "true_continue": 9
+    },
+    "swap": {
+      "correct": 9,
+      "wrong": 8,
+      "held": 0,
+      "true_start": 0,
+      "true_continue": 9
+    },
+    "agreed": {
+      "correct": 9,
+      "wrong": 0,
+      "held": 8,
+      "true_start": 0,
+      "true_continue": 9
+    }
+  },
+  "rows": [
+    {
+      "packet": 1,
+      "right": 2,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 1,
+      "right": 5,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 1,
+      "right": 8,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 2,
+      "right": 2,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 2,
+      "right": 6,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 2,
+      "right": 10,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 3,
+      "right": 2,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 3,
+      "right": 3,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 4,
+      "right": 2,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 4,
+      "right": 8,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 4,
+      "right": 14,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 5,
+      "right": 2,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 5,
+      "right": 5,
+      "truth": 0,
+      "normal": 0,
+      "swap": 0,
+      "agreed": 0
+    },
+    {
+      "packet": 5,
+      "right": 9,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 6,
+      "right": 2,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 6,
+      "right": 4,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    },
+    {
+      "packet": 6,
+      "right": 6,
+      "truth": 1,
+      "normal": 1,
+      "swap": 0,
+      "agreed": null
+    }
+  ]
+}

@@ -134,3 +134,44 @@ def test_visual_veto_release():
 def test_trained_weights():
     assert len(visual.load())==3
     assert len(model.load())==5
+
+
+def test_period_detection_requires_contrast():
+    from stage117.policy import recurring
+    assert recurring([.1,.9,.1,.6,.1])=={3,5}
+    assert recurring([.1,.9,.1])==set()
+    assert recurring([.1,.9,.1,.6,.1,.2])==set()
+    assert recurring([.1,.9,.3,.6,.1])==set()
+    assert recurring([.9]*11)==set()
+
+
+def test_internal_preview_guards_aggressive_restart():
+    from stage117.policy import combine
+    row=dict(packet=1,safe=[dict(start=.05)],h=[dict(preview=True,continued=False,back=False)])
+    y=combine([proposal()],{(1,2):dict(vmin=.95,v=.97,vmax=.99,cover=.9,end=.8)},[row])[1,2]
+    assert y['split']==0 and y['flag'] and y['reason']=='continuation_guard'
+
+
+def test_no_return_to_implicit_splits():
+    from stage117.policy import combine
+    rows=[dict(proposal(),right=i) for i in range(2,7)]
+    signals=[.1,.9,.1,.6,.1]
+    z={(1,i):dict(vmin=p,v=p,vmax=p,cover=.45,end=.45) for i,p in enumerate(signals,2)}
+    row=dict(packet=1,safe=[dict(start=.3)]*5,h=[dict(preview=False,continued=False,back=False)]*5)
+    linked=combine(rows,z,[row])
+    changes=[x for x in linked.values() if x['split']!=x['old']]
+    assert len(changes)==2 and all(x['flag'] and not x['automatic_registration'] for x in changes)
+    assert sum(x['overflow'] for x in changes)==1
+
+
+def test_observed_repairs():
+    for p,right,expected in [(2,5,1),(3,3,0)]:
+        record=json.loads((visual.R/f'example{p}.json').read_bytes())
+        edge=record['boundaries'][right-2]
+        assert edge['flag'] and edge['old']!=edge['split']==expected
+
+
+def test_unseen_plan_disjoint():
+    from stage117 import plan as final
+    pixels=lambda m:{v for d in m.spec()['docs'].values() for v in d['pixels']}
+    assert not pixels(final).intersection(pixels(followup)|pixels(plan))

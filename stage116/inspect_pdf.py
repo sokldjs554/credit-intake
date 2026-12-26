@@ -18,7 +18,7 @@ def inspect(pdf,root,notice=None):
                 boundaries=items)
 
 
-def main():
+def main(predictor=inspect):
     p=argparse.ArgumentParser()
     p.add_argument('pdf',nargs='?',type=Path)
     p.add_argument('--notice',type=Path)
@@ -45,7 +45,7 @@ def main():
         p.error('Choose a PDF or one example')
     if args.output.exists():
         p.error('Choose a fresh output path')
-    result=inspect(pdf,args.root,notice)
+    result=predictor(pdf,args.root,notice)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with args.output.open('x',encoding='utf-8') as f:
         json.dump(result,f,indent=2)
