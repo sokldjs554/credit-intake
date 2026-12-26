@@ -39,13 +39,13 @@ def predict(src,dest,separate=False):
                     print(json.dumps(infer(batch,models,single)),file=out)
 
 
-def main(name,dest,cache):
+def main(name,dest,cache,root=Path('local')):
     from stage110.audit import paths,R,SPECS
     dest.mkdir(parents=True,exist_ok=True)
     if name=='new':
         from stage105.run import collect
         src=dest/'trace.jsonl'
-        collect(plan,Path('local'),cache,src)
+        collect(plan,root,cache,src)
     elif name in SPECS:
         src=paths(name,R/name)[0]
     else:
@@ -54,4 +54,4 @@ def main(name,dest,cache):
 
 
 if __name__=='__main__':
-    main(sys.argv[1],Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else Path('local/src115'))
+    main(sys.argv[1],Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else Path('local/src115'),Path(sys.argv[4]) if len(sys.argv)>4 else Path('local'))
