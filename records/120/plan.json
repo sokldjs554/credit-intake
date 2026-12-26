@@ -1,0 +1,637 @@
+{
+  "docs": {
+    "x2309_1": {
+      "issuer": "제주연구원",
+      "source": "x2309",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "채용공고",
+      "kind": "other",
+      "pixels": [
+        "5675644198ca97c5256da13a709b6bb2bcf587d2c2385b3750fe76b1669f1f3a",
+        "0c3d80936757caa421aeee35eb137fc02b5681945d022908059eeba46e53269e",
+        "c635c9e53e715757b0e09305a77a5aabec8653ea7f4f96f13d659ae990bda58f",
+        "796f14a7fa38c183c589ed9e65565b74adf94f85f087ac3c279a3f7bba0b2b80",
+        "94e949d5642c6b77d281853c059866afd38222d060bab44f31655d6ecb777d82"
+      ],
+      "max_prior": 0.512533
+    },
+    "x2309_6": {
+      "issuer": "제주연구원",
+      "source": "x2309",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "고령사회직무기술서",
+      "kind": "other",
+      "pixels": [
+        "f441b68badfa3954d7ad89ef20a6bf583fc452171c32152de99f6923380d0c07"
+      ],
+      "max_prior": 0.464506
+    },
+    "x2309_7": {
+      "issuer": "제주연구원",
+      "source": "x2309",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "지역균형직무기술서",
+      "kind": "other",
+      "pixels": [
+        "f3b61ac7239e1a7eca4e9872f450b9683387923e2bf36b13d854ff66d9c034b3"
+      ],
+      "max_prior": 0.657997
+    },
+    "x2469_1": {
+      "issuer": "대림수암장학문화재단",
+      "source": "x2469",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "장학생추천공문",
+      "kind": "other",
+      "pixels": [
+        "edaf8043dc7bf749e0107eec3f4bb15d9e054bf94293d0d4ec413aa0736ccfac"
+      ],
+      "max_prior": 0.468651
+    },
+    "x2469_2": {
+      "issuer": "대림수암장학문화재단",
+      "source": "x2469",
+      "first": 2,
+      "last": 3,
+      "pages": 2,
+      "title": "추천안내",
+      "kind": "other",
+      "pixels": [
+        "c257c869e5f6bcc35b6970eb41a826c8a0951bca1aef4882106bd4c6a520c760",
+        "92e89817aef428ec1da912a2ca694eb4f27ab63b892af87b63a17a8f5e171731"
+      ],
+      "max_prior": 0.417058
+    },
+    "x2855_1": {
+      "issuer": "금융위원회한국핀테크지원센터",
+      "source": "x2855",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "핀테크아이디어공모공고",
+      "kind": "other",
+      "pixels": [
+        "9d9ed5e0a786248c64a0bc0fc2299b540c1b82437333dddefb26dd34c2a0dd56",
+        "c3dc275fc578119bbc788ecffbafa1969cae5ed09a659aa992b272dac603f5e7",
+        "125bcdc0ce6e5de5ffa583d1e31f885db84025075beac3ee90691ad397e0c388",
+        "b2835d1e8175179dbd9020c3b6c0f7cadfaa0a491d3c64b71c544aa735401e6e"
+      ],
+      "max_prior": 0.455179
+    },
+    "x2855_5": {
+      "issuer": "금융위원회한국핀테크지원센터",
+      "source": "x2855",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "공모전특전",
+      "kind": "other",
+      "pixels": [
+        "0a961e0a08825031f748e1d03070c87a91e0c3c3c48137b00577703ec686d0d4"
+      ],
+      "max_prior": 0.494036
+    },
+    "x3078_1": {
+      "issuer": "키움증권",
+      "source": "x3078",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "신용거래핵심설명서",
+      "kind": "other",
+      "pixels": [
+        "95b93fe4e27c0894767d8fd0d46c817ca743037dda88ac0d8b702476d11ba43c",
+        "69056e400c6248634d34d9b1d32cd3538e2ea2f93212b5a72ce8e86e6d71d6db",
+        "50e566fcfad3546306d6d90591ed7975de3aece3e72ea85de8415d38d1d3db6a"
+      ],
+      "max_prior": 0.422988
+    },
+    "x077_1": {
+      "issuer": "인슐레이션코리아드림재단",
+      "source": "x077",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "장학생선발안내",
+      "kind": "other",
+      "pixels": [
+        "aafcbc955080f2f238840e0c80fe45c1314ce60f560bccfe70c4ecfc6cf1d2ea",
+        "2d71063cf42bbdb4f986b0f6357f47415e3e1c0ddfe65985f456e3239a41d074",
+        "d8b9b9030c5eb4a1def2bfbb3b2293ab884b63aab90d290f5c2d39ba2c03df83"
+      ],
+      "max_prior": 0.523882
+    },
+    "x077_4": {
+      "issuer": "인슐레이션코리아드림재단",
+      "source": "x077",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "주의사항",
+      "kind": "other",
+      "pixels": [
+        "d29a3fd91b235acaec207333f8fe0c34c71744c27145fc2c8f6fd7f055262f38"
+      ],
+      "max_prior": 0.426155
+    },
+    "x077_5": {
+      "issuer": "인슐레이션코리아드림재단",
+      "source": "x077",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "재단소개",
+      "kind": "other",
+      "pixels": [
+        "3b36f58223caa0f84888a6214806f2a1b0b88158cb858e3dd1e83ebfab960236"
+      ],
+      "max_prior": 0.756117
+    },
+    "x321_1": {
+      "issuer": "부산남구문화재단",
+      "source": "x321",
+      "first": 1,
+      "last": 4,
+      "pages": 4,
+      "title": "문화예술네트워킹공고",
+      "kind": "other",
+      "pixels": [
+        "d68635fc8c4912836abe1f240c1a039c2db5f3d0d01df891c83241bc790b98b8",
+        "232c1137f233dd8aa10b8c01c5d3de79d440c35062ea44c432ece91d2446e1e3",
+        "871c308ef6aa3e6aa1a3d8b8521eab91cf78e7ba3550498274a8f7f2ea2867dc",
+        "2c69561688fb16990361388280897c5d340deaf825cb6d9951f62951c45870d6"
+      ],
+      "max_prior": 0.511694
+    },
+    "x354_1": {
+      "issuer": "한국토지주택공사전북지역본부",
+      "source": "x354",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "입사지원서",
+      "kind": "application",
+      "pixels": [
+        "97c42e0394fd9b56498879fd1b2c75d8ca482a1962098d762403ca4b4100e0ed"
+      ],
+      "max_prior": 0.530837
+    },
+    "x354_2": {
+      "issuer": "한국토지주택공사전북지역본부",
+      "source": "x354",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "5c1857ceec2df8b206b5f64557475047a624e68ebacf3af2a76e2e66e6df2d08"
+      ],
+      "max_prior": 0.570526
+    },
+    "x354_3": {
+      "issuer": "한국토지주택공사전북지역본부",
+      "source": "x354",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "0ba25ba26f5224f4567e336f95f21cebc6014ce049de3efe36efe58fa61d7973"
+      ],
+      "max_prior": 0.431434
+    },
+    "x354_4": {
+      "issuer": "한국토지주택공사전북지역본부",
+      "source": "x354",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "서류반환청구서",
+      "kind": "other",
+      "pixels": [
+        "654e6d43a2c0f7677824bb034b06d17f0bc9fa16062e2ffe6260d73988fbe384"
+      ],
+      "max_prior": 0.866986
+    },
+    "x352_1": {
+      "issuer": "서울특별시",
+      "source": "x352",
+      "first": 1,
+      "last": 3,
+      "pages": 3,
+      "title": "서포터즈지원서",
+      "kind": "application",
+      "pixels": [
+        "70127fa6faa60bfdedd090f9872c17855b68158c347e829a1b28eed04c3d5c2b",
+        "3dea92319c2ce0ee0352cd8d1cfeece8bccf0fe26f5262e631b11bfca923bedc",
+        "65623678b427e41b9779eda5c440a087a380e07fd7eebdd75219f486c8785ff6"
+      ],
+      "max_prior": 0.471295
+    },
+    "x352_4": {
+      "issuer": "서울특별시",
+      "source": "x352",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "60011826a539f30b205d26dcc59406a3d5e1e0627cbee925c9bc32e70bde8802"
+      ],
+      "max_prior": 0.353738
+    },
+    "x269_2": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "공모사업신청서",
+      "kind": "application",
+      "pixels": [
+        "ec7a58639c32c4c682a04b3788279132522cdc732f85c9c308202960d2bfd6e3"
+      ],
+      "max_prior": 0.430514
+    },
+    "x269_3": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 3,
+      "last": 6,
+      "pages": 4,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "f32cbf27689e04d52931fe2a124694fe8e999fe553927b68be7092dd7bd5a3c2",
+        "7b414651cb80735811b9cc4209db9ed1b263d0aeb6c3740fb6325c3c540a00a7",
+        "11d712cae421818d57a3d35eae70625c6155876669b01d16888efe99cb92df7a",
+        "4f45fc5ba5f3c1bddd4249bdef50f01f617745bc894e81c03acefe087f5dcda6"
+      ],
+      "max_prior": 0.632795
+    },
+    "x269_7": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "부동산사용승낙서",
+      "kind": "other",
+      "pixels": [
+        "22b4ef4c1b41dcfa86caabafaaf86c26c183ad12a000302f787a618d47a609b7"
+      ],
+      "max_prior": 0.586377
+    },
+    "x269_8": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "마을소개서",
+      "kind": "other",
+      "pixels": [
+        "14c58143c01a2584121695f746b77b8cb2bff1afc1f2ce1f37092e0f32625e41"
+      ],
+      "max_prior": 0.465045
+    },
+    "x269_9": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "구성원서명부",
+      "kind": "other",
+      "pixels": [
+        "1cc96d7fcdd02ba53186ebf5bb56cd4f49245f6ea62ea00ca0b6371f1630da8b"
+      ],
+      "max_prior": 0.562837
+    },
+    "x269_10": {
+      "issuer": "파주시",
+      "source": "x269",
+      "first": 10,
+      "last": 12,
+      "pages": 3,
+      "title": "추진위원회의결서및조직도",
+      "kind": "other",
+      "pixels": [
+        "6fefd3f0e76fae9fafe1b884cb9685d7818032bc7c7e8e9b44a7b21076a9db2e",
+        "5f5c63d9ea90df5bcb6131ee40be155dff61d5621c6398ff054081da6d1fa550",
+        "696c9d80ea9c5810061b013e47bf98238a19f1fc83e8266be3acca5e4a59445c"
+      ],
+      "max_prior": 0.499238
+    },
+    "x556_4": {
+      "issuer": "양산시",
+      "source": "x556",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "보조금지원신청서",
+      "kind": "application",
+      "pixels": [
+        "35575eca6ee2a884bda8118305fee822f7985f79d214445ec9a42c66f46d1068"
+      ],
+      "max_prior": 0.412738
+    },
+    "x556_5": {
+      "issuer": "양산시",
+      "source": "x556",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "보조사업계획서",
+      "kind": "other",
+      "pixels": [
+        "b43ef474334e776dac824d49663ff0323a39e797546485628b21b413b618fec7",
+        "2a102cb901288daa6a6660c7067f54887c1f6825d099a7f9530c1c123958950a"
+      ],
+      "max_prior": 0.388652
+    },
+    "x556_7": {
+      "issuer": "양산시",
+      "source": "x556",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "사업실행계획서",
+      "kind": "other",
+      "pixels": [
+        "6ef6632809ebcc204ee00850f7d05546cab6a067fd5c68072118bfda182b45fd"
+      ],
+      "max_prior": 0.396403
+    },
+    "x556_8": {
+      "issuer": "양산시",
+      "source": "x556",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "f68d519ef8e6c03170e8849313da53bfef9b9947311e9616cb5a33f58545c514"
+      ],
+      "max_prior": 0.440298
+    },
+    "x637_7": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "제출서류목록",
+      "kind": "other",
+      "pixels": [
+        "d76b762388a6515f0979cd08ad19715856ab668958486be9858730821ca2743f"
+      ],
+      "max_prior": 0.498053
+    },
+    "x637_8": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "지원신청서",
+      "kind": "application",
+      "pixels": [
+        "c592afaa083fa706b6afd1795d609297556cba8220df4fbeae849e5117a74bd1"
+      ],
+      "max_prior": 0.585051
+    },
+    "x637_9": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "기업현황서",
+      "kind": "other",
+      "pixels": [
+        "0c16f82d48e06d180745325d210bc3dd4c690b4e97d15f0f470902932296551a"
+      ],
+      "max_prior": 0.55155
+    },
+    "x637_10": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 10,
+      "last": 11,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "b3b84e5afba48f421b8100657c7a621bf96f03b7b71c6ad2adedbf86d5c8713e",
+        "bbfd13e9054954e3505819090fb8ba89d3a34cee7ee5f581a21aefedbe9a7c30"
+      ],
+      "max_prior": 0.521448
+    },
+    "x637_12": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "정보제공동의서",
+      "kind": "other",
+      "pixels": [
+        "66afdaf1d6f0498b6a6c61a5beb29d5c2ab62dc7fd92864ae12c641cbeba8d29"
+      ],
+      "max_prior": 0.47908
+    },
+    "x637_13": {
+      "issuer": "부천시",
+      "source": "x637",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "참여제한확인서",
+      "kind": "other",
+      "pixels": [
+        "320df76d76bdb1bb3c656774f2155651661d50ffdf1b6de59df819ef2d84ea73"
+      ],
+      "max_prior": 0.483015
+    },
+    "x337_1": {
+      "issuer": "김포시",
+      "source": "x337",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "전기차구매지원신청서",
+      "kind": "application",
+      "pixels": [
+        "225655fc92d64d1b8e3de709f3250b69e4876e5992c48fb5e49c62619814d71e",
+        "d0ae0acac9fb81170b49f56f441443202db8f6f40d90a7ab5b19786b44769ee0"
+      ],
+      "max_prior": 0.859733
+    },
+    "x337_3": {
+      "issuer": "김포시",
+      "source": "x337",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "보조금신청서",
+      "kind": "application",
+      "pixels": [
+        "04283d550226e2d35c5104f01a288928a0c5c9c97a216abeb9c2463e2917eb68"
+      ],
+      "max_prior": 0.453197
+    },
+    "x337_4": {
+      "issuer": "김포시",
+      "source": "x337",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "초소형차지원서",
+      "kind": "application",
+      "pixels": [
+        "9a1bd6a17934bdb42545a9891fc9a50a95511e72f20a63dc208830d5aefcae6f"
+      ],
+      "max_prior": 0.710073
+    }
+  },
+  "sources": {
+    "x2309": {
+      "url": "https://jri.re.kr/skyboard/recruitment/download/3884",
+      "sha256": "ea9facf3a76fa8a84cc56f0d47eee4a65e5238c1d76dfb6bf9d1c01d66852191"
+    },
+    "x2469": {
+      "url": "https://cms.dankook.ac.kr/documents/portlet_file_entry/216960/2026%EB%85%84+%EC%9E%A5%ED%95%99%EC%83%9D+%EC%84%A0%EB%B0%9C+%EC%9A%94%EC%B2%AD+%EA%B3%B5%EB%AC%B8_f.pdf/5ee28e27-50da-ec5e-8519-bedcd406d682?download=true&status=0",
+      "sha256": "0d63df2855a5f545337cffbb04d4c51a39d747fb6702d6a7dbd899f4ecde8222"
+    },
+    "x2855": {
+      "url": "https://grant-documents.thevc.kr/310687_(%EB%B3%84%EC%B2%A84)+%EC%A0%9C9%ED%9A%8C+%ED%95%80%ED%85%8C%ED%81%AC+%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4+%EA%B3%B5%EB%AA%A8%EC%A0%84+%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "25b5eff49289900d03ba740d3b356441eb652666d1e91848004b9db546bdae5a"
+    },
+    "x3078": {
+      "url": "https://download.kiwoom.com/notice/notice_20201120_01_03.pdf",
+      "sha256": "affcc87707b4ba06ba33a2c0cc96886105c0d54caf9e00845ba3755f784a1a04"
+    },
+    "x077": {
+      "url": "https://uifashion.inu.ac.kr/bbs/inu/249/399004/download",
+      "sha256": "4191b5fe70095f9aa18b1405d2270adb7bee53fe71bc5f7015d3cbfe60735e1f"
+    },
+    "x321": {
+      "url": "https://www.bncf.or.kr/download/01a18187-fd6c-7988-a8d6-96254f961c40.pdf",
+      "sha256": "1b50af3b95028e8070f7956a7aa994ddfb6207fcf6cdb291f597b68958fea11a"
+    },
+    "x354": {
+      "url": "https://lh.or.kr/boardDownload.es?bid=0036&list_no=717262&seq=4",
+      "sha256": "d19fd1c5dc0c2258a1d3180962f2730191ca8734c75e7e72982fe6c930db60b2"
+    },
+    "x352": {
+      "url": "https://ewha.ac.kr/ewha/news/notice.do?mode=download&articleNo=333216&attachNo=322712",
+      "sha256": "6a506a1e3554c100bbbd0781c54926aeaa72d6504895fa62c71c4c54e972b6d1"
+    },
+    "x269": {
+      "url": "https://www.paju.go.kr/component/file/ND_fileDownload.do?id=db0a3173-5df6-4adb-b827-c3c6e38207a4",
+      "sha256": "c465956277f180c52356ee23fc5561a64b324e58f0ab143c39154df5bad5453f"
+    },
+    "x556": {
+      "url": "https://grant-documents.thevc.kr/286680_2026%EB%85%84+%EC%A1%B0%EC%82%AC%EB%A3%8C%EC%83%9D%EC%82%B0%EC%9A%A9+%EC%A2%85%EC%9E%90%EA%B5%AC%EC%9E%85+%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EA%B3%B5%EB%AA%A8%EA%B3%84%ED%9A%8D.pdf",
+      "sha256": "6028043be6b0d957f10c7318799cf5608b151ecd7e1c6007905feb6f07edd07a"
+    },
+    "x637": {
+      "url": "https://grant-documents.thevc.kr/256291_2025%EB%85%84+%EB%B6%80%EC%B2%9C%EC%8B%9C+%EC%9C%B5%EB%B3%B5%ED%95%A9+%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8+%EC%82%AC%EC%97%85%ED%99%94%EC%A7%80%EC%9B%90+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "d988fbd53d1227fa85c1d5fe6b46e9ffd1f9b3e853e1afe7faf90f780824499d"
+    },
+    "x337": {
+      "url": "https://grant-documents.thevc.kr/229537_2024%EB%85%84+%EC%A0%84%EA%B8%B0%EC%9E%90%EB%8F%99%EC%B0%A8+%EB%AF%BC%EA%B0%84+%EB%B3%B4%EA%B8%89%EC%82%AC%EC%97%85+%EC%8B%A0%EC%B2%AD%EC%84%9C%EC%8B%9D.pdf",
+      "sha256": "d1774a3ad2fce42a9c33eed17dac6b0b3f925b11c834dab07853d5b708dec196"
+    }
+  },
+  "packets": [
+    [
+      "x2309_1",
+      "x2309_6",
+      "x2309_7"
+    ],
+    [
+      "x2469_1",
+      "x2469_2"
+    ],
+    [
+      "x2855_1",
+      "x2855_5"
+    ],
+    [
+      "x3078_1"
+    ],
+    [
+      "x077_1",
+      "x077_4",
+      "x077_5"
+    ],
+    [
+      "x321_1"
+    ],
+    [
+      "x354_1",
+      "x354_2",
+      "x354_3",
+      "x354_4"
+    ],
+    [
+      "x352_1",
+      "x352_4"
+    ],
+    [
+      "x269_2",
+      "x269_3",
+      "x269_7",
+      "x269_8",
+      "x269_9",
+      "x269_10"
+    ],
+    [
+      "x556_4",
+      "x556_5",
+      "x556_7",
+      "x556_8"
+    ],
+    [
+      "x637_7",
+      "x637_8",
+      "x637_9",
+      "x637_10",
+      "x637_12",
+      "x637_13"
+    ],
+    [
+      "x337_1",
+      "x337_3",
+      "x337_4"
+    ]
+  ],
+  "issuers": [
+    "제주연구원",
+    "대림수암장학문화재단",
+    "금융위원회한국핀테크지원센터",
+    "키움증권",
+    "인슐레이션코리아드림재단",
+    "부산남구문화재단",
+    "한국토지주택공사전북지역본부",
+    "서울특별시",
+    "파주시",
+    "양산시",
+    "부천시",
+    "김포시"
+  ]
+}
