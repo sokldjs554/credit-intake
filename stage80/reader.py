@@ -39,8 +39,8 @@ def scan(pdf,reasons,pool):
                 continue
             page=doc[i]
             factor=min(960/page.rect.width,1600/page.rect.height)
-            pix=page.get_pixmap(matrix=fitz.Matrix(factor,factor),colorspace=fitz.csGRAY)
-            jobs.append((i,np.frombuffer(pix.samples,np.uint8).reshape(pix.height,pix.width),reason))
+            from stage95.fast import raster
+            jobs.append((i,raster(page,factor),reason))
     def run(slot):
         reader=pool.readers[slot]
         for i,gray,reason in jobs[slot::2]:

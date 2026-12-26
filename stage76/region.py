@@ -13,8 +13,8 @@ def scan(pdf,baseline,reader):
             if e['number'] or e['conflict']:
                 continue
             factor=min(960/p.rect.width,1600/p.rect.height)
-            pix=p.get_pixmap(matrix=fitz.Matrix(factor,factor),colorspace=fitz.csGRAY)
-            gray=np.frombuffer(pix.samples,np.uint8).reshape(pix.height,pix.width)
+            from stage95.fast import raster
+            gray=raster(p,factor)
             angle=e['angle']
             if baseline['ocr'] and e['mode']=='skipped':
                 angle,_=slope(gray)

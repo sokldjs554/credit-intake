@@ -30,9 +30,9 @@ def recover(pdf,indices):
             w,h=page.rect.width,page.rect.height
             scale=min(1650/w,570/(.24*h))
             crops.append(page.get_pixmap(matrix=fitz.Matrix(scale,scale),
-                         clip=fitz.Rect(0,0,w,h*.24),colorspace=fitz.csGRAY).tobytes('png'))
-    with ThreadPoolExecutor(3) as pool:
-        return {i:normalize(t) for i,t in zip(indices,pool.map(ocr,crops),strict=True)}
+                         clip=fitz.Rect(0,0,w,h*.24),colorspace=fitz.csGRAY))
+    from stage95.fast import fallback
+    return {i:normalize(t) for i,t in zip(indices,fallback(crops,ocr),strict=True)}
 
 
 def backend(folder,name):

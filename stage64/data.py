@@ -60,9 +60,9 @@ def read(pdf, dual=False, *, page_observer=None):
             if dual or len(re.findall('[가-힣]',text[:120])) < 6:
                 scale = min(1100/w, 340/(h*.18))
                 crops[i] = page.get_pixmap(matrix=fitz.Matrix(scale,scale),
-                    clip=fitz.Rect(0,0,w,h*.18),colorspace=fitz.csGRAY).tobytes('png')
-    with ThreadPoolExecutor(3) as pool:
-        alt = {i:normalize(s) for i,s in zip(crops,pool.map(ocr,crops.values()),strict=True)}
+                    clip=fitz.Rect(0,0,w,h*.18),colorspace=fitz.csGRAY)
+    from stage95.fast import fallback
+    alt = {i:normalize(s) for i,s in zip(crops,fallback(list(crops.values()),ocr),strict=True)}
     texts = [alt.get(i,'') if len(re.findall('[가-힣]',s[:120])) < 6 else s
              for i,s in enumerate(native)]
     return np.stack(images), texts, [alt.get(i, t) for i,t in enumerate(texts)], len(crops)

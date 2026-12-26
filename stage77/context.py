@@ -6,8 +6,8 @@ from .policy import route,heading
 
 def aligned(page):
     scale=min(960/page.rect.width,1600/page.rect.height)
-    p=page.get_pixmap(matrix=fitz.Matrix(scale,scale),colorspace=fitz.csGRAY)
-    x=np.frombuffer(p.samples,np.uint8).reshape(p.height,p.width)
+    from stage95.fast import raster
+    x=raster(page,scale)
     angle=slope(x)[0]
     return rotate(x,angle) if .35<=abs(angle)<=5 else x
 

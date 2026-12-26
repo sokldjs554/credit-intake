@@ -12,8 +12,8 @@ def refine(pdf,r,pool):
             for index,mode in plan.items():
                 p=f[int(index)-1]
                 z=min(960/p.rect.width,1500/p.rect.height)
-                pix=p.get_pixmap(matrix=fitz.Matrix(z,z),colorspace=fitz.csGRAY)
-                x=np.frombuffer(pix.samples,np.uint8).reshape(pix.height,pix.width)
+                from stage95.fast import raster
+                x=raster(p,z)
                 angle,_=slope(x)
                 if .35<=abs(angle)<=5:x=rotate(x,angle)
                 crop=x[:290,45:-45]
