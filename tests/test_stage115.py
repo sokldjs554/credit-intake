@@ -175,3 +175,46 @@ def test_unseen_plan_disjoint():
     from stage117 import plan as final
     pixels=lambda m:{v for d in m.spec()['docs'].values() for v in d['pixels']}
     assert not pixels(final).intersection(pixels(followup)|pixels(plan))
+
+
+def test_context_padding_does_not_change_prediction():
+    import torch
+    from stage118.sequence import load
+    x=torch.zeros(2,5,86)
+    x[1,2:]=100.
+    with torch.inference_mode():
+        for m in load():
+            assert torch.allclose(m(x,[5,2])[1,:2],m(x[1:,:2],[2])[0],atol=1e-5)
+
+
+def test_context_keeps_conflict_in_review():
+    from stage118.policy import combine
+    row=dict(packet=1,safe=[dict(start=.5)],h=[dict(preview=False,continued=False,back=False)])
+    z={(1,2):dict(vmin=.95,v=.97,vmax=.99,cover=.9,end=.8)}
+    x=combine([proposal()],z,[row],{(1,2):[.9]*3})[1,2]
+    assert x['split']==1 and x['flag'] and x['overflow'] and not x['release']
+    for q in ({},{(1,2):[.1,.2]},{(1,2):[0.,.1,float('nan')]}):
+        with pytest.raises(ValueError):
+            combine([proposal()],z,[row],q)
+
+
+def test_context_frozen_review_invariants():
+    import csv
+    from stage118 import plan as last
+    with (last.R/'new/boundaries.csv').open(encoding='utf-8-sig') as f:
+        rows=list(csv.DictReader(f))
+    assert sum(r['mode']=='single' for r in rows)==156
+    for r in rows:
+        assert r['automatic_registration']=='False'
+        if r['old']!=r['split'] or r['protected']=='True' or r['net']!=r['old']:
+            assert r['flag']=='True' and r['release']=='False'
+        if r['release']=='True':
+            assert r['flag']=='False' and r['before_flag']=='True'
+
+
+def test_release_does_not_use_development_improvement():
+    from stage118.decision import decision, R
+    d=decision()
+    assert d==json.loads((R/'decision.json').read_bytes())
+    assert d['evaluation']['removed_errors'] and d['decision']=='keep_previous'
+    assert not d['automatic_registration']

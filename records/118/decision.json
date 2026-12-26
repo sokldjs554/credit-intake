@@ -1,0 +1,103 @@
+{
+  "development": {
+    "edges": 1224,
+    "starts": 675,
+    "documents": 875,
+    "old": {
+      "over": 16,
+      "miss": 37,
+      "errors": 53,
+      "exact": 803,
+      "fixed": 0,
+      "lost": 0,
+      "alerts": 328,
+      "silent": 9,
+      "correct_flagged": 284
+    },
+    "net": {
+      "over": 0,
+      "miss": 1,
+      "errors": 1,
+      "exact": 873,
+      "fixed": 52,
+      "lost": 0
+    },
+    "learned": {
+      "over": 22,
+      "miss": 1,
+      "errors": 23,
+      "exact": 860,
+      "fixed": 39,
+      "lost": 9
+    },
+    "split": {
+      "over": 4,
+      "miss": 2,
+      "errors": 6,
+      "exact": 867,
+      "fixed": 47,
+      "lost": 0,
+      "alerts": 241,
+      "silent": 0,
+      "correct_flagged": 235
+    },
+    "released": 96,
+    "removed_errors": 0,
+    "outside": 2
+  },
+  "evaluation": {
+    "edges": 156,
+    "starts": 40,
+    "documents": 63,
+    "old": {
+      "over": 12,
+      "miss": 13,
+      "errors": 25,
+      "exact": 33,
+      "fixed": 0,
+      "lost": 0,
+      "alerts": 56,
+      "silent": 9,
+      "correct_flagged": 40
+    },
+    "net": {
+      "over": 15,
+      "miss": 13,
+      "errors": 28,
+      "exact": 38,
+      "fixed": 9,
+      "lost": 12
+    },
+    "learned": {
+      "over": 20,
+      "miss": 4,
+      "errors": 24,
+      "exact": 43,
+      "fixed": 9,
+      "lost": 8
+    },
+    "split": {
+      "over": 12,
+      "miss": 14,
+      "errors": 26,
+      "exact": 36,
+      "fixed": 4,
+      "lost": 5,
+      "alerts": 56,
+      "silent": 10,
+      "correct_flagged": 40
+    },
+    "released": 1,
+    "removed_errors": 1,
+    "outside": 16
+  },
+  "checks": {
+    "fewer_errors": false,
+    "no_correct_lost": false,
+    "fewer_correct_flagged": false,
+    "no_false_clear": false,
+    "no_silent": false
+  },
+  "decision": "keep_previous",
+  "automatic_registration": false
+}

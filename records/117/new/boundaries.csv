@@ -94,8 +94,6 @@ primary,batch,reordered,평택산업진흥원,0,1,5,0,1,0,0,retain,False,False,F
 primary,batch,reordered,평택산업진흥원,0,1,6,0,0,0,0,retain,False,False,False,False,0.08942260593175888,False,False,0.381297,0.551564,0.433279,0.032488,0.940723,0,False
 primary,batch,reordered,평택산업진흥원,0,1,7,0,1,0,0,retain,False,False,False,False,0.2168947011232376,False,False,0.632578,0.590684,0.590889,0.040808,0.92885,0,False
 primary,batch,reordered,평택산업진흥원,0,1,8,0,0,0,0,retain,False,False,False,False,0.10172319412231445,False,False,0.000232,0.061881,0.188726,0.000169,0.000326,0,False
-other,batch,reordered,강원대학교춘천교학처,1,3,2,1,1,1,1,retain,False,False,False,False,0.02293807454407215,False,False,0.999994,0.980247,0.978068,0.999992,0.999998,0,False
-other,batch,reordered,강원대학교춘천교학처,1,3,3,1,1,1,1,retain,False,False,False,False,0.023760614916682243,False,False,0.999953,0.969827,0.905514,0.999909,0.999993,0,False
 primary,single,reordered,평택산업진흥원,1,1,2,1,1,1,1,retain,False,False,False,False,0.09225144982337952,False,False,0.999989,0.988712,0.937938,0.999978,0.999994,0,False
 primary,single,reordered,평택산업진흥원,1,1,3,0,1,0,1,visual_restart,False,True,True,False,0.3103773891925812,True,False,0.999991,0.99766,0.793065,0.999987,0.999998,2,True
 primary,single,reordered,평택산업진흥원,0,1,4,0,1,0,1,visual_restart,False,True,True,False,0.46153321862220764,True,False,0.973796,0.859386,0.869399,0.925493,0.999957,1,False
@@ -103,8 +101,8 @@ primary,single,reordered,평택산업진흥원,0,1,5,0,1,0,0,retain,False,False,
 primary,single,reordered,평택산업진흥원,0,1,6,0,0,0,0,retain,False,False,False,False,0.08942260593175888,False,False,0.381297,0.551564,0.433279,0.032488,0.940723,0,False
 primary,single,reordered,평택산업진흥원,0,1,7,0,1,0,0,retain,False,True,True,False,0.2168947011232376,False,False,0.632578,0.590684,0.590889,0.040808,0.92885,3,True
 primary,single,reordered,평택산업진흥원,0,1,8,0,0,0,0,retain,False,False,False,False,0.10172319412231445,False,False,0.000232,0.061881,0.188726,0.000169,0.000326,0,False
-other,single,reordered,강원대학교춘천교학처,1,3,2,1,1,1,1,retain,False,False,False,False,0.02293807454407215,False,False,0.999994,0.980247,0.978068,0.999992,0.999998,0,False
-other,single,reordered,강원대학교춘천교학처,1,3,3,1,1,1,1,retain,False,False,False,False,0.023760614916682243,False,False,0.999953,0.969827,0.905514,0.999909,0.999993,0,False
+other,batch,reordered,강원대학교춘천교학처,1,3,2,1,1,1,1,retain,False,False,False,False,0.02293807454407215,False,False,0.999994,0.980247,0.978068,0.999992,0.999998,0,False
+other,batch,reordered,강원대학교춘천교학처,1,3,3,1,1,1,1,retain,False,False,False,False,0.023760614916682243,False,False,0.999953,0.969827,0.905514,0.999909,0.999993,0,False
 other,batch,reordered,과천시,0,4,2,0,1,0,0,retain,False,False,False,False,0.08579034358263016,False,False,0.622438,0.271417,0.871352,0.001457,0.990145,0,False
 other,batch,reordered,과천시,1,4,3,1,1,1,1,retain,False,True,True,False,0.195819690823555,False,False,0.997633,0.995707,0.16614,0.994213,0.99953,9,True
 other,batch,reordered,과천시,0,4,4,0,1,0,0,disagreement,False,True,True,False,0.1424655169248581,True,False,0.98429,0.495986,0.950533,0.961506,0.999412,1,False
@@ -131,6 +129,8 @@ other,batch,reordered,한국농수산식품유통공사,1,6,3,1,1,1,1,retain,Fal
 other,batch,reordered,한국농수산식품유통공사,1,6,4,1,1,1,1,retain,False,False,False,False,0.022673796862363815,False,False,0.999994,0.995866,0.958208,0.999987,0.999998,0,False
 other,batch,reordered,한국농수산식품유통공사,1,6,5,1,1,1,1,retain,False,False,False,False,0.03410911187529564,False,False,0.999996,0.995242,0.972605,0.999989,0.999999,0,False
 other,batch,reordered,한국농수산식품유통공사,1,6,6,1,1,1,1,retain,False,False,False,False,0.02601107396185398,False,False,0.999998,0.996337,0.971438,0.999997,0.999999,0,False
+other,single,reordered,강원대학교춘천교학처,1,3,2,1,1,1,1,retain,False,False,False,False,0.02293807454407215,False,False,0.999994,0.980247,0.978068,0.999992,0.999998,0,False
+other,single,reordered,강원대학교춘천교학처,1,3,3,1,1,1,1,retain,False,False,False,False,0.023760614916682243,False,False,0.999953,0.969827,0.905514,0.999909,0.999993,0,False
 other,single,reordered,과천시,0,4,2,0,1,0,0,retain,False,False,False,False,0.08579034358263016,False,False,0.622438,0.271417,0.871352,0.001457,0.990145,0,False
 other,single,reordered,과천시,1,4,3,1,1,1,1,retain,False,True,True,False,0.195819690823555,False,False,0.997633,0.995707,0.16614,0.994213,0.99953,8,True
 other,single,reordered,과천시,0,4,4,0,1,0,0,disagreement,False,True,False,False,0.1424655169248581,True,False,0.98429,0.495986,0.950533,0.961506,0.999412,1,False
