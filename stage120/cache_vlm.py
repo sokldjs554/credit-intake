@@ -40,7 +40,11 @@ def extract(model,cache,dest,names):
         def hook(module,inputs):
             tmp[key]=inputs[0][:,-1].detach().float().cpu().clone()
         return hook
-    hooks=[last.register_forward_pre_hook(capture('mlp')),lang.norm.register_forward_pre_hook(capture('base'))]
+    def projected(module,inputs,output):
+        tmp['projected']=output[:,-1].detach().float().cpu().clone()
+    hooks=[last.register_forward_pre_hook(capture('mlp')),lang.norm.register_forward_pre_hook(capture('base')),
+           lang.layers[-1].post_attention_layernorm.register_forward_pre_hook(capture('residual')),
+           last.register_forward_hook(projected)]
     dest.mkdir(parents=True,exist_ok=True)
     with torch.no_grad():
         head=net.lm_head.weight[ids].float().cpu()
