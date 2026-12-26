@@ -1,0 +1,224 @@
+{
+  "docs": {
+    "N058_12": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "경영개선비용지급요청서",
+      "kind": "other",
+      "pixels": [
+        "218210cf87d5b3dd47cb603843f4c2543e7631d6e1b969760634a655429c5efe"
+      ],
+      "max_prior": 0.435486
+    },
+    "N058_13": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "경영개선이행완료확인서",
+      "kind": "other",
+      "pixels": [
+        "ab8b90cd7a4c5c501f8e866531e594a33a523336866eed0ed166e4503f12b9b1"
+      ],
+      "max_prior": 0.487951
+    },
+    "N058_14": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "경영개선비용필요서류",
+      "kind": "other",
+      "pixels": [
+        "cb3d24785d2506b4b0874acbe09f49076b0d6c42feae98b529db927e525c19be"
+      ],
+      "max_prior": 0.461935
+    },
+    "N058_15": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "사업정리비용지급요청서",
+      "kind": "other",
+      "pixels": [
+        "3ddafe5239a41e392aec56f48bde3e3571614122eacacfa47f03e0b1cfb6295d"
+      ],
+      "max_prior": 0.571866
+    },
+    "N058_16": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "시설완료확인서",
+      "kind": "other",
+      "pixels": [
+        "4a306acf833df325c3b6ca6aab8f9c2391545c9d44164828a741fd55c80cdcd2"
+      ],
+      "max_prior": 0.793681
+    },
+    "N058_17": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "영업양도광고게재확인서",
+      "kind": "other",
+      "pixels": [
+        "3919d8d69e77732a88a45179842583d16d5193a9792f6475ede31c82ed887678"
+      ],
+      "max_prior": 0.807345
+    },
+    "N058_18": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 18,
+      "last": 20,
+      "pages": 3,
+      "title": "사업정리비용필요서류",
+      "kind": "other",
+      "pixels": [
+        "ae1bb690b5b190cbffc23cfe08386164811a7c254838a5645f9ca109126a29f8",
+        "feabeb4633cef6c9e2af880731889052611445bc13a4cd3126a7b3769b489b5f",
+        "cd86226fe9643c76b15244e8daa4a501f02a19430f39ab003b8c983c243e4aea"
+      ],
+      "max_prior": 0.52802
+    },
+    "N058_21": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 21,
+      "last": 21,
+      "pages": 1,
+      "title": "에너지기기확약서",
+      "kind": "other",
+      "pixels": [
+        "610e88e05750900783bd18024692ab7d967148416f239e84785c84a68262b98f"
+      ],
+      "max_prior": 0.409985
+    },
+    "N058_22": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "업무용기계가구확약서",
+      "kind": "other",
+      "pixels": [
+        "c331198718e6c5b60f20b7424f4f5860edf9996bb695a5a99e85a39b728e06cf"
+      ],
+      "max_prior": 0.375359
+    },
+    "N058_23": {
+      "issuer": "서울신용보증재단",
+      "source": "N058",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "기술훈련확약서",
+      "kind": "other",
+      "pixels": [
+        "9e6a1e4146b89d337464f5fd410dbca39d7f8fc3da4f1dffbfa8b282f7b9e0c4"
+      ],
+      "max_prior": 0.439376
+    },
+    "N079_21": {
+      "issuer": "신용보증기금",
+      "source": "N079",
+      "first": 21,
+      "last": 23,
+      "pages": 3,
+      "title": "참가지원서",
+      "kind": "application",
+      "pixels": [
+        "42b1ca13af54884f8c064da9a9dd1fd5697f9f9096fc10d377d68ae2da843850",
+        "ca6692091cf96d878d2845479fb0f17b4dd85fc6cd5948d7d7f355dac4682483",
+        "1115e26543a9e4ea39e8c2fd701ebb7b04c4e3143f10de70f3b29cceeabb9df8"
+      ],
+      "max_prior": 0.471051
+    },
+    "N079_24": {
+      "issuer": "신용보증기금",
+      "source": "N079",
+      "first": 24,
+      "last": 24,
+      "pages": 1,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "e68135f634a41f77ce96ece8dc1e45f6944ab6e6ea7a42c345bc14615768d186"
+      ],
+      "max_prior": 0.565266
+    },
+    "N079_25": {
+      "issuer": "신용보증기금",
+      "source": "N079",
+      "first": 25,
+      "last": 25,
+      "pages": 1,
+      "title": "입주신청철회요청서",
+      "kind": "other",
+      "pixels": [
+        "9fd07d8dce5e87f78fb0e6284633a43962f739216161e87f84dff1fdd5b0cafc"
+      ],
+      "max_prior": 0.511808
+    },
+    "N079_26": {
+      "issuer": "신용보증기금",
+      "source": "N079",
+      "first": 26,
+      "last": 26,
+      "pages": 1,
+      "title": "PoC진행확인서",
+      "kind": "other",
+      "pixels": [
+        "fcecbe407f09646bea339e903ec6c995878efe49240f5703648940a44b457429"
+      ],
+      "max_prior": 0.528092
+    }
+  },
+  "sources": {
+    "N058": {
+      "url": "https://grant-documents.thevc.kr/271723_(%EB%B6%99%EC%9E%84)%2B2025%EB%85%84%2B%ED%95%98%EB%B0%98%EA%B8%B0%E3%80%8C%EC%9C%84%EA%B8%B0%2B%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%2B%EC%A1%B0%EA%B8%B0%EB%B0%9C%EA%B5%B4%2B%EB%B0%8F%2B%EC%84%A0%EC%A0%9C%EC%A7%80%EC%9B%90(Track2)%E3%80%8D%EC%A7%80%EC%9B%90%EB%8C%80%EC%83%81%2B%EB%AA%A8%EC%A7%91%EA%B3%B5%EA%B3%A0.pdf",
+      "sha256": "2517713d0b1ccf8e2b7bf8eff3ca837275d15883c615b3b064362ef53850c524"
+    },
+    "N079": {
+      "url": "https://grant-documents.thevc.kr/290736_(%EB%B6%99%EC%9E%841)+%E3%80%8CStart-up+NEST%E3%80%8D+%EC%A0%9C19%EA%B8%B0+AI+Scale-up+%EC%A0%84%ED%98%95+%EA%B3%B5%EA%B3%A0%EB%AC%B8(%EC%95%88).pdf",
+      "sha256": "6777d55cd1b58c727d3a4201a58403d38249ea4ceca06f72407ee8bf5ecc85ce"
+    }
+  },
+  "packets": [
+    [
+      "N058_12",
+      "N058_13",
+      "N058_14",
+      "N058_15",
+      "N058_16",
+      "N058_17",
+      "N058_18",
+      "N058_21",
+      "N058_22",
+      "N058_23"
+    ],
+    [
+      "N079_21",
+      "N079_24",
+      "N079_25",
+      "N079_26"
+    ]
+  ],
+  "issuers": [
+    "서울신용보증재단",
+    "신용보증기금"
+  ]
+}
