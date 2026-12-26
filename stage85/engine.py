@@ -51,9 +51,11 @@ def predict(r,head):
         a.append(list(row.values()))
     return model(torch.tensor(a)).sigmoid().flatten().tolist() if a else []
 
-def compare(pdf,models,pool,head,notice=None):
+def compare(pdf,models,pool,head,notice=None,*,observe=None):
     t=tick()
     r,texts=capture(pdf,models,pool,notice)
+    if observe is not None:
+        observe(tuple(texts))
     r=refine(pdf,r,pool)
     t1=tick()
     r['signs']=list(map(signals,texts))

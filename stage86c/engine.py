@@ -29,8 +29,8 @@ def refine(pdf,r,pool):
                 obs[k]=(adjacent(crop(i-1,mode),crop(i,mode))if mode=='folio' else appendix(crop(i,mode)))
     return dict(r,checks=obs,safe=decide(r,obs),extra_ms86c=(tick()-t)/1e6)
 
-def compare(pdf,models,pool,head,notice=None):
-    return refine(pdf,base(pdf,models,pool,head,notice),pool)
+def compare(pdf,models,pool,head,notice=None,*,observe=None):
+    return refine(pdf,base(pdf,models,pool,head,notice,observe=observe),pool)
 
 def inspect(pdf,r):
     def view(k):return report(dict(outputs=r[k],ocr=r['ocr']))

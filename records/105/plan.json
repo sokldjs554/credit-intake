@@ -1,0 +1,320 @@
+{
+  "docs": {
+    "x193_10": {
+      "issuer": "재외동포재단",
+      "source": "x193",
+      "first": 10,
+      "last": 12,
+      "pages": 3,
+      "title": "초청장학생신청서",
+      "kind": "application",
+      "pixels": [
+        "9bff36587b2b402e13ce71673a96194a16df3dbd814002650c72b177d555c634",
+        "27b64f8f2005a0f985c496834369e474487e8e8222e76e5a6d5a90698b28dba8",
+        "5dbfd887f0c72ee0e07256d32766a0e2d768f6ac3b430ba8fa03bd0e6e818bff"
+      ],
+      "max_prior": 0.402029
+    },
+    "x193_13": {
+      "issuer": "재외동포재단",
+      "source": "x193",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "a2e9779f5a3009bb3efa2d5a5a017f4530cd3bae160cbcbe08bfb0a98f15e028"
+      ],
+      "max_prior": 0.437651
+    },
+    "x193_14": {
+      "issuer": "재외동포재단",
+      "source": "x193",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "수학계획서",
+      "kind": "other",
+      "pixels": [
+        "60f0cc269ff0c615eac2d70237f99a568eaa44bb52bc88b52ce14f1360d64915"
+      ],
+      "max_prior": 0.730947
+    },
+    "x193_15": {
+      "issuer": "재외동포재단",
+      "source": "x193",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "졸업후계획서",
+      "kind": "other",
+      "pixels": [
+        "599a0dcd4ba0c5494a23abcc86ef59ac669af3c2d8b8c13e9e8a09fc0af551b7"
+      ],
+      "max_prior": 0.808323
+    },
+    "x193_16": {
+      "issuer": "재외동포재단",
+      "source": "x193",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "d87da76eb9c986be203a9f0ef2e09e246f48a9bd87e392065b21903387ad0987"
+      ],
+      "max_prior": 0.446208
+    },
+    "x237_22": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "제출서류목록",
+      "kind": "other",
+      "pixels": [
+        "423efde9d1f5851d6f305320ef0db7d0846fd9a257aa6caa941509320e37e36b"
+      ],
+      "max_prior": 0.566137
+    },
+    "x237_23": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 23,
+      "last": 24,
+      "pages": 2,
+      "title": "응시원서",
+      "kind": "application",
+      "pixels": [
+        "a688c4cd938d3cd68d358a06cfe33cf756efd56760ed7679ba608565e0519a12",
+        "a5cb1c2cd47f4abd6270e9af525751f899a81522b0a7c2953f8b69c222b598ce"
+      ],
+      "max_prior": 0.491409
+    },
+    "x237_25": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 25,
+      "last": 25,
+      "pages": 1,
+      "title": "이력서",
+      "kind": "other",
+      "pixels": [
+        "074c1ef84ff528fc572a9f04b8dec35fc2023801f9156528fb92c312acfd2a37"
+      ],
+      "max_prior": 0.392604
+    },
+    "x237_26": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 26,
+      "last": 26,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "527f8b2d8c207713c130b12d7263066281a13a715bca6abdcb8f0a79a3178e50"
+      ],
+      "max_prior": 0.480785
+    },
+    "x237_27": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 27,
+      "last": 27,
+      "pages": 1,
+      "title": "직무수행계획서",
+      "kind": "other",
+      "pixels": [
+        "1d30d3483a384b7daa38e6036036ea1a178658b7940eaf33dbb7666c9eee6e47"
+      ],
+      "max_prior": 0.502072
+    },
+    "x237_28": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 28,
+      "last": 28,
+      "pages": 1,
+      "title": "학위논문요약서",
+      "kind": "other",
+      "pixels": [
+        "fdfbf1e72cd2bd576305c8fac51e416aff12d570b7a718b7e6e887ad7b97e1ce"
+      ],
+      "max_prior": 0.383081
+    },
+    "x237_29": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 29,
+      "last": 29,
+      "pages": 1,
+      "title": "연구실적",
+      "kind": "other",
+      "pixels": [
+        "c0eb07c7a8c89aed185a202d54ebd06c4c580f59c228a9d3c64520fe24dbd897"
+      ],
+      "max_prior": 0.490234
+    },
+    "x237_30": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 30,
+      "last": 30,
+      "pages": 1,
+      "title": "자격검증동의서",
+      "kind": "other",
+      "pixels": [
+        "46c7b9e46c45e5a3b49a7d0e27922a3410037223fb8dbc5386cb92b325b1ab3d"
+      ],
+      "max_prior": 0.43448
+    },
+    "x237_31": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 31,
+      "last": 31,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "003066412c046cdece9466dc79755f0da794b1db0134d3a7225bbb50e75baa4c"
+      ],
+      "max_prior": 0.445613
+    },
+    "x237_32": {
+      "issuer": "국립재난안전연구원",
+      "source": "x237",
+      "first": 32,
+      "last": 32,
+      "pages": 1,
+      "title": "채용서류반환청구서",
+      "kind": "other",
+      "pixels": [
+        "1644824f42af34a207f65bfc4a1644284f1b25c8d4882567821a7c0fbdc1c99d"
+      ],
+      "max_prior": 0.513085
+    },
+    "x341_1": {
+      "issuer": "한국공예디자인문화진흥원",
+      "source": "x341",
+      "first": 1,
+      "last": 14,
+      "pages": 14,
+      "title": "해외유통플랫폼지원신청서",
+      "kind": "application",
+      "pixels": [
+        "934b396b922f9ab29a4d80babb1f56f1c657f403b03c2ac699dc81140878ec8e",
+        "d6aa7cb9c42b9c675b3510093bf6059db1dcf82551c66963ea7045433db43be5",
+        "1dd50004c6a2e06a81b1f65f205b9d17cda32109abe34dee37e47ddab3565128",
+        "a2420110b0fd928fc416bedcca1244d69440ffeba4ce1c5bcafeedb51f9657a7",
+        "b0166878089219585e1ccc0bd09de16de5ecc021eeff18169bbb1a38517677b4",
+        "7bc38da85e17c518214d74dc72806d4f03d061cdb05bd7a4709d0569eb3c11b0",
+        "b9e030f48b2e36c3a3b87e3ec1c14a7572e61c21184ce350cf3e57cd6020b882",
+        "00ae806d92df25755d09ccfe98a0c6f5dea9f53b2644298d5a4389f2afd619b1",
+        "bebbaacbd72a8dfe9ac89657d450df1ba3373a352876dc19953bf510a777c818",
+        "6a4ba974f2ecc40ef8039371517dba65da8f0a75a04497b2d283da7c8a91401a",
+        "da40720cac584e4f2a855ace09ba3d05a905e87a24cf3dec3e46696c4fe64e3c",
+        "2ca03947873dc80b3ce83c45acee006ae6152bce57cf549b6c86e8c6f10086d9",
+        "ea8b595925bb4ba5c4c9325662a2f9fdbb017036f6fa51b2c091a7932f7db8ab",
+        "451461b9e4e90d5c4ec7fc6e5ff4b779471613031fd1ff856d7a458c0aaa7272"
+      ],
+      "max_prior": 0.787033
+    },
+    "x335_1": {
+      "issuer": "싱가포르한국국제학교",
+      "source": "x335",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "학교장의견서",
+      "kind": "other",
+      "pixels": [
+        "d31bd190b907c5521821c66bca2d51e67ecf5b9e321bd57cfe4aa476f67e557d"
+      ],
+      "max_prior": 0.456737
+    },
+    "x335_2": {
+      "issuer": "싱가포르한국국제학교",
+      "source": "x335",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "보호자의견서",
+      "kind": "other",
+      "pixels": [
+        "9b2acbeb9023a675bcd365c86de2b88058a5b379e965401b5e0fb37dde56191f"
+      ],
+      "max_prior": 0.454438
+    },
+    "x335_3": {
+      "issuer": "싱가포르한국국제학교",
+      "source": "x335",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "2edf09672746ae2bed48fad1fd1657f51b57ca9ed7984275a7bb00ef75f20a3e"
+      ],
+      "max_prior": 0.442158
+    }
+  },
+  "sources": {
+    "x193": {
+      "url": "https://kecla.org/uploads/board/attach1/09101620220314wuozu68077mftek.pdf",
+      "sha256": "ae23d061d5f87c2268da54edc387bd7928bba839ed5458df9d96df96a58d7dab"
+    },
+    "x237": {
+      "url": "https://kwra.or.kr/!/download?ct=76&filename=2024%EB%85%84%20%EC%A0%9C1%ED%9A%8C%20%EA%B5%AD%EB%A6%BD%EC%9E%AC%EB%82%9C%EC%95%88%EC%A0%84%EC%97%B0%EA%B5%AC%EC%9B%90%20%EA%B3%B5%EB%AC%B4%EC%A7%81%20%EC%97%B0%EA%B5%AC%EC%9B%90%20%EB%93%B1%20%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0(%EC%95%88).pdf&oi=18797&path=/media/17/board/2024/03/11/2024%EB%85%84_%EC%A0%9C1%ED%9A%8C_%EA%B5%AD%EB%A6%BD%EC%9E%AC%EB%82%9C%EC%95%88%EC%A0%84%EC%97%B0%EA%B5%AC%EC%9B%90_%EA%B3%B5%EB%AC%B4%EC%A7%81_%EC%97%B0%EA%B5%AC%EC%9B%90_%EB%93%B1_%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0%EC%95%88.pdf",
+      "sha256": "7644e052af49ef0ba1103beefe08e7da9e893de07fb5715c9f3dde78fdf71216"
+    },
+    "x341": {
+      "url": "https://grant-documents.thevc.kr/294680_(%EC%96%91%EC%8B%9D1)+2026+%EA%B3%B5%EC%98%88%ED%95%B4%EC%99%B8%EC%9C%A0%ED%86%B5%EB%A7%9D%EA%B0%9C%EC%B2%99_%EA%B3%B5%EB%AA%A8+%EA%B3%B5%EC%8B%9D%EC%B0%B8%EA%B0%80%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf",
+      "sha256": "0f7b39c8dec71bafafea31a78f798612406a205db01390e7985f382c26345cd6"
+    },
+    "x335": {
+      "url": "https://www.skis.kr/library/files/17/download",
+      "sha256": "86ef8d30c4082ef78f425be6e9401bde4ccff37ad19a2f04e61e930678200906"
+    }
+  },
+  "packets": [
+    [
+      "x193_10",
+      "x193_13",
+      "x193_14",
+      "x193_15",
+      "x193_16"
+    ],
+    [
+      "x237_22",
+      "x237_23",
+      "x237_25",
+      "x237_26",
+      "x237_27",
+      "x237_28",
+      "x237_29",
+      "x237_30",
+      "x237_31",
+      "x237_32"
+    ],
+    [
+      "x341_1"
+    ],
+    [
+      "x335_1",
+      "x335_2",
+      "x335_3"
+    ]
+  ],
+  "issuers": [
+    "재외동포재단",
+    "국립재난안전연구원",
+    "한국공예디자인문화진흥원",
+    "싱가포르한국국제학교"
+  ]
+}
