@@ -1,0 +1,15 @@
+{"packet": 1, "right": 2, "raw": "A", "answer": 1, "ms": 6786.98, "digest": "00abb39011ed58845a5812112ec0013f8c39483b6effda9b3f36e0ed37e2b070"}
+{"packet": 1, "right": 7, "raw": "A", "answer": 1, "ms": 6671.52, "digest": "579ef45bb08006adbca58e3cf6d6f7fb0e8e694c28eb98d816c21d3f8ee12e39"}
+{"packet": 1, "right": 12, "raw": "A", "answer": 1, "ms": 6037.24, "digest": "e6b04c7e6fb6c0f8a6a0eefb92bd3fc511937f253b8ce96e9c7883fbcac320e9"}
+{"packet": 2, "right": 2, "raw": "B", "answer": 0, "ms": 6317.67, "digest": "044c6847b0120b3c5c1262b1daa1ba77c56454663bf12e9abba05a080e9c6607"}
+{"packet": 2, "right": 5, "raw": "B", "answer": 0, "ms": 6653.2, "digest": "687bb5b2ea1e764a765891d78afc5b3b04164fb12529f8666ddda2bb76262e9e"}
+{"packet": 2, "right": 8, "raw": "B", "answer": 0, "ms": 6596.61, "digest": "15b0bf9c075dc0f7999470ca633c9b9f887e06dd5b77175d45d495c65089c317"}
+{"packet": 3, "right": 2, "raw": "A", "answer": 1, "ms": 6293.77, "digest": "30437eedfce771051d7cf272fa9205ca42aeb10cafc35445d806440e923eea8e"}
+{"packet": 3, "right": 4, "raw": "B", "answer": 0, "ms": 7088.16, "digest": "886ee14dabde11a9b01bdc24ea13f37b066314a04c73dc5fa9e60f55101b5528"}
+{"packet": 3, "right": 6, "raw": "A", "answer": 1, "ms": 7154.45, "digest": "37df137857197e63b47675c66c7e8fd4586c1ab0f92d6814d3a33e7fc8c635cc"}
+{"packet": 4, "right": 2, "raw": "B", "answer": 0, "ms": 7136.08, "digest": "bb5d10c143eafa6a9e2249363547c33f3e78f8ffd3d2b703460c64095a848620"}
+{"packet": 4, "right": 4, "raw": "B", "answer": 0, "ms": 6479.72, "digest": "a8f2c20b5bd1611bb6e8963d69d3fb02c7d50577135a0359d09272b9e8e6dc4a"}
+{"packet": 4, "right": 7, "raw": "B", "answer": 0, "ms": 7255.09, "digest": "bf1c574449064333963adbd392e73f4f957c3e8d16506afdfd4f00470493b23f"}
+{"packet": 5, "right": 2, "raw": "A", "answer": 1, "ms": 7041.22, "digest": "5308435d66193a7c2bc34dcdfa9f67614caf7a876e707aa81118b968b61d7837"}
+{"packet": 5, "right": 3, "raw": "A", "answer": 1, "ms": 7458.52, "digest": "e01b00b80f60a4ad3338f2de4edd027a4e345ed4707f2ea14979278c88338723"}
+{"packet": 5, "right": 5, "raw": "A", "answer": 1, "ms": 5896.83, "digest": "d4b4771742d41481f62de4ecee6c73a7273d61df8b49adc37d735616d558353d"}

@@ -1,0 +1,1848 @@
+{
+  "dev94": {
+    "single": {
+      "edges": 299,
+      "documents": 218,
+      "multi": 78,
+      "old": {
+        "errors": 7,
+        "over": 2,
+        "miss": 5,
+        "exact": 206,
+        "multi_exact": 71,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 87,
+        "silent": 0,
+        "correct_flagged": 80
+      },
+      "net": {
+        "errors": 19,
+        "over": 13,
+        "miss": 6,
+        "exact": 194,
+        "multi_exact": 60,
+        "fixed": 3,
+        "lost": 15
+      },
+      "learned": {
+        "errors": 4,
+        "over": 1,
+        "miss": 3,
+        "exact": 211,
+        "multi_exact": 74,
+        "fixed": 3,
+        "lost": 0
+      },
+      "split": {
+        "errors": 0,
+        "over": 0,
+        "miss": 0,
+        "exact": 218,
+        "multi_exact": 78,
+        "fixed": 7,
+        "lost": 0,
+        "alerts": 71,
+        "silent": 0,
+        "correct_flagged": 71
+      },
+      "released": 16,
+      "removed_errors": 0,
+      "outside": 0,
+      "overflow": 44,
+      "issuer": {
+        "KB국민은행": {
+          "edges": 20,
+          "documents": 4,
+          "multi": 4,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 3,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 16,
+            "silent": 0,
+            "correct_flagged": 15
+          },
+          "net": {
+            "errors": 3,
+            "over": 3,
+            "miss": 0,
+            "exact": 1,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 3,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 16,
+            "silent": 0,
+            "correct_flagged": 16
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 12
+        },
+        "고신대학교": {
+          "edges": 40,
+          "documents": 25,
+          "multi": 5,
+          "old": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 0,
+            "correct_flagged": 6
+          },
+          "net": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 4
+        },
+        "공공상생연대기금": {
+          "edges": 40,
+          "documents": 35,
+          "multi": 10,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 34,
+            "multi_exact": 9,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "net": {
+            "errors": 4,
+            "over": 4,
+            "miss": 0,
+            "exact": 31,
+            "multi_exact": 6,
+            "fixed": 1,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 35,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 35,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 10
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 5
+        },
+        "관세평가분류원": {
+          "edges": 15,
+          "documents": 20,
+          "multi": 0,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "대구대학교창업지원단": {
+          "edges": 15,
+          "documents": 10,
+          "multi": 10,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 5
+          },
+          "net": {
+            "errors": 4,
+            "over": 4,
+            "miss": 0,
+            "exact": 6,
+            "multi_exact": 6,
+            "fixed": 0,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 5
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 5
+        },
+        "라이나생명": {
+          "edges": 15,
+          "documents": 15,
+          "multi": 5,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 13,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 6,
+            "silent": 0,
+            "correct_flagged": 6
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 6
+        },
+        "부천도시공사": {
+          "edges": 5,
+          "documents": 10,
+          "multi": 0,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "세종연구원": {
+          "edges": 40,
+          "documents": 30,
+          "multi": 15,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 0,
+            "correct_flagged": 8
+          },
+          "net": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 29,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "released": 5,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "수성대학교산학협력단": {
+          "edges": 30,
+          "documents": 15,
+          "multi": 10,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "창원산업진흥원": {
+          "edges": 20,
+          "documents": 20,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 0,
+            "correct_flagged": 8
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 7
+        },
+        "천안시민프로축구단": {
+          "edges": 35,
+          "documents": 30,
+          "multi": 10,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 28,
+            "multi_exact": 9,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 14,
+            "silent": 0,
+            "correct_flagged": 13
+          },
+          "net": {
+            "errors": 4,
+            "over": 1,
+            "miss": 3,
+            "exact": 24,
+            "multi_exact": 7,
+            "fixed": 1,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "released": 5,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 4
+        },
+        "청강문화산업대학교": {
+          "edges": 24,
+          "documents": 4,
+          "multi": 4,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 5
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 5
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 1
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 20,
+            "silent": 0,
+            "correct_flagged": 19
+          },
+          "net": {
+            "errors": 5,
+            "over": 4,
+            "miss": 1,
+            "exact": 38,
+            "multi_exact": 11,
+            "fixed": 0,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 17,
+            "silent": 0,
+            "correct_flagged": 17
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 11
+        },
+        "low": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 3,
+            "over": 1,
+            "miss": 2,
+            "exact": 39,
+            "multi_exact": 13,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 19,
+            "silent": 0,
+            "correct_flagged": 16
+          },
+          "net": {
+            "errors": 5,
+            "over": 4,
+            "miss": 1,
+            "exact": 38,
+            "multi_exact": 11,
+            "fixed": 1,
+            "lost": 3
+          },
+          "learned": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 41,
+            "multi_exact": 14,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 16,
+            "silent": 0,
+            "correct_flagged": 16
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 9
+        },
+        "original": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 14,
+            "silent": 0,
+            "correct_flagged": 14
+          },
+          "net": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 41,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 10
+          },
+          "released": 4,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 5
+        },
+        "reordered": {
+          "edges": 51,
+          "documents": 42,
+          "multi": 14,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "net": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 39,
+            "multi_exact": 12,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 6,
+            "silent": 0,
+            "correct_flagged": 6
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 3
+        },
+        "skew": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 3,
+            "over": 1,
+            "miss": 2,
+            "exact": 39,
+            "multi_exact": 13,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 25,
+            "silent": 0,
+            "correct_flagged": 22
+          },
+          "net": {
+            "errors": 5,
+            "over": 3,
+            "miss": 2,
+            "exact": 38,
+            "multi_exact": 12,
+            "fixed": 2,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 2,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 22,
+            "silent": 0,
+            "correct_flagged": 22
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 16
+        }
+      }
+    },
+    "batch": {
+      "edges": 299,
+      "documents": 218,
+      "multi": 78,
+      "old": {
+        "errors": 7,
+        "over": 2,
+        "miss": 5,
+        "exact": 206,
+        "multi_exact": 71,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 58,
+        "silent": 0,
+        "correct_flagged": 51
+      },
+      "net": {
+        "errors": 19,
+        "over": 13,
+        "miss": 6,
+        "exact": 194,
+        "multi_exact": 60,
+        "fixed": 3,
+        "lost": 15
+      },
+      "learned": {
+        "errors": 4,
+        "over": 1,
+        "miss": 3,
+        "exact": 211,
+        "multi_exact": 74,
+        "fixed": 3,
+        "lost": 0
+      },
+      "split": {
+        "errors": 0,
+        "over": 0,
+        "miss": 0,
+        "exact": 218,
+        "multi_exact": 78,
+        "fixed": 7,
+        "lost": 0,
+        "alerts": 53,
+        "silent": 0,
+        "correct_flagged": 53
+      },
+      "released": 5,
+      "removed_errors": 0,
+      "outside": 0,
+      "overflow": 0,
+      "issuer": {
+        "KB국민은행": {
+          "edges": 20,
+          "documents": 4,
+          "multi": 4,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 3,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 16,
+            "silent": 0,
+            "correct_flagged": 15
+          },
+          "net": {
+            "errors": 3,
+            "over": 3,
+            "miss": 0,
+            "exact": 1,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 3,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 15,
+            "silent": 0,
+            "correct_flagged": 15
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "고신대학교": {
+          "edges": 40,
+          "documents": 25,
+          "multi": 5,
+          "old": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 3,
+            "over": 0,
+            "miss": 3,
+            "exact": 19,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "공공상생연대기금": {
+          "edges": 40,
+          "documents": 35,
+          "multi": 10,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 34,
+            "multi_exact": 9,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "net": {
+            "errors": 4,
+            "over": 4,
+            "miss": 0,
+            "exact": 31,
+            "multi_exact": 6,
+            "fixed": 1,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 35,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 35,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 10
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "관세평가분류원": {
+          "edges": 15,
+          "documents": 20,
+          "multi": 0,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "대구대학교창업지원단": {
+          "edges": 15,
+          "documents": 10,
+          "multi": 10,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "net": {
+            "errors": 4,
+            "over": 4,
+            "miss": 0,
+            "exact": 6,
+            "multi_exact": 6,
+            "fixed": 0,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "라이나생명": {
+          "edges": 15,
+          "documents": 15,
+          "multi": 5,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 13,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 6,
+            "silent": 0,
+            "correct_flagged": 6
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "부천도시공사": {
+          "edges": 5,
+          "documents": 10,
+          "multi": 0,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 10,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "세종연구원": {
+          "edges": 40,
+          "documents": 30,
+          "multi": 15,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "net": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 29,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "수성대학교산학협력단": {
+          "edges": 30,
+          "documents": 15,
+          "multi": 10,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 10,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "창원산업진흥원": {
+          "edges": 20,
+          "documents": 20,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 20,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "천안시민프로축구단": {
+          "edges": 35,
+          "documents": 30,
+          "multi": 10,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 28,
+            "multi_exact": 9,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 0,
+            "correct_flagged": 8
+          },
+          "net": {
+            "errors": 4,
+            "over": 1,
+            "miss": 3,
+            "exact": 24,
+            "multi_exact": 7,
+            "fixed": 1,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 30,
+            "multi_exact": 10,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "청강문화산업대학교": {
+          "edges": 24,
+          "documents": 4,
+          "multi": 4,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 4,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 11
+          },
+          "net": {
+            "errors": 5,
+            "over": 4,
+            "miss": 1,
+            "exact": 38,
+            "multi_exact": 11,
+            "fixed": 0,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 1,
+            "lost": 0,
+            "alerts": 11,
+            "silent": 0,
+            "correct_flagged": 11
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "low": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 3,
+            "over": 1,
+            "miss": 2,
+            "exact": 39,
+            "multi_exact": 13,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "net": {
+            "errors": 5,
+            "over": 4,
+            "miss": 1,
+            "exact": 38,
+            "multi_exact": 11,
+            "fixed": 1,
+            "lost": 3
+          },
+          "learned": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 41,
+            "multi_exact": 14,
+            "fixed": 1,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 12
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "original": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 12
+          },
+          "net": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 41,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 11,
+            "silent": 0,
+            "correct_flagged": 11
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "reordered": {
+          "edges": 51,
+          "documents": 42,
+          "multi": 14,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 10,
+            "silent": 0,
+            "correct_flagged": 10
+          },
+          "net": {
+            "errors": 2,
+            "over": 1,
+            "miss": 1,
+            "exact": 39,
+            "multi_exact": 12,
+            "fixed": 0,
+            "lost": 2
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 42,
+            "multi_exact": 14,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "skew": {
+          "edges": 62,
+          "documents": 44,
+          "multi": 16,
+          "old": {
+            "errors": 3,
+            "over": 1,
+            "miss": 2,
+            "exact": 39,
+            "multi_exact": 13,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 9
+          },
+          "net": {
+            "errors": 5,
+            "over": 3,
+            "miss": 2,
+            "exact": 38,
+            "multi_exact": 12,
+            "fixed": 2,
+            "lost": 4
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 42,
+            "multi_exact": 15,
+            "fixed": 2,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 44,
+            "multi_exact": 16,
+            "fixed": 3,
+            "lost": 0,
+            "alerts": 12,
+            "silent": 0,
+            "correct_flagged": 12
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      }
+    }
+  }
+}

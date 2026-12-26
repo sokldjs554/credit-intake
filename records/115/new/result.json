@@ -1,0 +1,1756 @@
+{
+  "primary": {
+    "single": {
+      "edges": 90,
+      "documents": 65,
+      "multi": 15,
+      "old": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 18,
+        "silent": 1,
+        "correct_flagged": 15
+      },
+      "net": {
+        "errors": 5,
+        "over": 0,
+        "miss": 5,
+        "exact": 55,
+        "multi_exact": 5,
+        "fixed": 0,
+        "lost": 1
+      },
+      "learned": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0
+      },
+      "split": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 11,
+        "silent": 1,
+        "correct_flagged": 8
+      },
+      "released": 7,
+      "removed_errors": 0,
+      "outside": 1,
+      "overflow": 1,
+      "issuer": {
+        "과학기술정보통신부": {
+          "edges": 35,
+          "documents": 10,
+          "multi": 10,
+          "old": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 1,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 5,
+            "over": 0,
+            "miss": 5,
+            "exact": 0,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 1
+        },
+        "수문통골목형상점가유망골목상권기획자": {
+          "edges": 55,
+          "documents": 55,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 11,
+            "silent": 0,
+            "correct_flagged": 11
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "released": 4,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "low": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 1
+        },
+        "original": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 1,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 0
+        },
+        "reordered": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "skew": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      }
+    },
+    "batch": {
+      "edges": 90,
+      "documents": 65,
+      "multi": 15,
+      "old": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 15,
+        "silent": 1,
+        "correct_flagged": 12
+      },
+      "net": {
+        "errors": 5,
+        "over": 0,
+        "miss": 5,
+        "exact": 55,
+        "multi_exact": 5,
+        "fixed": 0,
+        "lost": 1
+      },
+      "learned": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0
+      },
+      "split": {
+        "errors": 4,
+        "over": 0,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 7,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 10,
+        "silent": 1,
+        "correct_flagged": 7
+      },
+      "released": 5,
+      "removed_errors": 0,
+      "outside": 1,
+      "overflow": 0,
+      "issuer": {
+        "과학기술정보통신부": {
+          "edges": 35,
+          "documents": 10,
+          "multi": 10,
+          "old": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 1,
+            "correct_flagged": 5
+          },
+          "net": {
+            "errors": 5,
+            "over": 0,
+            "miss": 5,
+            "exact": 0,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 2,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 4,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 0
+        },
+        "수문통골목형상점가유망골목상권기획자": {
+          "edges": 55,
+          "documents": 55,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 0,
+            "correct_flagged": 7
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 55,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 6,
+            "silent": 0,
+            "correct_flagged": 6
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "low": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "original": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 1,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 0
+        },
+        "reordered": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 3,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "skew": {
+          "edges": 18,
+          "documents": 13,
+          "multi": 3,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      }
+    }
+  },
+  "related": {
+    "single": {
+      "edges": 75,
+      "documents": 65,
+      "multi": 10,
+      "old": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 20,
+        "silent": 1,
+        "correct_flagged": 16
+      },
+      "net": {
+        "errors": 5,
+        "over": 0,
+        "miss": 5,
+        "exact": 57,
+        "multi_exact": 10,
+        "fixed": 1,
+        "lost": 1
+      },
+      "learned": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0
+      },
+      "split": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 9,
+        "silent": 1,
+        "correct_flagged": 5
+      },
+      "released": 11,
+      "removed_errors": 0,
+      "outside": 4,
+      "overflow": 4,
+      "issuer": {
+        "서강대학교판교캠퍼스사업단": {
+          "edges": 25,
+          "documents": 15,
+          "multi": 5,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "서울대학교": {
+          "edges": 20,
+          "documents": 25,
+          "multi": 0,
+          "old": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 7,
+            "silent": 1,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 5,
+            "over": 0,
+            "miss": 5,
+            "exact": 17,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 4,
+          "overflow": 4
+        },
+        "수협중앙회": {
+          "edges": 30,
+          "documents": 25,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 8,
+            "silent": 0,
+            "correct_flagged": 8
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "released": 5,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 3,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 1
+        },
+        "low": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 5,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 2,
+          "overflow": 2
+        },
+        "original": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "reordered": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "skew": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 1,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 1,
+            "correct_flagged": 2
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 1
+        }
+      }
+    },
+    "batch": {
+      "edges": 75,
+      "documents": 65,
+      "multi": 10,
+      "old": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 15,
+        "silent": 1,
+        "correct_flagged": 11
+      },
+      "net": {
+        "errors": 5,
+        "over": 0,
+        "miss": 5,
+        "exact": 57,
+        "multi_exact": 10,
+        "fixed": 1,
+        "lost": 1
+      },
+      "learned": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0
+      },
+      "split": {
+        "errors": 5,
+        "over": 1,
+        "miss": 4,
+        "exact": 57,
+        "multi_exact": 9,
+        "fixed": 0,
+        "lost": 0,
+        "alerts": 6,
+        "silent": 1,
+        "correct_flagged": 2
+      },
+      "released": 9,
+      "removed_errors": 0,
+      "outside": 1,
+      "overflow": 0,
+      "issuer": {
+        "서강대학교판교캠퍼스사업단": {
+          "edges": 25,
+          "documents": 15,
+          "multi": 5,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 15,
+            "multi_exact": 5,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 14,
+            "multi_exact": 4,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 0,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "서울대학교": {
+          "edges": 20,
+          "documents": 25,
+          "multi": 0,
+          "old": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 9,
+            "silent": 1,
+            "correct_flagged": 6
+          },
+          "net": {
+            "errors": 5,
+            "over": 0,
+            "miss": 5,
+            "exact": 17,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 4,
+            "over": 0,
+            "miss": 4,
+            "exact": 18,
+            "multi_exact": 0,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 5,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 0
+        },
+        "수협중앙회": {
+          "edges": 30,
+          "documents": 25,
+          "multi": 5,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 4,
+            "silent": 0,
+            "correct_flagged": 4
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 25,
+            "multi_exact": 5,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 0,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 4,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        }
+      },
+      "condition": {
+        "jpeg": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "low": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "net": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 2,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 1,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "original": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 2
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 1,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 1,
+            "miss": 0,
+            "exact": 12,
+            "multi_exact": 1,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 0
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "reordered": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 0,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "learned": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 0,
+            "over": 0,
+            "miss": 0,
+            "exact": 13,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 0,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 0,
+          "overflow": 0
+        },
+        "skew": {
+          "edges": 15,
+          "documents": 13,
+          "multi": 2,
+          "old": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 3,
+            "silent": 1,
+            "correct_flagged": 3
+          },
+          "net": {
+            "errors": 2,
+            "over": 0,
+            "miss": 2,
+            "exact": 10,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 1
+          },
+          "learned": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0
+          },
+          "split": {
+            "errors": 1,
+            "over": 0,
+            "miss": 1,
+            "exact": 11,
+            "multi_exact": 2,
+            "fixed": 0,
+            "lost": 0,
+            "alerts": 1,
+            "silent": 1,
+            "correct_flagged": 1
+          },
+          "released": 2,
+          "removed_errors": 0,
+          "outside": 1,
+          "overflow": 0
+        }
+      }
+    }
+  }
+}

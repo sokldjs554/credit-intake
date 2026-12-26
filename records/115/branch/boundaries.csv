@@ -1,0 +1,11 @@
+﻿cohort,mode,condition,issuer,truth,packet,right,old,net,learned,split,p,low,high,reason,before_flag,protected,release,flag,risk,automatic_registration,rank,overflow
+branch,batch,original,한국은행대구경북본부,1,4,2,1,1,1,1,0.9940508,0.9933317,0.9947417,retain,False,False,False,False,0.02774549089372158,False,0,False
+branch,single,original,한국은행대구경북본부,1,4,2,1,1,1,1,0.9940508,0.9933317,0.9947417,retain,False,False,False,False,0.02774549089372158,False,0,False
+branch,batch,reordered,한국은행대구경북본부,1,4,2,1,1,1,1,0.994287,0.9938571,0.9948686,retain,False,False,False,False,0.026727065443992615,False,0,False
+branch,single,reordered,한국은행대구경북본부,1,4,2,1,1,1,1,0.994287,0.9938571,0.9948686,retain,False,False,False,False,0.026727065443992615,False,0,False
+branch,batch,jpeg,한국은행대구경북본부,1,4,2,1,1,1,1,0.9963938,0.9957166,0.9970914,retain,False,False,False,False,0.022313855588436127,False,0,False
+branch,single,jpeg,한국은행대구경북본부,1,4,2,1,1,1,1,0.9963938,0.9957166,0.9970914,retain,False,False,False,False,0.022313855588436127,False,0,False
+branch,batch,low,한국은행대구경북본부,1,4,2,1,1,1,1,0.9963261,0.9956521,0.9969972,retain,False,False,False,False,0.021823175251483917,False,0,False
+branch,single,low,한국은행대구경북본부,1,4,2,1,1,1,1,0.9963261,0.9956521,0.9969972,retain,False,False,False,False,0.021823175251483917,False,0,False
+branch,batch,skew,한국은행대구경북본부,1,4,2,1,1,1,1,0.9748054,0.9679542,0.9804504,retain,False,False,False,False,0.10307224094867706,False,0,False
+branch,single,skew,한국은행대구경북본부,1,4,2,1,1,1,1,0.9748054,0.9679542,0.9804504,retain,False,False,False,False,0.10307224094867706,False,0,False

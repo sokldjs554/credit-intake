@@ -1,0 +1,367 @@
+{
+  "docs": {
+    "x191_1": {
+      "issuer": "경기도",
+      "source": "x191",
+      "first": 1,
+      "last": 1,
+      "pages": 1,
+      "title": "사업신청서",
+      "kind": "application",
+      "pixels": [
+        "a0e087f2284d72ddb21c5b4f745b0028c9e75b30cca9b41e5e5ac5a225a22a0f"
+      ],
+      "max_prior": 0.4636
+    },
+    "x191_2": {
+      "issuer": "경기도",
+      "source": "x191",
+      "first": 2,
+      "last": 2,
+      "pages": 1,
+      "title": "기관소개서",
+      "kind": "other",
+      "pixels": [
+        "0897cea770ef2092cf9481eff67e67f1d30b53c6731c8c0fe344582b99dd2759"
+      ],
+      "max_prior": 0.473039
+    },
+    "x191_3": {
+      "issuer": "경기도",
+      "source": "x191",
+      "first": 3,
+      "last": 4,
+      "pages": 2,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "adcc0aa736a11fd76ae9070cf2b04a050294f58f6a5dd0a9cffc04bfdf51996a",
+        "7a88c92dd59c66ad247f6248cf06a55c3b3cce45cf508afcd1b8180f9764f3b9"
+      ],
+      "max_prior": 0.395564
+    },
+    "x191_5": {
+      "issuer": "경기도",
+      "source": "x191",
+      "first": 5,
+      "last": 5,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "19b58dc075f9ace60ec5afc72debd6ac7c815bdb242d3ae877c52672ddbc496b"
+      ],
+      "max_prior": 0.322042
+    },
+    "x191_6": {
+      "issuer": "경기도",
+      "source": "x191",
+      "first": 6,
+      "last": 6,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "7a3673db0d5f9e3d6f1279edef0061e12da3979f7b42b71d1ba5fcb64de24ce6"
+      ],
+      "max_prior": 0.434814
+    },
+    "x189_20": {
+      "issuer": "대한체육회",
+      "source": "x189",
+      "first": 20,
+      "last": 21,
+      "pages": 2,
+      "title": "임용결격사유관련규정",
+      "kind": "other",
+      "pixels": [
+        "213fa18cb36750865a73a80f05ba7cc25ad47d247d421447499bc7b134cfa4b8",
+        "45ace96b4febb9a37cccd13d7bd58e1274aed942d17425a8cb3384abde509669"
+      ],
+      "max_prior": 0.478133
+    },
+    "x189_22": {
+      "issuer": "대한체육회",
+      "source": "x189",
+      "first": 22,
+      "last": 22,
+      "pages": 1,
+      "title": "전략과제",
+      "kind": "other",
+      "pixels": [
+        "e210322d1f5d642e428a932d0897564b38e40ffd65621262ccdb4c71391e4e27"
+      ],
+      "max_prior": 0.575701
+    },
+    "x189_23": {
+      "issuer": "대한체육회",
+      "source": "x189",
+      "first": 23,
+      "last": 23,
+      "pages": 1,
+      "title": "체육계학교기준",
+      "kind": "other",
+      "pixels": [
+        "802145be9ac6cbbaddc6ec9af86c9cacf2084036a0656fb5f26df2b61ee4db42"
+      ],
+      "max_prior": 0.629905
+    },
+    "x442_1": {
+      "issuer": "전기수소차RFP발급기관미확정",
+      "source": "x442",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "총괄과제",
+      "kind": "other",
+      "pixels": [
+        "c5bade2513dafca012005e2151aef07615a31ce2ba5e965cd31b15d68bb7082f",
+        "88e7f492a0052b0b26e353776dfc029e6efa0f5ae4784d9d9d4cc20354495463"
+      ],
+      "max_prior": 0.493666
+    },
+    "x442_3": {
+      "issuer": "전기수소차RFP발급기관미확정",
+      "source": "x442",
+      "first": 3,
+      "last": 4,
+      "pages": 2,
+      "title": "세부과제1",
+      "kind": "other",
+      "pixels": [
+        "b59f7382eb2fb3a6a924462067673497103e9f5ccdbe51bcd193d6b7b6e03ef1",
+        "8ffcfa1e83316f15585c05b9f74655bee9ee3eea5b4be8f029c757df77e3893a"
+      ],
+      "max_prior": 0.580194
+    },
+    "x442_5": {
+      "issuer": "전기수소차RFP발급기관미확정",
+      "source": "x442",
+      "first": 5,
+      "last": 6,
+      "pages": 2,
+      "title": "세부과제2",
+      "kind": "other",
+      "pixels": [
+        "d90e88f46403316fe1f02e5eebfcdec8e6f0f9f30e6c29c5ab9df096444e789e",
+        "689505fa0c7a67763d13beb301e64b37522f66168644bc52004e6c286f7b9dd3"
+      ],
+      "max_prior": 0.651993
+    },
+    "x442_7": {
+      "issuer": "전기수소차RFP발급기관미확정",
+      "source": "x442",
+      "first": 7,
+      "last": 8,
+      "pages": 2,
+      "title": "세부과제3",
+      "kind": "other",
+      "pixels": [
+        "29002c0f776566eabc0c0c75e41977cc1581a297a2ca3749a901e22bf77c6fed",
+        "1f7f477c79509d3d8fbec4e3bcd28a77519217039b60b7b0e585b38df6a5fb09"
+      ],
+      "max_prior": 0.714635
+    },
+    "x442_9": {
+      "issuer": "전기수소차RFP발급기관미확정",
+      "source": "x442",
+      "first": 9,
+      "last": 10,
+      "pages": 2,
+      "title": "세부과제4",
+      "kind": "other",
+      "pixels": [
+        "1523f423975cc30229f68886e72a47ef94c60a1f30e46d784c820b8932da5dc4",
+        "c995b4f1f96d14fed1d00637c342288f789efb71836d27bfd171ac394d28d368"
+      ],
+      "max_prior": 0.676717
+    },
+    "x127_9": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "장학금지원신청서",
+      "kind": "application",
+      "pixels": [
+        "9b21057053d715f96b1ca107b4875da84b2af91eb06fb5a45ce96ab723e7ebce"
+      ],
+      "max_prior": 0.425162
+    },
+    "x127_10": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "장학생추천서",
+      "kind": "other",
+      "pixels": [
+        "cb24f47aac545c310c0cadbbb08c71c675ae7c6d5fb44df6d6258c89831ffc9f"
+      ],
+      "max_prior": 0.418592
+    },
+    "x127_11": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "대회수상실적서",
+      "kind": "other",
+      "pixels": [
+        "cbbd8b71f87abe18bc4c4e67b4754e64b7c45d92013f07ee390b25eb9a8dde92"
+      ],
+      "max_prior": 0.353851
+    },
+    "x127_12": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 12,
+      "last": 12,
+      "pages": 1,
+      "title": "자기소개서",
+      "kind": "other",
+      "pixels": [
+        "9928e85036bca52e44e70d7bd1bb9973eab1cb74c41ce3f8c8c977a883ab9173"
+      ],
+      "max_prior": 0.371792
+    },
+    "x127_13": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 13,
+      "last": 13,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "7bbcda10960ff8763783a0417b23345cc8cde4ee8da2a85077f8ce8efe15b6d8"
+      ],
+      "max_prior": 0.344321
+    },
+    "x127_14": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 14,
+      "last": 14,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "1d67031b0ae51daf1b3d10440befecfa140a187c2b53c205f918d33bef37c9c3"
+      ],
+      "max_prior": 0.496556
+    },
+    "x127_15": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 15,
+      "last": 15,
+      "pages": 1,
+      "title": "연구활동비지원신청서",
+      "kind": "application",
+      "pixels": [
+        "d7c45ce3bc2b265508cf1bcaf0cd56db32f5be323fdb520ffdc5c2ba642120e9"
+      ],
+      "max_prior": 0.383654
+    },
+    "x127_16": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 16,
+      "last": 16,
+      "pages": 1,
+      "title": "실적서",
+      "kind": "other",
+      "pixels": [
+        "b037510a7e6595cfea302fcfddf6ad4fbc55a03901cc238e496e8d977a060730"
+      ],
+      "max_prior": 0.512495
+    },
+    "x127_17": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 17,
+      "last": 17,
+      "pages": 1,
+      "title": "운영계획서",
+      "kind": "other",
+      "pixels": [
+        "486b92812b0b5aa4104a3eb98577da55cfdf12a83f079cdbc7c9532ecfe77f81"
+      ],
+      "max_prior": 0.30814
+    },
+    "x127_18": {
+      "issuer": "동구교육발전장학회",
+      "source": "x127",
+      "first": 18,
+      "last": 18,
+      "pages": 1,
+      "title": "추천서",
+      "kind": "other",
+      "pixels": [
+        "33bbe1bc42cb92733e8ff3348b35c24fedc836ef3dc695376ce42b20380524ec"
+      ],
+      "max_prior": 0.498644
+    }
+  },
+  "sources": {
+    "x191": {
+      "url": "https://www.paju.go.kr/component/file/ND_fileDownload.do?id=26587081-0917-4f8a-bbe4-c1706df21f55",
+      "sha256": "8f19aee67bab5e76a2ce45e487219d98225e8512f0946bed287cf2d37f9b01eb"
+    },
+    "x189": {
+      "url": "https://sports.or.kr/sports/cmmn/file/fileDown.do?atchFileId=204c076f29ba464f8367c3eb7a074c71&fileSn=1&menuNo=200027",
+      "sha256": "37eff00c8a007dc5deb39c4fdc039e5c0f84c521ff301ca04def10750f710891"
+    },
+    "x442": {
+      "url": "https://grant-documents.thevc.kr/221961_08.+RFP-2024-%ED%8C%A8%ED%82%A4%EC%A7%80(%ED%8A%B9%ED%99%94%EB%8B%A8%EC%A7%80)-%EC%A0%84%EA%B8%B0%EC%88%98%EC%86%8C%EC%B0%A8.pdf",
+      "sha256": "ddbde5f7573c89e1ccd7821c20ea3384021fdddfcd64d292b7b27dc45475b5b8"
+    },
+    "x127": {
+      "url": "https://ipsi.kmcu.ac.kr/kr/index.php?pCode=notice&CgCode=003&pg=51&mode=fdn&idx=38424&num=1",
+      "sha256": "09e5d07c2ceac3aededb777c25e90afa92c7b3ac3c31246610e77f76747c5739"
+    }
+  },
+  "packets": [
+    [
+      "x191_1",
+      "x191_2",
+      "x191_3",
+      "x191_5",
+      "x191_6"
+    ],
+    [
+      "x189_20",
+      "x189_22",
+      "x189_23"
+    ],
+    [
+      "x442_1",
+      "x442_3",
+      "x442_5",
+      "x442_7",
+      "x442_9"
+    ],
+    [
+      "x127_9",
+      "x127_10",
+      "x127_11",
+      "x127_12",
+      "x127_13",
+      "x127_14",
+      "x127_15",
+      "x127_16",
+      "x127_17",
+      "x127_18"
+    ]
+  ],
+  "issuers": [
+    "경기도",
+    "대한체육회",
+    "전기수소차RFP발급기관미확정",
+    "동구교육발전장학회"
+  ]
+}
