@@ -1,0 +1,57 @@
+{
+  "threshold": 0.25701322173822877,
+  "dev": {
+    "old": {
+      "correct": 0,
+      "wrong": 0,
+      "hold": 9,
+      "answers": {
+        "UNKNOWN": 9
+      }
+    },
+    "context": {
+      "correct": 2,
+      "wrong": 7,
+      "hold": 0,
+      "answers": {
+        "START": 9
+      }
+    },
+    "binary": {
+      "correct": 7,
+      "wrong": 2,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 9
+      }
+    },
+    "adjusted": {
+      "correct": 9,
+      "wrong": 0,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 7,
+        "START": 2
+      }
+    }
+  },
+  "external": {
+    "binary": {
+      "correct": 3,
+      "wrong": 5,
+      "hold": 0,
+      "answers": {
+        "CONTINUE": 8
+      }
+    },
+    "adjusted": {
+      "correct": 5,
+      "wrong": 3,
+      "hold": 0,
+      "answers": {
+        "START": 4,
+        "CONTINUE": 4
+      }
+    }
+  }
+}

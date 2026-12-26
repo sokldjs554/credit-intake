@@ -1,7 +1,6 @@
 """Review scheduler. Keep the safety queue separate from the daily shortlist."""
 from stage86c.policy import queue
 from stage95.policy import rank as legacy_rank
-from .ranker import risks
 
 
 def signals(row, i):
@@ -29,6 +28,7 @@ def key(x):
 
 
 def route(batch, model, prior):
+    from .ranker import risks
     if len({r['packet'] for r in batch})!=len(batch):
         raise ValueError('duplicate packet')
     q=queue(batch)

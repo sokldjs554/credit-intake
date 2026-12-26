@@ -1,6 +1,8 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
-[최신 · 96~100단계 검수 우선순위와 기관 분리 평가](docs/review100.md) · [신규 7기관 결과](records/100/result.json)
+[최신 · 101~105단계 분할 오류 수정 및 검수량 검증](docs/review105.md) · [신규 4기관 평가](records/105/external/result.json)
+
+[이전 · 96~100단계 검수 우선순위와 기관 분리 평가](docs/review100.md) · [신규 7기관 결과](records/100/result.json)
 
 [95단계 · 12기관 58개 입력과 OCR 재사용](docs/review95.md) · [기관별 집계](records/94/result.json) · [경계별 결과](records/94/boundaries.csv)
 
