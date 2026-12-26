@@ -1,0 +1,448 @@
+{
+  "total": {
+    "edges": 299,
+    "errors": 20,
+    "over": 11,
+    "missed": 9,
+    "previous_flags": 180,
+    "flags": 180,
+    "silent": 0,
+    "before_silent": 0,
+    "reviewed": 58,
+    "outside": {
+      "original": 5,
+      "prior95": 8,
+      "learned": 7,
+      "rank": 0
+    },
+    "gained": 5,
+    "lost": 0,
+    "docs": 218,
+    "exact": 189,
+    "multi": 78,
+    "multi_exact": 58
+  },
+  "groups": {
+    "original": {
+      "edges": 62,
+      "errors": 4,
+      "over": 2,
+      "missed": 2,
+      "previous_flags": 27,
+      "flags": 27,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 12,
+      "outside": {
+        "original": 1,
+        "prior95": 1,
+        "learned": 1,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 44,
+      "exact": 38,
+      "multi": 16,
+      "multi_exact": 12
+    },
+    "reordered": {
+      "edges": 51,
+      "errors": 1,
+      "over": 1,
+      "missed": 0,
+      "previous_flags": 19,
+      "flags": 19,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 10,
+      "outside": {
+        "original": 1,
+        "prior95": 1,
+        "learned": 1,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 42,
+      "exact": 41,
+      "multi": 14,
+      "multi_exact": 13
+    },
+    "jpeg": {
+      "edges": 62,
+      "errors": 5,
+      "over": 3,
+      "missed": 2,
+      "previous_flags": 44,
+      "flags": 44,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 12,
+      "outside": {
+        "original": 1,
+        "prior95": 2,
+        "learned": 1,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 44,
+      "exact": 37,
+      "multi": 16,
+      "multi_exact": 11
+    },
+    "low": {
+      "edges": 62,
+      "errors": 4,
+      "over": 2,
+      "missed": 2,
+      "previous_flags": 44,
+      "flags": 44,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 12,
+      "outside": {
+        "original": 1,
+        "prior95": 2,
+        "learned": 2,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 44,
+      "exact": 38,
+      "multi": 16,
+      "multi_exact": 12
+    },
+    "skew": {
+      "edges": 62,
+      "errors": 6,
+      "over": 3,
+      "missed": 3,
+      "previous_flags": 46,
+      "flags": 46,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 12,
+      "outside": {
+        "original": 1,
+        "prior95": 2,
+        "learned": 2,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 44,
+      "exact": 35,
+      "multi": 16,
+      "multi_exact": 10
+    }
+  },
+  "issuers": {
+    "KB국민은행": {
+      "edges": 20,
+      "errors": 3,
+      "over": 3,
+      "missed": 0,
+      "previous_flags": 18,
+      "flags": 18,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 15,
+      "outside": {
+        "original": 0,
+        "prior95": 3,
+        "learned": 2,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 4,
+      "exact": 1,
+      "multi": 4,
+      "multi_exact": 1
+    },
+    "라이나생명": {
+      "edges": 15,
+      "errors": 2,
+      "over": 0,
+      "missed": 2,
+      "previous_flags": 13,
+      "flags": 13,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 8,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 15,
+      "exact": 11,
+      "multi": 5,
+      "multi_exact": 3
+    },
+    "고신대학교": {
+      "edges": 40,
+      "errors": 3,
+      "over": 0,
+      "missed": 3,
+      "previous_flags": 22,
+      "flags": 22,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 7,
+      "outside": {
+        "original": 1,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 1,
+      "lost": 0,
+      "docs": 25,
+      "exact": 19,
+      "multi": 5,
+      "multi_exact": 2
+    },
+    "대구대학교창업지원단": {
+      "edges": 15,
+      "errors": 1,
+      "over": 1,
+      "missed": 0,
+      "previous_flags": 10,
+      "flags": 10,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 1,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 10,
+      "exact": 9,
+      "multi": 10,
+      "multi_exact": 9
+    },
+    "천안시민프로축구단": {
+      "edges": 35,
+      "errors": 4,
+      "over": 0,
+      "missed": 4,
+      "previous_flags": 33,
+      "flags": 33,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 11,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 30,
+      "exact": 22,
+      "multi": 10,
+      "multi_exact": 6
+    },
+    "창원산업진흥원": {
+      "edges": 20,
+      "errors": 0,
+      "over": 0,
+      "missed": 0,
+      "previous_flags": 13,
+      "flags": 13,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 3,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 20,
+      "exact": 20,
+      "multi": 5,
+      "multi_exact": 5
+    },
+    "수성대학교산학협력단": {
+      "edges": 30,
+      "errors": 0,
+      "over": 0,
+      "missed": 0,
+      "previous_flags": 13,
+      "flags": 13,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 0,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 15,
+      "exact": 15,
+      "multi": 10,
+      "multi_exact": 10
+    },
+    "청강문화산업대학교": {
+      "edges": 24,
+      "errors": 2,
+      "over": 2,
+      "missed": 0,
+      "previous_flags": 23,
+      "flags": 23,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 2,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 4,
+      "exact": 2,
+      "multi": 4,
+      "multi_exact": 2
+    },
+    "세종연구원": {
+      "edges": 40,
+      "errors": 0,
+      "over": 0,
+      "missed": 0,
+      "previous_flags": 23,
+      "flags": 23,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 3,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 30,
+      "exact": 30,
+      "multi": 15,
+      "multi_exact": 15
+    },
+    "부천도시공사": {
+      "edges": 5,
+      "errors": 0,
+      "over": 0,
+      "missed": 0,
+      "previous_flags": 0,
+      "flags": 0,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 0,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 10,
+      "exact": 10,
+      "multi": 0,
+      "multi_exact": 0
+    },
+    "공공상생연대기금": {
+      "edges": 40,
+      "errors": 5,
+      "over": 5,
+      "missed": 0,
+      "previous_flags": 12,
+      "flags": 12,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 8,
+      "outside": {
+        "original": 4,
+        "prior95": 5,
+        "learned": 5,
+        "rank": 0
+      },
+      "gained": 4,
+      "lost": 0,
+      "docs": 35,
+      "exact": 30,
+      "multi": 10,
+      "multi_exact": 5
+    },
+    "관세평가분류원": {
+      "edges": 15,
+      "errors": 0,
+      "over": 0,
+      "missed": 0,
+      "previous_flags": 0,
+      "flags": 0,
+      "silent": 0,
+      "before_silent": 0,
+      "reviewed": 0,
+      "outside": {
+        "original": 0,
+        "prior95": 0,
+        "learned": 0,
+        "rank": 0
+      },
+      "gained": 0,
+      "lost": 0,
+      "docs": 20,
+      "exact": 20,
+      "multi": 0,
+      "multi_exact": 0
+    }
+  },
+  "delta_pp_interval": [
+    0.0,
+    4.1916
+  ],
+  "packets": 58,
+  "p50_ms": 1363.8914,
+  "vlm": {
+    "full": {
+      "n": 9,
+      "correct": 0,
+      "hold": 9,
+      "wrong": 0,
+      "status": {
+        "explicit": 9
+      },
+      "median_ms": 20238.219
+    },
+    "detail": {
+      "n": 9,
+      "correct": 0,
+      "hold": 9,
+      "wrong": 0,
+      "status": {
+        "explicit": 9
+      },
+      "median_ms": 18482.746
+    }
+  }
+}
