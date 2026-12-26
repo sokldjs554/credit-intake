@@ -1,0 +1,13 @@
+group,method,packet,issuer,right,y,split,error,marked,rank,inside,outside,silent,fixed,lost,heading,notice_pages,flags
+original,81,4,명지전문대학창업보육센터,2,1,0,1,1,4,1,0,0,0,0,퇴거희망원,,shared_banner|changed_proposal|head_conflict|changed|new_serial|form_heading|shared_merge_risk
+repeat,81,4,명지전문대학창업보육센터,2,1,0,1,1,4,1,0,0,0,0,퇴거희망원,,shared_banner|changed_proposal|head_conflict|changed|new_serial|form_heading|shared_merge_risk
+jpeg,81,4,명지전문대학창업보육센터,4,1,0,1,1,7,1,0,0,0,0,연장희망원,,prior_warning|scan_heading|head_conflict|sequence_conflict|scan_gap|heading_conflict|form_heading|shared_merge_risk
+jpeg,81,5,한국사회적기업진흥원,3,0,1,1,1,20,0,1,0,0,0,,,unnumbered_split|connected_heading|prior_warning|scan_heading|head_conflict|sequence_conflict|auxiliary_conflict|heading_conflict|possible_inner
+jpeg,81,8,은평구민장학재단,7,1,0,1,1,2,1,0,0,0,0,체크리스트,,unresolved_title|prior_warning|scan_heading|head_conflict|heading_conflict|possible_start|independent_title|visual_heading|two_heads_disagree
+low,81,4,명지전문대학창업보육센터,2,1,0,1,1,11,0,1,0,0,0,퇴거희망원,,sequence_conflict|scan_gap|heading_conflict|form_heading|shared_merge_risk
+low,81,5,한국사회적기업진흥원,3,0,1,1,1,24,0,1,0,0,0,,,possible_continuation|unnumbered_split|connected_heading|prior_warning|scan_heading|head_conflict|sequence_conflict|heading_conflict|possible_inner
+low,81,8,은평구민장학재단,7,1,0,1,1,3,1,0,0,0,0,체크리스트,,unresolved_title|prior_warning|head_conflict|heading_conflict|visual_heading|two_heads_disagree
+skew,81,4,명지전문대학창업보육센터,4,1,0,1,1,8,1,0,0,0,0,연장희망원,,prior_warning|scan_heading|sequence_conflict|scan_gap|heading_conflict|form_heading|shared_merge_risk
+skew,81,5,한국사회적기업진흥원,3,0,1,1,1,18,0,1,0,0,0,,,possible_continuation|unnumbered_split|connected_heading|prior_warning|scan_heading|head_conflict|sequence_conflict|heading_conflict|possible_inner
+skew,81,8,은평구민장학재단,6,1,0,1,1,1,1,0,0,0,0,체크리스트,,unresolved_title|override|prior_warning|scan_heading|head_conflict|changed|sequence_conflict|auxiliary_conflict|heading_conflict|possible_start|independent_title|visual_heading|two_heads_disagree
+skew,81,8,은평구민장학재단,7,1,0,1,1,11,0,1,0,0,0,,,prior_warning|scan_heading|scan_gap|possible_start|visual_heading|two_heads_disagree

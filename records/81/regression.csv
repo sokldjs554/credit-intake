@@ -1,0 +1,16 @@
+group,right,title,expected,before,marked,without,bare_marked,after,review,previous_rank,unsafe_rank,protected_rank,flags
+original,2,사업계획서,1,1,1,1,1,1,1,5,6,5,model_disagreement|unnumbered_split|ambiguous_scope|small_margin|connected_heading|prior_warning|head_conflict|weak_anchor
+original,3,사업능력평가서,1,0,0,0,1,1,1,,,,form_heading|shared_merge_risk|listed_form|primary_conflict
+original,4,개인정보동의서,1,1,1,1,1,1,1,4,4,4,possible_start|unresolved_title|override|prior_warning|head_conflict|primary_disagreement|primary_conflict|consent_scope
+reordered,2,사업능력평가서,1,0,0,0,1,1,1,,,,form_heading|shared_merge_risk|listed_form|primary_conflict
+reordered,3,개인정보동의서,1,1,1,1,1,1,1,5,5,5,possible_start|unresolved_title|override|prior_warning|head_conflict|primary_disagreement|primary_conflict|consent_scope
+reordered,4,입주신청서,1,1,0,1,0,1,0,,,,
+jpeg,2,사업계획서,1,1,1,1,1,1,1,15,16,16,unnumbered_split|small_margin|prior_warning|scan_heading|head_conflict|sequence_conflict
+jpeg,3,사업능력평가서,1,0,1,0,1,1,1,10,9,9,prior_warning|scan_heading|form_heading|shared_merge_risk|listed_form|primary_conflict
+jpeg,4,개인정보동의서,1,1,1,1,1,1,1,8,11,11,model_disagreement|possible_start|unresolved_title|small_margin|override|prior_warning|scan_heading|head_conflict|primary_disagreement|primary_conflict|weak_anchor|consent_scope
+low,2,,1,0,1,0,1,0,1,4,4,4,small_margin|prior_warning|head_conflict|sequence_conflict|scan_gap|visual_heading
+low,3,사업능력평가서,1,0,1,0,1,1,1,10,12,12,scan_gap|form_heading|shared_merge_risk|listed_form|primary_conflict
+low,4,개인정보동의서,1,1,1,1,1,1,1,12,13,13,model_disagreement|possible_start|unresolved_title|small_margin|override|prior_warning|scan_heading|head_conflict|primary_disagreement|primary_conflict|weak_anchor|consent_scope
+skew,2,사업계획서,1,1,1,1,1,1,1,19,20,20,unnumbered_split|ambiguous_scope|connected_heading|prior_warning|scan_heading|head_conflict
+skew,3,사업능력평가서,1,0,1,0,1,1,1,6,8,6,prior_warning|scan_heading|form_heading|shared_merge_risk|listed_form|primary_conflict
+skew,4,개인정보동의서,1,0,1,0,1,1,1,2,1,2,possible_start|sequence_conflict|scan_gap|heading_conflict|consent_scope|visual_heading|form_heading|two_heads_disagree|listed_form|primary_conflict
