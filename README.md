@@ -1,5 +1,7 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
+[최신 검증 · 12기관 58개 입력과 OCR 재사용](docs/review95.md) · [기관별 집계](records/94/result.json) · [경계별 결과](records/94/boundaries.csv)
+
 [82단계 내부 페이지와 선택적 OCR](docs/domestic82.md) · [재현](docs/replay82.md) · [8기관](records/82/total.csv) · [추가 3기관](records/82b/total.csv)
 
 [81단계 제출 목록과 검수 우선순위](docs/domestic81.md) · [재현](docs/replay81.md) · [6기관 비교](records/81b/total.csv) · [추가 4기관](records/81c/total.csv)

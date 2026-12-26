@@ -1,7 +1,5 @@
 """One visual second opinion per uncertain original packet. No passing authority."""
 from time import perf_counter
-import fitz
-from PIL import Image
 PROMPT=("These are two consecutive Korean PDF pages in reading order. Is page 2 the first page of a separate form? "
         "An internal heading, continuation of clauses or second page of a consent form is not a new form. "
         "Use the form number, title and footer. Return only START, CONTINUE, or UNKNOWN.")
@@ -13,6 +11,8 @@ def select(rows):
     return picks
 
 def pair(pdf,right):
+    import fitz
+    from PIL import Image
     with fitz.open(stream=pdf,filetype='pdf') as doc:
         if not 2<=right<=len(doc):raise ValueError('pair')
         output=[]
