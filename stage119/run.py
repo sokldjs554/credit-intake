@@ -8,6 +8,7 @@ from stage81.bench import inputs
 from stage82.download import prepare
 from stage105.run import collect
 from .baseline import save as base
+from .anchors import extract
 from .model import load,predict
 
 
@@ -20,8 +21,10 @@ def visual(spec,folder,path,weight):
             pdf,_=inputs(s,g,folder,v)
             start=perf_counter()
             scores=predict(models,pdf)
+            elapsed=1000*(perf_counter()-start)
+            for x,h in zip(scores,extract(pdf),strict=True):x.update(h)
             print(json.dumps(dict(group=v,packet=i,scores=scores,
-                  ms=round(1000*(perf_counter()-start),3))),file=f,flush=True)
+                  ms=round(elapsed,3))),file=f,flush=True)
 
 
 if __name__=='__main__':
