@@ -1,0 +1,208 @@
+{
+  "primary": {
+    "pairs": 6,
+    "starts": 4,
+    "differing": 3,
+    "whole_yes_no": {
+      "correct": 2,
+      "wrong": 4,
+      "hold": 0,
+      "start": 0,
+      "true_start": 0,
+      "true_continue": 2,
+      "p50_ms": 15654.14
+    },
+    "header_ab": {
+      "correct": 5,
+      "wrong": 1,
+      "hold": 0,
+      "start": 3,
+      "true_start": 3,
+      "true_continue": 2,
+      "p50_ms": 6624.905
+    }
+  },
+  "other": {
+    "pairs": 9,
+    "starts": 8,
+    "differing": 5,
+    "whole_yes_no": {
+      "correct": 1,
+      "wrong": 8,
+      "hold": 0,
+      "start": 0,
+      "true_start": 0,
+      "true_continue": 1,
+      "p50_ms": 18242.83
+    },
+    "header_ab": {
+      "correct": 6,
+      "wrong": 3,
+      "hold": 0,
+      "start": 5,
+      "true_start": 5,
+      "true_continue": 1,
+      "p50_ms": 7088.16
+    }
+  },
+  "all": {
+    "pairs": 15,
+    "starts": 12,
+    "differing": 8,
+    "whole_yes_no": {
+      "correct": 3,
+      "wrong": 12,
+      "hold": 0,
+      "start": 0,
+      "true_start": 0,
+      "true_continue": 3,
+      "p50_ms": 17431.79
+    },
+    "header_ab": {
+      "correct": 11,
+      "wrong": 4,
+      "hold": 0,
+      "start": 8,
+      "true_start": 8,
+      "true_continue": 3,
+      "p50_ms": 6671.52
+    }
+  },
+  "rows": [
+    {
+      "packet": 1,
+      "right": 2,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 15410.3,
+      "header_ab": 1,
+      "header_ab_ms": 6786.98
+    },
+    {
+      "packet": 1,
+      "right": 7,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 14342.72,
+      "header_ab": 1,
+      "header_ab_ms": 6671.52
+    },
+    {
+      "packet": 1,
+      "right": 12,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 16165.94,
+      "header_ab": 1,
+      "header_ab_ms": 6037.24
+    },
+    {
+      "packet": 2,
+      "right": 2,
+      "truth": 0,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 15897.98,
+      "header_ab": 0,
+      "header_ab_ms": 6317.67
+    },
+    {
+      "packet": 2,
+      "right": 5,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 17196.49,
+      "header_ab": 0,
+      "header_ab_ms": 6653.2
+    },
+    {
+      "packet": 2,
+      "right": 8,
+      "truth": 0,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 14756.83,
+      "header_ab": 0,
+      "header_ab_ms": 6596.61
+    },
+    {
+      "packet": 3,
+      "right": 2,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 18754.83,
+      "header_ab": 1,
+      "header_ab_ms": 6293.77
+    },
+    {
+      "packet": 3,
+      "right": 4,
+      "truth": 0,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 18242.83,
+      "header_ab": 0,
+      "header_ab_ms": 7088.16
+    },
+    {
+      "packet": 3,
+      "right": 6,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 19148.2,
+      "header_ab": 1,
+      "header_ab_ms": 7154.45
+    },
+    {
+      "packet": 4,
+      "right": 2,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 19445.8,
+      "header_ab": 0,
+      "header_ab_ms": 7136.08
+    },
+    {
+      "packet": 4,
+      "right": 4,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 17431.79,
+      "header_ab": 0,
+      "header_ab_ms": 6479.72
+    },
+    {
+      "packet": 4,
+      "right": 7,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 16959.3,
+      "header_ab": 0,
+      "header_ab_ms": 7255.09
+    },
+    {
+      "packet": 5,
+      "right": 2,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 17793.4,
+      "header_ab": 1,
+      "header_ab_ms": 7041.22
+    },
+    {
+      "packet": 5,
+      "right": 3,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 19068.33,
+      "header_ab": 1,
+      "header_ab_ms": 7458.52
+    },
+    {
+      "packet": 5,
+      "right": 5,
+      "truth": 1,
+      "whole_yes_no": 0,
+      "whole_yes_no_ms": 17519.57,
+      "header_ab": 1,
+      "header_ab_ms": 5896.83
+    }
+  ]
+}
