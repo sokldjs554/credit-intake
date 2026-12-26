@@ -28,6 +28,7 @@ if __name__=='__main__':
     group=p.add_mutually_exclusive_group(required=True)
     group.add_argument('--pdf',type=Path)
     group.add_argument('--example',type=int,choices=range(1,13))
+    p.add_argument('--challenge',action='store_true')
     p.add_argument('--cache',type=Path,default=Path('local/cache/120'))
     p.add_argument('--weight',type=Path,default=Path('local/mobile.pt'))
     p.add_argument('--deit',type=Path,default=Path('local/deit.pt'))
@@ -47,6 +48,13 @@ if __name__=='__main__':
         if opts.pdf.stat().st_size>25*1024**2:p.error('maximum size is 25 MiB')
         pdf,notice=opts.pdf.read_bytes(),None
     out=inspect(pdf,opts.root,opts.weight,opts.deit,notice)
+    if opts.challenge:
+        from .challenge import guard
+        out['comparison']=guard(out['boundaries'])
+        out['additional_review']=sum(b['alert'] for b in out['comparison'])
+        for x in out['comparison']:
+            if x['veto'] or x['disagree']:
+                print('guard',x['right'],'proposal',x['proposal'],'review',x['alert'])
     opts.output.parent.mkdir(parents=True,exist_ok=True)
     with opts.output.open('x') as f:json.dump(out,f,indent=2)
     for b in out['boundaries']:

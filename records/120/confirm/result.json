@@ -1,0 +1,968 @@
+{
+  "previous_panel_development": {
+    "n": 245,
+    "docs": 183,
+    "old": {
+      "over": 1,
+      "miss": 21,
+      "errors": 22,
+      "alerts": 81,
+      "silent": 5,
+      "unnecessary": 64,
+      "outside": 19,
+      "exact": 140,
+      "released_errors": 0
+    },
+    "split": {
+      "over": 5,
+      "miss": 20,
+      "errors": 25,
+      "alerts": 81,
+      "silent": 5,
+      "unnecessary": 61,
+      "outside": 18,
+      "exact": 138,
+      "released_errors": 0
+    },
+    "risk_only": {
+      "over": 5,
+      "miss": 20,
+      "errors": 25,
+      "alerts": 77,
+      "silent": 5,
+      "unnecessary": 57,
+      "outside": 18,
+      "exact": 138,
+      "released_errors": 0
+    },
+    "proposal": {
+      "over": 1,
+      "miss": 20,
+      "errors": 21,
+      "alerts": 81,
+      "silent": 1,
+      "unnecessary": 61,
+      "outside": 18,
+      "exact": 142,
+      "released_errors": 0
+    }
+  },
+  "all": {
+    "n": 278,
+    "docs": 146,
+    "old": {
+      "over": 38,
+      "miss": 13,
+      "errors": 51,
+      "alerts": 111,
+      "silent": 15,
+      "unnecessary": 75,
+      "outside": 46,
+      "exact": 100,
+      "released_errors": 0
+    },
+    "split": {
+      "over": 33,
+      "miss": 13,
+      "errors": 46,
+      "alerts": 112,
+      "silent": 15,
+      "unnecessary": 81,
+      "outside": 41,
+      "exact": 102,
+      "released_errors": 0
+    },
+    "risk_only": {
+      "over": 33,
+      "miss": 13,
+      "errors": 46,
+      "alerts": 101,
+      "silent": 15,
+      "unnecessary": 70,
+      "outside": 41,
+      "exact": 102,
+      "released_errors": 0
+    },
+    "proposal": {
+      "over": 31,
+      "miss": 13,
+      "errors": 44,
+      "alerts": 101,
+      "silent": 15,
+      "unnecessary": 72,
+      "outside": 39,
+      "exact": 104,
+      "released_errors": 0
+    }
+  },
+  "condition": {
+    "jpeg": {
+      "n": 59,
+      "docs": 30,
+      "old": {
+        "over": 11,
+        "miss": 2,
+        "errors": 13,
+        "alerts": 25,
+        "silent": 3,
+        "unnecessary": 15,
+        "outside": 12,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 9,
+        "miss": 2,
+        "errors": 11,
+        "alerts": 25,
+        "silent": 3,
+        "unnecessary": 17,
+        "outside": 10,
+        "exact": 21,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 9,
+        "miss": 2,
+        "errors": 11,
+        "alerts": 24,
+        "silent": 3,
+        "unnecessary": 16,
+        "outside": 10,
+        "exact": 21,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 9,
+        "miss": 2,
+        "errors": 11,
+        "alerts": 24,
+        "silent": 3,
+        "unnecessary": 16,
+        "outside": 10,
+        "exact": 21,
+        "released_errors": 0
+      }
+    },
+    "low": {
+      "n": 59,
+      "docs": 30,
+      "old": {
+        "over": 9,
+        "miss": 3,
+        "errors": 12,
+        "alerts": 28,
+        "silent": 3,
+        "unnecessary": 19,
+        "outside": 11,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 8,
+        "miss": 3,
+        "errors": 11,
+        "alerts": 28,
+        "silent": 3,
+        "unnecessary": 20,
+        "outside": 10,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 8,
+        "miss": 3,
+        "errors": 11,
+        "alerts": 25,
+        "silent": 3,
+        "unnecessary": 17,
+        "outside": 10,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 8,
+        "miss": 3,
+        "errors": 11,
+        "alerts": 25,
+        "silent": 3,
+        "unnecessary": 17,
+        "outside": 10,
+        "exact": 20,
+        "released_errors": 0
+      }
+    },
+    "original": {
+      "n": 59,
+      "docs": 30,
+      "old": {
+        "over": 10,
+        "miss": 2,
+        "errors": 12,
+        "alerts": 21,
+        "silent": 4,
+        "unnecessary": 13,
+        "outside": 11,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 8,
+        "miss": 2,
+        "errors": 10,
+        "alerts": 22,
+        "silent": 4,
+        "unnecessary": 16,
+        "outside": 9,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 8,
+        "miss": 2,
+        "errors": 10,
+        "alerts": 19,
+        "silent": 4,
+        "unnecessary": 13,
+        "outside": 9,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 7,
+        "miss": 2,
+        "errors": 9,
+        "alerts": 19,
+        "silent": 4,
+        "unnecessary": 14,
+        "outside": 8,
+        "exact": 21,
+        "released_errors": 0
+      }
+    },
+    "reordered": {
+      "n": 42,
+      "docs": 26,
+      "old": {
+        "over": 2,
+        "miss": 3,
+        "errors": 5,
+        "alerts": 10,
+        "silent": 2,
+        "unnecessary": 7,
+        "outside": 4,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 3,
+        "miss": 3,
+        "errors": 6,
+        "alerts": 10,
+        "silent": 2,
+        "unnecessary": 6,
+        "outside": 5,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 3,
+        "miss": 3,
+        "errors": 6,
+        "alerts": 10,
+        "silent": 2,
+        "unnecessary": 6,
+        "outside": 5,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 2,
+        "miss": 3,
+        "errors": 5,
+        "alerts": 10,
+        "silent": 2,
+        "unnecessary": 7,
+        "outside": 4,
+        "exact": 20,
+        "released_errors": 0
+      }
+    },
+    "skew": {
+      "n": 59,
+      "docs": 30,
+      "old": {
+        "over": 6,
+        "miss": 3,
+        "errors": 9,
+        "alerts": 27,
+        "silent": 3,
+        "unnecessary": 21,
+        "outside": 8,
+        "exact": 21,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 5,
+        "miss": 3,
+        "errors": 8,
+        "alerts": 27,
+        "silent": 3,
+        "unnecessary": 22,
+        "outside": 7,
+        "exact": 22,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 5,
+        "miss": 3,
+        "errors": 8,
+        "alerts": 23,
+        "silent": 3,
+        "unnecessary": 18,
+        "outside": 7,
+        "exact": 22,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 5,
+        "miss": 3,
+        "errors": 8,
+        "alerts": 23,
+        "silent": 3,
+        "unnecessary": 18,
+        "outside": 7,
+        "exact": 22,
+        "released_errors": 0
+      }
+    }
+  },
+  "issuer": {
+    "강북문화재단": {
+      "n": 16,
+      "docs": 4,
+      "old": {
+        "over": 4,
+        "miss": 0,
+        "errors": 4,
+        "alerts": 10,
+        "silent": 4,
+        "unnecessary": 10,
+        "outside": 4,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 4,
+        "miss": 0,
+        "errors": 4,
+        "alerts": 10,
+        "silent": 4,
+        "unnecessary": 10,
+        "outside": 4,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 4,
+        "miss": 0,
+        "errors": 4,
+        "alerts": 3,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 4,
+        "miss": 0,
+        "errors": 4,
+        "alerts": 3,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 0,
+        "released_errors": 0
+      }
+    },
+    "경남문화예술진흥원": {
+      "n": 28,
+      "docs": 4,
+      "old": {
+        "over": 7,
+        "miss": 0,
+        "errors": 7,
+        "alerts": 23,
+        "silent": 0,
+        "unnecessary": 16,
+        "outside": 7,
+        "exact": 1,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 5,
+        "miss": 0,
+        "errors": 5,
+        "alerts": 23,
+        "silent": 0,
+        "unnecessary": 18,
+        "outside": 5,
+        "exact": 1,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 5,
+        "miss": 0,
+        "errors": 5,
+        "alerts": 20,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 5,
+        "exact": 1,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 5,
+        "miss": 0,
+        "errors": 5,
+        "alerts": 20,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 5,
+        "exact": 1,
+        "released_errors": 0
+      }
+    },
+    "구리시청년창업지원센터": {
+      "n": 8,
+      "docs": 4,
+      "old": {
+        "over": 4,
+        "miss": 0,
+        "errors": 4,
+        "alerts": 7,
+        "silent": 0,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 7,
+        "silent": 0,
+        "unnecessary": 7,
+        "outside": 0,
+        "exact": 4,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 7,
+        "silent": 0,
+        "unnecessary": 7,
+        "outside": 0,
+        "exact": 4,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 7,
+        "silent": 0,
+        "unnecessary": 7,
+        "outside": 0,
+        "exact": 4,
+        "released_errors": 0
+      }
+    },
+    "이천시": {
+      "n": 15,
+      "docs": 20,
+      "old": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 0,
+        "silent": 0,
+        "unnecessary": 0,
+        "outside": 0,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 0,
+        "silent": 0,
+        "unnecessary": 0,
+        "outside": 0,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 0,
+        "silent": 0,
+        "unnecessary": 0,
+        "outside": 0,
+        "exact": 20,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 0,
+        "silent": 0,
+        "unnecessary": 0,
+        "outside": 0,
+        "exact": 20,
+        "released_errors": 0
+      }
+    },
+    "창원산업진흥원": {
+      "n": 35,
+      "docs": 10,
+      "old": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 5,
+        "silent": 0,
+        "unnecessary": 5,
+        "outside": 0,
+        "exact": 10,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 4,
+        "silent": 0,
+        "unnecessary": 4,
+        "outside": 0,
+        "exact": 10,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 4,
+        "silent": 0,
+        "unnecessary": 4,
+        "outside": 0,
+        "exact": 10,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 4,
+        "silent": 0,
+        "unnecessary": 4,
+        "outside": 0,
+        "exact": 10,
+        "released_errors": 0
+      }
+    },
+    "청주시": {
+      "n": 45,
+      "docs": 25,
+      "old": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 5,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 5,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 5,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 19,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 5,
+        "silent": 4,
+        "unnecessary": 3,
+        "outside": 4,
+        "exact": 19,
+        "released_errors": 0
+      }
+    },
+    "초록우산어린이재단": {
+      "n": 30,
+      "docs": 10,
+      "old": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 21,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 6,
+        "exact": 5,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 21,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 6,
+        "exact": 5,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 21,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 6,
+        "exact": 5,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 5,
+        "miss": 1,
+        "errors": 6,
+        "alerts": 21,
+        "silent": 0,
+        "unnecessary": 15,
+        "outside": 6,
+        "exact": 5,
+        "released_errors": 0
+      }
+    },
+    "춘천시": {
+      "n": 25,
+      "docs": 25,
+      "old": {
+        "over": 0,
+        "miss": 6,
+        "errors": 6,
+        "alerts": 12,
+        "silent": 1,
+        "unnecessary": 7,
+        "outside": 3,
+        "exact": 15,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 0,
+        "miss": 6,
+        "errors": 6,
+        "alerts": 12,
+        "silent": 1,
+        "unnecessary": 7,
+        "outside": 3,
+        "exact": 15,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 0,
+        "miss": 6,
+        "errors": 6,
+        "alerts": 12,
+        "silent": 1,
+        "unnecessary": 7,
+        "outside": 3,
+        "exact": 15,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 6,
+        "errors": 6,
+        "alerts": 12,
+        "silent": 1,
+        "unnecessary": 7,
+        "outside": 3,
+        "exact": 15,
+        "released_errors": 0
+      }
+    },
+    "통영시": {
+      "n": 16,
+      "docs": 4,
+      "old": {
+        "over": 13,
+        "miss": 0,
+        "errors": 13,
+        "alerts": 11,
+        "silent": 5,
+        "unnecessary": 3,
+        "outside": 13,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 12,
+        "miss": 0,
+        "errors": 12,
+        "alerts": 11,
+        "silent": 5,
+        "unnecessary": 4,
+        "outside": 12,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 12,
+        "miss": 0,
+        "errors": 12,
+        "alerts": 11,
+        "silent": 5,
+        "unnecessary": 4,
+        "outside": 12,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 12,
+        "miss": 0,
+        "errors": 12,
+        "alerts": 11,
+        "silent": 5,
+        "unnecessary": 4,
+        "outside": 12,
+        "exact": 0,
+        "released_errors": 0
+      }
+    },
+    "한국성장금융투자운용": {
+      "n": 20,
+      "docs": 10,
+      "old": {
+        "over": 0,
+        "miss": 5,
+        "errors": 5,
+        "alerts": 9,
+        "silent": 1,
+        "unnecessary": 5,
+        "outside": 5,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 0,
+        "miss": 5,
+        "errors": 5,
+        "alerts": 9,
+        "silent": 1,
+        "unnecessary": 5,
+        "outside": 5,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 0,
+        "miss": 5,
+        "errors": 5,
+        "alerts": 9,
+        "silent": 1,
+        "unnecessary": 5,
+        "outside": 5,
+        "exact": 0,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 5,
+        "errors": 5,
+        "alerts": 9,
+        "silent": 1,
+        "unnecessary": 5,
+        "outside": 5,
+        "exact": 0,
+        "released_errors": 0
+      }
+    },
+    "한국환경산업기술원": {
+      "n": 40,
+      "docs": 30,
+      "old": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 8,
+        "silent": 0,
+        "unnecessary": 8,
+        "outside": 0,
+        "exact": 30,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 2,
+        "miss": 0,
+        "errors": 2,
+        "alerts": 10,
+        "silent": 0,
+        "unnecessary": 8,
+        "outside": 2,
+        "exact": 28,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 2,
+        "miss": 0,
+        "errors": 2,
+        "alerts": 9,
+        "silent": 0,
+        "unnecessary": 7,
+        "outside": 2,
+        "exact": 28,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 0,
+        "miss": 0,
+        "errors": 0,
+        "alerts": 9,
+        "silent": 0,
+        "unnecessary": 9,
+        "outside": 0,
+        "exact": 30,
+        "released_errors": 0
+      }
+    }
+  },
+  "cohort": {
+    "fresh": {
+      "n": 118,
+      "docs": 36,
+      "old": {
+        "over": 33,
+        "miss": 6,
+        "errors": 39,
+        "alerts": 81,
+        "silent": 10,
+        "unnecessary": 52,
+        "outside": 39,
+        "exact": 6,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 26,
+        "miss": 6,
+        "errors": 32,
+        "alerts": 81,
+        "silent": 10,
+        "unnecessary": 59,
+        "outside": 32,
+        "exact": 10,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 26,
+        "miss": 6,
+        "errors": 32,
+        "alerts": 71,
+        "silent": 10,
+        "unnecessary": 49,
+        "outside": 32,
+        "exact": 10,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 26,
+        "miss": 6,
+        "errors": 32,
+        "alerts": 71,
+        "silent": 10,
+        "unnecessary": 49,
+        "outside": 32,
+        "exact": 10,
+        "released_errors": 0
+      }
+    },
+    "other": {
+      "n": 160,
+      "docs": 110,
+      "old": {
+        "over": 5,
+        "miss": 7,
+        "errors": 12,
+        "alerts": 30,
+        "silent": 5,
+        "unnecessary": 23,
+        "outside": 7,
+        "exact": 94,
+        "released_errors": 0
+      },
+      "split": {
+        "over": 7,
+        "miss": 7,
+        "errors": 14,
+        "alerts": 31,
+        "silent": 5,
+        "unnecessary": 22,
+        "outside": 9,
+        "exact": 92,
+        "released_errors": 0
+      },
+      "risk_only": {
+        "over": 7,
+        "miss": 7,
+        "errors": 14,
+        "alerts": 30,
+        "silent": 5,
+        "unnecessary": 21,
+        "outside": 9,
+        "exact": 92,
+        "released_errors": 0
+      },
+      "proposal": {
+        "over": 5,
+        "miss": 7,
+        "errors": 12,
+        "alerts": 30,
+        "silent": 5,
+        "unnecessary": 23,
+        "outside": 7,
+        "exact": 94,
+        "released_errors": 0
+      }
+    }
+  }
+}

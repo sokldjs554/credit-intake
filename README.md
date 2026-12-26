@@ -1,6 +1,8 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
-[최신 · 119단계 사전학습 영상 모델과 VLM 선택지 편향 검증](docs/review119.md) · [재현](docs/replay119.md) · [기관별 비교](records/119/final/result.json)
+[최신 · 120단계 CNN·ViT와 검수 위험도, Qwen 경계 판별](docs/review120.md) · [재현](docs/replay120.md) · [첫 시험](records/120/test/result.json) · [추가 시험](records/120/confirm/result.json)
+
+[이전 · 119단계 사전학습 영상 모델과 VLM 선택지 편향 검증](docs/review119.md) · [재현](docs/replay119.md) · [기관별 비교](records/119/final/result.json)
 
 [이전 · 111~118단계 분할 학습과 검수 해제 검증](docs/review118.md) · [재현](docs/replay118.md) · [채택 판정](records/118/decision.json)
 

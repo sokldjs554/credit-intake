@@ -1,4 +1,3 @@
-import json
 from copy import deepcopy
 import pytest
 from stage120 import plan,vlm,risk
@@ -84,3 +83,30 @@ def test_lora_cache_matches_matrix():
     assert m.B.weight.grad.abs().sum()>0
     with torch.no_grad():m.B.weight.normal_()
     assert torch.allclose(m(d['x']),d['x']@(m.B.weight@m.A.weight).T,atol=1e-5)
+
+
+def test_second_panel_disjoint_and_index():
+    from stage120b import plan as extra
+    a,b=plan.spec(),extra.spec()
+    assert len(set(b['fresh']))==6 and set(b['fresh']).isdisjoint(a['issuers'])
+    assert not {h for x in a['docs'].values() for h in x['pixels']}.intersection(
+        h for x in b['docs'].values() for h in x['pixels'])
+    assert len(list(extra.jobs()))==51
+    assert sum(len(s['packets'][i-1]) for v,i,s,g in extra.jobs() if v=='original')==30
+
+
+def test_separate_cut_and_review():
+    x=risk.review(*next(batches('119'))[-1])[0]
+    x.update(reason='keep',old=0,split=0,prob=.95,start=.81,end=.72,vit_prob=.5,flag120=False,priority120=False)
+    y=guard([x])[0]
+    assert y['alert'] and y['disagree'] and y['proposal']==0
+    assert not y['automatic_registration'] and not y['urgent']
+
+
+def test_replay_confirmed_tables():
+    from stage120 import audit,challenge
+    a=audit.report()
+    b=challenge.run()
+    assert a['all']['n']==245 and b['all']['n']==278
+    for data in (a['all'],b['all']):
+        assert data['split']['over']+data['split']['miss']==data['split']['errors']
