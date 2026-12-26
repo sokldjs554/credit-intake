@@ -1,0 +1,362 @@
+{
+  "docs": {
+    "x139_1": {
+      "issuer": "서울장학재단",
+      "source": "x139",
+      "first": 1,
+      "last": 7,
+      "pages": 7,
+      "title": "장학금공고",
+      "kind": "other",
+      "pixels": [
+        "686f88ea586e56b77519378b614ddca5a2382cbb49c2874568bfab09a24be563",
+        "5a308c4f13ae6561f80305e25b77286058fa32bd4c46dbb40f302145f642636a",
+        "6997d8a53555c466050cf610ddd59535220461c9a9dfec8bd81903a2a58d6964",
+        "6442cacbf83db67ddd7c7ac62087bd475ed60334ff886e6405290bc0d7376008",
+        "0c677a3e4a4e3d48aa2fbfc3606677b0d038ad8160bbaadaf60d24948139d561",
+        "37cd30d075effad0bc1ca13a52e236999c1a4c3cde4db4cb2371ad63323d3bd1",
+        "01a3acf594a93ac477347b027ef21e209ed3bf8d3f454e49e2b95651645a36a0"
+      ],
+      "max_prior": 0.479678
+    },
+    "x139_8": {
+      "issuer": "서울장학재단",
+      "source": "x139",
+      "first": 8,
+      "last": 9,
+      "pages": 2,
+      "title": "장학금질의응답",
+      "kind": "other",
+      "pixels": [
+        "626e4a668686b7517951eb4787ac09218633b2d1f2ca2fae6b4d55ed263b974b",
+        "f4d662590d68dbec2646691332d597a20e0285f0d03d8ffdf91e181a7b567002"
+      ],
+      "max_prior": 0.56452
+    },
+    "x231_1": {
+      "issuer": "대전디자인진흥원",
+      "source": "x231",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "지원사업공고",
+      "kind": "other",
+      "pixels": [
+        "52c7f2249f8ff1a5eeb7379cc77a0d2f6a9d6c4b77f712f2b1548ebbef7b1f2b",
+        "94b6533ab416772228071e9da0396caa972d2d09a79a32d79ae770d7c294bf42",
+        "24fcb08ffbe956f0e0665a1bbe8b9508809b86ae61c613777a7c00da315698ff",
+        "1f230da08b746a7af4d8cde452605f2d9d20627de3a1f5cddbb0097354190ea8",
+        "27c9742ed520a92b3bd0de7544fc99c012ff94f57e4c9ee1ff046f698586ed20",
+        "954e8c89bd6e0cd6f5663bcf6f7f014be5e8187fef54c296e9f88700536429f7"
+      ],
+      "max_prior": 0.459333
+    },
+    "x544_1": {
+      "issuer": "충청대학교",
+      "source": "x544",
+      "first": 1,
+      "last": 7,
+      "pages": 7,
+      "title": "외국인모집요강",
+      "kind": "other",
+      "pixels": [
+        "4f9e53eaf673fe8df71cdb431b292bfef606c47a2ac2c859e1b98b443e3bd035",
+        "ecf16aea9338320ac1cb6c79f7656c069e26567ea9d9b425863e086a623a5250",
+        "98b87f157ff45f71d8b4981ce3149f0d055dafbc9dc568a1f51565193b70fa75",
+        "22e353b56bf00ac2217dcac34ec983fb1c5a4603fbec2803dc29bd293652f9e2",
+        "7f83204f7f9f4513b0780138009487ea23f7b3eb2cb3b2063d039bbd55e53319",
+        "13a416ddf4c9d91cd0731ef6219d7c94d4d637719f3ad6d073b1ca9d273135ca",
+        "ccfef3fe4ed14742d412032b290bbb773ec0be640ebada971d1aeaa89746a526"
+      ],
+      "max_prior": 0.713242
+    },
+    "x544_8": {
+      "issuer": "충청대학교",
+      "source": "x544",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "입학지원서",
+      "kind": "application",
+      "pixels": [
+        "474579e875f88f10102bc396b5decf5c95baff43445b4f48f6ec2ea9350a5c36"
+      ],
+      "max_prior": 0.461544
+    },
+    "x544_9": {
+      "issuer": "충청대학교",
+      "source": "x544",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보동의",
+      "kind": "other",
+      "pixels": [
+        "ad89935182742e2712074b285634c497cf694e14cde66639c795634d530a472c"
+      ],
+      "max_prior": 0.430951
+    },
+    "x544_10": {
+      "issuer": "충청대학교",
+      "source": "x544",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "수학기간기록표",
+      "kind": "other",
+      "pixels": [
+        "2fedf85fecdde411d0a5b6f5562ed79d363a06725bc9e175dbd5aed3a245e522"
+      ],
+      "max_prior": 0.494272
+    },
+    "x544_11": {
+      "issuer": "충청대학교",
+      "source": "x544",
+      "first": 11,
+      "last": 11,
+      "pages": 1,
+      "title": "학습계획서",
+      "kind": "other",
+      "pixels": [
+        "b12c8237bee8fbee1887cb2cac901b63356f990c89589f8a6c6a197a9382fe53"
+      ],
+      "max_prior": 0.418548
+    },
+    "x445_1": {
+      "issuer": "녹색에너지연구원",
+      "source": "x445",
+      "first": 1,
+      "last": 5,
+      "pages": 5,
+      "title": "해외수출지원사업모집공고",
+      "kind": "other",
+      "pixels": [
+        "8bb95fb2b38ce4efb0bcfd8c016d3c22664a7237eeff4ec31147834638d7e946",
+        "9ca1b420eae982d74a0bc9bd7eac2777b0911729cfe0bfeb2f57d883fd061d11",
+        "fef14a411d5a1b40b0ca240bbb307d0166e6d83bcfaacca3afc251bf5cd9c4f8",
+        "b95c2023fa97e4b37214fe21e4066c076f496f6b38a4dbf8c6f5171dcff50eb0",
+        "045e238be9d6912a960d927fc7055022359f7a14218246626666a96c8f3bf3cd"
+      ],
+      "max_prior": 0.649852
+    },
+    "x417_1": {
+      "issuer": "강원문화재단",
+      "source": "x417",
+      "first": 1,
+      "last": 8,
+      "pages": 8,
+      "title": "직원공개모집공고",
+      "kind": "other",
+      "pixels": [
+        "86d21fb14b60dc1e361b63bca467dcd422f490fd0a7f5d64d649fd3c5ff758c3",
+        "99bce44d1888d179325d513be6f2883452fc403cd71a02018173cff09cc36dfd",
+        "b48340b07a0c9b8dd7d31ecd8cfb7909bb6142db6d0e2696be1d1437204d274f",
+        "b2f0e1c79f6ba9406857bd84b7a0bc57db08818e0f71a5d9cf38374d00ee8a83",
+        "d981e82409037c8049793bb0f3de25ac2df77a91f8975cdbe7a227864fab2f78",
+        "223f825d719a974c3f113ec862b798e942c16f8ea17d335936b991d032993238",
+        "b681cb7f7d36a53bc80884fccab35027e89702079b14973e4538987089ab94c7",
+        "43f3b2059fab194245b916da786d82aef25254d4711a4ddd359062f95ee14f9d"
+      ],
+      "max_prior": 0.489524
+    },
+    "x113_1": {
+      "issuer": "용인시",
+      "source": "x113",
+      "first": 1,
+      "last": 2,
+      "pages": 2,
+      "title": "특례보증공고",
+      "kind": "other",
+      "pixels": [
+        "41bc01a7b8a50b6f415892aa703609add58c5a22acd0644e89f111eb0ab6bdf3",
+        "eb1de62c760d20c351b011b09c4fe8dca10f47fe46f80500e83d0c2537d795f0"
+      ],
+      "max_prior": 0.486338
+    },
+    "x113_3": {
+      "issuer": "용인시",
+      "source": "x113",
+      "first": 3,
+      "last": 3,
+      "pages": 1,
+      "title": "정보동의서",
+      "kind": "other",
+      "pixels": [
+        "6e469fca83e384d6482343c2aa7a63e1ef8f8dff007733399a853f6a0ecfe936"
+      ],
+      "max_prior": 0.39766
+    },
+    "x113_4": {
+      "issuer": "용인시",
+      "source": "x113",
+      "first": 4,
+      "last": 4,
+      "pages": 1,
+      "title": "지원제외업종",
+      "kind": "other",
+      "pixels": [
+        "bcf4b3dc2320ffdd994dc7e74ff5a99fe97c6bfefb0e865dbd45185f9c04825e"
+      ],
+      "max_prior": 0.515678
+    },
+    "x096_1": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 1,
+      "last": 6,
+      "pages": 6,
+      "title": "입주기업모집공고",
+      "kind": "other",
+      "pixels": [
+        "0e882e0baedb22952fd8bb2de6c174e0e0d5adcd068cd0f83e7d3199a1888933",
+        "98f6cad08e49b47181cd499b88f89ead730b2e4ed47c3e5c3df16b37dbbf78b7",
+        "bb39bf693eb0a0ab386bc9a4e6af62311e85dcbaa8d4d3c2ce6cc0befaf3a477",
+        "1f2636fe57c9d75462848361535283201f36aa0f28a125aad0154e7a13ada008",
+        "2b924121c0c1d7fdee93c0cb45d4239dccbbe7301db4ee870f9c64572b43c6b3",
+        "a003d2391a832a86b99e4aba4aa2781030a043af464d44f1cf2abdd291c4f21e"
+      ],
+      "max_prior": 0.498941
+    },
+    "x096_7": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 7,
+      "last": 7,
+      "pages": 1,
+      "title": "융자제외업종",
+      "kind": "other",
+      "pixels": [
+        "17913dee25bed8932a294818e603445344c6fb4d175dfa028e05a6390d5c584c"
+      ],
+      "max_prior": 0.525646
+    },
+    "x096_8": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 8,
+      "last": 8,
+      "pages": 1,
+      "title": "입주신청서",
+      "kind": "application",
+      "pixels": [
+        "0d7113f50d32efa7223cca811b36e3b0de46d9bb5f6e8da9ba75a9c2c773c778"
+      ],
+      "max_prior": 0.444027
+    },
+    "x096_9": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 9,
+      "last": 9,
+      "pages": 1,
+      "title": "개인정보동의서",
+      "kind": "other",
+      "pixels": [
+        "918ad8a3ebb50c0beecfc5862f6df807049e4c9420d01f57e1d7532824bac587"
+      ],
+      "max_prior": 0.446303
+    },
+    "x096_10": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 10,
+      "last": 10,
+      "pages": 1,
+      "title": "서약서",
+      "kind": "other",
+      "pixels": [
+        "00646bf54fd6a4b9f2857b367505416ba45771a480c7a3b375b07b80c6e93422"
+      ],
+      "max_prior": 0.384802
+    },
+    "x096_11": {
+      "issuer": "울산광역시남구",
+      "source": "x096",
+      "first": 11,
+      "last": 13,
+      "pages": 3,
+      "title": "사업계획서",
+      "kind": "other",
+      "pixels": [
+        "61defeb7f774c0f3637419018f4d2dccc5957e817811bc57c0f19fde6a64e967",
+        "511e8dd74f906bda1000e710e80a9ccd129b343c4308213b536852b7e07fcd6e",
+        "21849a0b115f7fc8a57adea0f785cb59cf3dc725b065708f5030c5679183d1e9"
+      ],
+      "max_prior": 0.640129
+    }
+  },
+  "sources": {
+    "x139": {
+      "url": "https://info.korea.ac.kr/info/board/scholarship_grad.do?mode=download&articleNo=780552&attachNo=289727&totalNoticeYn=&totalBoardNo=",
+      "sha256": "dd1049fb0c9814b6128dfbaf5215ccd366720923754991dcc6feee9b7fcc53e5"
+    },
+    "x231": {
+      "url": "https://didp.or.kr/notification_announce/file_down/id/2741",
+      "sha256": "926ed9105a033fb9682a63388aebf6837376a88a4472af6c46155ba1470617fe"
+    },
+    "x544": {
+      "url": "https://www.ok.ac.kr/alum/downloadBbsFile.do?atchmnflNo=27070",
+      "sha256": "a067662ba8121139f1a2c602e47bae4594d2e2d5d95980057849df1ec97e2cd2"
+    },
+    "x445": {
+      "url": "https://grant-documents.thevc.kr/197463_%EB%B6%99%EC%9E%841.+%EC%A0%84%EB%A0%A5%EC%97%90%EB%84%88%EC%A7%80ICT+%ED%95%B4%EC%99%B8%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "1bb850f7394fc152665c2a5a593229e427435c3aa5a78e4209d43dbcb1575fe3"
+    },
+    "x417": {
+      "url": "https://gstay.hallym.ac.kr/bbs/gstay/715/221855/download.do",
+      "sha256": "48e8bcf7b37e6e93df11d93ec475fdd3b17dd3af0c6bb7e10f70073f1968f164"
+    },
+    "x113": {
+      "url": "https://grant-documents.thevc.kr/288785_2026%EB%85%84+%EC%9A%A9%EC%9D%B8%EC%8B%9C+%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85+%ED%8A%B9%EB%A1%80%EB%B3%B4%EC%A6%9D+%EC%A7%80%EC%9B%90%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "a9227f6adab0b837cca07bc1357068a90bd08bfba9659c6da918c9e6ba92a33f"
+    },
+    "x096": {
+      "url": "https://grant-documents.thevc.kr/282794_2026%EB%85%84+%EC%9D%BC%EC%9E%90%EB%A6%AC%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0+%EB%B0%8F+%EC%B0%BD%EC%9D%98%EC%B0%A8%EA%B3%A0+%EC%9E%85%EC%A3%BC%EA%B8%B0%EC%97%85+%EC%8B%A0%EA%B7%9C%EB%AA%A8%EC%A7%91+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "sha256": "337c43e2f0bea264875c348cf19cbf60a50f02d457be4f1cb6a82237f057fcd6"
+    }
+  },
+  "packets": [
+    [
+      "x139_1",
+      "x139_8"
+    ],
+    [
+      "x231_1"
+    ],
+    [
+      "x544_1",
+      "x544_8",
+      "x544_9",
+      "x544_10",
+      "x544_11"
+    ],
+    [
+      "x445_1"
+    ],
+    [
+      "x417_1"
+    ],
+    [
+      "x113_1",
+      "x113_3",
+      "x113_4"
+    ],
+    [
+      "x096_1",
+      "x096_7",
+      "x096_8",
+      "x096_9",
+      "x096_10",
+      "x096_11"
+    ]
+  ],
+  "issuers": [
+    "서울장학재단",
+    "대전디자인진흥원",
+    "충청대학교",
+    "녹색에너지연구원",
+    "강원문화재단",
+    "용인시",
+    "울산광역시남구"
+  ]
+}
