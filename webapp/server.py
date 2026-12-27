@@ -1,6 +1,7 @@
 """Loopback-only review UI. External PDFs are ephemeral and can never be dispatched."""
 import argparse,base64,json,secrets,tempfile,threading,time
 from contextlib import closing
+from copy import deepcopy
 from datetime import datetime
 from hashlib import sha256
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
@@ -77,7 +78,14 @@ def example(key,data):
         r=json.loads((PRINT/(key+'.json')).read_text(encoding='utf-8'))
         if sha256(data).hexdigest()!=r['sha256']:
             raise ValueError('different PDF')
-        return dict(key=key,live=False,edition=123,pages=pictures(data,full=True),result=r)
+        item=dict(key=key,live=False,edition=123,pages=pictures(data,full=True),result=r)
+        if key=='H02':
+            # Both decisions must preserve the stored prediction and its page coverage.
+            item['checks']={
+                page:validate_quarantine(deepcopy(r),page,'신청서 분리')['adapted']
+                for page in (1,4)
+            }
+        return item
     r=json.loads((REC/'h07_replay.json').read_text()) if key=='H07' else next(
         x['result'] for x in json.loads(((REC/'number' if key.startswith('N') else REC)/'results.json').read_text())['records'] if x['key']==key)
     return dict(key=key,live=False,pages=pictures(data),result=r)
@@ -223,8 +231,13 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path=urlsplit(self.path).path
-        if path in ['/','/app.js','/style.css']:
-            kind={'/':'text/html; charset=utf-8','/app.js':'text/javascript','/style.css':'text/css'}[path]
+        if path=='/PretendardVariable.woff2':
+            return self.reply((WEB/path[1:]).read_bytes(),kind='font/woff2')
+        if path=='/style.css':
+            font=b'@font-face{font-family:PrintSans;font-weight:45 920;src:url(/PretendardVariable.woff2) format("woff2")}'
+            return self.reply(font+(WEB/'style.css').read_bytes(),kind='text/css')
+        if path in ['/','/app.js']:
+            kind={'/':'text/html; charset=utf-8','/app.js':'text/javascript'}[path]
             return self.reply((WEB/('index.html' if path=='/' else path[1:])).read_bytes(),kind=kind)
         if path=='/state':
             return self.reply(STATE)
