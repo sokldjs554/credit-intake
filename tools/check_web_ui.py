@@ -27,15 +27,34 @@ def check(page,args,width,offline):
     mode='stored' if offline else 'local'
     loaded('H02')
     page.screenshot(path=args.output/f'{mode}-{width}.jpg',quality=90)
-    assert page.locator('.reading strong').all_text_contents()==['가상 누리','가상 누리','가상 바다']
-    for target in ['기업번호','대표자','상호']:
-        press('field:'+target)
-        loaded('H02')
-        page.wait_for_timeout(300)
-        assert page.evaluate("""()=>Array.from(document.querySelectorAll('.paperCrop')).every(c=>{
-            const b=c.getBoundingClientRect(),r=c.querySelector('.marker').getBoundingClientRect();
-            return r.y>=b.y-1 && r.bottom<=b.bottom+1 && r.x>=b.x-1 && r.right<=b.right+1
-        })"""),target
+    assert page.locator('.diff .cite').all_text_contents()==['가상 바다','가상 누리']
+    assert page.locator('.hold .cite').first.inner_text()=='판독 보류'
+    for n in (6,4):
+        for target in ['기업번호','대표자','상호']:
+            press(f'cite:{n}:{target}')
+            loaded('H02')
+            assert page.evaluate('[pg,field]')==[n,target]
+            assert page.evaluate("""()=>{
+                const b=document.querySelector('.canvas').getBoundingClientRect(),r=document.querySelector('.sheet .marker').getBoundingClientRect();
+                return r.y>=Math.max(0,b.y)-1 && r.bottom<=Math.min(b.bottom,innerHeight)+1 && r.x>=b.x-1 && r.right<=b.right+1
+            }"""),target
+    if width<=870:
+        page.evaluate('window.scrollTo(0,document.body.scrollHeight)')
+        press('cite:6:상호')
+        assert page.locator('.sheet .marker').bounding_box()['y']>=0
+        press('cite:4:상호')
+    page.keyboard.press('ArrowLeft')
+    assert page.evaluate('pg===3')
+    page.keyboard.press('ArrowRight')
+    assert page.evaluate('pg===4')
+    press('flip:1')
+    assert page.evaluate('pg')==5 and not page.locator('.sheet .marker').count()
+    press('flip:-1')
+    assert page.evaluate('pg')==4
+    if width>870:
+        press('sheet:6')
+        assert page.evaluate("pg===6 && field==='상호'")
+        press('sheet:4')
     press('open:4')
     assert '가상 바다' in page.inner_text('#inside')
     press('zoom:25')
@@ -44,9 +63,11 @@ def check(page,args,width,offline):
     assert page.inner_text('.tools b:first-of-type')=='5 / 15'
     page.keyboard.press('Escape')
     for page_no,expected in [('1','needs_review'),('4','ready')]:
-        page.select_option('#choice',page_no)
+        press('choose:'+page_no)
+        assert page.evaluate('choice===pg && pg==='+page_no)
+        if page_no=='1':assert 'A를 분리하면' in page.inner_text('.lead')
         press('separate')
-        page.wait_for_selector('.result')
+        page.wait_for_selector('[data-act=reset]')
         assert page.evaluate('data.result.adapted.state')==expected
         press('view:log')
         assert '전송' in page.inner_text('.log')
@@ -67,11 +88,11 @@ def check(page,args,width,offline):
         press('cases')
         press('case:'+k)
         loaded(k)
-        assert not page.locator('.result .reading').count()
-        if k=='N05':assert '가상 바다' in page.inner_text('.intro')
+        assert not page.locator('[data-act=reset]').count()
+        if k=='N05':assert '가상 바다' in page.inner_text('.lead')
         if k=='H06':assert '가려' in page.inner_text('#scene') or '6쪽' in page.inner_text('#scene')
         if k!='H02':
-            assert page.evaluate("""()=>{const b=document.querySelector('.source').getBoundingClientRect();
+            assert page.evaluate("""()=>{const b=document.querySelector('.canvas').getBoundingClientRect();
               const m=document.querySelector('.marker').getBoundingClientRect();
               return m.top>=b.top-1&&m.bottom<=b.bottom+1}"""),k
         press('view:gallery')
@@ -93,7 +114,7 @@ def check(page,args,width,offline):
         press('live')
         loaded('H02',True)
         press('separate')
-        page.wait_for_selector('.result')
+        page.wait_for_selector('[data-act=reset]')
         press('view:log')
         page.check('#confirm')
         press('register')

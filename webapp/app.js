@@ -7,6 +7,10 @@ const topics={H02:'중복 신청서',H07:'기업번호 재판독',N05:'등록증
 const types=['여신 신청서','사업자등록증','재무제표','납세증명서','거래내역서'];
 const messages={'field:company':'신청서와 등록증의 상호 또는 기업번호를 확인하세요.','field:tax':'증명서가 신청일 전에 만료됐습니다.','field:holder':'예금주가 일치하지 않습니다.','field:sales':'매출액에 단위가 없습니다.','field:account_id':'거래내역서의 기업번호를 확인하세요.','field:financial_id':'재무제표의 기업번호를 확인하세요.',footer:'쪽 번호를 확인할 수 없습니다.',external:'지원 양식 밖의 PDF입니다. 경계 후보만 표시합니다.','duplicate:application':'여신 신청서 두 건이 섞여 있습니다.'};
 const paths={
+ alert:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0M12 7v6m0 4v.1',
+ pause:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0M9 12h6',
+ locate:'M3 9V5q0-2 2-2h4m6 0h4q2 0 2 2v4M3 15v4q0 2 2 2h4m6 0h4q2 0 2-2v-4M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+
  down:'M6 9l6 6 6-6',prev:'M15 6l-6 6 6 6',next:'M9 6l6 6-6 6',close:'M6 6l12 12M6 18L18 6',
  save:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',more:'M5 12h.1m6.9 0h.1m6.9 0h.1',
  paper:'M6 2h8l5 5v15H5V2h1m8 0v6h5M9 12h6m-6 4h5',
@@ -37,8 +41,7 @@ const tool=(act,name,i)=>btn(act,icon(i),'tool',`aria-label="${name}" title="${n
 let data,busy=false,ready=false,view='review',field='상호',choice=4,registered,pg=1,focusRow=null,scale=100;
 let galleryPage=1,modalType='',prior=null;
 const findDoc=n=>data.result.docs.find(d=>n>=d.range.first&&n<=d.range.last);
-const selectedCase=()=>data?.key||'H02';
-const stepNames={review:'서류 대조',gallery:'전체 서류',log:'처리 이력'};
+const stepNames={review:'서류 검수',gallery:'전체 서류',log:'처리 이력'};
 async function api(path,body,raw=false){
   const r=await fetch('/'+path,body===undefined?{}:{method:'POST',headers:{'X-Review':'local'},body});
   if(!r.ok)throw Error((await r.json()).error||'요청 실패');
@@ -65,14 +68,14 @@ async function loadCase(key,file,live=false){
   dismiss();
   const token=data?.token;
   data=null;registered=null;prior=null;view='review';field='상호';choice=4;
-  el('scene').replaceChildren();el('nav').replaceChildren();text('mode','');text('cases','접수 예제');
+  el('scene').className='';el('scene').replaceChildren();el('nav').replaceChildren();text('mode','');text('cases','접수 예제');
   progress(live?'CPU에서 쪽 번호와 문서 경계를 분석하고 있습니다.':'접수 서류를 열고 있습니다.',true);
   try{
     if(token)await api('clear',JSON.stringify({token})).catch(()=>{});
     if(file&&file.size>25*1024**2)throw Error('PDF는 25 MiB까지만 열 수 있습니다.');
     if(!live)data=offline?structuredClone(window.EXAMPLES[key]):await api('example/'+key);
     else data=await api('analyze',file?await file.arrayBuffer():await api('pdf/'+key,undefined,true));
-    progress('',false);render();
+    focusStart();progress('',false);render();
   }catch(e){data=null;progress(e.message+' 다른 예제를 선택하거나 파일을 다시 열어 주세요.',false)}
 }
 function render(){
@@ -81,6 +84,7 @@ function render(){
   el('mode').textContent=(key==='external'?'외부 PDF':'합성 예제')+' · '+(data.live?'직접 분석':'저장 결과');
   el('nav').innerHTML=Object.entries(stepNames).map(([k,s])=>btn('view:'+k,icon(k)+s+
     (k==='gallery'?'<small>'+data.pages.length+'</small>':''),'',`aria-pressed="${view===k}"`)).join('');
+  el('scene').className='screen-'+view;
   if(view==='review')review(r);
   if(view==='gallery')gallery(r);
   if(view==='log')log(r);
@@ -89,66 +93,164 @@ function mark(r,full=false){
   const [x,y]=r.label_box,[,,x2,y2]=r.value_box;
   return `<i class="marker ${full?'full':''}" style="left:${x/10.08}%;top:${y/14.1}%;width:${(x2-x)/10.08}%;height:${(y2-y)/14.1}%"></i>`;
 }
-function docCard(d,i){
-  const r=row(d,field),v=r?.value,n=d.range.first;
-  const ref=row(data.result.docs[2],field).value;
-  const status=!i?'기준':!v||!ref?'보류':v===ref?'일치':'불일치';
-  const cls=!i?'base':status==='일치'?'same':'diff';
-  const title=i?'신청서 '+(i===1?'A':'B'):'사업자등록증';
-  return `<article class="docCard ${cls}">
-    <div class="docTitle">${icon(i?'paper':'bank')}<b>${title}</b><small>${range(d)}</small>${tool('open:'+n,'원문 확대','open')}</div>
-    <button class="paperCrop" data-act="open:${n}" aria-label="${title} ${field} 원문">
-      <span class="paper" style="--shift:${r.value_box[1]/14.1}%"><img src="${data.pages[n-1]}" alt="${n}쪽">${mark(r)}</span>
-    </button>
-    <div class="reading"><strong>${esc(v||'확인 필요')}</strong><span class="status">${icon(!i?'pin':cls==='same'?'check':'warning')}${status}</span></div>
-  </article>`;
-}
 const mainTitle=(t,p,tools='')=>`<section class="intro"><div><h1>${t}</h1><p>${p}</p></div>${tools}</section>`;
-function review(r){
-  if(data.key!=='H02'||r.quarantine)return single(r);
-  const tabs=['상호','기업번호','대표자'].map(k=>btn('field:'+k,k,'',`aria-pressed="${k===field}"`)).join('');
-  const tip={'상호':'사업자등록증의 상호와 다른 신청서를 찾아보세요.','기업번호':'숫자 재판독 결과가 일치하지 않으면 기업번호를 보류합니다.','대표자':'대표자가 같아도 상호와 기업번호를 확인해야 합니다.'}[field];
-  const src=r.docs;
-  el('scene').innerHTML=mainTitle('어느 신청서를 분리할까요?',tip,'<div class="segments" aria-label="대조할 항목">'+tabs+'</div>')+
-   `<div class="papers">${[src[2],src[0],src[1]].map(docCard).join('')}</div>
-   <section class="decision"><div class="context">${icon('split')}<div><b>신청서가 두 건 접수됐습니다</b>
-   <p>선택한 신청서만 별도 보관하고 나머지 서류를 다시 검사합니다.</p></div></div>
-   <div class="controls"><label><select id="choice" aria-label="분리할 신청서"><option value="1">신청서 A · 1–3쪽</option><option value="4">신청서 B · 4–5쪽</option></select>${icon('down')}</label>
-   ${btn('separate','분리 후 재검사','primary')}</div></section>`;
-  el('choice').value=choice;
-  el('choice').onchange=e=>choice=Number(e.target.value);
+const focusDefaults={
+  H02:[4,'상호'],H03:[9,'만료일'],N05:[4,'상호'],H06:[6,''],N08:[5,'매출액']
+};
+function focusStart(){
+  [pg,field]=focusDefaults[data.key]||[1,'기업번호'];
+  if(data.result.quarantine)pg=data.result.quarantine.page===4?1:4;
+  view='review';
 }
-function single(r){
+function recordAt(n,slot){
+  const d=findDoc(n);
+  return d?.range.first===n?row(d,slot):null;
+}
+function pageTitle(n){
+  const d=findDoc(n);
+  if(!d)return data.key==='external'?'외부 PDF':'분할 검토';
+  return kind(d)+(data.key==='H02'&&d.adapted.joint===0?(d.range.first===1?' A':' B'):'');
+}
+function paperViewer(){
+  const footer=data.key==='H06'&&pg===6;
+  const target=recordAt(pg,field);
+  const count=data.pages.length;
+  const anchor=target?(target.label_box[1]+target.value_box[3])/28.2:footer?93:28;
+  const strip=data.pages.map((src,i)=>{
+    const n=i+1,d=findDoc(n);
+    const start=d&&n===d.range.first&&n>1;
+    return btn('sheet:'+n,`<img alt="" src="${src}"><span>${n}</span>`,start?'thumb start':'thumb',
+      `aria-pressed="${pg===n}" title="${pageTitle(n)} · ${n}쪽" aria-label="${pageTitle(n)} ${n}쪽"`);
+  }).join('');
+  return `<section class="viewer" aria-label="PDF 원문">
+   <div class="viewerBar">
+     ${btn('view:gallery',icon('gallery')+pageTitle(pg)+icon('down'),'switchDoc','title="전체 서류에서 선택"')}
+     <div class="pager">${tool('flip:-1','이전 쪽','prev')}<span><b>${pg}</b> / ${count}</span>${tool('flip:1','다음 쪽','next')}</div>
+     <div class="zoomTools">${tool('open:'+pg,'원문 확대 및 판독 근거','open')}</div>
+   </div>
+   <div class="canvas">
+     <button class="sheet" data-act="open:${pg}" aria-label="${pg}쪽 원문과 판독 근거 확대" style="--anchor:${anchor}%">
+       <span class="paper"><img alt="${pageTitle(pg)} ${pg}쪽" src="${data.pages[pg-1]}">
+       ${target?mark(target):footer?'<i class="marker" style="top:90%;left:75%;width:22%;height:7%"></i>':''}</span>
+     </button>
+   </div>
+   <div class="film" aria-label="원문 쪽 선택">${strip}</div>
+  </section>`;
+}
+function linkCell(n,slot,label){
+  const r=recordAt(n,slot);
+  const selected=n===pg&&field===slot;
+  return btn('cite:'+n+':'+slot,esc(label??(r?.value||'판독 보류'))+icon('locate'),'cite',
+    `aria-pressed="${selected}" aria-label="${n}쪽 ${slot} ${esc(r?.value||'판독 보류')} 원문"`);
+}
+function compare(a,b){
+  const codes=['상호','기업번호','대표자'];
+  const lines=codes.map(slot=>{
+    const x=recordAt(a,slot)?.value,y=recordAt(b,slot)?.value;
+    const status=!x||!y?'hold':x!==y?'diff':'ok';
+    const label={diff:'불일치',hold:'판독 보류',ok:'일치'}[status];
+    return `<div class="line ${status}"><span>${slot}</span>${linkCell(a,slot)}${linkCell(b,slot)}
+      <span class="signal" role="img" title="${label}" aria-label="${label}">${icon({diff:'alert',hold:'pause',ok:'check'}[status])}</span></div>`;
+  }).join('');
+  const col=n=>btn('cite:'+n+':상호',pageTitle(n).replace('여신 ','')+' <small>'+n+'쪽</small>');
+  const id=recordAt(pg===b?b:a,'기업번호');
+  const readings=id?.digit_views;
+  return `<div class="matrix">
+    <div class="line labels"><span>항목</span>${col(a)}${col(b)}</div>${lines}
+   </div>
+   <div class="hint">${icon('locate')}<span>${field==='기업번호'&&readings?
+    (pg===b?'등록증':'신청서')+' 숫자 판독　'+readings.map(v=>esc(v||'미인식')).join(' / ')+(id.value?'':'　· 불일치로 보류'):
+    '값을 선택하면 원문에서 해당 위치를 확인할 수 있습니다.'}</span></div>`;
+}
+function heading(title,desc,ok=false){
+  return `<div class="lead"><div class="eyebrow"><span class="flag ${ok?'ok':''}">${icon(ok?'check':'alert')}${ok?'검사 통과':'검수 필요'}</span>
+   <span>${data.key==='external'?'외부 PDF':'접수 '+esc(data.key)}</span></div>
+    <h1>${title}</h1><p>${desc}</p></div>`;
+}
+function duplicate(){
+  const radios=[1,4].map(n=>{
+    const d=findDoc(n),active=choice===n;
+    return btn('choose:'+n,`<i></i><strong>신청서 ${n===4?'B':'A'}</strong><small>${range(d)}</small>
+      <span>${esc(row(d,'상호').value||'판독 보류')}</span>`,'pick',`aria-pressed="${active}"`);
+  }).join('');
+  const title=choice===4?'신청서의 상호가 다릅니다':'신청서 A는 등록증과 일치합니다';
+  const desc=choice===4?'접수된 신청서 두 건 중 한 건이 사업자등록증과 일치하지 않습니다.':
+    'A를 분리하면 상호가 다른 신청서 B가 남아 등록이 보류됩니다.';
+  return heading(title,desc)+
+    compare(choice,6)+`<section class="decide"><h2>분리할 신청서</h2><div class="choices">${radios}</div>
+    ${btn('separate',icon('split')+'신청서 '+(choice===4?'B':'A')+' 분리 후 재검사','primary')}
+    <p>선택한 서류는 별도 보관하고 나머지 서류만 다시 검사합니다.</p></section>`;
+}
+function listRows(entries){
+  return '<div class="facts">'+entries.map(([n,k,label])=>`<div><span>${esc(label||k)}<small>${n}쪽</small></span>${linkCell(n,k)}</div>`).join('')+'</div>';
+}
+function details(r){
   const a=r.adapted,k=data.key,q=r.quarantine,ok=a.state==='ready';
-  const titles={H03:'증명서의 유효기간이 지났습니다',N05:'신청서와 등록증의 상호가 다릅니다',H06:'6쪽의 쪽 번호가 보이지 않습니다',N08:'매출액의 단위를 확인할 수 없습니다',external:'분할 후보를 확인하세요'};
-  const reasons={H03:'만료일은 12월 14일, 신청일은 12월 15일입니다.',N05:'신청서의 가상 다리와 등록증의 가상 바다를 대조하세요.',H06:'재무제표의 연속성을 검증할 수 없어 추출과 등록을 중단했습니다.',N08:'숫자 45만 판독돼 원 단위로 환산하지 않았습니다.',external:'지원 양식이 아닌 문서는 필드 추출과 모의 등록이 차단됩니다.'};
-  let title=titles[k]||'네 서류의 기업번호를 확인하세요';
-  let desc=reasons[k]||'여섯 자리 숫자를 두 배율에서 다시 읽고 원문과 대조했습니다.';
+  let title,desc,body='';
   if(q){
-    title=ok?'남은 서류가 모두 일치합니다':'남은 신청서의 상호가 다릅니다';
-    desc=fmt(q.page,q.page===4?5:3)+' 신청서를 분리했습니다. '+(ok?'가상 누리의 서류 5건이 검사를 통과했습니다.':'가상 바다와 가상 누리는 서로 다른 상호입니다.');
+    const keep=q.page===4?1:4;
+    title=ok?'남은 다섯 서류가 일치합니다':'상호가 일치하지 않습니다';
+    desc=range(findDoc(q.page))+' 신청서를 분리했습니다. '+(ok?'가상 누리의 서류가 검사를 통과했습니다.':'남은 신청서와 등록증의 상호를 확인해 주세요.');
+    body=compare(keep,6)+listRows([[keep,'신청금액']])+
+      '<p class="note">'+(data.live?'로컬 재검사 완료':'선택에 따른 저장 결과 · 전송 없음')+'</p>';
+  }else if(k==='N05'){
+    title='등록증의 상호가 다릅니다';
+    desc='가상 다리의 신청서에 가상 바다의 등록증이 포함돼 있습니다.';
+    body=compare(1,4)+'<p class="note">기업번호를 확정하지 못한 서류도 있어 등록을 보류했습니다.</p>';
+  }else if(k==='H03'){
+    title='신청일에 이미 만료된 증명서입니다';
+    desc='납세증명서가 신청일 하루 전에 만료됐습니다.';
+    body=listRows([[1,'신청일'],[9,'발급일'],[9,'만료일']]);
+  }else if(k==='H06'){
+    title='6쪽의 쪽 번호가 가려져 있습니다';
+    desc='재무제표의 연속성을 확인할 수 없어 분류와 추출을 중단했습니다.';
+    body='<div class="facts">'+[5,6,7].map(n=>'<div><span>'+n+'쪽 하단</span>'+btn('sheet:'+n,esc(r.split.raw[n-1]||'판독 보류')+icon('locate'),'cite',`aria-pressed="${pg===n}"`)+'</div>').join('')+'</div>';
+  }else if(k==='N08'){
+    title='매출액의 단위가 누락됐습니다';
+    desc='숫자 45만 판독돼 원 단위로 환산하지 않았습니다.';
+    body=listRows([[5,'매출액'],[5,'결산일'],[1,'신청금액']]);
+  }else if(k==='external'){
+    title='문서 경계를 확인해 주세요';
+    desc='외부 PDF는 분할 후보만 표시합니다. 정보 추출과 등록은 차단됩니다.';
+    body=btn('view:gallery',icon('gallery')+'분할 후보 '+r.split.spans.length+'개 보기','soft');
+  }else{
+    title=ok?'네 서류의 기업번호가 일치합니다':'기업번호를 확인해 주세요';
+    desc='신청서와 증빙 서류에서 같은 항목을 두 배율로 판독했습니다.';
+    const rows=r.docs.filter(d=>row(d,'기업번호'));
+    const active=rows.find(d=>d.range.first===pg)||rows[0];
+    const id=row(active,'기업번호');
+    body=listRows(rows.map(d=>[d.range.first,'기업번호',kind(d)]))+
+      (id?.digit_views?`<div class="note">${kind(active)} · 한국어 OCR　${esc(id.kor)}<br>숫자 재판독　${id.digit_views.map(v=>esc(v||'미인식')).join(' / ')}</div>`:'');
   }
-  const ids=r.docs.flatMap(d=>d.range.first===q?.page?[]:d.rows.filter(x=>x.slot==='기업번호'));
-  const target=q?row(findDoc(q.page===4?1:4),'상호'):k==='H03'?row(findDoc(9),'만료일'):k==='N08'?row(findDoc(5),'매출액'):k==='N05'?row(findDoc(4),'상호'):ids[0];
-  const n=target?.page||(k==='H06'?6:1);
-  const details=q?`<p>신청서　<b>${esc(target.value)}</b></p><p>등록증　<b>${esc(row(findDoc(6),'상호').value)}</b></p>${ok?'<p>신청액　<b>'+a.fields.amount.toLocaleString('ko-KR')+'원</b></p>':''}`:
-   k==='H03'?btn('open:1','신청일 원문 · 1쪽','soft'):
-   k==='N05'?btn('open:1','신청서 상호 · 1쪽','soft'):
-   k==='H06'||k==='external'||k==='N08'?btn('view:gallery','전체 서류 확인','soft'):
-   ids.map(x=>btn('open:'+x.page,`<span>${x.page}쪽　${kind(findDoc(x.page))}</span><b>${esc(x.value||'보류')}</b>`,'lineItem')).join('');
-  const anchor=target?(target.label_box[1]+target.value_box[3])/28.2:k==='H06'?91:22;
-  const actions=q?btn('reset','선택 다시 하기','soft'):btn('cases','다른 접수 보기','soft');
-  el('scene').innerHTML=mainTitle(title,desc,q?btn('reset',icon('retry')+'다시 선택','soft'):'')+`<div class="result">
-  <button class="source" style="--anchor:${anchor}%" data-act="open:${n}" aria-label="${n}쪽 원문 확대"><span class="paper"><img src="${data.pages[n-1]}" alt="${n}쪽">
-  ${target?mark(target):k==='H06'?'<i class="marker" style="top:90%;left:75%;width:22%;height:7%"></i>':''}</span></button>
-  <section class="summary"><span class="seal ${ok?'':'pending'}">${icon(ok?'check':'warning')}${ok?'검사 통과':'등록 보류'}</span>
-  <h2>${q?'상호 대조':esc(target?.slot||'문서 경계')}</h2>
-  ${!q&&target?'<strong class="big">'+esc(target.value||'보류')+'</strong>':''}
-  ${!q&&target?.digit_views?'<p>한국어 OCR　'+esc(target.kor)+'　/　숫자 재판독　'+esc(target.value||'보류')+'</p>':''}
-  ${details}
-  <p class="info">${data.live?'직접 분석':q?'선택에 따른 저장된 재검사 결과 · 전송 없음':'합성 예제 · 저장된 분석 결과'}</p>
-  <div class="controls">${q?btn('cases','다른 접수 보기','soft'):actions}${btn('view:log','처리 이력 보기','primary')}</div></section></div>`;
+  return heading(title,desc,ok)+body+'<div class="next">'+
+    (q?btn('reset',icon('retry')+'다시 선택','soft'):btn('cases','다른 접수 보기','soft'))+
+    btn('view:log','처리 이력'+icon('next'),'primary')+'</div>';
 }
+function review(r){
+  const aside=data.key==='H02'&&!r.quarantine?duplicate():details(r);
+  el('scene').innerHTML=`<div class="desk">${paperViewer()}<section class="panel" aria-label="검수 결과"><div class="report">${aside}</div></section></div>`;
+  document.querySelector('[data-act="flip:-1"]').disabled=pg===1;
+  document.querySelector('[data-act="flip:1"]').disabled=pg===data.pages.length;
+  const strip=document.querySelector('.film'),active=strip.querySelector('[aria-pressed=true]');
+  strip.scrollLeft=active.offsetLeft-(strip.clientWidth-active.offsetWidth)/2;
+}
+function goToSheet(n,slot,action){
+  if(n<1||n>data.pages.length)return;
+  pg=n;field=slot||field;
+  const old=document.querySelector('.panel').scrollTop;
+  review(data.result);
+  document.querySelector('.panel').scrollTop=old;
+  const active=[...document.querySelectorAll('.desk [data-act]')].find(e=>e.dataset.act===action);
+  active?.focus({preventScroll:true});
+  if(action.startsWith('cite:')||action.startsWith('sheet:')){
+    const mark=document.querySelector('.sheet .marker');
+    if(mark&&mark.getBoundingClientRect().top<0){
+      document.querySelector('.viewer').scrollIntoView({block:'start'});
+    }
+  }
+
+}
+
 function gallery(r){
   const docs=r.docs;
   el('scene').innerHTML=mainTitle('전체 서류',data.pages.length+'쪽 · '+r.split.spans.length+(docs.length?'개 문서':'개 분할 후보')+'　원문을 선택하면 판독한 항목과 분할 근거를 볼 수 있습니다.')+
@@ -208,7 +310,7 @@ function inspect(n,idx){
   galleryPage=n;
   const d=findDoc(n),first=d?.range.first===n;
   const rows=first?d.rows:[];
-  const slot=data.result.quarantine?'상호':data.key==='H03'?(n===1?'신청일':'만료일'):data.key==='N08'?'매출액':['N01','H07'].includes(data.key)?'기업번호':field;
+  const slot=view==='review'&&pg===n?field:data.result.quarantine?'상호':data.key==='H03'?(n===1?'신청일':'만료일'):data.key==='N08'?'매출액':['N01','H07'].includes(data.key)?'기업번호':field;
   focusRow=idx!=null?rows[idx]:rows.find(x=>x.slot===slot)||rows[0];
   const r=data.result,sp=r.split;
   const boundary=n>1?(sp.spans.some(([start])=>start===n)?'새 문서 시작':'같은 문서의 연속'):'첫 쪽';
@@ -250,6 +352,7 @@ async function applyDecision(action){
         data.result={...r,adapted:data.checks[page],quarantine:{page,reason},http:undefined};
       }
     }
+    if(action!=='register')focusStart();
     progress('',false);render();window.scrollTo(0,0);
   }catch(e){progress(e.message,false);window.scrollTo(0,0)}
 }
@@ -258,19 +361,32 @@ el('popup').onclick=e=>{
   const r=el('popup').getBoundingClientRect();
   if(e.target===el('popup')&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dismiss();
 };
+document.addEventListener('keydown',e=>{
+  if(busy||!data||el('popup').open||view!=='review'||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    const delta=e.key==='ArrowLeft'?-1:1;
+    goToSheet(pg+delta,field,'flip:'+delta);
+  }
+});
 el('popup').onkeydown=e=>{
   if(modalType==='detail'&&['ArrowLeft','ArrowRight'].includes(e.key)){
     e.preventDefault();scale=100;inspect(galleryPage+(e.key==='ArrowLeft'?-1:1));
   }
 };
-el('save').innerHTML=icon('save');el('more').innerHTML=icon('more');
+el('save').innerHTML=icon('save')+'<span>결과 저장</span>';el('more').innerHTML=icon('more');
 for(const id of ['cases','save','more'])el(id).dataset.act=id;
 el('file').onchange=e=>{
   const f=e.target.files[0];if(f)loadCase(null,f,true);e.target.value='';
 };
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button[data-act]');if(!b||busy)return;
-  const [act,arg]=b.dataset.act.split(':');
+  const [act,arg,slot]=b.dataset.act.split(':');
+  if(act==='choose')choice=Number(arg);
+  if(act==='cite'||act==='choose'||act==='sheet'||act==='flip'){
+    goToSheet(act==='flip'?pg+Number(arg):+arg,act==='choose'?'상호':slot,b.dataset.act);
+    return;
+  }
   if(act==='cases')showCases();
   if(act==='case')loadCase(arg);
   if(act==='more')menu();
@@ -279,7 +395,6 @@ document.addEventListener('click',async e=>{
     el('tables').hidden=false;el('inside').append(el('tables'));
   }
   if(act==='view'){view=arg;render();window.scrollTo(0,0)}
-  if(act==='field'){field=arg;render();document.querySelector('[data-act="field:'+arg+'"]').focus({preventScroll:true})}
   if(act==='open'){scale=100;inspect(+arg)}
   if(act==='page'){scale=100;inspect(galleryPage+Number(arg))}
   if(act==='row')inspect(galleryPage,+arg);
@@ -289,7 +404,7 @@ document.addEventListener('click',async e=>{
   }
   if(act==='separate'||act==='register')applyDecision(act);
   if(act==='reset'){
-    if(prior){data.result=prior;prior=null;render()}
+    if(prior){data.result=prior;prior=null;focusStart();render();window.scrollTo(0,0)}
     else loadCase(data.key,null,data.live);
   }
   if(act==='live')loadCase(data.key,null,true);
