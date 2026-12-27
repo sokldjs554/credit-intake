@@ -9,7 +9,7 @@ from pypdf import PdfReader,PdfWriter
 def check(page,args,width,offline):
     errors=[]
     page.on('pageerror',lambda e: errors.append(str(e)))
-    page.set_default_timeout(16000)
+    page.set_default_timeout(16000 if offline else 60000)
     if offline:
         page.context.set_offline(True)
         page.set_content(args.offline.read_text())
@@ -48,7 +48,19 @@ def check(page,args,width,offline):
     page.click('#scale')
     page.click('#expandPage')
     assert page.locator('#modal img').count()==1
+    assert page.is_disabled('#backSheet')
+    page.click('#nextSheet')
+    assert page.inner_text('#sheetIndex').startswith('2 /')
+    page.keyboard.press('ArrowRight')
+    page.keyboard.press('ArrowRight')
+    assert page.inner_text('#modalTitle')=='사업자등록증'
+    page.keyboard.press('ArrowLeft')
+    assert page.inner_text('#sheetIndex').startswith('3 /')
     page.click('#closeModal')
+    assert page.inner_text('#page').startswith('1 /')
+    page.click('#guide')
+    assert page.is_hidden('#largePager')
+    page.keyboard.press('Escape')
     page.click('[data-tab=split]')
     page.locator('.switches button').last.click()
     assert '2 → 3' in page.inner_text('#split')

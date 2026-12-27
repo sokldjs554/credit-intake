@@ -1,0 +1,3 @@
+1320 13 pairs OK
+390 13 pairs OK
+320 13 pairs OK

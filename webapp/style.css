@@ -73,13 +73,25 @@ nav button[aria-pressed=true]::after,#tabs [aria-pressed=true]::after{position:a
 .docChoice .down{right:0}
 .zoom{margin-left:auto;gap:2px;font-size:19px}
 #scale{font:500 13px var(--mono);width:45px}
-.mount{position:relative;overflow:auto;background-color:#f5f1e9;background-image:radial-gradient(#ded7cd 0.75px,transparent .9px);background-size:11px 11px;padding:20px clamp(20px,4.3vw,62px) 24px;max-height:620px;scrollbar-width:thin;scrollbar-color:#dbcdbd transparent}
-figure{width:100%;position:relative;margin:auto;box-shadow:0 2px 5px #56361818,0 8px 18px #4629130b}
-#paper{width:100%}
-#mark,#targets button{position:absolute;border-radius:4px}
-#mark{outline:2px solid var(--sun);background:#ffbd4955;pointer-events:none;outline-offset:1px}
-#mark:before{content:"";width:7px;height:7px;background:var(--sun);outline:3px solid white;position:absolute;left:-7px;top:calc(50% - 4px);border-radius:50%}
-#targets button:hover{background:#f5842a27;outline:1px dashed var(--sun)}
+.mount{position:relative;overflow:auto;background:#f4f0e9;padding:20px clamp(20px,4.3vw,62px) 24px;max-height:620px;scrollbar-width:thin;scrollbar-color:#dbcdbd transparent}
+figure{width:100%;position:relative;margin:auto;box-shadow:0 0 0 1px #5c482012,0 3px 6px #5636180c,0 10px 24px #46291312}
+#paper{width:100%;aspect-ratio:336/470;object-fit:contain;background:#fff}figure:not(.print) #paper{aspect-ratio:auto}
+#mark,#targets button{position:absolute;border-radius:2px}
+#mark{pointer-events:none;background:linear-gradient(90deg,#ff6b231f,#ffa04e1c);mix-blend-mode:multiply}
+#mark::before,#mark::after{position:absolute;content:"";inset:0 auto 0 -2px;width:7px;border:2px solid var(--sun);border-right:none;border-radius:3px 0 0 3px}
+#mark::after{inset:0 -2px 0 auto;transform:rotate(180deg)}
+#targets button[aria-pressed=false]:hover{background:#f5842a15;outline:1px dashed #e08958}
+#targets button:focus-visible{outline-offset:1px}
+#largePager{margin-left:auto;font:600 13px var(--mono)}
+#sheetIndex{text-align:center;min-width:55px}
+#modal:has(#largePager:not([hidden])) #bodyModal{background:#f6f2ec;padding:18px}
+#bodyModal img{box-shadow:0 2px 14px #5135141c}
+@media(max-width:620px){
+  #modal .line{gap:6px;padding:8px 10px}
+  #modal h2{font-size:15px}
+  #modal:has(#largePager:not([hidden])) #bodyModal{padding:7px}
+  #largePager{font-size:12px}
+}
 #tabs{gap:clamp(15px,2.3vw,36px);padding-inline:26px}
 #tabs button{height:100%;font-size:14px;color:var(--dim);font-weight:600;position:relative;white-space:nowrap}
 #tabs button:hover{color:var(--red)}
@@ -98,9 +110,9 @@ figure{width:100%;position:relative;margin:auto;box-shadow:0 2px 5px #56361818,0
 .evName,.captions span:first-child{text-align:left;gap:8px;font-weight:600}
 .evName{font-size:13px}
 .evName small{font:500 12px/21px var(--mono);width:22px;border:1px solid #e3dcd1;border-radius:5px;text-align:center;background:white}
-.evrow canvas{width:80px;margin:auto;box-shadow:0 0 0 1px #e8dfd7;border-radius:3px}
+.evrow canvas{width:80px;margin:auto;border-radius:4px;box-shadow:0 0 0 1px #efebe5}
 button.evrow:hover,button.evrow[aria-pressed=true]{background:var(--pale)}
-button.evrow[aria-pressed=true]{box-shadow:inset 3px 0 var(--sun)}
+button.evrow[aria-pressed=true] .evName small{background:var(--sun);color:white;border-color:var(--sun)}
 button.evrow[aria-pressed=true] .evName{color:#bb3816}
 .more,#viewLog{gap:5px;font-size:12px;color:#695f57}
 .more{margin-top:10px;margin-left:auto}.more .icon,#viewLog .icon{width:15px}

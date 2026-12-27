@@ -99,6 +99,8 @@ function selectTab(name){
     name='fields';
   }
   tab=name;
+  if(tab==='compare')compare();
+  else el('compare').replaceChildren();
   for(const b of el('tabs').children){
     tag(b,tab===b.dataset.tab);
     el(b.dataset.tab).hidden=b.dataset.tab!==tab;
@@ -145,7 +147,6 @@ function compare(){
   const items=numberRows().filter(t=>t.row.digit_views);
   const block=el('compare');
   block.replaceChildren();
-  el('tabs').firstElementChild.hidden=!items.length;
   if(!items.length)return;
   const r=selected?.digit_views?selected:items[0].row;
   const panel=node('div','summary');
@@ -242,7 +243,7 @@ function historyPanel(){
   const lines=[
     ['PDF 접수',data.pages.length+'쪽 · '+(data.live?'로컬 CPU '+data.ms+' ms':'합성 저장 예제')],
     ['분할',r.docs.length?spans().length+'개 구간 확인':'후보 '+spans().length+'개 · 확정 보류'],
-    ['서류 분류',r.docs.length?'ResNet-18 특징과 제목 OCR 대조':'미실행'],
+    ['서류 분류',r.docs.length?(data.edition===123?'새 서식용 분류층 · ':'')+'ResNet-18 특징과 제목 OCR 대조':'미실행'],
     ['필드 추출',r.docs.length?'고정 영역 OCR · '+r.docs.reduce((n,d)=>n+d.rows.length,0)+'개 필드':'미실행'],
     ['검수',r.quarantine?r.quarantine.page+'쪽부터 격리 · '+r.quarantine.reason:a.state==='ready'?'검사 통과':'확인 필요'],
     ['모의 등록',a.state!=='ready'?'차단 · 전송 없음':registered?'등록 완료':data.live?'검수자 확인 대기':h?.action==='registered'?'저장된 성공 기록':'전송 없음']
@@ -257,7 +258,7 @@ function historyPanel(){
   text('json',JSON.stringify(exportData(),null,2));
 }
 function exportData(){
-  return {key:data.key,mode:data.live?'local':'stored',result:data.result,registration:registered||undefined};
+  return {key:data.key,edition:data.edition,mode:data.live?'local':'stored',result:data.result,registration:registered||undefined};
 }
 el('export').onclick=()=>{
   const url=URL.createObjectURL(new Blob([JSON.stringify(exportData(),null,2)],{type:'application/json'}));
@@ -265,22 +266,41 @@ el('export').onclick=()=>{
   setTimeout(()=>URL.revokeObjectURL(url),1500);
 };
 function help(title,paragraphs){
+  el('largePager').hidden=true;
   text('modalTitle',title);
   el('bodyModal').replaceChildren(...paragraphs.map(p=>node('p','',p)));
   el('modal').showModal();
 }
 el('guide').onclick=()=>help('검수 화면 사용법',[
-  '예제를 바꾸면 접수 건 전체가 바뀝니다. 서류 묶음에서 쪽을 선택하고 원문에서 강조된 줄을 눌러 보세요.',
+  '예제를 바꾸면 접수 건 전체가 바뀝니다. 서류 묶음에서 쪽을 선택하고 원문에서 항목을 눌러 보세요. 확대 화면에서는 좌우 방향키로 원문을 넘길 수 있습니다.',
   'H07은 동일한 기업번호를 네 곳에서 잘못 읽은 사례입니다. N05는 다른 회사의 등록증이 섞였고 H06은 쪽 번호를 확인할 수 없어 보류합니다.',
   '분할 근거에서 앞뒤 페이지를, 처리 이력에서 등록 여부를 확인할 수 있습니다. 결과 저장은 현재 분석 기록을 JSON으로 내려받습니다.',
   offline?'이 페이지는 저장된 합성 예제 7건을 사용합니다. 입력 파일 분석과 모의 등록은 로컬 서버에서만 가능합니다.':'신뢰하는 비민감 문서만 사용하세요. 지원 양식 외 문서는 분할 후보까지만 확인할 수 있습니다.'
 ]);
+let expanded=1;
 function large(n){
+  if(!data||n<1||n>data.pages.length)return;
+  expanded=n;
   const im=node('img');im.src=data.pages[n-1];im.alt=n+'쪽 전체 원문';
-  text('modalTitle',n+'쪽 원문');
+  const doc=data.result.docs.find(d=>d.range.first<=n&&d.range.last>=n);
+  text('modalTitle',doc?kind(doc):'원문');
+  text('sheetIndex',n+' / '+data.pages.length);
+  el('largePager').hidden=false;
+  el('backSheet').disabled=n===1;
+  el('nextSheet').disabled=n===data.pages.length;
   el('bodyModal').replaceChildren(im);
-  el('modal').showModal();
+  if(!el('modal').open)el('modal').showModal();
+  el('modal').scrollTop=0;
 }
+el('backSheet').onclick=()=>large(expanded-1);
+el('nextSheet').onclick=()=>large(expanded+1);
+el('modal').onkeydown=e=>{
+  if(el('largePager').hidden)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    large(expanded+(e.key==='ArrowLeft'?-1:1));
+  }
+};
 el('expandPage').onclick=()=>large(pg);
 el('closeModal').onclick=()=>el('modal').close();
 function resize(pct){
@@ -291,6 +311,10 @@ function resize(pct){
   const mount=el('mount');
   const m=el('mark');
   mount.scrollTop=m.hidden?0:m.offsetTop+m.offsetHeight/2+el('figure').offsetTop-mount.clientHeight/2;
+  const fitsFirstRow=selected && data.result.docs.some(d=>d.rows[0]===selected) &&
+    m.offsetTop+m.offsetHeight+el('figure').offsetTop+6<=mount.clientHeight;
+  if(fitsFirstRow && zoom===100)mount.scrollTop=0;
+
   mount.scrollLeft=m.hidden?0:m.offsetLeft+m.offsetWidth/2+el('figure').offsetLeft-mount.clientWidth/2;
 }
 el('minus').onclick=()=>resize(zoom-20);
@@ -303,6 +327,7 @@ window.addEventListener('resize',()=>{
 });
 function display(){
   const r=data.result,a=r.adapted,key=data.key;
+  el('figure').classList.toggle('print',data.edition===123);
   registered=null;el('receipt').hidden=true;
   const hold=a.state!=='ready';
   const name=a.fields?.name||r.docs[0]?.rows.find(t=>t.slot==='상호')?.value?.replaceAll(' ','');
@@ -362,6 +387,8 @@ function turn(pageNo,index=0,jump=false,forced=null){
   mark.hidden=el('cropbox').hidden=ext;
   Object.assign(mark.style,{left:x/10.08+'%',top:y/14.1+'%',width:w/10.08+'%',height:h/14.1+'%'});
   const img=data.pages[pg-1];
+  paper.alt=(d?kind(d)+' ':'')+pg+'쪽 원문';
+  mark.className=row?'focusRow':'focusArea';
   const draw=()=>{
     if(selected!==row||paper.src!==img||!paper.naturalWidth)return;
     const c=el('crop'),u=paper.naturalWidth/1008,v=paper.naturalHeight/1410;
@@ -405,6 +432,7 @@ function turn(pageNo,index=0,jump=false,forced=null){
   if(pg===d?.range.first){
     rows.forEach((item,j)=>{
       const area=node('button');
+      tag(area,row===item);
       area.setAttribute('aria-label',item.slot+'의 판독값 보기');
       Object.assign(area.style,{left:item.label_box[0]/10.08+'%',top:item.value_box[1]/14.1+'%',
         width:(item.value_box[2]-item.label_box[0])/10.08+'%',height:(item.value_box[3]-item.value_box[1])/14.1+'%'});
@@ -420,7 +448,7 @@ function turn(pageNo,index=0,jump=false,forced=null){
       if(f.scrollWidth>f.clientWidth)f.scrollLeft+=thumb.getBoundingClientRect().left-f.getBoundingClientRect().left-f.clientWidth/2+thumb.clientWidth/2;
     }
   }
-  compare();
+  el('tabs').firstElementChild.hidden=!numberRows().some(t=>t.row.digit_views);
   splitInfo();
   selectTab(forced||(!d?'split':tab==='split'?'split':tab==='fields'?'fields':row?.digit_views&&tab==='compare'?'compare':'fields'));
   resize(100);
@@ -482,7 +510,7 @@ el('tables').innerHTML=`
 <table><tr><th>분할 방식</th><th>오류</th><th>검수 표시</th><th>미표시 오류</th></tr>
 <tr><td>기존</td><td>9</td><td>17</td><td>3</td></tr><tr><td>후속 후보</td><td>7</td><td>18</td><td>2</td></tr></table>
 <p>개인정보 동의서를 입학지원서에 붙인 뒤 검수 표시가 사라진 사례가 있어 기존 경로를 유지했습니다. 후속 후보는 이 화면에서 실행되지 않습니다.</p></section>
-<section><h2>같은 양식의 새 합성 접수 8건</h2>
+<section><h2>이전 서식 · 숫자 재판독 실험 8건</h2>
 <p>H07은 문제를 발견한 사례라서 제외했습니다. N01~N08의 입력과 분류층을 고정하고 기업번호 판독만 바꿨습니다.</p>
 <table><tr><th>방법</th><th>위험 통과</th><th>정상 통과</th><th>보류</th><th>번호 일치</th></tr>
 <tr><td>한글 OCR</td><td>2</td><td>1</td><td>5</td><td>13/33</td></tr>
@@ -492,7 +520,7 @@ el('tables').innerHTML=`
 <p>원본 107쪽에서 기존 모델이 문서 경계 23개를 모두 놓쳤습니다. 모든 접수를 보류했습니다. 아래 비교는 이 중 영문 27건의 경계 18개에 한정합니다.</p>
 <table><tr><th>방법</th><th>검출</th><th>과분할</th><th>누락</th></tr><tr><td>INT8 경계 모델</td><td>0</td><td>0</td><td>18</td></tr><tr><td>CLIP 유형 변화</td><td>14</td><td>10</td><td>4</td></tr></table>
 <p>CLIP은 첫 쪽 유형을 24/27건 맞혔지만 문서 안에서도 예측이 바뀌었습니다. 이 비교 모델은 웹 추론에 사용하지 않습니다.</p></section>
-<section><h2>CPU 처리 시간과 메모리</h2><p>로컬 HTTP 요청부터 응답까지 각 3회 중앙값입니다. H07만 모의 등록을 포함합니다. 서버와 하위 프로세스의 RSS를 합산해 공유 메모리가 중복될 수 있습니다.</p>
+<section><h2>이전 서식 · CPU 처리 시간과 메모리</h2><p>로컬 HTTP 요청부터 응답까지 각 3회 중앙값입니다. H07만 모의 등록을 포함합니다. 서버와 하위 프로세스의 RSS를 합산해 공유 메모리가 중복될 수 있습니다.</p>
 <table><tr><th>예제</th><th>분할</th><th>전체</th><th>최대 RSS 중앙값</th></tr><tr><td>H07</td><td>1.84초</td><td>4.46초</td><td>704 MiB</td></tr><tr><td>H02</td><td>1.89초</td><td>5.36초</td><td>713 MiB</td></tr><tr><td>H06</td><td>1.89초</td><td>2.14초</td><td>623 MiB</td></tr></table></section>`;
 
 const boundaries=[["서울장학재단", 2, 0, 1, 0, 0, 1], ["서울장학재단", 3, 0, 0, 1, 0, 1], ["서울장학재단", 4, 0, 0, 0, 0, 0], ["서울장학재단", 5, 0, 0, 0, 0, 0], ["서울장학재단", 6, 0, 0, 0, 0, 0], ["서울장학재단", 7, 0, 0, 0, 0, 0], ["서울장학재단", 8, 1, 0, 1, 0, 1], ["서울장학재단", 9, 0, 1, 0, 1, 0], ["대전디자인진흥원", 2, 0, 0, 0, 0, 0], ["대전디자인진흥원", 3, 0, 0, 0, 0, 0], ["대전디자인진흥원", 4, 0, 1, 1, 1, 1], ["대전디자인진흥원", 5, 0, 1, 1, 1, 1], ["대전디자인진흥원", 6, 0, 0, 0, 0, 0], ["충청대학교", 2, 0, 0, 0, 0, 0], ["충청대학교", 3, 0, 0, 1, 0, 1], ["충청대학교", 4, 0, 0, 1, 0, 1], ["충청대학교", 5, 0, 0, 1, 0, 1], ["충청대학교", 6, 0, 0, 1, 0, 1], ["충청대학교", 7, 0, 0, 0, 0, 0], ["충청대학교", 8, 1, 1, 1, 1, 1], ["충청대학교", 9, 1, 0, 1, 0, 0], ["충청대학교", 10, 1, 0, 1, 0, 1], ["충청대학교", 11, 1, 1, 1, 1, 0], ["녹색에너지연구원", 2, 0, 0, 1, 0, 1], ["녹색에너지연구원", 3, 0, 1, 0, 1, 1], ["녹색에너지연구원", 4, 0, 0, 1, 0, 1], ["녹색에너지연구원", 5, 0, 0, 1, 0, 1], ["강원문화재단", 2, 0, 0, 0, 0, 0], ["강원문화재단", 3, 0, 0, 0, 0, 0], ["강원문화재단", 4, 0, 0, 0, 0, 0], ["강원문화재단", 5, 0, 0, 0, 0, 0], ["강원문화재단", 6, 0, 0, 0, 0, 0], ["강원문화재단", 7, 0, 1, 1, 0, 1], ["강원문화재단", 8, 0, 0, 0, 0, 0], ["용인시", 2, 0, 0, 0, 0, 0], ["용인시", 3, 1, 1, 0, 1, 1], ["용인시", 4, 1, 1, 0, 1, 0], ["울산광역시남구", 2, 0, 0, 0, 0, 0], ["울산광역시남구", 3, 0, 0, 0, 0, 0], ["울산광역시남구", 4, 0, 0, 0, 0, 0], ["울산광역시남구", 5, 0, 0, 0, 0, 0], ["울산광역시남구", 6, 0, 0, 0, 0, 0], ["울산광역시남구", 7, 1, 1, 0, 1, 1], ["울산광역시남구", 8, 1, 1, 0, 1, 0], ["울산광역시남구", 9, 1, 1, 1, 1, 0], ["울산광역시남구", 10, 1, 1, 0, 1, 0], ["울산광역시남구", 11, 1, 1, 0, 1, 0], ["울산광역시남구", 12, 0, 0, 0, 0, 0], ["울산광역시남구", 13, 0, 0, 0, 0, 0]];
@@ -519,6 +547,21 @@ function renderLab(){
   where.value=String(first);where.onchange=update;update();
   explore.append(node('b','','경계별 판정 비교'),where,detail);
   section.append(explore);
+  if(offline&&window.EXAMPLES.H07.edition===123){
+    const cases=Object.values(window.EXAMPLES),docs=cases.flatMap(c=>c.result.docs);
+    const old=docs.filter(d=>d.baseline.joint<0).length;
+    const now=docs.filter(d=>d.adapted.joint<0).length;
+    const card=node('section');
+    card.append(node('h2','','현재 서식 · 문서 종류 판정'),
+      node('p','','새 서식에 맞춰 합성 서류 30개로 ResNet-18 뒤의 분류층만 다시 학습했습니다. 같은 PDF에서 모델의 1순위와 제목 OCR이 일치해야 종류를 확정합니다.'));
+    const table=node('table');
+    for(const [i,values] of [['분류층','종류 확정','분류 보류'],['기존',docs.length-old,old],['새 서식용',docs.length-now,now]].entries()){
+      const tr=table.insertRow();
+      for(const v of values)tr.append(node(i?'td':'th','',v));
+    }
+    card.append(table,node('p','','합성 7건 중 쪽 번호가 가려진 H06은 분류 전에 중단했습니다. 이 표는 나머지 6건의 분류 상태만 보여 줍니다. 실제 금융 서류 성능은 평가하지 않았습니다.'));
+    el('tables').prepend(card);
+  }
 }
 renderLab();
 state();openCase('stored');

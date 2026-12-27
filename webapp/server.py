@@ -12,6 +12,7 @@ import pypdfium2 as pdfium
 ROOT=Path(__file__).resolve().parents[1]
 WEB=ROOT/'webapp'
 REC=ROOT/'records/21'
+PRINT=ROOT/'records/ui-123'
 LIMIT=25*1024*1024
 LOCK=threading.Lock()
 STATE={'status':'loading'}
@@ -22,7 +23,18 @@ ACTIVE=None
 NAMES={'H07':'기업번호 오독','H02':'타사 신청서 혼입','H03':'만료된 증명서','H06':'쪽 번호 가림','N01':'숫자 재판독','N05':'타사 등록증','N08':'매출 단위 누락'}
 
 
+def print_edition():
+    # One edition per server. A new layout must never reuse old predictions or weights.
+    if SAMPLES is None:
+        return False
+    anchor=SAMPLES/'H07'/'input.pdf'
+    return (anchor.is_file() and sha256(anchor.read_bytes()).hexdigest()==
+            json.loads((PRINT/'index.json').read_text())['H07']['sha256'])
+
+
 def manifest():
+    if print_edition():
+        return {item['sha256']:k for k,item in json.loads((PRINT/'index.json').read_text()).items()}
     return {d['sha256']:d['key'] for p in [REC,REC/'number']
             for d in json.loads((p/'manifest.json').read_text())['cases']}
 
@@ -36,7 +48,7 @@ def sample(key):
     return raw
 
 
-def pictures(data):
+def pictures(data, *, full=False):
     out=[]
     with closing(pdfium.PdfDocument(data)) as pdf:
         if not 1<=len(pdf)<=20:
@@ -46,15 +58,26 @@ def pictures(data):
                 w,h=pg.get_size()
                 if not (5<w<5000 and 5<h<5000):
                     raise ValueError('paper size')
-                with closing(pg.render(scale=min(672/w,940/h))) as bitmap:
+                with closing(pg.render(scale=3 if full else min(672/w,940/h))) as bitmap:
                     image=bitmap.to_pil().convert('RGB').copy()
                 buf=BytesIO()
-                image.save(buf,'JPEG',quality=89)
-                out.append('data:image/jpeg;base64,'+base64.b64encode(buf.getvalue()).decode())
+                if full:
+                    image.save(buf,'WEBP',lossless=True,method=1)
+                else:
+                    image.save(buf,'JPEG',quality=89)
+                mime='webp' if full else 'jpeg'
+                out.append(f'data:image/{mime};base64,'+base64.b64encode(buf.getvalue()).decode())
     return out
 
 
 def example(key,data):
+    if print_edition():
+        if key not in NAMES:
+            raise ValueError('unknown case')
+        r=json.loads((PRINT/(key+'.json')).read_text(encoding='utf-8'))
+        if sha256(data).hexdigest()!=r['sha256']:
+            raise ValueError('different PDF')
+        return dict(key=key,live=False,edition=123,pages=pictures(data,full=True),result=r)
     r=json.loads((REC/'h07_replay.json').read_text()) if key=='H07' else next(
         x['result'] for x in json.loads(((REC/'number' if key.startswith('N') else REC)/'results.json').read_text())['records'] if x['key']==key)
     return dict(key=key,live=False,pages=pictures(data),result=r)
@@ -70,7 +93,7 @@ def warmup(cache,lang,ocr=None,demo=False):
             from serving.digits41 import cpu_model
             path=ROOT/'models/synthetic-digits.onnx' if demo else ocr
             NUMBER_READER=(cpu_model(path,fixture=demo),'합성 CNN' if demo else '40 FP32')
-        PL=Pipeline(cache,lang,REC/'heads.json')
+        PL=Pipeline(cache,lang,(PRINT if print_edition() else REC)/'heads.json')
         STATE.update(status='ready')
     except Exception as exc:
         STATE.update(status='error',error=type(exc).__name__)
@@ -121,7 +144,8 @@ def analyze(raw):
     from pypdf import PdfReader
     if PdfReader(BytesIO(raw),strict=True).is_encrypted:
         raise ValueError('encrypted')
-    pages=pictures(raw)
+    full=bool(key and print_edition())
+    pages=pictures(raw,full=full)
     if not key:
         split,_=split_pdf(make_pdf(render(raw)),PL.session)
         result=dict(split=split,docs=[],adapted=dict(state='needs_review',issues=['external'],revision=1))
@@ -132,7 +156,7 @@ def analyze(raw):
         from serving.crosscheck import apply
         apply(raw,result,NUMBER_READER)
     result['previous']=initial['adapted']
-    return dict(key=key,live=True,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
+    return dict(key=key,live=True,edition=123 if full else 21,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
 
 
 def register(record):

@@ -82,5 +82,9 @@
 </div>
 <div id="lab" hidden><h1>실험 기록</h1><p>저장된 평가 결과입니다. 각 실험의 데이터와 적용 범위를 구분했습니다.</p><div id="tables"></div></div>
 </main>
-<dialog id="modal"><div class="line"><h2 id="modalTitle"></h2><button id="closeModal" class="square" aria-label="닫기"><svg class="icon"><use href="#close"/></svg></button></div><div id="bodyModal"></div></dialog>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="line"><h2 id="modalTitle"></h2>
+<div class="pager" id="largePager" hidden>
+<button id="backSheet" class="square" aria-label="이전 원문"><svg class="icon back"><use href="#chev"/></svg></button>
+<span id="sheetIndex"></span>
+<button id="nextSheet" class="square" aria-label="다음 원문"><svg class="icon"><use href="#chev"/></svg></button></div><button id="closeModal" class="square" aria-label="닫기"><svg class="icon"><use href="#close"/></svg></button></div><div id="bodyModal"></div></dialog>
 <script src="/app.js"></script></body></html>
