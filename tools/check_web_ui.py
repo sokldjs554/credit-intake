@@ -25,12 +25,45 @@ def check(page,args,width,offline):
     loaded('H07')
     assert '331207' in page.inner_text('#pair') and '831207' in page.inner_text('#pair')
     assert page.is_visible('#upload')!=offline
-    if not offline:
-        page.screenshot(path=args.output/f'desk-{width}.png')
+    mode='stored' if offline else 'local'
+    page.screenshot(path=args.output/f'{mode}-{width}.png')
+    assert page.locator('#readings .different').all_text_contents()==['3','8']
+    assert page.locator('#readings .digits').all_text_contents()==['331207','831207']
+    assert page.locator('#readings .origin').count()==2
+    assert page.evaluate("""() => Array.from(document.querySelectorAll('.origin')).every(b=>{
+        const c=b.querySelector('canvas'), ctx=c.getContext('2d');
+        return c.getBoundingClientRect().width*.55 <= b.clientWidth &&
+            c.getBoundingClientRect().bottom<=innerHeight &&
+            ctx.getImageData(320,0,180,c.height).data.some(v=>v<140)
+    })""")
+    page.click('#allProof')
+    assert page.is_visible('#proofs') and page.locator('.evidenceRow').count()==4
+    fits()
+    page.screenshot(path=args.output/f'proof-{mode}-{width}.png')
+    for idx,source in enumerate([1,4,5,10]):
+        page.locator('.evidenceRow').nth(idx).click()
+        assert page.input_value('#doc')==str(source)
+        assert page.evaluate("""n=>selected.page===n && selected.slot==='기업번호' &&
+            el('crop').getBoundingClientRect().bottom<=innerHeight &&
+            el('crop').getBoundingClientRect().top>=0""",source)
+    page.click('#allProof')
+    assert page.is_hidden('#proofs')
+    page.click('#readings .B .origin')
+    assert page.input_value('#doc')=='1'
+    page.click('#next')
+    assert page.inner_text('#page').startswith('2 /')
+    page.click('#prev')
     count=0
     for key in ['H07','H03','H06','N01','N05','N08','H02']:
         page.select_option('#case',key)
         loaded(key)
+        assert not page.is_visible('#proofs')
+        if key in ['H02','H03','H06']:
+            assert page.is_hidden('#comparison') and not page.inner_text('#readings')
+        if key=='N05':
+            assert page.inner_text('.B .digits')=='보류'
+            assert '720303' not in page.inner_text('.B .digits')
+            assert not page.is_visible('#send')
         for value in page.locator('#doc option').evaluate_all('opts=>opts.map(o=>o.value)'):
             page.select_option('#doc',value)
             page.wait_for_function('document.querySelector("#paper").naturalWidth>0')
@@ -90,7 +123,7 @@ def check(page,args,width,offline):
         page.select_option('#case','H07')
         loaded('H07')
     assert not errors,errors
-    return dict(width=width,offline=offline,field_clicks=count,page_errors=errors,
+    return dict(width=width,offline=offline,evidence_clicks=4,field_clicks=count,page_errors=errors,
                 live=[] if offline else ['H02 isolation v2 + register','H07 upload + export + register',
                                           'H06 blocked','external blocked','bad file','21 pages','reset'])
 

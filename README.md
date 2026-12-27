@@ -1,5 +1,7 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
+[판독 비교 데모 · C안](docs/compare-c.md) · [PC](records/ui-c/stored-1320.png) · [모바일](records/ui-c/stored-390.png) · [브라우저 검증](records/ui-c/browser.json)
+
 [최신 · 121단계 공고 과분할과 미표시 오류, 검수 한도 및 VLM 보류 검증](docs/review121.md) · [재현](docs/replay121.md) · [실험 결과](records/121/test/result.json) · 원본 오류 9→7, 검수 17→18. 기본 경로 유지.
 
 [이전 · 120단계 CNN·ViT와 검수 위험도, Qwen 경계 판별](docs/review120.md) · [재현](docs/replay120.md) · [첫 시험](records/120/test/result.json) · [추가 시험](records/120/confirm/result.json)

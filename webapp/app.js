@@ -2,7 +2,7 @@
 const el=id=>document.getElementById(id);
 const text=(id,value)=>{el(id).textContent=value};
 const offline=!!window.EXAMPLES;
-const names={H07:'기업번호 오독',H02:'타사 신청서 혼입',H03:'만료된 증명서',H06:'쪽 번호 가림',N01:'숫자 재판독',N05:'타사 등록증',N08:'매출 단위 누락'};
+const names={H07:'기업번호 대조',H02:'타사 신청서 혼입',H03:'만료된 증명서',H06:'쪽 번호 가림',N01:'숫자 재판독',N05:'타사 등록증',N08:'매출 단위 누락'};
 const types=['신청서','사업자등록증','재무제표','납세증명서','거래내역서'];
 const why={external:'지원 양식 밖의 PDF입니다. 분할 후보까지만 표시하며 추출과 전송을 차단했습니다.',footer:'쪽 번호를 확인할 수 없어 분할을 멈췄습니다.', 'duplicate:application':'신청서가 두 건입니다. 등록증의 기업번호와 대조해 주세요.', 'field:company':'신청서와 등록증의 기업 정보 불일치', 'field:financial_id':'재무제표 기업번호 확인 필요','field:account_id':'거래내역서 기업번호 확인 필요','field:sales':'매출액 숫자 또는 단위 확인 필요','field:request':'신청금액 판독 또는 단위 확인 필요','field:tax':'증명서 유효기간 확인 필요','field:holder':'예금주 불일치'};
 let data,pg,selected,ready=false,busy=false;
@@ -20,7 +20,7 @@ async function api(path,body,raw=false){
 }
 async function state(){
   if(offline){
-    text('engine','저장 기록 열람 전용');
+    text('engine','저장 예제');
     text('foot','이 파일에는 합성 예제와 저장된 분석 결과만 들어 있습니다. CPU 추론과 모의 등록은 로컬 서버에서 실행하세요.');
     el('upload').hidden=el('analyze').hidden=true;
     return;
@@ -43,7 +43,8 @@ async function openCase(mode,file){
   if(busy)return;
   lock(true);
   const key=el('case').value, old=data?.token;
-  data=null;
+  data=null;selected=null;text('meta','');
+  el('proofs').hidden=true;el('evidence').replaceChildren();el('readings').replaceChildren();
   el('content').hidden=el('receipt').hidden=true;
   text('receipt','');
   el('paper').removeAttribute('src');
@@ -64,12 +65,112 @@ async function openCase(mode,file){
 }
 function kind(d){return types[d.adapted.joint]||'미확정'}
 function spans(){return data.result.split.spans}
+// Both columns crop the very same source pixels. No ground truth enters the view.
+function node(tag,cls,value){
+  const element=document.createElement(tag);
+  element.className=cls;
+  if(value!=null)element.textContent=value;
+  return element;
+}
+function icon(id){
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),use=document.createElementNS(ns,'use');
+  use.setAttribute('href','#'+id);svg.setAttribute('aria-hidden','true');
+  svg.classList.add('icon');svg.append(use);return svg;
+}
+function original(item){
+  const crop=node('canvas','snippet'),img=new Image();
+  const [x,y]=item.label_box,[,,r,b]=item.value_box;
+  crop.width=r-x;crop.height=b-y;
+  crop.setAttribute('aria-label',item.page+'쪽 '+item.slot+' 원문');
+  crop.setAttribute('role','img');
+  img.onload=()=>crop.getContext('2d').drawImage(img,x*img.width/1008,y*img.height/1410,
+      crop.width*img.width/1008,crop.height*img.height/1410,0,0,crop.width,crop.height);
+  img.src=data.pages[item.page-1];
+  return crop;
+}
+function showField(item){
+  turn(item.row.page,item.index);
+  el('inspector').scrollIntoView({block:'start'});
+  el('doc').focus({preventScroll:true});
+}
+function numberRows(){
+  return data.result.docs.flatMap(doc=>doc.rows.map((row,index)=>({doc,row,index})))
+    .filter(t=>t.row.slot==='기업번호'&&data.result.quarantine?.page!==t.row.page);
+}
+function comparison(){
+  const items=numberRows();
+  const first=items.find(t=>t.row.digit_views);
+  const section=el('comparison'),all=el('allProof'),proof=el('proofs');
+  section.hidden=true;
+  proof.hidden=true;
+  all.setAttribute('aria-expanded','false');
+  for(const id of ['readings','evidence','location','headline','verdict','proofTitle','allProof'])el(id).replaceChildren();
+  if(!first)return;
+  section.hidden=false;
+  const row=first.row;
+  const a=row.kor||'', b=row.value||'', digits=row.digit_views;
+  const both=!!(a&&b), changed=both&&a!==b;
+  const differences=Array.from(a,(v,i)=>v===b[i]?null:i).filter(i=>i!==null);
+  const single=changed&&a.length===b.length&&differences.length===1;
+  const title=!b?'숫자 판독을 보류했습니다.':!a?'숫자 판독으로 번호를 읽었습니다.':
+    !changed?'두 판독 결과가 일치합니다.':single?(differences[0]===0?'첫 자리를':(differences[0]+1)+'번째 자리를')+' 다르게 읽었습니다.':'기업번호를 다르게 읽었습니다.';
+  text('headline',title);
+  text('location',kind(first.doc)+'　/　'+row.page+'쪽　/　기업번호');
+  el('location').append(icon('zoom'));
+  el('location').onclick=()=>showField(first);
+  function column(key,title,value,note){
+    const card=node('article','reading '+key), label=node('div','readLabel');
+    label.append(node('span','letter',key),title);
+    const num=node('div','digits');
+    if(!value)num.append(node('span','empty',key==='A'?'미인식':'보류'));
+    else for(const [i,ch] of Array.from(value).entries()){
+      const diff=changed&&a[i]!==b[i];
+      num.append(node('span',diff?'different':'',ch));
+    }
+    const origin=node('button','origin');
+    origin.setAttribute('aria-label',title+' 원문 '+row.page+'쪽 열기');
+    origin.append(original(row),icon('zoom'));origin.onclick=()=>showField(first);
+    card.append(label,num,origin,node('p','readNote',note));el('readings').append(card);
+  }
+  const same=items.filter(t=>t.row.kor===a).length;
+  column('A','한국어 OCR',a,!a?'원문에서 번호를 읽지 못했습니다.':
+    (same===items.length&&same>1?'서류 '+same+'곳에서 같은 번호를 읽었습니다.':'한글과 숫자를 함께 판독했습니다.'));
+  column('B','숫자 전용 판독',b,!b?'원본 '+(digits[0]||'미인식')+' · 확대 '+(digits[1]||'미인식')+' · 숫자 구간 '+row.runs+'개':
+    '원본과 2배 확대본의 숫자 '+row.runs+'자리가 일치합니다.');
+  text('verdict','같은 원문 한 줄을 두 방식으로 읽었습니다.');
+  const extra=items.length-1;
+  const buttonLabel=extra===3?'다른 세 서류의 근거 보기':extra>0?'다른 서류 '+extra+'부의 근거 보기':'원문 보기';
+  function label(){
+    text('allProof',proof.hidden?buttonLabel:'근거 접기');
+    all.append(icon('arrow'));all.setAttribute('aria-expanded',String(!proof.hidden));
+  }
+  label();
+  all.onclick=()=>{
+    if(!extra)return showField(first);
+    proof.hidden=!proof.hidden;label();
+    if(!proof.hidden)all.scrollIntoView({block:'start'});
+    else section.scrollIntoView({block:'start'});
+  };
+  text('proofTitle','기업번호 원문 '+items.length+'곳');
+  for(const item of items){
+    const t=item.row, btn=node('button','evidenceRow');
+    const id=node('span','docId',kind(item.doc));
+    id.append(node('small','',t.page+'쪽'));
+    const result=node('span','miniResult');
+    result.append(node('span','old',t.kor||'미인식'),icon('arrow'),node('span','new',t.value||'보류'));
+    btn.append(id,original(t),result,icon('zoom'));
+    btn.onclick=()=>showField(item);
+    el('evidence').append(btn);
+  }
+}
+
 function display(){
   const {key,live,ms,result:r}=data,a=r.adapted;
   const external=key==='external', hold=a.state!=='ready';
+  comparison();
   el('content').hidden=false;
   text('meta',(live?'실제 CPU 분석 · '+(ms/1000).toFixed(2)+'초':'저장된 분석')+'　/　'+(external?'외부 PDF':'합성 '+key)+' · '+data.pages.length+'쪽 · 검수 v'+a.revision);
-  text('flag',hold?'확인 필요':live?'모의 등록 가능':'재판독 후 통과');
+  text('flag',hold?'확인 필요':live?'모의 등록 가능':'검사 통과');
   el('flag').classList.toggle('hold',hold);
   const message={
     H07:['네 번 일치한 기업번호가 틀렸습니다','서류 네 곳의 첫 숫자를 모두 3으로 읽었습니다. 원문과 재판독 결과를 비교해 보세요.'],
@@ -81,8 +182,8 @@ function display(){
     N08:['매출액에 금액 단위가 없습니다','숫자만으로 원과 천원을 구분할 수 없어 등록을 멈췄습니다.'],
     external:['외부 PDF의 분할 후보입니다','공개 문서 시험에서 경계 23개를 모두 놓쳤습니다. 각 쪽을 직접 확인하세요.']
   }[key]||['기업 여신 접수 검수','선택한 서류의 원문과 추출한 값을 확인하세요.'];
-  text('title',r.quarantine?'신청서 한 건을 격리하고 다시 검사했습니다':message[0]);
-  text('intro',r.quarantine?'격리한 문서는 원본에 남고 모의 등록 대상에서 빠집니다.':message[1]);
+  text('title',!el('comparison').hidden&&!hold&&!r.quarantine?'원문과 추출값':r.quarantine?'신청서 한 건을 격리하고 다시 검사했습니다':message[0]);
+  text('intro',!el('comparison').hidden&&!hold&&!r.quarantine?'서류 또는 항목을 선택해 원문 위치를 확인하세요.':r.quarantine?'격리한 문서는 원본에 남고 모의 등록 대상에서 빠집니다.':message[1]);
   text('outcome',hold?'확인 필요':'검사 통과');
   const f=a.fields;
   const values=!hold&&f?' / '+f.name+' · '+f.number+' · 신청액 '+f.amount.toLocaleString('ko-KR')+'원':'';
@@ -165,7 +266,7 @@ function turn(pageNo,index=0,jump=false){
     b.onclick=()=>turn(item.page,j,true);
     el('rows').append(b);
   });
-  if(jump)(el('cropbox')).scrollIntoView({block:innerWidth<=730?'center':'nearest'});
+  if(jump)el('selectedEvidence').scrollIntoView({block:'nearest'});
 }
 async function act(route,extras){
   lock(true);progress('검수 버전과 전송 상태를 확인하고 있습니다.');
@@ -203,12 +304,18 @@ el('analyze').onclick=()=>openCase('live');
 el('upload').onclick=()=>el('file').click();
 el('file').onchange=e=>{const file=e.target.files[0];if(file)openCase('file',file);e.target.value=''};
 for(const tab of ['desk','lab'])el(tab+'Tab').onclick=()=>{
+  window.scrollTo(0,0);
   for(const id of ['desk','lab']){
     el(id).hidden=id!==tab;
     el(id+'Tab').setAttribute('aria-pressed',String(id===tab));
   }
 };
 el('tables').innerHTML=`
+<section><h2>국내 공개 PDF 7개 · 원본 경계 후보 49곳</h2>
+<p>121단계에서 같은 원본으로 비교한 분할 결과입니다. 합성 여신 예제의 판독기와는 별도 실험입니다.</p>
+<table><tr><th>분할 방식</th><th>오류</th><th>검수 표시</th><th>미표시 오류</th></tr>
+<tr><td>기존</td><td>9</td><td>17</td><td>3</td></tr><tr><td>후속 후보</td><td>7</td><td>18</td><td>2</td></tr></table>
+<p>개인정보 동의서를 입학지원서에 붙인 뒤 검수 표시가 사라진 사례가 있어 기존 경로를 유지했습니다. 후속 후보는 이 화면에서 실행되지 않습니다.</p></section>
 <section><h2>같은 양식의 새 합성 접수 8건</h2>
 <p>H07은 문제를 발견한 사례라서 제외했습니다. N01~N08의 입력과 분류층을 고정하고 기업번호 판독만 바꿨습니다.</p>
 <table><tr><th>방법</th><th>위험 통과</th><th>정상 통과</th><th>보류</th><th>번호 일치</th></tr>

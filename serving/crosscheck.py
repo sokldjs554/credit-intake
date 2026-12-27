@@ -3,7 +3,6 @@ from contextlib import closing
 from hashlib import sha256
 import numpy as np
 import pypdfium2 as pdfium
-from serving.digits41 import review_number
 
 
 def problems(docs):
@@ -12,6 +11,7 @@ def problems(docs):
 
 
 def apply(raw, result, reader):
+    from serving.digits41 import review_number
     if sha256(raw).hexdigest()!=result['sha256']:
         raise ValueError('different PDF')
     forward, model_name = reader

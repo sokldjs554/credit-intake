@@ -1,0 +1,53 @@
+{
+  "chromium": "156.0.8078.79",
+  "rows": [
+    {
+      "width": 1320,
+      "offline": false,
+      "evidence_clicks": 4,
+      "field_clicks": 107,
+      "page_errors": [],
+      "live": [
+        "H02 isolation v2 + register",
+        "H07 upload + export + register",
+        "H06 blocked",
+        "external blocked",
+        "bad file",
+        "21 pages",
+        "reset"
+      ]
+    },
+    {
+      "width": 390,
+      "offline": false,
+      "evidence_clicks": 4,
+      "field_clicks": 107,
+      "page_errors": [],
+      "live": [
+        "H02 isolation v2 + register",
+        "H07 upload + export + register",
+        "H06 blocked",
+        "external blocked",
+        "bad file",
+        "21 pages",
+        "reset"
+      ]
+    },
+    {
+      "width": 1320,
+      "offline": true,
+      "evidence_clicks": 4,
+      "field_clicks": 107,
+      "page_errors": [],
+      "live": []
+    },
+    {
+      "width": 390,
+      "offline": true,
+      "evidence_clicks": 4,
+      "field_clicks": 107,
+      "page_errors": [],
+      "live": []
+    }
+  ]
+}
