@@ -1,0 +1,26 @@
+[
+  {
+    "width": 320,
+    "offline": true,
+    "evidence_clicks": 4,
+    "field_clicks": 107,
+    "page_errors": [],
+    "live": []
+  },
+  {
+    "width": 768,
+    "offline": true,
+    "evidence_clicks": 4,
+    "field_clicks": 107,
+    "page_errors": [],
+    "live": []
+  },
+  {
+    "width": 1440,
+    "offline": true,
+    "evidence_clicks": 4,
+    "field_clicks": 107,
+    "page_errors": [],
+    "live": []
+  }
+]
