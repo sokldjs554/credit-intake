@@ -106,14 +106,82 @@ function recordAt(n,slot){
   const d=findDoc(n);
   return d?.range.first===n?row(d,slot):null;
 }
+// Coordinates and numeric strings are from the PDF readback. Row names follow the fixed template.
+const statement=n=>data?.result?.ledger?.[n];
+function statementIndex(n){
+  const t=statement(n);
+  if(!t)return null;
+  const m=/^cell-(\d+)-(\d+)$/.exec(field);
+  return m&&t.rows[+m[1]]?.[+m[2]]?[+m[1],+m[2]]:
+    t.kind===4?[0,2]:[[6,0],[8,0],[13,0]][t.offset-1];
+}
+function statementBox(n){
+  const index=statementIndex(n);
+  if(!index)return null;
+  const [i,j]=index;
+  const box=statement(n).rows[i][j].box;
+  return {label_box:box,value_box:box};
+}
+function statementPanel(t){
+  const bank=t.kind===4;
+  const [i,j]=statementIndex(pg);
+  const fmtNum=n=>n===null?'보류':n.toLocaleString('ko-KR');
+  const siblings=Object.keys(data.result.ledger).filter(n=>statement(n).kind===t.kind);
+  const nav=siblings.map(n=>btn('sheet:'+n,bank?(statement(n).offset*10-9)+'–'+(statement(n).offset*10)+'번':statement(n).title,
+    'ledgerTab','aria-pressed="'+(+n===pg)+'"')).join('');
+  const rows=t.rows.map((row,x)=>{
+    const label=bank?t.labels[x]:t.labels[x].replace(/^[Ⅰ-Ⅹ]+\. /,'');
+    const vals=row.map((c,y)=>{
+      const active=x===i&&y===j;
+      const value=c.dash?'–':c.value===null?'보류':c.raw;
+      return '<td>'+btn('number:'+x+':'+y,esc(value),'numCell',
+        'aria-pressed="'+active+'" aria-label="'+esc(label)+' '+(bank?['출금','입금','잔액']:['당기','전기'])[y]+' '+esc(value)+' 원문"')+'</td>';
+    }).join('');
+    const group=bank?'':/^([Ⅰ-Ⅹ]+\. )/.test(t.labels[x])||[6,11,14,15].includes(x)&&t.offset===1?'major':'minor';
+    return '<tr class="'+group+'"><th scope="row">'+esc(label)+'</th>'+vals+'</tr>';
+  }).join('');
+  const titles=bank?['순번','출금','입금','거래 후 잔액']:['계정과목','당기 · 2025','전기 · 2024'];
+  let verify='';
+  if(!bank){
+    const vs=t.rows.map(row=>row[j].value);
+    const [caption,a,b,c,op]=[
+      ['자산 = 부채 + 자본',6,11,14,1],['영업이익 = 매출총이익 − 판매비와관리비',8,2,3,-1],
+      ['기말 현금 = 기초 현금 + 순증가액',13,12,11,1]
+    ][t.offset-1];
+    const valid=[a,b,c].every(k=>vs[k]!=null)&&vs[a]===vs[b]+op*vs[c];
+    verify='<b>'+(j?'전기':'당기')+' · '+caption+'</b><span>'+[vs[a],'=',vs[b],op===1?'+':'−',vs[c]].map(v=>typeof v==='string'?v:fmtNum(v)).join(' ')+(valid?'　✓':'　확인 필요')+'</span>';
+  }else{
+    const ok=t.rows.every(row=>row.every(c=>c.dash||c.value!==null));
+    const sum=col=>fmtNum(t.rows.reduce((s,row)=>s+(row[col].value??0),0));
+    verify=ok?'<b>이 페이지 합계</b><span>출금 '+sum(0)+'원　입금 '+sum(1)+'원</span>':'읽지 못한 칸이 있어 합계를 보류합니다.';
+  }
+  return '<section class="ledgerView">'+btn('return',''+icon('prev')+'접수 검수로 돌아가기','return')+
+    '<div class="financialTitle"><h1>'+esc(t.title)+'</h1><span>'+pg+'쪽 · 단위 '+(bank?'원':'천원')+'</span></div>'+
+    '<div class="ledgerTabs">'+nav+'</div><div class="ledgerScroll"><table class="accountGrid '+(bank?'bank':'')+'"><thead><tr>'+
+    titles.map(title=>'<th>'+title+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<div class="calc">'+verify+'</div><p class="caption">금액은 숫자 OCR로 읽고 '+(bank?'거래 순번은 행 위치로 정했습니다.':'계정과목은 서식 순서로 표시했습니다.')+' 금액을 선택하면 원문 칸이 열립니다.</p></section>';
+}
+function jumpStatement(n){
+  if(!statement(n))return;
+  view='review';pg=Number(n);field='';render();window.scrollTo(0,0);
+}
+function openSection(){
+  const wanted={'#financial':2,'#account':4}[location.hash];
+  if(!wanted||!data)return;
+  const page=Object.keys(data.result.ledger||{}).find(n=>statement(n).kind===wanted);
+  if(page){dismiss();jumpStatement(page)}
+}
+window.addEventListener('hashchange',openSection);
+
 function pageTitle(n){
+  if(statement(n))return statement(n).title;
   const d=findDoc(n);
   if(!d)return data.key==='external'?'외부 PDF':'분할 검토';
   return kind(d)+(data.key==='H02'&&d.adapted.joint===0?(d.range.first===1?' A':' B'):'');
 }
 function paperViewer(){
   const footer=data.key==='H06'&&pg===6;
-  const target=recordAt(pg,field);
+  const target=statementBox(pg)||recordAt(pg,field);
   const count=data.pages.length;
   const anchor=target?(target.label_box[1]+target.value_box[3])/28.2:footer?93:28;
   const strip=data.pages.map((src,i)=>{
@@ -227,7 +295,7 @@ function details(r){
     btn('view:log','처리 이력'+icon('next'),'primary')+'</div>';
 }
 function review(r){
-  const aside=data.key==='H02'&&!r.quarantine?duplicate():details(r);
+  const aside=statement(pg)?statementPanel(statement(pg)):data.key==='H02'&&!r.quarantine?duplicate():details(r);
   el('scene').innerHTML=`<div class="desk">${paperViewer()}<section class="panel" aria-label="검수 결과"><div class="report">${aside}</div></section></div>`;
   document.querySelector('[data-act="flip:-1"]').disabled=pg===1;
   document.querySelector('[data-act="flip:1"]').disabled=pg===data.pages.length;
@@ -236,13 +304,18 @@ function review(r){
 }
 function goToSheet(n,slot,action){
   if(n<1||n>data.pages.length)return;
-  pg=n;field=slot||field;
+  const panel=document.querySelector('.ledgerScroll');
+  const keep=action.startsWith('number:');
+  const top=keep&&panel?panel.scrollTop:0;
+  pg=n;field=slot||(statement(n)?'':field||'상호');
+  if(!statement(n)&&field.startsWith('cell-'))field='상호';
   const old=document.querySelector('.panel').scrollTop;
   review(data.result);
-  document.querySelector('.panel').scrollTop=old;
+  document.querySelector('.panel').scrollTop=keep||!statement(pg)?old:0;
+  if(keep)document.querySelector('.ledgerScroll').scrollTop=top;
   const active=[...document.querySelectorAll('.desk [data-act]')].find(e=>e.dataset.act===action);
   active?.focus({preventScroll:true});
-  if(action.startsWith('cite:')||action.startsWith('sheet:')){
+  if(keep||action.startsWith('cite:')||action.startsWith('sheet:')){
     const mark=document.querySelector('.sheet .marker');
     if(mark&&mark.getBoundingClientRect().top<0){
       document.querySelector('.viewer').scrollIntoView({block:'start'});
@@ -254,7 +327,7 @@ function goToSheet(n,slot,action){
 function gallery(r){
   const docs=r.docs;
   el('scene').innerHTML=mainTitle('전체 서류',data.pages.length+'쪽 · '+r.split.spans.length+(docs.length?'개 문서':'개 분할 후보')+'　원문을 선택하면 판독한 항목과 분할 근거를 볼 수 있습니다.')+
-  '<div class="gallery">'+r.split.spans.map(([a,b],i)=>`<section><div class="docTitle">${icon('folder')}<b>${docs[i]?kind(docs[i]):'후보 '+(i+1)}</b><small>${fmt(a,b)}</small>${r.quarantine?.page===a?'<em>별도 보관</em>':''}${docs[i]&&data.live?tool('part:'+a,'분할 PDF 저장','save'):''}</div><div class="leaves">${Array.from({length:b-a+1},(_,j)=>btn('open:'+(a+j),'<img src="'+data.pages[a+j-1]+'" alt="">'+(a+j)+'쪽','leaf')).join('')}</div></section>`).join('')+'</div>';
+  '<div class="gallery">'+r.split.spans.map(([a,b],i)=>`<section><div class="docTitle">${icon('folder')}<b>${docs[i]?kind(docs[i]):'후보 '+(i+1)}</b><small>${fmt(a,b)}</small>${r.quarantine?.page===a?'<em>별도 보관</em>':''}${docs[i]&&data.live?tool('part:'+a,'분할 PDF 저장','save'):''}</div><div class="leaves">${Array.from({length:b-a+1},(_,j)=>btn('open:'+(a+j),'<img src="'+data.pages[a+j-1]+'" alt="">'+(a+j)+'쪽'+(statement(a+j)?'<small>'+esc(statement(a+j).kind===2?statement(a+j).title:'거래 '+statement(a+j).offset)+'</small>':'<small>　</small>'),'leaf')).join('')}</div></section>`).join('')+'</div>';
 }
 function log(r){
   const a=r.adapted,ok=a.state==='ready',h=registered?.trace||(!data.live&&!r.quarantine?r.http:null);
@@ -311,7 +384,7 @@ function inspect(n,idx){
   const d=findDoc(n),first=d?.range.first===n;
   const rows=first?d.rows:[];
   const slot=view==='review'&&pg===n?field:data.result.quarantine?'상호':data.key==='H03'?(n===1?'신청일':'만료일'):data.key==='N08'?'매출액':['N01','H07'].includes(data.key)?'기업번호':field;
-  focusRow=idx!=null?rows[idx]:rows.find(x=>x.slot===slot)||rows[0];
+  focusRow=statementBox(n)||(idx!=null?rows[idx]:rows.find(x=>x.slot===slot)||rows[0]);
   const r=data.result,sp=r.split;
   const boundary=n>1?(sp.spans.some(([start])=>start===n)?'새 문서 시작':'같은 문서의 연속'):'첫 쪽';
   const score=n>1?sp.logits[n-2]:null;
@@ -320,7 +393,7 @@ function inspect(n,idx){
     ${tool('zoom:-25','축소','minus')}<b id="scale">${scale}%</b>${tool('zoom:25','확대','plus')}</div>
     <div id="viewport"><div id="zoomed" style="width:${scale}%"><span class="paper"><img alt="${n}쪽 원문" src="${data.pages[n-1]}">${focusRow?mark(focusRow,true):''}</span></div></div></div>
     <div class="infoPane"><h3>${d?kind(d)+'　'+range(d):'분할 후보'}</h3>
-    ${rows.length?rows.map((x,i)=>btn('row:'+i,esc(x.slot)+'<b>'+esc(x.value||'보류')+'</b>','lineItem',`aria-pressed="${focusRow===x}"`)).join(''):d?btn('open:'+d.range.first,'첫 쪽 필드 보기','soft'):''}
+    ${statement(n)?'<p>'+statement(n).title+' · 숫자 OCR</p>'+btn('goto:'+n,'표 대조하기','soft'):rows.length?rows.map((x,i)=>btn('row:'+i,esc(x.slot)+'<b>'+esc(x.value||'보류')+'</b>','lineItem',`aria-pressed="${focusRow===x}"`)).join(''):d?btn('open:'+d.range.first,'첫 쪽 필드 보기','soft'):''}
     ${focusRow?.digit_views?'<p>한국어 OCR　'+esc(focusRow.kor)+'<br>숫자 판독 1배 / 2배　'+focusRow.digit_views.map(x=>esc(x||'미인식')).join(' / ')+'</p>':''}
     <h3>분할 근거</h3>
     <p>하단 쪽 번호　${esc(sp.raw[n-1]||'미확인')}<br>${boundary}${Number.isFinite(score)?' · 경계 로짓 '+score.toFixed(3):''}</p>
@@ -382,20 +455,33 @@ el('file').onchange=e=>{
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button[data-act]');if(!b||busy)return;
   const [act,arg,slot]=b.dataset.act.split(':');
+  if(act==='number'){
+    goToSheet(pg,'cell-'+arg+'-'+slot,b.dataset.act);
+    return;
+  }
+  if(act==='return'){
+    if(location.hash)location.hash='';
+    focusStart();render();window.scrollTo(0,0);
+    return;
+  }
   if(act==='choose')choice=Number(arg);
   if(act==='cite'||act==='choose'||act==='sheet'||act==='flip'){
     goToSheet(act==='flip'?pg+Number(arg):+arg,act==='choose'?'상호':slot,b.dataset.act);
     return;
   }
   if(act==='cases')showCases();
-  if(act==='case')loadCase(arg);
+  if(act==='case'){if(location.hash)location.hash='';loadCase(arg)}
   if(act==='more')menu();
   if(act==='lab'){
     popup('study','실험 기록','');
     el('tables').hidden=false;el('inside').append(el('tables'));
   }
   if(act==='view'){view=arg;render();window.scrollTo(0,0)}
-  if(act==='open'){scale=100;inspect(+arg)}
+  if(act==='open'){
+    if(view==='gallery'&&statement(+arg))jumpStatement(+arg);
+    else{scale=100;inspect(+arg)}
+  }
+  if(act==='goto'){dismiss();jumpStatement(+arg)}
   if(act==='page'){scale=100;inspect(galleryPage+Number(arg))}
   if(act==='row')inspect(galleryPage,+arg);
   if(act==='zoom'){
@@ -461,7 +547,7 @@ function renderLab(){
   where.value=String(first);where.onchange=update;update();
   explore.append(node('b','','경계별 판정 비교'),where,detail);
   section.append(explore);
-  if(offline&&window.EXAMPLES.H07.edition===123){
+  if(offline&&window.EXAMPLES.H07.edition===126){
     const cases=Object.values(window.EXAMPLES),docs=cases.flatMap(c=>c.result.docs);
     const old=docs.filter(d=>d.baseline.joint<0).length;
     const now=docs.filter(d=>d.adapted.joint<0).length;
@@ -478,4 +564,4 @@ function renderLab(){
   }
 }
 renderLab();
-state();loadCase('H02');
+state();loadCase('H02').then(openSection);

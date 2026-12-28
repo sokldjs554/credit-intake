@@ -19,7 +19,7 @@ def audit(samples, html):
     pages = fields = 0
     for key, case in cases.items():
         pdf = (samples / key / 'input.pdf').read_bytes()
-        assert case['edition'] == 123 and not case['live']
+        assert case['edition'] == 126 and not case['live']
         result = case['result']
         assert result == json.loads((PRINT / f'{key}.json').read_text(encoding='utf-8'))
         assert result['sha256'] == sha256(pdf).hexdigest()

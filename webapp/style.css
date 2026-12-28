@@ -160,3 +160,60 @@ th{background:#fff2e6}.explore select{display:block;max-width:100%;margin-block:
  .next button{font-size:14px;padding-inline:5px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Financial statements use the same source viewer and page order as the intake file. */
+.panel:has(.ledgerView){padding:clamp(16px,3vh,36px) clamp(22px,3.2vw,60px)}
+.report:has(.ledgerView){max-width:625px}
+.return{color:var(--dim);font-size:14px;gap:3px}.return .ic{width:15px}.return:hover{color:var(--orange)}
+.financialTitle{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:12px 0 17px}
+.financialTitle span,.caption{font-size:13px;color:var(--dim)}
+.ledgerTabs{display:flex;border-bottom:1px solid var(--rule);gap:23px;margin-bottom:12px}
+.ledgerTab{padding:7px 0 9px;color:var(--dim);font-size:15px;white-space:nowrap;border-bottom:2px solid transparent}
+.ledgerTab[aria-pressed=true]{color:var(--spice);border-color:var(--orange);font-weight:700}
+.accountGrid{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.accountGrid th,.accountGrid td{padding:0;text-align:right;font-size:14px}
+.accountGrid th:first-child{text-align:left;padding-left:7px;font-weight:520}
+.accountGrid thead th{background:#faf5ee;font-size:13px;padding:6px 7px;color:#695847}
+.accountGrid tbody th{background:transparent}
+.accountGrid tbody tr:has([aria-pressed=true]){background:#fff5ec}
+.accountGrid tbody tr:last-child{border-bottom:2px solid #bba688}
+.accountGrid td{width:24%}.accountGrid.bank td{width:28%}
+.numCell{display:block;text-align:right;width:100%;height:clamp(26px,3.64vh,39px);padding:0 8px;letter-spacing:0}
+.numCell:hover,.numCell[aria-pressed=true]{color:#a22f0a;background:#ffe2c9;font-weight:720}
+.calc{background:#fff4e9;border-radius:10px;padding:12px 15px;display:grid;gap:4px;margin:16px 0 10px;font-size:14px}
+.calc span{font-size:16px;color:#93380d;font-weight:650;font-variant-numeric:tabular-nums}
+.caption{line-height:1.5}.leaf small{font-size:12px;color:#754422}
+@media(max-width:1050px){
+ .accountGrid th,.accountGrid td{font-size:13px}
+ .ledgerTab{font-size:14px}
+}
+@media(max-width:870px){
+ .panel:has(.ledgerView){padding:14px 4vw 24px}
+ .desk:has(.ledgerView) .viewer{position:sticky;top:0;z-index:1}
+ .ledgerView .financialTitle{margin:6px 0}
+ .ledgerTabs{margin-bottom:6px;gap:16px}
+ .numCell{height:36px;padding:0 5px}
+ .accountGrid thead th{padding:6px 4px;font-size:12px}
+ .accountGrid th:first-child{padding-left:3px}
+ .calc span{font-size:14px}
+ .leaf small{font-size:11px}
+}
+@media(max-width:370px){
+ .accountGrid th,.accountGrid td,.accountGrid thead th{font-size:11px}
+ .numCell{padding:0 3px}
+ .ledgerTab{font-size:13px}
+}
+.desk:has(.ledgerView) .marker:after{display:none}
+.accountGrid .major th,.accountGrid .major .numCell{font-weight:710}
+.accountGrid .minor th{padding-left:16px;font-size:13px}
+.accountGrid .minor .numCell{font-weight:480}
+.desk:has(.ledgerView) .marker{background:#ffa33322;border-width:1.3px}
+@media(min-width:871px){
+ .numCell{height:clamp(25px,3.15vh,36px)}
+ .ledgerTabs{margin-bottom:6px}
+ .financialTitle{margin:8px 0}
+ .calc{margin:10px 0 7px;padding:10px 14px}
+}
+@media(max-width:400px){
+ .accountGrid .minor th{padding-left:9px;font-size:12px}
+}

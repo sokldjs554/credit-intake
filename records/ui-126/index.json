@@ -1,0 +1,201 @@
+{
+  "H02": {
+    "sha256": "f23a5da61d42782e8216ff09bf1eb5a62235db3e6f0a9115e9aa2fcb73971579",
+    "pages": 15,
+    "status": "split",
+    "expected": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [
+      "duplicate:application"
+    ],
+    "action": "blocked"
+  },
+  "H03": {
+    "sha256": "9e7e9df758b3dfe96da736cff389a4c7df3e040a32dd87dd7890619570974bc1",
+    "pages": 13,
+    "status": "split",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [
+      "field:tax"
+    ],
+    "action": "blocked"
+  },
+  "H06": {
+    "sha256": "5a0c2910586ce5f83f86726013cac5e39cad3751a80813edc269053e65f71098",
+    "pages": 13,
+    "status": "review",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [],
+    "new_head": [],
+    "issues": [
+      "footer"
+    ],
+    "action": "blocked"
+  },
+  "H07": {
+    "sha256": "4e933f5034cabc551e3dfbc44ce441aa97f04ff28d3705d29530b067eaa06a19",
+    "pages": 13,
+    "status": "split",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [],
+    "action": "registered"
+  },
+  "N01": {
+    "sha256": "f7ef14f9bb9de3d7570425f4b4affd6a2f8f1bc6d2695ca7484b18c232e01355",
+    "pages": 13,
+    "status": "split",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [],
+    "action": "registered"
+  },
+  "N05": {
+    "sha256": "c6b835607721427297215795ada70b1474a9353240698fdff273ba2018760f89",
+    "pages": 13,
+    "status": "split",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [
+      "field:company",
+      "field:financial_id",
+      "field:account_id"
+    ],
+    "action": "blocked"
+  },
+  "N08": {
+    "sha256": "375d9442125293763e6fa5acd91a5482c64e029e43b64680a0750afeb36d62bb",
+    "pages": 13,
+    "status": "split",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_head": [
+      0,
+      -1,
+      2,
+      3,
+      -1
+    ],
+    "new_head": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "issues": [
+      "field:sales"
+    ],
+    "action": "blocked"
+  }
+}
