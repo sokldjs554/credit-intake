@@ -9,6 +9,7 @@
 <title>내 PDF 분석 · 기업여신</title>
 <link rel="stylesheet" href="reader.css">
 <script src="understand.js" defer></script>
+<script src="models.js" defer></script>
 <script src="reader.js" defer></script>
 </head>
 <body>
@@ -18,6 +19,7 @@
  <div class="actions"><button id="reset" hidden>비우기</button><button id="pick" hidden>문서 바꾸기</button><button id="save" class="primary" hidden>결과 저장</button></div>
 </header>
 <input hidden type="file" id="file" accept="application/pdf,.pdf">
+<input hidden type="file" id="vlm" accept=".json,application/json">
 <main id="stage"></main>
 <noscript>PDF를 분석하려면 자바스크립트를 켜 주세요.</noscript>
 </body></html>

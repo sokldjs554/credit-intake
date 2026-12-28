@@ -1,0 +1,44 @@
+{
+  "sha256": {
+    "pair.pt": "c4e59e954150e01ab424b8329686e9ab9268a118a24268682adb3b1ce15e7bb9",
+    "adapter.pt": "b5d169ec4f87d2a474ef7e23ffa589c92cc83983a6c0c035264aef1b83e88358",
+    "probe.pt": "ff63cf9b5c0c912d1d0c37bb0b75d2e55472142a9b4e9b09fd6e468f63021e0a",
+    "pair.onnx": "ed47bf1a99945d5410fcb168b1de37397e6d7c58a73d5a31ba9da2ee8140d2e4",
+    "credit-local.zip": "aa341c91491b6a6f04cb12f0e2f0387c2c0502ee64c03fa2b0dd2d1a4d3c5164",
+    "credit-gpu.zip": "e0bc6063760175425a7fa6f5100e1655994b9b5814953c835785a8541b2c8001",
+    "models.js": "447df8c6de20728dafc3f67e2c268b2686fb94fa9c713cddf189770bfa572bcf",
+    "reader.js": "f89f8db1489243b49c1f2eee314ad576e11ed953d578dac27ddf324c1ba58314",
+    "understand.js": "7d6b068f4864de5e79b2f4c22f4c66fd296c52c7867d9c2192a8a100e7da685c"
+  },
+  "kit_cpu_one_pair": {
+    "version": "qwen25-3b-121-v1",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "device": "cpu",
+    "precision": "torch.bfloat16",
+    "pages": 2,
+    "sha256": "a1f4ce943cac41be2287705077bca6bd1450f7913382fdae896ce154aa091c22",
+    "rows": [
+      {
+        "right": 2,
+        "adapted_top": [
+          "A",
+          "B"
+        ],
+        "ridge": [
+          0.1726466864347458,
+          0.15098170936107635
+        ],
+        "decision": 1,
+        "ms": 33138.52
+      }
+    ]
+  },
+  "import_and_switch": [
+    "1320 OK",
+    "390 OK",
+    "320 OK",
+    "900 OK"
+  ],
+  "http_test": "in-memory request using saved real smoke output",
+  "gpu_run": false
+}

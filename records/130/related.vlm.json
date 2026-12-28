@@ -1,0 +1,75 @@
+{
+  "version": "qwen25-3b-121-v1",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "device": "cpu",
+  "precision": "torch.bfloat16",
+  "pages": 6,
+  "sha256": "d3452db82f1cbb610422427e59992b2e61fcc6d017aef1d0db9d0ecfef9b6b69",
+  "rows": [
+    {
+      "right": 2,
+      "adapted_top": [
+        "A",
+        "B"
+      ],
+      "ridge": [
+        0.1726466864347458,
+        0.15098170936107635
+      ],
+      "decision": 1,
+      "ms": 39411.32
+    },
+    {
+      "right": 3,
+      "adapted_top": [
+        "A",
+        "A"
+      ],
+      "ridge": [
+        -0.19729554653167725,
+        0.04927309229969978
+      ],
+      "decision": null,
+      "ms": 37977.68
+    },
+    {
+      "right": 4,
+      "adapted_top": [
+        "A",
+        "A"
+      ],
+      "ridge": [
+        -0.3200629949569702,
+        -0.21729566156864166
+      ],
+      "decision": null,
+      "ms": 35588.1
+    },
+    {
+      "right": 5,
+      "adapted_top": [
+        "B",
+        "A"
+      ],
+      "ridge": [
+        -0.4730932414531708,
+        -0.564532995223999
+      ],
+      "decision": 0,
+      "ms": 37854.71
+    },
+    {
+      "right": 6,
+      "adapted_top": [
+        "A",
+        "A"
+      ],
+      "ridge": [
+        -0.1874784678220749,
+        -0.0695442408323288
+      ],
+      "decision": null,
+      "ms": 42609.86
+    }
+  ]
+}

@@ -6,6 +6,7 @@ let pages=[],cuts=[],docs=[],num=0,focus=null,zoom=1,session=null,info=null,revi
 const current=()=>docs.find(d=>num>=d.start&&num<=d.end);
 const range=d=>(d.start===d.end?d.start+1:(d.start+1)+'–'+(d.end+1))+'쪽';
 function reset(){
+ clearModels();
  for(const p of pages)URL.revokeObjectURL(p.url);
  pages=[];cuts=[];docs=[];focus=null;num=0;zoom=1;info=null;revision++;
  $('reset').hidden=$('pick').hidden=$('save').hidden=true;
@@ -15,11 +16,11 @@ function landing(error=''){
  stage.innerHTML='<section class="landing"><div class="intro"><div><span class="badge">브라우저에서 직접 분석</span>'+
  '<h1>한 파일에 담긴 서류를<br>한 건씩 검수하세요.</h1>'+
  '<p class="lead">여신 신청서, 사업자등록증, 재무제표, 납세증명서, 거래내역서를 구분하고 추출한 값과 원문을 함께 보여줍니다.</p>'+
- '<div class="steps">문서 분할<i></i>유형 분류<i></i>정보 추출<i></i>원문 검수</div></div>'+
+ '<div class="steps">CNN 경계 검토<i></i>유형 분류<i></i>정보 추출<i></i>원문 검수</div></div>'+
  '<div class="drop" id="drop"><span class="stack"></span><h2>PDF를 여기에 놓으세요</h2><small>최대 25 MiB · 20쪽 · 암호 없는 PDF</small>'+
  (error?'<p role="alert" class="error">'+esc(error)+'</p>':'')+
  '<label class="note"><input type="checkbox" id="force"> 모든 쪽 OCR로 읽기 · 글자가 깨질 때</label><button data-do="pick" class="primary">내 PDF 선택</button><button data-do="sample">15쪽 예제 직접 분석</button>'+
- '<small>원본과 추출값은 서버에 보내지 않습니다.<br>공용 기기에서는 사용 후 비우기를 눌러 주세요.</small></div></div></section>';
+ '<small>PDF는 이 기기에서 처리합니다.<br>공용 기기에서는 사용 후 비우기를 눌러 주세요.</small></div></div></section>';
  const drop=$('drop');
  drop.ondragover=e=>{e.preventDefault();drop.classList.add('drag')};
  drop.ondragleave=()=>drop.classList.remove('drag');
@@ -143,6 +144,8 @@ async function start(file){
    const pdf=await import('./reader/pdf.min.js');
    pdf.GlobalWorkerOptions.workerSrc='./reader/pdf.worker.min.js';
    const bytes=new Uint8Array(await file.arrayBuffer());check(job);
+   const sha256=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+   check(job);
    job.problem='PDF를 읽을 수 없습니다. 파일 손상 여부를 확인하세요.';
    const base=new URL('reader/',location.href).href;
    job.task=pdf.getDocument({data:bytes,isEvalSupported:false,maxImageSize:32000000,enableXfa:false,
@@ -154,7 +157,7 @@ async function start(file){
      check(job);
      const i=job.i;
      job.problem=(i+1)+'쪽을 렌더링하지 못했습니다. 일반 PDF로 다시 저장해 주세요.';
-     status(job,(i+1)+' / '+job.n+'쪽 · 원문 읽는 중',i/job.n);
+     status(job,(i+1)+' / '+job.n+'쪽 · 원문 읽는 중',i/job.n*.9);
      const page=await doc.getPage(i+1),native=page.getViewport({scale:1});
      const longest=Math.max(native.width,native.height);
      if(!Number.isFinite(longest)||Math.min(native.width,native.height)<longest/12)throw Error('page size');
@@ -163,17 +166,20 @@ async function start(file){
      canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
      const ctx=canvas.getContext('2d',{willReadFrequently:true});
      await page.render({canvas,canvasContext:ctx,viewport}).promise;
+     const thumb=feature(canvas);
      const blob=await new Promise(ok=>canvas.toBlob(ok,'image/jpeg',.94));
      let lines=textLines((await page.getTextContent().catch(()=>({items:[]}))).items,viewport);
      const sparse=force||lines.map(l=>l.text).join('').replace(/[\s\uFFFD]/g,'').length<16||!lines.some(l=>/[가-힣A-Za-z]/.test(l.text));
      if(sparse){check(job);lines=await recognize(job,canvas)}
      check(job);
-     pages.push({index:i,lines,hint:classify(lines),mode:sparse?'OCR':'PDF 텍스트',url:URL.createObjectURL(blob),
+     pages.push({thumb,index:i,lines,hint:classify(lines),mode:sparse?'OCR':'PDF 텍스트',url:URL.createObjectURL(blob),
        width:native.width,height:native.height});
      page.cleanup();canvas.width=canvas.height=0;
    }
    check(job);cuts=boundaries(pages);docs=group(pages,cuts);
-   info={name:file.name,elapsedMs:Math.round(performance.now()-begin),ocr:pages.filter(p=>p.mode==='OCR').length};
+   const pairs=await analyzePairs(job);check(job);
+   if(localQwen)sourcePDF=file;
+   info={sha256,pairs,name:file.name,elapsedMs:Math.round(performance.now()-begin),ocr:pages.filter(p=>p.mode==='OCR').length};
    $('reset').hidden=$('pick').hidden=$('save').hidden=false;
    draw();
  }catch(e){
@@ -195,6 +201,9 @@ function paint(){
  $('prev').disabled=num===0;$('next').disabled=num===pages.length-1;
  $('split').disabled=num===0;
  $('split').textContent=!num?'첫 쪽':cuts[num]?'앞 문서와 병합':'여기서 분할';
+ const expanded=$('explain')?.open;
+ $('models').innerHTML=modelPanel();
+ if(expanded&&$('explain'))$('explain').open=true;
  $('method').textContent=p.mode;
  $('move').textContent=range(doc)+' · '+doc.reason+' · '+doc.basis;
  const pct=n=>Math.max(0,Math.min(1,n))*100+'%';
@@ -214,7 +223,7 @@ function paint(){
  document.querySelectorAll('.field').forEach((el,i)=>el.classList.toggle('active',doc.fields[i].options.includes(focus)));
 }
 function reviewState(){
- const d=current(),issues=flags(d,docs);
+ const d=current(),issues=flags(d,docs).concat(modelFlags(d));
  $('issues').textContent=issues.length?'확인 필요 · '+issues.join(' / '):'자동 점검에서 충돌을 찾지 못했습니다. 원문과 값을 대조하세요.';
  $('state').textContent=labels[d.status];
  $('done').disabled=d.kind===5;
@@ -231,7 +240,7 @@ function draw(){
  '<section class="panel"><div><div class="row"><span class="badge">직접 분석 · <span id="method"></span></span><small id="state"></small></div>'+
  '<div class="row" style="margin-top:12px"><select id="type" aria-label="문서 종류">'+kinds.map((k,i)=>'<option value="'+i+'" '+(d.kind===i?'selected':'')+'>'+k+'</option>').join('')+
  '</select><button data-do="pdf" id="part">분할 PDF 저장</button></div><p id="move" class="note"></p>'+
- '<div class="tip" id="issues" role="status"></div><div class="fields">'+
+ '<div id="models"></div><div class="tip" id="issues" role="status"></div><div class="fields">'+
  d.fields.map((f,i)=>'<div class="field"><label for="val'+i+'">'+f.label+'</label><input id="val'+i+'" data-index="'+i+'" maxlength="120" autocomplete="off" value="'+esc(f.value)+'" placeholder="직접 입력">'+
  (f.options.length?'<button data-do="source" data-n="'+i+'" aria-label="'+f.label+' 원문">'+(f.options[0].page+1)+'쪽</button>':'<span>—</span>')+
  '<small id="why'+i+'">'+esc(f.value!==f.original?'직접 수정':f.reason)+'</small>'+
@@ -253,10 +262,10 @@ function move(to){
  num=to;draw();window.scrollTo(0,0);
 }
 function warningSnapshot(){
- return new Map(docs.filter(d=>d.status==='checked').map(d=>[d,flags(d,docs).join('|')]));
+ return new Map(docs.filter(d=>d.status==='checked').map(d=>[d,flags(d,docs).concat(modelFlags(d)).join('|')]));
 }
 function invalidate(snapshot){
- for(const d of docs)if(snapshot.has(d)&&flags(d,docs).join('|')!==snapshot.get(d))d.status='pending';
+ for(const d of docs)if(snapshot.has(d)&&flags(d,docs).concat(modelFlags(d)).join('|')!==snapshot.get(d))d.status='pending';
 }
 function recut(){
  if(num===0)return;
@@ -294,7 +303,7 @@ function save(){
  const output={version:1,mode:'browser',source:info,generatedAt:new Date().toISOString(),
    pages:pages.map(p=>({page:p.index+1,method:p.mode,kind:kinds[p.hint.kind],basis:p.hint.reason,split:cuts[p.index]})),
    documents:docs.map(d=>({first:d.start+1,last:d.end+1,kind:kinds[d.kind],initialKind:kinds[d.initialKind],status:d.status,
-    warnings:flags(d,docs),fields:d.fields.map(f=>({...f,edited:f.value!==f.original,options:f.options.map(o=>({...o,page:o.page+1}))}))}))};
+    warnings:flags(d,docs).concat(modelFlags(d)),fields:d.fields.map(f=>({...f,edited:f.value!==f.original,options:f.options.map(o=>({...o,page:o.page+1}))}))}))};
  download(new Blob([JSON.stringify(output,null,2)],{type:'application/json'}),'review.json');
 }
 $('save').onclick=save;
@@ -322,15 +331,28 @@ stage.addEventListener('change',e=>{
    d.kind=Number(e.target.value);d.fields=extract(d.kind,d.pages);d.status='pending';invalidate(snapshot);draw();
  }
 });
+$('vlm').onchange=()=>{
+ const file=$('vlm').files[0];$('vlm').value='';
+ if(file&&info)attachVLM('JSON 연결',async()=>{
+   if(file.size>64000)throw Error('size');
+   return JSON.parse(await file.text());
+ });
+};
 stage.addEventListener('click',e=>{
  const b=e.target.closest('[data-do]');if(!b)return;
  const a=b.dataset.do,n=Number(b.dataset.n),d=current();
+ if(a==='apply')applyPlan(b.dataset.src);
+ if(a==='boundary')move(n);
+ if(a==='import')$('vlm').click();
+ if(a==='run'&&localQwen&&sourcePDF)attachVLM('PC 직접 실행',signal=>getResult('/infer',{
+   method:'POST',headers:{'Content-Type':'application/pdf','X-Reader':'121'},body:sourcePDF,signal
+ }));
  if(a==='pick')$('file').click();
  if(a==='sample')start();
  if(a==='cancel'&&session){const old=session;session=null;stop(old);landing()}
  if(a==='doc')move(docs[n].start);
  if(a==='prev'||a==='next')move(num+(a==='next'?1:-1));
- if(a==='split')recut();
+ if(a==='split'){info.message='';recut()}
  if(a==='zoom'){zoom=zoom===1?2:1;paint()}
  if(a==='source')reveal(d.fields[n].options[Number(b.dataset.j||0)]);
  if(a==='line'){
@@ -338,7 +360,7 @@ stage.addEventListener('click',e=>{
  }
  if(a==='pdf')part();
  if(a==='done'||a==='hold'){
-   if(a==='done'&&flags(d,docs).length&&!confirm('확인 항목이 남아 있습니다. 경고를 기록에 남기고 검수를 완료할까요?'))return;
+   if(a==='done'&&flags(d,docs).concat(modelFlags(d)).length&&!confirm('확인 항목이 남아 있습니다. 경고를 기록에 남기고 검수를 완료할까요?'))return;
    d.status=a==='done'?'checked':'hold';reviewState();
    $('notice').textContent=range(d)+' '+labels[d.status]+'로 기록했습니다.';
  }

@@ -88,3 +88,14 @@ summary{cursor:pointer;font-weight:620;font-size:15px}
 }
 @media(max-width:400px){.actions button{font-size:12px;padding:7px}.panel .row{gap:5px}.tool button,.tool select{padding:6px}.field{grid-template-columns:76px minmax(0,1fr) auto}.tool{font-size:12px}.brand{font-size:15px}.brand svg{width:20px}}
 @media(max-width:355px){body:has(.work) .brand{font-size:0}.steps i{width:9px}}
+.judge{margin:12px 0;padding:12px 14px;border:1px solid var(--border);border-radius:12px;font-size:14px;background:#fffdfb}
+.judgehead,.votes{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.judge button{padding:6px 10px;font-size:13px}
+.judgehead button{border:none;color:var(--hot);background:var(--wash)}
+.votes{color:var(--text);margin:9px 0;font-size:13px}
+.votes b{color:var(--ink);margin-left:3px;font-size:14px}
+.judge summary,.judge a{cursor:pointer;color:#a43705;font-weight:660}
+.judge a{text-decoration:underline}
+.judge details p{margin:9px 0;color:#644e41;line-height:1.55}
+.judge button+button{margin:4px}
+#feedback:not(:empty){font-weight:610;margin-top:7px}

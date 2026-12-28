@@ -1,0 +1,551 @@
+{
+  "fresh": {
+    "sha256": "d1ea3f0ba5cf3ad19ee91bf2daf6d2b7cecf18bc02d338444b685ac0645bdcd0",
+    "chromium": "156.0.8078.79",
+    "ocrPages": 0,
+    "elapsed": 2896,
+    "rows": [
+      {
+        "right": 2,
+        "rule": 1,
+        "cnn": 0.0873694121837616,
+        "ms": 82.3,
+        "vlm": {
+          "decision": 0,
+          "ms": 45123.6,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.5763155221939087,
+            -0.6416689157485962
+          ]
+        }
+      },
+      {
+        "right": 3,
+        "rule": 0,
+        "cnn": 0.8259921073913574,
+        "ms": 36.3,
+        "vlm": {
+          "decision": null,
+          "ms": 43075.95,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.21319496631622314,
+            -0.2393774390220642
+          ]
+        }
+      },
+      {
+        "right": 4,
+        "rule": 1,
+        "cnn": 0.48577260971069336,
+        "ms": 29.6,
+        "vlm": {
+          "decision": 0,
+          "ms": 52659.57,
+          "adapted_top": [
+            "B",
+            "A"
+          ],
+          "ridge": [
+            -0.3825797736644745,
+            -0.6096153259277344
+          ]
+        }
+      },
+      {
+        "right": 5,
+        "rule": 0,
+        "cnn": 0.08700495958328247,
+        "ms": 29.8,
+        "vlm": {
+          "decision": 0,
+          "ms": 64405.17,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.581314206123352,
+            -0.7676688432693481
+          ]
+        }
+      },
+      {
+        "right": 6,
+        "rule": 0,
+        "cnn": 0.1997329294681549,
+        "ms": 31,
+        "vlm": {
+          "decision": 0,
+          "ms": 66309.82,
+          "adapted_top": [
+            "B",
+            "A"
+          ],
+          "ridge": [
+            -0.6662846803665161,
+            -0.7342942953109741
+          ]
+        }
+      },
+      {
+        "right": 7,
+        "rule": 0,
+        "cnn": 0.00888592004776001,
+        "ms": 46.6,
+        "vlm": {
+          "decision": 0,
+          "ms": 65591.14,
+          "adapted_top": [
+            "B",
+            "A"
+          ],
+          "ridge": [
+            -0.6942267417907715,
+            -0.6965543031692505
+          ]
+        }
+      },
+      {
+        "right": 8,
+        "rule": 1,
+        "cnn": 0.09396371245384216,
+        "ms": 33.4,
+        "vlm": {
+          "decision": 0,
+          "ms": 54303.24,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.679480254650116,
+            -0.7163007259368896
+          ]
+        }
+      },
+      {
+        "right": 9,
+        "rule": 0,
+        "cnn": 0.14125198125839233,
+        "ms": 28,
+        "vlm": {
+          "decision": 1,
+          "ms": 54250.07,
+          "adapted_top": [
+            "A",
+            "B"
+          ],
+          "ridge": [
+            -0.6899163722991943,
+            -0.3243177533149719
+          ]
+        }
+      },
+      {
+        "right": 10,
+        "rule": 0,
+        "cnn": 0.017561137676239014,
+        "ms": 26.8,
+        "vlm": {
+          "decision": 0,
+          "ms": 55748.11,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.886969804763794,
+            -0.5138688683509827
+          ]
+        }
+      },
+      {
+        "right": 11,
+        "rule": 0,
+        "cnn": 0.8145278692245483,
+        "ms": 26.4,
+        "vlm": {
+          "decision": null,
+          "ms": 56557.27,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.4660091698169708,
+            -0.40500620007514954
+          ]
+        }
+      }
+    ],
+    "maxError": 2.390146255493164e-05,
+    "exact": 0,
+    "predicted": [
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        7,
+        2
+      ],
+      [
+        8,
+        11,
+        2
+      ]
+    ],
+    "forced": [
+      {
+        "kind": 5,
+        "asset": null
+      },
+      {
+        "kind": 4,
+        "asset": null
+      },
+      {
+        "kind": 2,
+        "asset": "1,787,103,633,750원"
+      },
+      {
+        "kind": 2,
+        "asset": "341,713,923,239원"
+      }
+    ],
+    "review": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "cnnDocs": [
+      [
+        1,
+        2,
+        5,
+        null
+      ],
+      [
+        3,
+        10,
+        4,
+        null
+      ],
+      [
+        11,
+        11,
+        2,
+        "341,713,923,239원"
+      ]
+    ],
+    "cnnExact": 2,
+    "truth": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rule": {
+      "correct": 6,
+      "over": 2,
+      "miss": 2,
+      "hold": 0,
+      "accuracy": 0.6
+    },
+    "cnn": {
+      "correct": 9,
+      "over": 0,
+      "miss": 1,
+      "hold": 0,
+      "accuracy": 0.9
+    },
+    "cnnOnlyReview": 5,
+    "cnnSilent": 0,
+    "cnnMedianMs": 30.4,
+    "qwen": {
+      "correct": 6,
+      "over": 1,
+      "miss": 1,
+      "hold": 2,
+      "accuracy": 0.6
+    },
+    "hypothetical": {
+      "correct": 7,
+      "over": 0,
+      "miss": 3,
+      "hold": 0,
+      "accuracy": 0.7
+    },
+    "vlmMedianMs": 55025.675,
+    "reviewCount": 6,
+    "silent": 0
+  },
+  "related": {
+    "sha256": "d3452db82f1cbb610422427e59992b2e61fcc6d017aef1d0db9d0ecfef9b6b69",
+    "chromium": "156.0.8078.79",
+    "ocrPages": 0,
+    "elapsed": 3321,
+    "rows": [
+      {
+        "right": 2,
+        "rule": 1,
+        "cnn": 0.8458986282348633,
+        "ms": 100.6,
+        "vlm": {
+          "decision": 1,
+          "ms": 39411.32,
+          "adapted_top": [
+            "A",
+            "B"
+          ],
+          "ridge": [
+            0.1726466864347458,
+            0.15098170936107635
+          ]
+        }
+      },
+      {
+        "right": 3,
+        "rule": 1,
+        "cnn": 0.36768829822540283,
+        "ms": 47.1,
+        "vlm": {
+          "decision": null,
+          "ms": 37977.68,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.19729554653167725,
+            0.04927309229969978
+          ]
+        }
+      },
+      {
+        "right": 4,
+        "rule": 1,
+        "cnn": 0.8230722546577454,
+        "ms": 30.2,
+        "vlm": {
+          "decision": null,
+          "ms": 35588.1,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.3200629949569702,
+            -0.21729566156864166
+          ]
+        }
+      },
+      {
+        "right": 5,
+        "rule": 1,
+        "cnn": 0.9247400760650635,
+        "ms": 40.9,
+        "vlm": {
+          "decision": 0,
+          "ms": 37854.71,
+          "adapted_top": [
+            "B",
+            "A"
+          ],
+          "ridge": [
+            -0.4730932414531708,
+            -0.564532995223999
+          ]
+        }
+      },
+      {
+        "right": 6,
+        "rule": 1,
+        "cnn": 0.6333747506141663,
+        "ms": 32.4,
+        "vlm": {
+          "decision": null,
+          "ms": 42609.86,
+          "adapted_top": [
+            "A",
+            "A"
+          ],
+          "ridge": [
+            -0.1874784678220749,
+            -0.0695442408323288
+          ]
+        }
+      }
+    ],
+    "maxError": 2.6226043701171875e-06,
+    "exact": 4,
+    "predicted": [
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        3,
+        3,
+        5
+      ],
+      [
+        4,
+        4,
+        5
+      ],
+      [
+        5,
+        5,
+        5
+      ],
+      [
+        6,
+        6,
+        5
+      ]
+    ],
+    "forced": [
+      {
+        "kind": 5,
+        "asset": null
+      },
+      {
+        "kind": 5,
+        "asset": null
+      },
+      {
+        "kind": 5,
+        "asset": null
+      },
+      {
+        "kind": 5,
+        "asset": null
+      },
+      {
+        "kind": 5,
+        "asset": null
+      }
+    ],
+    "review": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "cnnDocs": [
+      [
+        1,
+        1,
+        5,
+        null
+      ],
+      [
+        2,
+        3,
+        5,
+        null
+      ],
+      [
+        4,
+        4,
+        5,
+        null
+      ],
+      [
+        5,
+        5,
+        5,
+        null
+      ],
+      [
+        6,
+        6,
+        5,
+        null
+      ]
+    ],
+    "cnnExact": 5,
+    "truth": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "rule": {
+      "correct": 4,
+      "over": 1,
+      "miss": 0,
+      "hold": 0,
+      "accuracy": 0.8
+    },
+    "cnn": {
+      "correct": 5,
+      "over": 0,
+      "miss": 0,
+      "hold": 0,
+      "accuracy": 1.0
+    },
+    "cnnOnlyReview": 1,
+    "cnnSilent": 0,
+    "cnnMedianMs": 40.9,
+    "qwen": {
+      "correct": 1,
+      "over": 0,
+      "miss": 1,
+      "hold": 3,
+      "accuracy": 0.2
+    },
+    "hypothetical": {
+      "correct": 4,
+      "over": 1,
+      "miss": 0,
+      "hold": 0,
+      "accuracy": 0.8
+    },
+    "vlmMedianMs": 37977.68,
+    "reviewCount": 4,
+    "silent": 0
+  },
+  "asset": {
+    "correct": 2,
+    "hold": 0,
+    "wrong": 0
+  }
+}
