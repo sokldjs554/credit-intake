@@ -18,7 +18,8 @@ def build(samples, output):
                         '<style>'+(app.WEB/'style.css').read_text()+'</style>')
     script = 'window.EXAMPLES='+json.dumps(items,ensure_ascii=False).replace('<',r'\u003c')+';\n'
     js = '<script>'+script+(app.WEB/'app.js').read_text()+'</script>'
-    output.write_text(html.replace('<script src="/app.js"></script>',js))
+    from tools.browser_assets import attach
+    output.write_text(attach(html.replace('<script src="/app.js"></script>',js)))
 
 
 if __name__=='__main__':

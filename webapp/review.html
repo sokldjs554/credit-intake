@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src blob: data: 'self'; font-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>내 PDF 분석 · 기업여신</title>
+<link rel="stylesheet" href="reader.css">
+<script src="understand.js" defer></script>
+<script src="reader.js" defer></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="./"><svg viewBox="0 0 36 36" width="32" aria-hidden="true"><path fill="#ff6025" d="M1 10 20 1l15 6-19 9Z"/><path fill="#ff9154" d="M1 15l15 5 19-9v7l-19 9-15-6Z"/><path fill="#e54716" d="M1 25l15 6 19-9v5l-19 9-15-6Z"/></svg>기업여신</a>
+ <a href="./" class="back">저장 예제</a>
+ <div class="actions"><button id="reset" hidden>비우기</button><button id="pick" hidden>문서 바꾸기</button><button id="save" class="primary" hidden>결과 저장</button></div>
+</header>
+<input hidden type="file" id="file" accept="application/pdf,.pdf">
+<main id="stage"></main>
+<noscript>PDF를 분석하려면 자바스크립트를 켜 주세요.</noscript>
+</body></html>

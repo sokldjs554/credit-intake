@@ -1,5 +1,7 @@
 # 기업 여신 서류 접수 · 한 파일에 섞인 신청서를 어디서 나눌까?
 
+[내 PDF 직접 분석 · 본인 전용](https://credit-packet.ykh13571.chatgpt.site/review) · [브라우저 처리 범위와 실행 방법](docs/browser-129.md) · [합성 PDF 검증](records/browser-129/browser.json)
+
 [기업 여신 검수 데모 · 본인 전용](https://credit-packet.ykh13571.chatgpt.site/?v=7#account) · [거래내역서와 서류 5종 검증](docs/credit-forms-128.md) · [판독 기록](records/ui-128/index.json)
 
 [이전 판독 비교 데모 · C안](docs/compare-c.md) · [PC](records/ui-c/stored-1320.png) · [모바일](records/ui-c/stored-390.png) · [브라우저 검증](records/ui-c/browser.json)
