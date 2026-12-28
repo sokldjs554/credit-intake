@@ -29,6 +29,17 @@ def verify(page, width, height):
           const panel=document.querySelector('.panel');
           return document.documentElement.scrollWidth<=innerWidth && panel.scrollWidth<=panel.clientWidth;
         }"""), (width, n)
+        if n >= 13:
+            assert page.evaluate('''()=>{
+              const t=statement(pg), copy=structuredClone(t);
+              copy.rows[2][2].value+=1;
+              if(!reconcile(copy,2).includes('확인 필요'))return false;
+              copy.opening.value=null;
+              if(!reconcile(copy,0).includes('확인 필요'))return false;
+              copy.rows[1].find(c=>!c.dash).value=null;
+              if(!reconcile(copy,1).includes('확인 필요'))return false;
+              return t.rows.every((_,i)=>reconcile(t,i).includes('잔액 일치'));
+            }'''), (width, n)
         last = page.locator('.accountGrid tbody tr').count() - 1
         for i, j in [(0, 0), (1, 1), (last, 1)]:
             press(f'number:{i}:{j}')

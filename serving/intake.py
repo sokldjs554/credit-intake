@@ -27,7 +27,7 @@ def _read(args):
     y=516+126*k
     lb=[56,y+3,332,y+116]
     vb=[340,y+3,945,y+116]
-    if kind is not None and kind != 4:
+    if kind is not None:
         from serving.print_zones import boxes, read_cell
         lb, vb = boxes(kind, k)
         raw = read_cell(im, lb, folder, label=True)

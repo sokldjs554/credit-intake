@@ -234,3 +234,31 @@ th{background:#fff2e6}.explore select{display:block;max-width:100%;margin-block:
  .coverView .next button{font-size:14px;padding-inline:12px}
  .docTitle{padding:12px;gap:6px;font-size:14px}
 }
+/* The bank table uses the original date/time and memo at the same row as each OCR amount. */
+.accountGrid.bank{table-layout:fixed}
+.accountGrid.bank td{width:23%}
+.accountGrid.bank th:first-child{padding-left:0;text-align:center}
+.bank .numCell,.postingBtn{min-height:39px;padding-inline:3px;font-variant-numeric:tabular-nums}
+.postingBtn{width:100%;padding:0}
+.posting{display:block;width:100%;max-width:166px;aspect-ratio:294/66;background:var(--statement) no-repeat;background-size:342.857143% auto;mix-blend-mode:multiply}
+.ledgerView .reconciliation{margin:0 0 9px;padding:9px 12px;grid-template-columns:1fr min(37%,180px);column-gap:10px;align-items:center}
+.reconciliation .posting{grid-column:2;grid-row:1/3;justify-self:end;max-width:180px}
+@media(max-width:430px){
+ .ledgerView .reconciliation{grid-template-columns:1fr 48%;gap:2px 4px}
+ .reconciliation .posting{grid-row:1}
+ .reconciliation span:last-child{grid-column:1/-1}
+}
+@media(max-width:870px){
+ .ledgerView .reconciliation{position:sticky;top:clamp(225px,34dvh,355px);z-index:1}
+ .bank button{scroll-margin-top:calc(clamp(225px,34dvh,355px) + 90px)}
+}
+.ledgerView:has(.bank) .ledgerTabs{gap:clamp(10px,1.5vw,24px);justify-content:space-between}
+@media(max-width:420px){
+ .ledgerView:has(.bank) .ledgerTab,.accountGrid.bank th:first-child{font-size:12px}
+ .accountGrid.bank td{font-size:12px}
+ .reconciliation span{font-size:13px}
+}
+@media(max-width:350px){
+ .accountGrid.bank td,.accountGrid.bank th:first-child{font-size:10.5px}
+ .bank .numCell{padding:0}
+}

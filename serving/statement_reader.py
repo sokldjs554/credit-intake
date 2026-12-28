@@ -69,19 +69,21 @@ def read_tables(raw, record):
                     step, count = (45,16) if offset==1 else (51,14)
                     y, xs = 499, [(460,689),(712,942)]
                 else:
-                    y, step, count = 493, 58, 10
+                    y, step, count = 400, 70, 10
                     xs = [(367,550),(557,743),(752,942)]
                 with closing(pdf[n-1]) as page, closing(page.render(scale=3)) as bm:
                     image = bm.to_pil().convert('RGB')
                 cols = []
                 for left,right in xs:
-                    boxes = [[left,y+k*step+3,right,y+(k+1)*step-4] for k in range(count)]
+                    pad = 9 if kind == 4 else 3
+                    boxes = [[left,y+k*step+pad,right,y+(k+1)*step-pad-1] for k in range(count)]
                     cols.append(column(image,boxes,kind==4 and len(cols)<2))
                 tables[str(n)] = dict(kind=kind, offset=offset, rows=[list(v) for v in zip(*cols)])
                 if kind==2:
                     from tools.statement_data import LABELS, TITLES
                     tables[str(n)].update(labels=list(LABELS[offset-1]), title=TITLES[offset-1])
                 else:
-                    tables[str(n)].update(labels=[str(10*(offset-1)+i+1) for i in range(10)],
+                    tables[str(n)].update(opening=column(image, [[752,280,942,332]])[0],
+                                          labels=[str(10*(offset-1)+i+1) for i in range(10)],
                                           title='입출금 거래내역')
     return tables

@@ -27,7 +27,7 @@ def check(page,args,width,offline):
     mode='stored' if offline else 'local'
     loaded('H02')
     page.screenshot(path=args.output/f'{mode}-{width}.jpg',quality=90)
-    assert page.locator('.diff .cite').all_text_contents()==['가상 바다','가상 누리']
+    assert page.locator('.diff .cite').all_text_contents()==['가상 바다','가상 누리','박지훈','이서윤']
     assert page.locator('.hold .cite').first.inner_text()=='판독 보류'
     for n in (6,4):
         for target in ['기업번호','대표자','상호']:

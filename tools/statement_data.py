@@ -70,18 +70,21 @@ def transactions(number):
     events = (
         ('제품대금', 1620000), ('자재구매', -632500), ('운송비', -87000),
         ('판매대금', 814000), ('관리비', -128400), ('외주비', -450000),
-        ('수수료', -2200), ('납품대금', 525000), ('소모품', -79800),
+        ('이체수수료', -2200), ('납품대금', 525000), ('소모품', -79800),
         ('원재료', -360000), ('포장비', -64500), ('가공대금', 846000),
         ('통신비', -49200), ('전력비', -163400), ('반품환급', 45000),
         ('외주가공', -384000), ('예금이자', 1330), ('급여이체', -1260000),
         ('부품대금', 1623000), ('임차료', -180000), ('카드정산', 324120),
-        ('세금납부', -239000), ('수수료', -1100), ('택배비', -89000),
+        ('세금납부', -239000), ('알림수수료', -1100), ('택배비', -89000),
         ('납품대금', 1195000), ('보험료', -116200), ('자재선급', -785000),
         ('부품매입', -302800), ('매출입금', 725000), ('통신비', -48900),
     )
-    dates = [start+timedelta(days=i) for i in range(45) if (start+timedelta(days=i)).weekday()<5]
+    dates = [start+timedelta(days=i) for i in range(44) if (start+timedelta(days=i)).weekday()<5]
     rows = []
-    for i, (day, (memo, value)) in enumerate(zip(dates[:29]+dates[-1:], events, strict=True)):
+    # Multiple postings on a business day and days with no movement.
+    schedule = (0,0,2,3,3,5,5,7,8,9,9,11,13,13,14,16,16,17,18,19,19,21,23,24,24,25,26,27,28,30)
+    for i, (index, (memo, value)) in enumerate(zip(schedule, events, strict=True)):
+        day = dates[index]
         if i in (0, 17, 24):
             value += (100 if value > 0 else -100)*int(number[-2:])
         balance += value
@@ -93,3 +96,16 @@ def funding(text):
     total = int(text.split()[0].replace(',', ''))
     purchases, labor = total*52//100, total*28//100
     return purchases, labor, total-purchases-labor
+
+
+def posting(index, memo, credit):
+    """Fictional time and posting channel for a numbered statement entry."""
+    clock = ('09:42:16 14:12:53 11:16:42 10:35:25 16:50:08 10:07:21 10:07:22 12:41:47 '
+             '09:58:00 11:15:13 15:42:18 16:01:03 08:05:42 08:21:30 14:51:32 16:03:00 '
+             '17:59:51 09:35:08 13:50:16 10:20:13 11:13:19 12:51:32 07:32:59 09:07:27 '
+             '11:21:31 10:11:12 13:28:16 15:37:22 16:45:35 08:20:41').split()[index]
+    if memo in {'관리비','통신비','전력비','보험료','임차료'}:
+        return clock, '자동이체'
+    if memo.endswith('수수료') or memo == '예금이자':
+        return clock, '이자입금' if credit else '자동출금'
+    return clock, '타행입금' if credit else '인터넷이체'

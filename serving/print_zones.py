@@ -1,4 +1,4 @@
-"""Field positions for the 127 synthetic packet only, in 1008 × 1410 render pixels.
+"""Field positions for the 128 synthetic packet only, in 1008 × 1410 render pixels.
 
 The six-digit number belongs to the receiving desk. It is never a business
 registration number. These windows are selected only for the known demo PDFs.
@@ -6,17 +6,15 @@ registration number. These windows are selected only for the known demo PDFs.
 
 # Row centers for application, registration, financial, tax and account covers.
 CENTERS = ((440, 528, 616, 817, 905), (1163, 419, 502), (400, 488, 576),
-           (1065, 623), (573, 699, 825, 951))
+           (623, 1065), (1163, 424, 512, 600))
 
 
 def boxes(kind, index):
     center = CENTERS[kind][index]
-    if kind == 4:
-        return [56, center-54, 332, center+59], [340, center-54, 945, center+59]
-    # The application contains a second pair of columns to the right.
-    right = 675 if kind == 0 else 622 if (kind, index) == (1, 0) else 935
+    # Right-hand columns are excluded from the OCR crops.
+    right = 622 if (kind, index) in ((1,0),(4,0)) else 675 if kind in (0,4) else 935
     left = 74 if kind == 1 else 60
-    split = 273 if kind == 0 else 336
+    split = 273 if kind in (0,4) else 336
     return [left+4, center-39, split-4, center+39], [split+4, center-39, right-4, center+39]
 
 

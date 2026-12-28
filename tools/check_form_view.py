@@ -12,7 +12,7 @@ def test_width(page, width, height, shots):
     def press(action):
         page.locator(f'[data-act="{action}"]:visible').first.click()
 
-    for slug, n, count in [('application',1,5), ('business',6,3), ('tax',11,2), ('closing',7,3)]:
+    for slug, n, count in [('application',1,5), ('business',6,3), ('tax',11,2), ('closing',7,3), ('statement',12,4)]:
         page.evaluate("slug=>location.hash=slug", slug)
         page.wait_for_function("n=>pg===n && reading", arg=n)
         page.evaluate("document.fonts.ready")
@@ -36,6 +36,17 @@ def test_width(page, width, height, shots):
                 assert page.evaluate("pg") == other
                 assert page.locator('.facts .cite').count() == 0
             page.locator('.coverView [data-act="cover:1"]').click()
+        if n == 12:
+            page.locator('.ledgerTab[data-act="sheet:13"]').click()
+            assert '4,292,000 + 1,620,200 = 5,912,200원' in page.locator('.reconciliation').inner_text()
+            assert page.locator('.bank .posting').count()==10
+            page.wait_for_function("document.querySelector('.sheet img').complete")
+            if shots and width in (390,1320):
+                page.screenshot(path=shots / f'{width}-account.jpg', quality=92)
+            press('number:1:0')
+            assert '5,912,200 − 632,500 = 5,279,700원' in page.locator('.reconciliation').inner_text()
+            press('cover:12')
+            assert page.evaluate("pg===12 && field==='예금주'")
         if n == 7:
             page.locator('.ledgerTab[data-act="sheet:8"]').click()
             assert '36,014' in page.locator('.calc').inner_text()

@@ -1,20 +1,20 @@
 """Tests for the printable synthetic statements and the independent readback."""
 import json
-from datetime import date
+from datetime import date, time, datetime
 from pathlib import Path
 
 import pytest
 
-from tools.statement_data import accounts, funding, transactions
+from tools.statement_data import accounts, funding, transactions, posting
 from serving.statement_reader import parse_amount, read_tables
 
 OUT=Path(__file__).resolve().parents[1]/'records'
 SPECS=[c for sub in ('21', '21/number') for c in json.loads((OUT/sub/'manifest.json').read_text())['cases']
-       if c['key'] in json.loads((OUT/'ui-127/index.json').read_text())]
+       if c['key'] in json.loads((OUT/'ui-128/index.json').read_text())]
 
 
 def audit(spec):
-    packet=json.loads((OUT/'ui-127'/(spec['key']+'.json')).read_text())
+    packet=json.loads((OUT/'ui-128'/(spec['key']+'.json')).read_text())
     if spec['key']=='H06':
         assert packet['ledger']=={}
         return {}
@@ -54,9 +54,14 @@ def test_balances_and_dates(spec):
     assert sum(funding(f"{spec['amount']//1000:,} 천원"))*1000==spec['amount']
     balance, rows=transactions(number)
     assert len(rows)==30
-    assert [r[0] for r in rows]==sorted(set(r[0] for r in rows))
-    for day,_,out,deposit,end in rows:
-        assert date(2026,11,1)<=day<=date(2026,12,15)
+    assert len(set(r[0] for r in rows)) < len(rows)
+    stamps=[]
+    for i,(day,memo,out,deposit,end) in enumerate(rows):
+        clock,channel = posting(i,memo,deposit)
+        assert channel and memo
+        stamps.append(datetime.combine(day,time.fromisoformat(clock)))
+        assert datetime(2026,11,1)<=stamps[-1]<=datetime(2026,12,14,18)
+        assert stamps == sorted(set(stamps))
         assert bool(out)!=bool(deposit)
         assert balance+deposit-out==end
         balance=end
@@ -75,3 +80,29 @@ def test_damaged_or_ambiguous_amounts():
         assert parse_amount(value) is None
     with pytest.raises(ValueError,match='different PDF'):
         read_tables(b'changed',{'sha256':'no match'})
+
+
+@pytest.mark.parametrize('spec', [s for s in SPECS if s['key']!='H06'], ids=lambda s:s['key'])
+def test_readback_chain(spec):
+    packet = json.loads((OUT/'ui-128'/(spec['key']+'.json')).read_text())
+    docs = packet['docs']
+    bank = [t for t in packet['ledger'].values() if t['kind']==4]
+    assert [t['offset'] for t in bank]==[1,2,3]
+    balance, expected = transactions(spec['number'])
+    for sheet in bank:
+        assert sheet['opening']['value']==balance
+        for debit,credit,end in sheet['rows']:
+            assert debit['dash'] != credit['dash']
+            balance += credit['value'] if debit['dash'] else -debit['value']
+            assert balance==end['value']
+    assert balance==expected[-1][-1]
+    fields = lambda doc:{r['slot']:r['value'] for r in doc['rows']}
+    assert fields(docs[-1])['예금주']==fields(docs[0])['상호']
+    assert fields(docs[-1])['종료일'] < fields(docs[0])['신청일']
+    issue,expiry = [date.fromisoformat(fields(docs[-2])[k]) for k in ('발급일','만료일')]
+    assert (expiry-issue).days==30
+    from tools.credit_forms import SIGNERS
+    for doc in docs:
+        row=fields(doc)
+        if '대표자' in row:
+            assert row['대표자']==SIGNERS[row['상호'].split()[-1]]

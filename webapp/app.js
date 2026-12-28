@@ -123,12 +123,31 @@ function statementBox(n){
   const box=statement(n).rows[i][j].box;
   return {label_box:box,value_box:box};
 }
+// Crop the original day and description. They are not predictions or generator strings.
+function proofStrip(row){
+  const y=row[0].box[1]-7;
+  return '<span class="posting" style="background-position:8.54% '+(100*y/(1410-66))+'%"></span>';
+}
+function reconcile(t,i){
+  const [out,credit,end]=t.rows[i];
+  const before=i?t.rows[i-1][2].value:t.opening.value;
+  const prev=statement(pg-1);
+  if(!i&&t.offset>1&&(before===null||prev?.rows.at(-1)[2].value!==before))
+    return '<b>확인 필요</b><span>앞쪽 잔액과 이월액 대조</span>';
+  const debit=credit.dash, amount=debit?out.value:credit.value;
+  if(out.dash===credit.dash||[before,amount,end.value].some(v=>v==null||v<0))
+    return '<b>확인 필요</b><span>금액 판독 보류</span>';
+  const valid=before+(debit?-amount:amount)===end.value;
+  const won=x=>x.toLocaleString('ko-KR');
+  return '<b>'+t.labels[i]+'번 · '+(debit?'출금':'입금')+' 후 잔액 '+(valid?'일치':'확인 필요')+'</b><span>'+
+    won(before)+(debit?' − ':' + ')+won(amount)+(valid?' = ':' ≠ ')+won(end.value)+'원</span>';
+}
 function statementPanel(t){
   const bank=t.kind===4;
   const [i,j]=statementIndex(pg);
   const fmtNum=n=>n===null?'보류':n.toLocaleString('ko-KR');
   const siblings=Object.keys(data.result.ledger).filter(n=>statement(n).kind===t.kind);
-  const nav=siblings.map(n=>btn('sheet:'+n,bank?(statement(n).offset*10-9)+'–'+(statement(n).offset*10)+'번':statement(n).title,
+  const nav=(bank?btn('cover:'+(pg-t.offset),'계좌 정보','ledgerTab'):'')+siblings.map(n=>btn('sheet:'+n,bank?(statement(n).offset*10-9)+'–'+(statement(n).offset*10)+'번':statement(n).title,
     'ledgerTab','aria-pressed="'+(+n===pg)+'"')).join('');
   const rows=t.rows.map((row,x)=>{
     const label=bank?t.labels[x]:t.labels[x].replace(/^[Ⅰ-Ⅹ]+\. /,'');
@@ -139,9 +158,10 @@ function statementPanel(t){
         'aria-pressed="'+active+'" aria-label="'+esc(label)+' '+(bank?['출금','입금','잔액']:['당기','전기'])[y]+' '+esc(value)+' 원문"')+'</td>';
     }).join('');
     const group=bank?'':/^([Ⅰ-Ⅹ]+\. )/.test(t.labels[x])||[6,11,14,15].includes(x)&&t.offset===1?'major':'minor';
-    return '<tr class="'+group+'"><th scope="row">'+esc(label)+'</th>'+vals+'</tr>';
+    const head=bank?btn('number:'+x+':2',proofStrip(row),'postingBtn','aria-label="'+label+'번 거래 원문과 잔액"'):esc(label);
+    return '<tr class="'+group+'"><th scope="row">'+head+'</th>'+vals+'</tr>';
   }).join('');
-  const titles=bank?['순번','출금','입금','거래 후 잔액']:['계정과목','당기 · 2025','전기 · 2024'];
+  const titles=bank?['거래일시 · 적요','출금','입금','잔액']:['계정과목','당기 · 2025','전기 · 2024'];
   let verify='';
   if(!bank){
     const vs=t.rows.map(row=>row[j].value);
@@ -152,15 +172,16 @@ function statementPanel(t){
     const valid=[a,b,c].every(k=>vs[k]!=null)&&vs[a]===vs[b]+op*vs[c];
     verify='<b>'+(j?'전기':'당기')+' · '+caption+'</b><span>'+[vs[a],'=',vs[b],op===1?'+':'−',vs[c]].map(v=>typeof v==='string'?v:fmtNum(v)).join(' ')+(valid?'　✓':'　확인 필요')+'</span>';
   }else{
-    const ok=t.rows.every(row=>row.every(c=>c.dash||c.value!==null));
+    const ok=t.rows.every(([a,b])=>a.dash!==b.dash&&(a.dash?b:a).value!=null);
     const sum=col=>fmtNum(t.rows.reduce((s,row)=>s+(row[col].value??0),0));
     verify=ok?'<b>이 페이지 합계</b><span>출금 '+sum(0)+'원　입금 '+sum(1)+'원</span>':'읽지 못한 칸이 있어 합계를 보류합니다.';
   }
   return '<section class="ledgerView">'+btn('return',''+icon('prev')+'접수 검수로 돌아가기','return')+
     '<div class="financialTitle"><h1>'+esc(t.title)+'</h1><span>'+pg+'쪽 · 단위 '+(bank?'원':'천원')+'</span></div>'+
-    '<div class="ledgerTabs">'+nav+'</div><div class="ledgerScroll"><table class="accountGrid '+(bank?'bank':'')+'"><thead><tr>'+
+    '<div class="ledgerTabs">'+nav+'</div>'+
+    (bank?'<div class="calc reconciliation" aria-live="polite">'+proofStrip(t.rows[i])+reconcile(t,i)+'</div>':'')+'<div class="ledgerScroll"><table class="accountGrid '+(bank?'bank':'')+'"><thead><tr>'+
     titles.map(title=>'<th>'+title+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+
-    '<div class="calc">'+verify+'</div><p class="caption">금액은 숫자 OCR로 읽고 '+(bank?'거래 순번은 행 위치로 정했습니다.':'계정과목은 서식 순서로 표시했습니다.')+' 금액을 선택하면 원문 칸이 열립니다.</p></section>';
+    '<div class="calc">'+verify+'</div><p class="caption">금액은 숫자 OCR로 읽고 '+(bank?'거래일시와 적요는 원문 이미지입니다.':'계정과목은 서식 순서로 표시했습니다.')+' 금액을 선택하면 원문 칸이 열립니다.</p></section>';
 }
 function jumpStatement(n){
   if(!statement(n))return;
@@ -205,7 +226,7 @@ function coverPanel(d){
 
 function openSection(){
   if(!data)return;
-  const code={'#application':0,'#business':1,'#closing':2,'#tax':3}[location.hash];
+  const code={'#application':0,'#business':1,'#closing':2,'#tax':3,'#statement':4}[location.hash];
   if(code!==undefined){
     const doc=data.result.docs.find(d=>d.adapted.joint===code);
     if(doc)openCover(doc.range.first);
@@ -286,7 +307,7 @@ function duplicate(){
     return btn('choose:'+n,`<i></i><strong>신청서 ${n===4?'B':'A'}</strong><small>${range(d)}</small>
       <span>${esc(row(d,'상호').value||'판독 보류')}</span>`,'pick',`aria-pressed="${active}"`);
   }).join('');
-  const title=choice===4?'신청서의 상호가 다릅니다':'신청서 A는 등록증과 일치합니다';
+  const title=choice===4?'상호와 대표자가 다릅니다':'신청서 A는 등록증과 일치합니다';
   const desc=choice===4?'접수된 신청서 두 건 중 한 건이 사업자등록증과 일치하지 않습니다.':
     'A를 분리하면 상호가 다른 신청서 B가 남아 등록이 보류됩니다.';
   return heading(title,desc)+
@@ -307,12 +328,12 @@ function details(r){
     body=compare(keep,6)+listRows([[keep,'신청금액']])+
       '<p class="note">'+(data.live?'로컬 재검사 완료':'선택에 따른 저장 결과 · 전송 없음')+'</p>';
   }else if(k==='N05'){
-    title='등록증의 상호가 다릅니다';
+    title='등록증의 상호와 대표자가 다릅니다';
     desc='가상 다리의 신청서에 가상 바다의 등록증이 포함돼 있습니다.';
     body=compare(1,4)+'<p class="note">기업번호를 확정하지 못한 서류도 있어 등록을 보류했습니다.</p>';
   }else if(k==='H03'){
     title='신청일에 이미 만료된 증명서입니다';
-    desc='납세증명서가 신청일 하루 전에 만료됐습니다.';
+    desc='증명서의 만료일과 여신 신청일을 대조해 주세요.';
     body=listRows([[1,'신청일'],[9,'발급일'],[9,'만료일']]);
   }else if(k==='H06'){
     title='6쪽의 쪽 번호가 가려져 있습니다';
@@ -320,7 +341,7 @@ function details(r){
     body='<div class="facts">'+[5,6,7].map(n=>'<div><span>'+n+'쪽 하단</span>'+btn('sheet:'+n,esc(r.split.raw[n-1]||'판독 보류')+icon('locate'),'cite',`aria-pressed="${pg===n}"`)+'</div>').join('')+'</div>';
   }else if(k==='N08'){
     title='매출액의 단위가 누락됐습니다';
-    desc='숫자 45만 판독돼 원 단위로 환산하지 않았습니다.';
+    desc='‘45’의 금액 단위를 확인할 수 없어 원화 환산을 보류했습니다.';
     body=listRows([[5,'매출액'],[5,'결산일'],[1,'신청금액']]);
   }else if(k==='external'){
     title='문서 경계를 확인해 주세요';
@@ -342,6 +363,9 @@ function details(r){
 function review(r){
   const aside=statement(pg)?statementPanel(statement(pg)):reading&&findDoc(pg)?coverPanel(findDoc(pg)):data.key==='H02'&&!r.quarantine?duplicate():details(r);
   el('scene').innerHTML=`<div class="desk">${paperViewer()}<section class="panel" aria-label="검수 결과"><div class="report">${aside}</div></section></div>`;
+  if(statement(pg)?.kind===4){
+    document.querySelector('.ledgerView').style.setProperty('--statement','url("'+data.pages[pg-1]+'")');
+  }
   document.querySelector('[data-act="flip:-1"]').disabled=pg===1;
   document.querySelector('[data-act="flip:1"]').disabled=pg===data.pages.length;
   const strip=document.querySelector('.film'),active=strip.querySelector('[aria-pressed=true]');
@@ -597,7 +621,7 @@ function renderLab(){
   where.value=String(first);where.onchange=update;update();
   explore.append(node('b','','경계별 판정 비교'),where,detail);
   section.append(explore);
-  if(offline&&window.EXAMPLES.H07.edition===127){
+  if(offline&&window.EXAMPLES.H07.edition===128){
     const cases=Object.values(window.EXAMPLES),docs=cases.flatMap(c=>c.result.docs);
     const old=docs.filter(d=>d.baseline.joint<0).length;
     const now=docs.filter(d=>d.adapted.joint<0).length;

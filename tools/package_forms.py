@@ -1,4 +1,4 @@
-"""Package the H02 synthetic demo and four unmodified components of that PDF."""
+"""Package the H02 synthetic demo and five unmodified components of that PDF."""
 import argparse
 import json
 from hashlib import sha256
@@ -21,7 +21,7 @@ def build(samples, html, dest):
     pdf = PdfReader(source)
     _, images = render_pages(source.read_bytes())
     names = ['index.html', 'sample.pdf']
-    for k, label in enumerate(['application','business','financial','tax']):
+    for k, label in enumerate(['application','business','financial','tax','account']):
         doc = next(d for d in record['docs'] if d['adapted']['joint'] == k)
         start, end = doc['range']['first']-1, doc['range']['last']
         writer = PdfWriter()

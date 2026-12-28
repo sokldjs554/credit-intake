@@ -10,7 +10,7 @@ from tools.refresh_print import OUT
 from tools.intake_samples import TRAIN
 
 
-@pytest.mark.parametrize('k', range(4))
+@pytest.mark.parametrize('k', range(5))
 def test_windows_and_labels(k):
     record = json.loads((OUT/'H02.json').read_text(encoding='utf-8'))
     for d in record['docs']:
