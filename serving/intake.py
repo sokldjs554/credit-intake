@@ -23,12 +23,19 @@ KINDS = review.KINDS
 
 
 def _read(args):
-    page, k, label, im, folder = args
+    page, k, label, im, folder, kind = args
     y=516+126*k
     lb=[56,y+3,332,y+116]
     vb=[340,y+3,945,y+116]
-    raw=ocr(im,lb,folder)
-    row=dict(id=f'{page}-{k+1}',page=page,revision=1,label=raw,value=ocr(im,vb,folder),
+    if kind is not None and kind != 4:
+        from serving.print_zones import boxes, read_cell
+        lb, vb = boxes(kind, k)
+        raw = read_cell(im, lb, folder, label=True)
+        value = read_cell(im, vb, folder)
+    else:
+        raw = ocr(im, lb, folder)
+        value = ocr(im, vb, folder)
+    row=dict(id=f'{page}-{k+1}',page=page,revision=1,label=raw,value=value,
              label_box=lb,value_box=vb,slot=label)
     if label=='신청금액':
         row['second']=prepare_cell(im,vb,folder)['second']
@@ -130,7 +137,7 @@ class Pipeline:
             head.load_state_dict({k:torch.tensor(v) for k,v in state.items()})
             self.heads[method]=head.eval()
 
-    def analyze(self, data, received_at):
+    def analyze(self, data, received_at, *, print_layout=False):
         start=perf_counter()
         key=sha256(data).hexdigest()
         out=dict(sha256=key,received_at=received_at.isoformat(),docs=[])
@@ -162,7 +169,7 @@ class Pipeline:
                     continue
                 with closing(pdf[a-1]) as page, closing(page.render(scale=3)) as bitmap:
                     image=bitmap.to_pil().convert('RGB').copy()
-                jobs.extend((a,i,label,image,self.folder) for i,label in enumerate(LABELS[title]))
+                jobs.extend((a,i,label,image,self.folder,title if print_layout else None) for i,label in enumerate(LABELS[title]))
         lookup={d['range']['first']:d for d in out['docs']}
         with ThreadPoolExecutor(max_workers=4) as pool:
             for row in pool.map(_read,jobs):

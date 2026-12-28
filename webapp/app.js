@@ -98,6 +98,7 @@ const focusDefaults={
   H02:[4,'상호'],H03:[9,'만료일'],N05:[4,'상호'],H06:[6,''],N08:[5,'매출액']
 };
 function focusStart(){
+  reading=false;
   [pg,field]=focusDefaults[data.key]||[1,'기업번호'];
   if(data.result.quarantine)pg=data.result.quarantine.page===4?1:4;
   view='review';
@@ -165,11 +166,55 @@ function jumpStatement(n){
   if(!statement(n))return;
   view='review';pg=Number(n);field='';render();window.scrollTo(0,0);
 }
+// A cover can be inspected independently of the packet-level decision.
+let reading=false;
+function openCover(n){
+  const doc=findDoc(n);
+  if(!doc?.rows.length)return;
+  reading=true;
+  const first=['상호','상호','매출액','만료일','예금주'][doc.adapted.joint];
+  field=row(doc,first)?.slot||doc.rows[0].slot;
+  view='review';pg=doc.range.first;
+  dismiss();render();window.scrollTo(0,0);
+}
+function coverPanel(d){
+  const k=d.adapted.joint,first=d.range.first;
+  const tabs=[];
+  for(let i=first;i<=d.range.last;i++){
+    const cap=i===first?['신청인 현황','등록 사항','결산 요약','증명 내역','계좌 정보'][k]:
+      k===0?(i===first+1?'여신 조건':'자금 계획'):k===4?'거래 '+(i-first):pageTitle(i);
+    tabs.push(btn('sheet:'+i,esc(cap),'ledgerTab','aria-pressed="'+(pg===i)+'"'));
+  }
+  const tips=[
+    '기업번호는 접수처가 부여한 대조용 번호입니다. 자금 용도와 상환 조건은 신청서 원문에서 확인하세요.',
+    '아래쪽 기업번호는 접수처 대조용입니다. 사업자등록번호와 법인등록번호는 견본에서 가렸습니다.',
+    '요약의 매출액은 백만원, 본표는 천원 단위입니다. 단위가 없는 값은 확인이 필요합니다.',
+    '발급일과 만료일은 원문에 기재된 날짜입니다. 접수일에 유효한지 확인하세요.',
+    '거래내역을 선택하면 출금·입금과 거래 후 잔액을 확인할 수 있습니다.'
+  ];
+  const rows=d.rows.slice().sort((a,b)=>a.value_box[1]-b.value_box[1]);
+  const extra=pg===first?'':pg===first+1?'여신 과목과 상환 방식, 상환 재원을 원문에서 확인하세요.':
+    '자금 집행 예정표에서 항목별 합계와 신청금액을 대조하세요.';
+  return '<section class="ledgerView coverView">'+btn('return',icon('prev')+'접수 검수로 돌아가기','return')+
+    '<div class="financialTitle"><h1>'+esc(pageTitle(pg))+'</h1><span>'+pg+'쪽</span></div>'+
+    (tabs.length>1?'<div class="ledgerTabs">'+tabs.join('')+'</div>':'')+
+    (extra?'<p class="note">'+extra+'</p>'+btn('cover:'+first,'첫 쪽 추출값 보기','soft'):
+      listRows(rows.map(r=>[pg,r.slot]))+'<p class="note">'+tips[k]+'</p>')+
+    '<div class="next">'+btn('view:gallery','전체 서류','soft')+btn('open:'+pg,'원문 확대'+icon('open'),'primary')+'</div></section>';
+}
+
 function openSection(){
+  if(!data)return;
+  const code={'#application':0,'#business':1,'#closing':2,'#tax':3}[location.hash];
+  if(code!==undefined){
+    const doc=data.result.docs.find(d=>d.adapted.joint===code);
+    if(doc)openCover(doc.range.first);
+    return;
+  }
   const wanted={'#financial':2,'#account':4}[location.hash];
   if(!wanted||!data)return;
   const page=Object.keys(data.result.ledger||{}).find(n=>statement(n).kind===wanted);
-  if(page){dismiss();jumpStatement(page)}
+  if(page){reading=true;dismiss();jumpStatement(page)}
 }
 window.addEventListener('hashchange',openSection);
 
@@ -295,7 +340,7 @@ function details(r){
     btn('view:log','처리 이력'+icon('next'),'primary')+'</div>';
 }
 function review(r){
-  const aside=statement(pg)?statementPanel(statement(pg)):data.key==='H02'&&!r.quarantine?duplicate():details(r);
+  const aside=statement(pg)?statementPanel(statement(pg)):reading&&findDoc(pg)?coverPanel(findDoc(pg)):data.key==='H02'&&!r.quarantine?duplicate():details(r);
   el('scene').innerHTML=`<div class="desk">${paperViewer()}<section class="panel" aria-label="검수 결과"><div class="report">${aside}</div></section></div>`;
   document.querySelector('[data-act="flip:-1"]').disabled=pg===1;
   document.querySelector('[data-act="flip:1"]').disabled=pg===data.pages.length;
@@ -309,6 +354,10 @@ function goToSheet(n,slot,action){
   const top=keep&&panel?panel.scrollTop:0;
   pg=n;field=slot||(statement(n)?'':field||'상호');
   if(!statement(n)&&field.startsWith('cell-'))field='상호';
+  const doc=reading&&findDoc(pg);
+  if(doc&&!statement(pg)&&pg===doc.range.first&&!recordAt(pg,field)){
+    field=(row(doc,'상호')||doc.rows[0])?.slot||'';
+  }
   const old=document.querySelector('.panel').scrollTop;
   review(data.result);
   document.querySelector('.panel').scrollTop=keep||!statement(pg)?old:0;
@@ -327,7 +376,7 @@ function goToSheet(n,slot,action){
 function gallery(r){
   const docs=r.docs;
   el('scene').innerHTML=mainTitle('전체 서류',data.pages.length+'쪽 · '+r.split.spans.length+(docs.length?'개 문서':'개 분할 후보')+'　원문을 선택하면 판독한 항목과 분할 근거를 볼 수 있습니다.')+
-  '<div class="gallery">'+r.split.spans.map(([a,b],i)=>`<section><div class="docTitle">${icon('folder')}<b>${docs[i]?kind(docs[i]):'후보 '+(i+1)}</b><small>${fmt(a,b)}</small>${r.quarantine?.page===a?'<em>별도 보관</em>':''}${docs[i]&&data.live?tool('part:'+a,'분할 PDF 저장','save'):''}</div><div class="leaves">${Array.from({length:b-a+1},(_,j)=>btn('open:'+(a+j),'<img src="'+data.pages[a+j-1]+'" alt="">'+(a+j)+'쪽'+(statement(a+j)?'<small>'+esc(statement(a+j).kind===2?statement(a+j).title:'거래 '+statement(a+j).offset)+'</small>':'<small>　</small>'),'leaf')).join('')}</div></section>`).join('')+'</div>';
+  '<div class="gallery">'+r.split.spans.map(([a,b],i)=>`<section><div class="docTitle">${icon('folder')}<b>${docs[i]?kind(docs[i]):'후보 '+(i+1)}</b><small>${fmt(a,b)}</small>${r.quarantine?.page===a?'<em>별도 보관</em>':''}${docs[i]?.rows.length?btn('cover:'+a,'추출값'+icon('next'),'coverBtn','aria-label="'+a+'쪽 추출값 보기"'):''}${docs[i]&&data.live?tool('part:'+a,'분할 PDF 저장','save'):''}</div><div class="leaves">${Array.from({length:b-a+1},(_,j)=>btn('open:'+(a+j),'<img src="'+data.pages[a+j-1]+'" alt="">'+(a+j)+'쪽'+(statement(a+j)?'<small>'+esc(statement(a+j).kind===2?statement(a+j).title:'거래 '+statement(a+j).offset)+'</small>':'<small>　</small>'),'leaf')).join('')}</div></section>`).join('')+'</div>';
 }
 function log(r){
   const a=r.adapted,ok=a.state==='ready',h=registered?.trace||(!data.live&&!r.quarantine?r.http:null);
@@ -455,6 +504,7 @@ el('file').onchange=e=>{
 document.addEventListener('click',async e=>{
   const b=e.target.closest('button[data-act]');if(!b||busy)return;
   const [act,arg,slot]=b.dataset.act.split(':');
+  if(act==='cover'){openCover(+arg);return}
   if(act==='number'){
     goToSheet(pg,'cell-'+arg+'-'+slot,b.dataset.act);
     return;
@@ -478,10 +528,10 @@ document.addEventListener('click',async e=>{
   }
   if(act==='view'){view=arg;render();window.scrollTo(0,0)}
   if(act==='open'){
-    if(view==='gallery'&&statement(+arg))jumpStatement(+arg);
+    if(view==='gallery'&&statement(+arg)){reading=true;jumpStatement(+arg)}
     else{scale=100;inspect(+arg)}
   }
-  if(act==='goto'){dismiss();jumpStatement(+arg)}
+  if(act==='goto'){reading=true;dismiss();jumpStatement(+arg)}
   if(act==='page'){scale=100;inspect(galleryPage+Number(arg))}
   if(act==='row')inspect(galleryPage,+arg);
   if(act==='zoom'){
@@ -547,7 +597,7 @@ function renderLab(){
   where.value=String(first);where.onchange=update;update();
   explore.append(node('b','','경계별 판정 비교'),where,detail);
   section.append(explore);
-  if(offline&&window.EXAMPLES.H07.edition===126){
+  if(offline&&window.EXAMPLES.H07.edition===127){
     const cases=Object.values(window.EXAMPLES),docs=cases.flatMap(c=>c.result.docs);
     const old=docs.filter(d=>d.baseline.joint<0).length;
     const now=docs.filter(d=>d.adapted.joint<0).length;

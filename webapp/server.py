@@ -13,7 +13,7 @@ import pypdfium2 as pdfium
 ROOT=Path(__file__).resolve().parents[1]
 WEB=ROOT/'webapp'
 REC=ROOT/'records/21'
-PRINT=ROOT/'records/ui-126'
+PRINT=ROOT/'records/ui-127'
 LIMIT=25*1024*1024
 LOCK=threading.Lock()
 STATE={'status':'loading'}
@@ -78,7 +78,7 @@ def example(key,data):
         r=json.loads((PRINT/(key+'.json')).read_text(encoding='utf-8'))
         if sha256(data).hexdigest()!=r['sha256']:
             raise ValueError('different PDF')
-        item=dict(key=key,live=False,edition=126,pages=pictures(data,full=True),result=r)
+        item=dict(key=key,live=False,edition=127,pages=pictures(data,full=True),result=r)
         if key=='H02':
             # Both decisions must preserve the stored prediction and its page coverage.
             item['checks']={
@@ -158,7 +158,7 @@ def analyze(raw):
         split,_=split_pdf(make_pdf(render(raw)),PL.session)
         result=dict(split=split,docs=[],adapted=dict(state='needs_review',issues=['external'],revision=1))
         return dict(key='external',live=True,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
-    initial,_=PL.analyze(raw,STAMP)
+    initial,_=PL.analyze(raw,STAMP,print_layout=full)
     result=reread(raw,initial)
     if NUMBER_READER is not None:
         from serving.crosscheck import apply
@@ -167,7 +167,7 @@ def analyze(raw):
         from serving.statement_reader import read_tables
         result['ledger']=read_tables(raw,result)
     result['previous']=initial['adapted']
-    return dict(key=key,live=True,edition=126 if full else 21,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
+    return dict(key=key,live=True,edition=127 if full else 21,pages=pages,result=result,ms=round((time.perf_counter()-start)*1000))
 
 
 def register(record):

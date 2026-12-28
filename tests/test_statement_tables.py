@@ -10,11 +10,11 @@ from serving.statement_reader import parse_amount, read_tables
 
 OUT=Path(__file__).resolve().parents[1]/'records'
 SPECS=[c for sub in ('21', '21/number') for c in json.loads((OUT/sub/'manifest.json').read_text())['cases']
-       if c['key'] in json.loads((OUT/'ui-126/index.json').read_text())]
+       if c['key'] in json.loads((OUT/'ui-127/index.json').read_text())]
 
 
 def audit(spec):
-    packet=json.loads((OUT/'ui-126'/(spec['key']+'.json')).read_text())
+    packet=json.loads((OUT/'ui-127'/(spec['key']+'.json')).read_text())
     if spec['key']=='H06':
         assert packet['ledger']=={}
         return {}

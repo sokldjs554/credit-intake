@@ -1,0 +1,33 @@
+{
+  "chromium": "156.0.8078.79",
+  "rows": [
+    {
+      "width": 1320,
+      "offline": true,
+      "pages": 93,
+      "fields": 107,
+      "page_errors": []
+    },
+    {
+      "width": 390,
+      "offline": true,
+      "pages": 93,
+      "fields": 107,
+      "page_errors": []
+    },
+    {
+      "width": 1320,
+      "offline": false,
+      "pages": 93,
+      "fields": 107,
+      "page_errors": []
+    },
+    {
+      "width": 390,
+      "offline": false,
+      "pages": 93,
+      "fields": 107,
+      "page_errors": []
+    }
+  ]
+}

@@ -15,7 +15,7 @@ from tools.intake_samples import LENGTHS, TRAIN
 from tools.intake_trial import DIR, STAMP, send_mock
 from tools.recheck_packet import normalized
 
-OUT = ROOT / 'records' / 'ui-126'
+OUT = ROOT / 'records' / 'ui-127'
 KEYS = ('H07', 'H02', 'H03', 'H06', 'N01', 'N05', 'N08')
 
 
@@ -81,7 +81,7 @@ def run(cache, lang, samples, dest):
     summary = {}
     for spec, raw in files(samples):
         key = spec['key']
-        initial, _ = pipe.analyze(raw, STAMP)
+        initial, _ = pipe.analyze(raw, STAMP, print_layout=True)
         result = reread(raw, initial)
         from serving.statement_reader import read_tables
         result['ledger'] = read_tables(raw, result)

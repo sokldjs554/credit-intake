@@ -1,73 +1,265 @@
-"""Print masters for the viewer. Deliberately separate from the frozen stage 21 fixtures."""
-from math import pi, sin
-from PIL import Image, ImageDraw
+"""Original, non-issuable print layouts for the seven synthetic review packets."""
+from functools import lru_cache
+
+from PIL import Image, ImageDraw, ImageFont
+
+from serving.print_zones import CENTERS, boxes
 from tools.demo_split import make_pdf
 from tools.intake_samples import LENGTHS
 from tools.sample_forms import font
+from tools.statement_data import accounts, funding, transactions, LABELS, TITLES, SUBTOTALS, TOTALS
+
 
 INK = '#241f1b'
-MUTED = '#6d635b'
-LINE = '#ded8d0'
-STYLES = {
-    'application': ('기업 여신 신청서', 'A', '#dc4922', '#fff2e9', '기업 현황'),
-    'business': ('사업자등록증', 'B', '#7754ac', '#f5f0fc', '등록 사항'),
-    'financial': ('재무제표', 'C', '#a76a14', '#fff7df', '결산 요약'),
-    'tax': ('납세증명서', 'D', '#ab4062', '#ffeff4', '증명 기간'),
-    'account': ('거래내역서', 'E', '#307c92', '#e9f6fa', '계좌 정보'),
-}
+MUTED = '#635d57'
+BANK = '#a63819'
+RED = '#963848'
+BRONZE = '#825316'
+VIOLET = '#58447a'
+TITLE = ('기업 여신 신청서', '사업자등록증', '재무제표', '납세증명서', '거래내역서')
 
 
 def money(n):
     return f'({-n:,})' if n < 0 else f'{n:,}'
 
 
-def draw(kind, name, fields, page, total, hidden=False):
-    from tools.statement_data import (accounts, funding, transactions, LABELS, TITLES,
-                                      SUBTOTALS, TOTALS)
-    title, letter, accent, wash, section = STYLES[kind]
-    im = Image.new('RGB', (1008, 1410), 'white')
-    d = ImageDraw.Draw(im)
-    data = dict(fields)
-    number = data.get('기업번호')
-    formal = kind in ('tax', 'business')
-    bank = kind == 'account'
-    fin = kind == 'financial'
+@lru_cache
+def serif(n):
+    return ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc', n, index=1)
 
-    def txt(x, y, text, size=30, bold=False, color=INK, anchor='lm'):
-        d.text((x, y), text, fill=color, font=font(size, bold), anchor=anchor)
 
-    def line(y, fill=LINE, width=2):
-        d.line((60, y, 948, y), fill, width)
+class Page:
+    def __init__(self):
+        self.image = Image.new('RGB', (1008, 1410), 'white')
+        self.d = ImageDraw.Draw(self.image)
 
+    def text(self, x, y, s, n=28, bold=False, color=INK, anchor='lm', book=False):
+        self.d.text((x, y), s, font=serif(n) if book else font(n, bold), fill=color, anchor=anchor)
+
+    def rule(self, y, color=INK, width=2, a=60, b=948):
+        self.d.line((a, y, b, y), color, width)
+
+    def formrow(self, top, height, cuts, cells, shaded=(), size=26, tint='#fff3eb', edge='#938379'):
+        for i, (left, right, s) in enumerate(zip(cuts[:-1], cuts[1:], cells, strict=True)):
+            self.d.rectangle((left, top, right, top+height), fill=tint if i in shaded else 'white',
+                             outline=edge, width=1)
+            self.text((left+right)//2, top+height//2, s, size, i in shaded, anchor='mm')
+
+    def check(self, x, y, s, checked, color):
+        self.d.rectangle((x, y-11, x+22, y+11), outline=color, width=2)
+        if checked:
+            self.d.line((x+4,y-2,x+10,y+6,x+23,y-12), color, 4)
+        self.text(x+34, y, s, 25, checked)
+
+    def fields(self, kind, fields):
+        for i, (key, val) in enumerate(fields):
+            lb, vb = boxes(kind, i)
+            y = CENTERS[kind][i]
+            self.text(lb[0]+(12 if kind == 0 else 26), y, key, 39, color='#584f47')
+            self.d.text((vb[0]+28, y-37), val, font=font(47), fill=INK)
+
+    def finish(self, page, total, hidden=False):
+        self.text(66, 1311, '가상 서류   ·   증빙 효력 없음', 28, color=MUTED)
+        if not hidden:
+            self.text(944, 1311, f'{page} / {total}', 39, True, anchor='rm')
+        return self.image
+
+
+def application(p, name, fields, page):
+    t, line, row = p.text, p.rule, p.formrow
+    values = dict(fields)
+    t(60, 65, '기업금융센터', 33, True, BANK)
+    t(60, 114, '여신 상담용   /   견본', 24, color=MUTED)
+    row(35, 43, (600,716,832,948), ('담당','검토','결재'), (0,1,2), 23)
+    row(78, 62, (600,716,832,948), ('', '', ''))
+    t(60, 226, [TITLE[0], '여신 조건 및 상환 계획', '자금 사용 계획서'][page-1], 64, True)
+    line(303, BANK, 5)
+    if page == 1:
+        t(61, 348, '01   신청인 현황', 32, True, BANK)
+        t(945, 350, '기업번호는 접수처 대조용입니다', 23, color=MUTED, anchor='rm')
+        for i, (k, v) in enumerate([('법인','본점'),('업종','제조업'),('인원','12명'),
+                                    ('구분','신규'),('기간','24개월')]):
+            y = CENTERS[0][i]-44
+            row(y, 88, (60,273,675,785,948), ('','',k,v), (0,2))
+        t(60, 716, '02   여신 신청 내용', 32, True, BANK)
+        p.check(470, 720, '운전자금', True, BANK)
+        p.check(704, 720, '시설자금', False, BANK)
+        p.fields(0, fields)
+        row(949, 69, (60,273,948), ('상환 방법', '매월 원금 균등 분할상환'), (0,))
+        row(1018, 69, (60,273,948), ('담보 구분', ''), (0,))
+        for i, s in enumerate(('신용', '보증서', '부동산')):
+            p.check(315+i*200, 1053, s, i == 1, BANK)
+        t(60, 1130, '위 내용으로 기업 운전자금 대출을 신청합니다.', 28)
+    else:
+        t(60, 361, name, 34, True)
+        t(946, 361, '신청일   '+values['신청일'], 26, color=MUTED, anchor='rm')
+        if page == 2:
+            t(60,445,'03   희망 거래 조건',32,True,BANK)
+            for i, cells in enumerate([('여신 과목','기업 운전자금','거래 방식','건별 대출'),
+                                       ('신청금액',values['신청금액'],'여신 기간','24개월'),
+                                       ('원금 상환','원금 균등','이자 납입','매월 후취'),
+                                       ('거치 기간','없음','금리 유형','변동금리')]):
+                row(493+83*i,83,(60,235,527,704,948),cells,(0,2))
+            t(60,905,'04   상환 재원 및 지급 방법',32,True,BANK)
+            row(961,76,(60,273,948),('상환 재원','산업용 부품 공급 계약에 따른 매출대금'),(0,))
+            row(1037,76,(60,273,948),('수납 계좌','기업 보통예금    ••••  '+values['기업번호'][-4:]),(0,))
+            t(60,1156,'대출 조건은 상담을 위한 희망 사항입니다.',25,color=MUTED)
+        else:
+            t(60,446,'05   자금 집행 예정표',32,True,BANK)
+            t(946,446,'단위  천원',25,color=MUTED,anchor='rm')
+            cols = (60,310,522,716,948)
+            uses = funding(values['신청금액'])
+            row(495,64,cols,('사용 항목','집행 예정월','금액','증빙 자료'),range(4))
+            for i,(item, proof) in enumerate([('원재료 매입','세금계산서'),('인건비','급여대장'),('외주 가공비','세금계산서')]):
+                row(559+i*83,83,cols,(item,f'2027년 {i+1}월',money(uses[i]),proof))
+            row(808,74,cols,('합계','',money(sum(uses)),''),range(4))
+            t(60,967,'06   필요 사유',32,True,BANK)
+            line(1014)
+            t(70,1062,'신규 발주분 생산에 필요한 소재를 먼저 확보하고',29)
+            t(70,1120,'납품대금 회수 전까지의 인건비와 외주비를 지급합니다.',29)
+    t(942,1203,'신청인    '+name+'      대표자    가상 대표      (서명 생략)',26,True,anchor='rm')
+    line(1251,BANK,3)
+
+
+def business(p, name, fields):
+    t, line, d = p.text, p.rule, p.d
+    # Decorative frame, no official seal, emblem or verification code.
+    for margin, color, weight in ((28,VIOLET,3),(37,'#c5b9d6',1),(43,'#c5b9d6',1)):
+        d.rectangle((margin,margin,1008-margin,1410-margin), outline=color,width=weight)
+    for x,y in ((43,43),(965,43),(43,1367),(965,1367)):
+        d.polygon((x-15,y,x,y-15,x+15,y,x,y+15),VIOLET)
+    t(86,101,'법인사업자  ·  본점',27,True,VIOLET)
+    t(921,101,'견   본',30,True,VIOLET,'rm')
+    t(504,223,TITLE[1],76,True,INK,'mm',True)
+    t(504,330,'등록번호    XXX - XX - XXXXX',30,True,VIOLET,'mm')
+    p.fields(1,fields)
+    for i, (k,v) in enumerate([('개업 연월일','2018년  1월  2일'),('법인등록번호','XXXXXX - XXXXXXX'),
+                                ('사업장 소재지','가상시 예시구 산업로 12'),('본점 소재지','가상시 예시구 산업로 12')]):
+        t(104,583+i*62,k,29,True)
+        t(368,583+i*62,v,30)
+    line(816,VIOLET,2,94,914)
+    t(106,862,'사업의 종류',29,True)
+    t(368,862,'업태   제조업',27)
+    t(610,862,'종목   산업용 부품',27)
+    line(905,VIOLET,2,94,914)
+    t(106,953,'사업자 단위 과세 적용 여부',26)
+    p.check(596,953,'여',False,VIOLET)
+    p.check(735,953,'부',True,VIOLET)
+    t(504,1024,'2026년  12월  1일     ·     가상 발급 견본',29,True,VIOLET,'mm',True)
+    line(1084,'#bdb0d4',2,78,930)
+    t(733,1162,'접수처 대조용',27,True,VIOLET,'mm')
+    line(1239,'#bdb0d4',2,78,930)
+
+
+def tax(p, name, fields):
+    t, line, row = p.text, p.rule, p.formrow
+    t(60,77,'국세 증명   /   금융기관 제출용 견본',25,True,RED)
+    t(946,77,'발급번호   미부여',24,color=MUTED,anchor='rm')
+    line(130,INK,3)
+    t(504,221,TITLE[3],71,True,INK,'mm')
+    tint='#f7ebed'
+    for i, cells in enumerate([('상호',name,'등록번호','XXX-XX-XXXXX'),
+                              ('사업장','가상시 예시구 산업로 12'),
+                              ('사용 목적','')]):
+        row(322+i*85,85,(60,252,509,675,948) if not i else (60,252,948),cells,
+            (0,2) if not i else (0,),26,tint)
+    p.check(291,534,'대금 수령',False,RED)
+    p.check(493,534,'해외 이주',False,RED)
+    p.check(689,534,'기타  (여신 심사)',True,RED)
+    row(577,92,(60,336,948),('',''),(0,),tint=tint)
+    t(60,722,'연장·유예 및 물적납세의무 관련 내역',28,True)
+    t(946,722,'단위  원',22,color=MUTED,anchor='rm')
+    cuts=(60,310,494,637,799,948)
+    row(763,58,cuts,('구분','과세기간','세목','납부기한','세액'),range(5),24,tint)
+    for i,s in enumerate(('연장·유예','물적납세의무')):
+        row(821+62*i,62,cuts,(s,'해당 없음','–','–','–'),(0,),24,tint)
+    t(60,984,'발급일 기준으로 위 내역 외에 체납액이 없습니다.',27)
+    row(1019,92,(60,336,948),('',''),(0,),tint=tint)
+    p.fields(3,fields)
+    t(60,1166,'담당 부서   증명 민원실',25,color=MUTED)
+    t(946,1166,'모의 발급    /    직인 생략',29,True,RED,'rm')
+    t(60,1216,'유효기간은 접수 시스템의 만료 검사를 위한 가상 설정입니다.',22,color=MUTED)
+    line(1251,INK,3)
+
+
+
+# General corporation balance sheet account codes, form 3-2(1), 2021-10-28.
+BS_CODES = (1, 3, 9, 44, 80, 110, 228, 229, 230, 234, 284, 333, 334, 372, 382, 383)
+
+
+def financial(p, name, fields, page):
+    t, line = p.text, p.rule
+    t(60,82,'제 8 기    /    결산 부속서류',27,True,BRONZE)
+    t(946,82,f'일반법인용     ·     견본      {page:02}',24,color=MUTED,anchor='rm')
+    line(128,BRONZE,3)
+    line(136,BRONZE,1)
+    bs, pnl, flow = accounts(dict(fields)['기업번호'])
+    if page == 1:
+        t(504,221,TITLE[2],71,True,INK,'mm')
+        t(61,318,name,29,True)
+        t(946,318,'2025년 1월 1일  —  2025년 12월 31일',24,color=MUTED,anchor='rm')
+        for i in range(4):
+            line(356+88*i,INK if i in (0,3) else '#dcd4c9',2)
+        p.fields(2,fields)
+        t(60,695,'결산 명세',35,True,book=True)
+        t(946,695,'금액 단위    천원',25,color=MUTED,anchor='rm')
+        line(738)
+        for i,cells in enumerate([('구분','제 8 기','제 7 기','참조'),
+                                  ('자산총계',*map(money,bs[6]),'재무상태표'),
+                                  ('당기순이익',*map(money,pnl[-1]),'손익계산서'),
+                                  ('기말 현금',*map(money,flow[-1]),'현금흐름표')]):
+            for x,s in zip((80,-491,-686,-928),cells,strict=True):
+                t(abs(x),771+i*64,s,26,not i,BRONZE if not i else INK,'rm' if x<0 else 'lm')
+            line(802+i*64,INK if i in (0,3) else '#dcd4c9',1)
+        t(60,1063,'이익잉여금 변동',29,True,book=True)
+        t(62,1131,f'전기 말 {money(bs[13][1])}   +   당기순이익 {money(pnl[-1][0])}   =   당기 말 {money(bs[13][0])}',29)
+        t(62,1203,'배당 및 기타 자본 변동은 없는 것으로 가정했습니다.',23,color=MUTED)
+        line(1251,BRONZE,2)
+        return
+    idx = page - 2
+    t(504,218,TITLES[idx],56,True,INK,'mm',True)
+    for i, year in enumerate((2025,2024)):
+        period = '12월 31일 현재' if not idx else '1월 1일부터 12월 31일까지'
+        t(504,292+i*43,f'제 {8-i} 기   {year}년 {period}',26,anchor='mm')
+    t(60,401,'회사명   '+name,25,True)
+    t(946,401,'단위   천원',24,anchor='rm')
+    line(442,INK,3)
+    t(211 if idx==0 else 254,470,'계 정 과 목',24,True,anchor='mm')
+    if not idx:
+        t(402,470,'코드',22,True,anchor='mm')
+    for x,s in [(580,'제 8 기  (당기)'),(823,'제 7 기  (전기)')]:
+        t(x,470,s,24,True,anchor='mm')
+    line(498)
+    step = 45 if not idx else 51
+    for i, (label, amounts) in enumerate(zip(LABELS[idx], (bs,pnl,flow)[idx], strict=True)):
+        major = i in TOTALS[idx]
+        strong = major or i in SUBTOTALS[idx]
+        y = 499+i*step
+        if major:
+            p.d.rectangle((60,y,948,y+step-2),fill='#fff7df')
+        elif strong:
+            p.d.rectangle((60,y,948,y+step-2),fill='#faf8f3')
+        if not idx:
+            t(402,y+step//2,str(BS_CODES[i]),22,False,MUTED,'mm')
+        t(74 if strong else 104,y+step//2,label,25,strong)
+        for col,num in zip([680,927],amounts,strict=True):
+            t(col,y+step//2,money(num),26,strong,'#a76a14' if major else INK,'rm')
+        line(y+step-1, '#ded8d0', 1)
+    for x in ([351,452,700] if not idx else [452,700]):
+        p.d.line((x,445,x,y+step-1),'#b8aa94',1)
+    line(y+step,INK,2)
+    if not idx:
+        t(60,1253,'주 1.  비유동부채 전액은 장기차입금입니다.',21,color=MUTED)
+
+
+def account(p, name, fields, page, total):
+    d, txt, line = p.d, p.text, p.rule
+    accent, wash, LINE = '#307c92', '#e9f6fa', '#ded8d0'
+    title, letter, section = TITLE[4], 'E', '계좌 정보'
+    number = dict(fields)['기업번호']
     def band(y, end, fill=wash):
-        d.rectangle((60, y, 948, end), fill)
-
-    def pair(y, tag, val):
-        txt(80, y, tag, 26, True, MUTED)
-        txt(340, y, val, 28)
-        line(y+32)
-
-    def section_title(y, label, units=''):
-        txt(60, y, label, 32, True)
-        txt(946, y, units, 24, False, MUTED, 'rm')
-        line(y+33, INK, 3)
-
-    def small_table(y, columns, rows, step=64):
-        for i, cells in enumerate(rows):
-            yy = y + step*i
-            last = i == len(rows)-1
-            if not i or last:
-                band(yy, yy+step-1, wash if not i else '#faf8f5')
-            for j, (x, cell) in enumerate(zip(columns, cells, strict=True)):
-                txt(abs(x), yy+step//2, str(cell), 26 if not i else 28, not i or last,
-                    accent if not i else INK, 'rm' if x < 0 else 'lm')
-            line(yy+step)
-
-    if formal:
-        d.rectangle((30, 23, 978, 1382), outline=accent, width=3)
-        d.rectangle((38, 31, 970, 1374), outline=LINE, width=1)
-    stripe = {'financial':'결산 보고', 'account':'계좌 조회', 'tax':'납세 확인',
-              'application':'여신 신청', 'business':'사업자 정보'}[kind]
+        d.rectangle((60,y,948,end),fill)
+    stripe = '계좌 조회'
     for y in (51, 66, 81):
         d.polygon([(63,y+9),(82,y),(112,y),(93,y+9)], accent)
     txt(131, 70, '기업금융', 35, True)
@@ -80,93 +272,26 @@ def draw(kind, name, fields, page, total, hidden=False):
     if page == 1:
         # Title and row windows are shared by the live OCR and the static viewer.
         txt(58, 227, title, 69, True)
-        if fin or bank:
-            txt(62, 338, name, 36, True)
-            txt(946, 338, '2025. 01. 01  –  2025. 12. 31' if fin else '기업 보통예금    ••••  '+number[-4:],
+        txt(62, 338, name, 36, True)
+        txt(946, 338, '기업 보통예금    ••••  '+number[-4:],
                 28, color=MUTED, anchor='rm')
-            line(395)
-        elif formal:
-            txt(62, 345, name, 38, True)
-            txt(946, 345, '법인사업자' if kind=='business' else '금융기관 제출용', 28, color=accent, anchor='rm')
-            line(395)
-        else:
-            txt(62, 352, name, 41, color=MUTED)
-            for i in range(11):
-                points = [(562+j*2.1, 360+(i-5)*4.8+23*sin(j/183*2*pi+i*.26)) for j in range(184)]
-                d.line(points, accent, 2)
+        line(395)
         txt(62, 458, '01', 35, True, accent)
         txt(128, 458, section, 37, True)
-        txt(945, 460, {'application':'운전자금', 'financial':'제 8 기', 'business':'제조업',
-            'account':'원화 계좌', 'tax':'국세'}[kind], 28, color=MUTED, anchor='rm')
+        txt(945,460,'원화 계좌',28,False,MUTED,'rm')
         line(509, INK, 4)
         for k, (label, value) in enumerate(fields):
             y = 516 + 126*k
             txt(82, y+57, label, 39, color='#584f47')
             d.text((368, y+20), value, font=font(47), fill=INK)
             line(y+119)
-        if fin:
-            bs, pnl, cf = accounts(number)
-            section_title(949, '주요 재무 지표', '단위  ·  천원')
-            small_table(984, [80,-635,-922], [('구분','당기','전기'),
-                        ('자산총계',*map(money,bs[6])), ('영업이익',*map(money,pnl[8])),
-                        ('당기순이익',*map(money,pnl[-1]))], 55)
-        if bank:
-            opening, rows = transactions(number)
-            band(1057, 1201)
-            for i,(tag,val) in enumerate([('기초 잔액',opening),('거래 건수',len(rows)),('기말 잔액',rows[-1][-1])]):
-                x = 205+i*298
-                txt(x,1094,tag,25,True,accent,'mm')
-                txt(x,1153,money(val)+('건' if i==1 else '원'),31,True,INK,'mm')
-        if formal:
-            if kind=='business':
-                pair(933,'개업 연월일','2018년  01월  02일')
-                txt(82,1019,'사업장 소재지',26,True,MUTED)
-                txt(340,1019,'가상시 예시구 산업로 12',28)
-                txt(82,1091,'업태 / 종목',26,True,MUTED)
-                txt(340,1091,'제조업 / 산업용 부품',28)
-                txt(82,1174,'가상 사업자 등록 정보',27,False,accent)
-            else:
-                pair(819,'사용 목적','기업 여신 신청')
-                pair(895,'납세자 구분','법인사업자')
-                txt(80,1004,'발급일 현재 체납액이 없음을 확인합니다.',30,True)
-                txt(80,1073,'유효기간이 지난 경우 다시 발급받으십시오.',26,color=MUTED)
-                txt(80,1165,'가상 세무 담당부서',28,True,accent)
-            d.rectangle((776,1052,927,1200),outline=accent,width=4)
-            d.rectangle((784,1060,919,1192),outline=accent,width=2)
-            for j,ch in enumerate('가상견본'):
-                txt(821+61*(j%2),1091+63*(j//2),ch,49,True,accent,'mm')
-    elif fin:
-        idx = page - 2
-        values = accounts(number)[idx]
-        txt(504,228,TITLES[idx],56,True,INK,'mm')
-        txt(504,304,'제 8 기  2025년 12월 31일 현재' if not idx else '제 8 기  2025년 01월 01일부터 12월 31일까지',
-            26,False,MUTED,'mm')
-        txt(504,348,'제 7 기  2024년 12월 31일 현재' if not idx else '제 7 기  2024년 01월 01일부터 12월 31일까지',
-            26,False,MUTED,'mm')
-        txt(60,409,'회사명   '+name,26,True)
-        txt(946,409,'단위  ·  천원',25,False,MUTED,'rm')
-        band(443,498,wash)
-        for x, label in ((250,'계정과목'),(580,'제 8 기  (당기)'),(823,'제 7 기  (전기)')):
-            txt(x,470,label,26,True,INK,'mm')
-        line(442,INK,3)
-        line(498,INK)
-        step = 45 if not idx else 51
-        for i,(label,amounts) in enumerate(zip(LABELS[idx], values, strict=True)):
-            major = i in TOTALS[idx]
-            strong = major or i in SUBTOTALS[idx]
-            y = 499+i*step
-            if major:
-                band(y,y+step-2,wash)
-            elif strong:
-                band(y,y+step-2,'#faf8f3')
-            txt(74 if strong else 104,y+step//2,label,25,strong,INK)
-            for col,num in zip([680,927],amounts):
-                txt(col,y+step//2,money(num),26,strong,accent if major else INK,'rm')
-            line(y+step-1,LINE,1)
-        for x in (452,700):
-            d.line((x,445,x,y+step-1),LINE,1)
-        line(y+step,INK,2)
-    elif bank:
+        opening, rows = transactions(number)
+        band(1057, 1201)
+        for i,(tag,val) in enumerate([('기초 잔액',opening),('거래 건수',len(rows)),('기말 잔액',rows[-1][-1])]):
+            x = 205+i*298
+            txt(x,1094,tag,25,True,accent,'mm')
+            txt(x,1153,money(val)+('건' if i==1 else '원'),31,True,INK,'mm')
+    else:
         opening, rows = transactions(number)
         start = (page-2)*10
         chunk = rows[start:start+10]
@@ -196,35 +321,25 @@ def draw(kind, name, fields, page, total, hidden=False):
         line(1145,accent)
         txt(60,1197,'조회 종료' if page==total else '다음 쪽 이월',25,False,MUTED)
         txt(943,1197,money(chunk[-1][-1])+'원',27,True,INK,'rm')
-    else:
-        amount = data['신청금액']
-        uses = funding(amount)
-        txt(60,226,'대출 신청 내역' if page==2 else '자금 사용 계획',55,True)
-        txt(60,322,name,32,True)
-        txt(946,322,'신청일    '+data['신청일'],26,False,MUTED,'rm')
-        line(369,INK,3)
-        if page==2:
-            for i,(k,v) in enumerate([('신청 구분','신규 대출'),('대출 과목','기업 운전자금'),('신청 금액',amount),
-                                     ('대출 기간','실행일부터 24개월'),('상환 방식','원금 균등 분할상환'),
-                                     ('자금 용도','원재료 매입 및 생산비 지급')]):
-                pair(420+i*78,k,v)
-            section_title(944,'상환 재원')
-            txt(76,1041,'산업용 부품 공급 계약에 따른 납품대금으로',32)
-            txt(76,1106,'매월 대출 원금과 이자를 상환할 예정입니다.',32)
-        else:
-            section_title(443,'자금 배분','단위  ·  천원')
-            small_table(478,[78,316,-920],[('사용 항목','집행 예정월','신청 금액'),
-               ('원재료 매입','2027년 01월',money(uses[0])),('인건비','2027년 02월',money(uses[1])),
-               ('외주 가공비','2027년 03월',money(uses[2])),('합계','',money(sum(uses)))],74)
-            section_title(932,'집행 증빙')
-            txt(76,1022,'원재료와 외주 가공비는 세금계산서로 확인하며',31)
-            txt(76,1085,'인건비는 급여대장과 이체 내역으로 확인합니다.',31)
-    line(1251)
-    txt(63,1311,'가상 서류   ·   증빙 효력 없음',30,color=MUTED)
-    if not hidden:
-        txt(944,1311,f'{page} / {total}',39,True,anchor='rm')
-    return im
 
+    line(1251,LINE)
+
+
+def draw(kind, name, fields, page, total, hidden=False):
+    p = Page()
+    if kind == 'application':
+        application(p, name, fields, page)
+    elif kind == 'business':
+        business(p, name, fields)
+    elif kind == 'tax':
+        tax(p, name, fields)
+    elif kind == 'financial':
+        financial(p, name, fields, page)
+    elif kind == 'account':
+        account(p, name, fields, page, total)
+    else:
+        raise ValueError('unknown form')
+    return p.finish(page, total, hidden)
 
 
 def render(case, company):

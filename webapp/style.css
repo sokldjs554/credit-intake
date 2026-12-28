@@ -217,3 +217,20 @@ th{background:#fff2e6}.explore select{display:block;max-width:100%;margin-block:
 @media(max-width:400px){
  .accountGrid .minor th{padding-left:9px;font-size:12px}
 }
+.docTitle{flex-wrap:wrap}
+.coverBtn{margin-left:auto;font-weight:600;color:var(--spice);font-size:14px;gap:1px;min-height:31px}
+.coverBtn .ic{width:15px}
+.docTitle .coverBtn+.tool{margin-left:0}
+.coverView .ledgerTabs{overflow-x:auto;gap:clamp(10px,1.5vw,24px)}
+.coverView .ledgerTab{flex:none}
+.coverView .facts{margin-top:18px}
+.coverView .facts>div{grid-template-columns:auto minmax(0,1fr)}
+.coverView .facts>div>span{padding-left:0}
+.coverView .note{font-size:14px;word-break:keep-all}
+@media(max-width:480px){
+ .coverView .facts small{display:none}
+ .coverView .facts>div{min-height:42px}
+ .coverView .ledgerTab{font-size:12px}
+ .coverView .next button{font-size:14px;padding-inline:12px}
+ .docTitle{padding:12px;gap:6px;font-size:14px}
+}
