@@ -17,9 +17,9 @@
 <header>
  <button id="home" class="brand" aria-label="접수 서류 메뉴"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"><path d="M2 8 14 2l12 6-12 6zM2 14l12 6 12-6M2 20l12 6 12-6"/></svg>기업여신</button>
  <nav aria-label="검수 화면" id="views" hidden>
- <button data-view="pair">두 쪽 대조</button><button data-view="groups">서류 묶음</button><button data-view="field">원문 검수</button>
+ <button data-view="field">서류 검수</button><button data-view="groups">서류 구성 <span id="docCount"></span></button>
  </nav>
- <div class="actions"><button id="pick" hidden>PDF 열기</button><button id="save" hidden>결과 저장</button><button id="menu" aria-label="더보기">•••</button></div>
+ <div class="actions"><button id="analysis" data-act="model" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v2"/></svg>분석 상세</button><button id="save" aria-label="검수 결과 JSON 저장" title="검수 결과 JSON 저장" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>결과 저장</span></button><button id="pick" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg>PDF 열기</button><button id="menu" aria-label="더보기">•••</button></div>
 </header>
 <input hidden type="file" id="file" accept="application/pdf,.pdf">
 <input hidden type="file" id="vlm" accept=".json,application/json">

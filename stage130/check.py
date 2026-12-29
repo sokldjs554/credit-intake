@@ -80,6 +80,7 @@ def check(root,work):
                 page.wait_for_timeout(300);assert page.evaluate('!pendingVLM')
             if local_mode:
                 upload('smoke')
+                page.click('#connect summary')
                 page.click('[data-do=run]')
                 page.wait_for_timeout(300);assert page.evaluate('info.vlm?.via==="PC 직접 실행"')
                 assert page.evaluate('info.pairs[0].vlm.decision')==cached['rows'][0]['decision']
@@ -94,9 +95,11 @@ def check(root,work):
                 assert page.evaluate('info.pairs.every(p=>!!p.vlm)')
                 page.click('[data-do=boundary]')
                 page.locator('[data-act=model]').first.click()
+                page.click('#explain summary')
                 page.click('[data-src=cnn]')
                 assert page.evaluate('docs.length===5 && docs[1].end===2 && !cuts[2]')
                 page.locator('[data-act=model]').first.click()
+                page.click('#explain summary')
                 page.click('[data-src=rule]')
                 assert page.evaluate('docs.length===6')
                 with page.expect_download() as dl:page.click('#save')

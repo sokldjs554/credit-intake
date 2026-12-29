@@ -78,34 +78,40 @@ function needsReview(p){
 }
 function modelFlags(d){
  if(info.stored)return [];
- return info.pairs.filter(p=>needsReview(p)&&p.right-1>=d.start&&p.right-1<=d.end)
-   .map(p=>(p.right-1)+'–'+p.right+'쪽 경계 '+(p.cnn===null?'CNN 미실행':p.vlm?.decision===null?'VLM 보류':'판정 불일치'));
+ return info.pairs.filter(p=>!reviews[p.right-1]&&needsReview(p)&&p.right-1>=d.start&&p.right-1<=d.end)
+   .map(p=>(p.right-1)+'–'+p.right+'쪽 경계 '+(p.cnn===null?'분석 미완료':p.vlm?.decision===null?'추가 판독 보류':'판정 불일치'));
 }
 const decisionLabel=v=>v===null?'보류':v?'분할':'연결';
 function modelPanel(){
  const pairs=info.pairs;
- if(info.stored)return '<p>저장된 예제는 128단계의 분할·분류·추출 기록입니다. 대조용 상호 위치와 쪽 번호는 따로 표시했습니다. 직접 분석하면 이 기기에서 PDF를 다시 읽고 CNN을 실행합니다.</p><button data-do="sample" class="primary">예제 직접 분석</button>';
- if(!pairs.length)return '<small>단일 페이지 · 비교할 경계가 없습니다.</small>';
- const p=pairs[Math.max(0,num-1)],warn=pairs.filter(needsReview),target=warn.find(x=>x.right-1>num)||warn[0];
- const tag=info.vlm?.via||'VLM 실행 방법';
- return '<div class="judge"><div class="judgehead"><b>'+(p.right-1)+' → '+p.right+'쪽</b>'+
- (target?'<button data-do="boundary" data-n="'+(target.right-1)+'">경계 확인 '+warn.length+'곳 ›</button>':'<small>판정 충돌 없음</small>')+'</div>'+
- '<div class="votes"><span>규칙 <b>'+decisionLabel(p.rule)+'</b></span><span>CNN <b>'+(p.cnn===null?'실행 실패':decisionLabel(p.cnn>=.5))+'</b></span><span>VLM <b>'+(p.vlm?decisionLabel(p.vlm.decision):'미연결')+'</b></span></div>'+
- '<details id="explain"><summary>분할안 선택 · '+tag+'</summary>'+
- '<p>선택한 경계는 <b>'+decisionLabel(!!cuts[p.right-1])+'</b>입니다. 모델은 검수할 곳을 표시합니다. 해당 쪽에서 직접 분할하거나 병합하세요.</p>'+
- '<div class="propose">'+['rule','cnn','vlm'].map((source,i)=>{
+ if(info.stored)return `<p>저장한 분할·분류·추출 결과입니다. 이번에는 PDF를 다시 읽거나 CNN·VLM을 실행하지 않았습니다.</p>
+ <button data-do="sample" class="primary">예제 직접 분석</button>`;
+ const method=`<dl><dt>글자 인식</dt><dd>PDF 텍스트 ${pages.length-info.ocr}쪽 · 한글 OCR ${info.ocr}쪽</dd>
+ <dt>분류 · 추출</dt><dd>제목과 항목명, 단위에 따른 규칙</dd>
+ <dt>전체 처리</dt><dd>${(info.elapsedMs/1000).toFixed(2)}초 · 첫 분석 완료까지</dd></dl>`;
+ if(!pairs.length)return method+'<p>한 쪽짜리 PDF이므로 페이지 경계 모델은 실행하지 않았습니다.</p>';
+ const p=pairs[Math.max(0,num-1)],warn=pairs.filter(x=>pendingPair(x.right-1)),target=warn.find(x=>x.right-1>num)||warn[0];
+ const tag=info.vlm?.via;
+ const n=pairs.filter(x=>x.cnn!==null).length;
+ return method+`<div class="judge"><div class="judgehead"><b>${p.right-1}·${p.right}쪽 경계</b>
+ ${target?`<button data-do="boundary" data-n="${target.right-1}">경계 확인 ${warn.length}곳 ›</button>`:'<small>추가 확인 없음</small>'}</div>
+ <div class="votes"><span>규칙 <b>${decisionLabel(p.rule)}</b></span><span>CNN <b>${p.cnn===null?'실행 실패':decisionLabel(p.cnn>=.5)}</b></span><span>VLM <b>${p.vlm?decisionLabel(p.vlm.decision):'미연결'}</b></span></div>
+ <p>현재 ${decisionLabel(!!cuts[p.right-1])} · 최초 분할은 규칙을 따르며 모델과 다르면 확인을 요청합니다.</p>
+ <p><b>CNN · MobileNetV3</b>　PyTorch → ONNX Runtime Web<br>경계 ${pairs.length}곳 중 ${n}곳 실행 · ${p.cnn===null?'이 경계는 실행에 실패했습니다.':'분할 점수 '+p.cnn.toFixed(4)+' (기준 0.5) · '+p.ms+' ms'}</p>
+ <p><b>VLM · Qwen2.5-VL-3B</b>　${p.vlm?esc(tag)+' · '+info.vlm.device+' · '+p.vlm.ms+' ms · 응답 '+p.vlm.adapted_top.join(' / '):'미실행'}</p>
+ <details id="connect"><summary>VLM 결과 연결 및 실행 방법</summary>
+ <p>앞뒤 두 쪽의 상단 이미지와 글을 사용합니다. 파일 지문과 응답 구조를 검사합니다. 결과의 출처는 직접 확인하세요.</p>
+ ${localQwen?'<button class="primary" data-do="run" '+(pendingVLM?'disabled':'')+'>이 PC에서 VLM 실행</button>':
+ '<p>웹에서는 같은 PDF로 외부에서 실행한 결과를 불러옵니다. 민감한 문서는 개인 PC에서만 처리하세요.</p><p><a download href="ai/credit-local.zip">PC 실행 키트 ↓</a>　<a download href="ai/credit-gpu.zip">Kaggle GPU 키트 ↓</a></p>'}
+ <button data-do="import" ${pendingVLM?'disabled':''}>VLM 결과 연결</button></details>
+ <div role="status" id="feedback">${esc(info.message||'')}</div>
+ <details id="explain"><summary>전체 PDF 분할안 변경</summary>
+ <p>수동으로 판정한 경계와 모델이 보류한 경계는 유지합니다. 범위가 달라진 서류는 다시 추출합니다.</p>
+ <div class="propose">${['rule','cnn','vlm'].map((source,i)=>{
    const size=changes(source).length;
    if(source==='vlm'&&!info.vlm)return '';
    return '<button data-do="apply" data-src="'+source+'" '+(size?'':'disabled')+'>'+['규칙','CNN','VLM'][i]+' 적용 · '+size+'곳</button>';
- }).join('')+'</div><p>전체 PDF에서 현재 경계와 다른 곳만 바꿉니다. 보류한 곳은 유지합니다.</p>'+
- '<p>PyTorch MobileNetV3 → ONNX · '+(p.cnn===null?'실행에 실패해 규칙만 사용했습니다. 새로고침 후 다시 시도하세요.':'브라우저 실행 · 분할 점수 '+p.cnn.toFixed(4)+' / 기준 0.5 · '+p.ms+' ms')+'</p>'+
- '<p>Qwen2.5-VL-3B · 두 쪽의 상단 이미지와 글을 함께 읽습니다. '+(p.vlm?tag+' · '+info.vlm.device+' · '+p.vlm.ms+' ms · 응답 '+p.vlm.adapted_top.join(' / ')+'. ':'')+
- '분류와 항목 추출에는 별도의 텍스트 규칙을 씁니다.</p>'+
- (localQwen?'<button class="primary" data-do="run" '+(pendingVLM?'disabled':'')+'>이 PC에서 VLM 실행</button>':
- '<p>웹에서는 같은 PDF로 실행한 결과를 연결하세요. 민감한 서류는 개인 PC에서만 처리하세요.</p><p><a download href="ai/credit-local.zip">PC 실행 키트 ↓</a>　<a download href="ai/credit-gpu.zip">Kaggle GPU 키트 ↓</a></p>')+
- '<button data-do="import" '+(pendingVLM?'disabled':'')+'>VLM 결과 연결</button>'+
- '<p>파일 지문과 응답 구조를 대조합니다. 가져온 결과의 출처는 직접 확인하세요.</p></details>'+
- '<div role="status" id="feedback">'+esc(info.message||'')+'</div></div>';
+ }).join('')}</div></details></div>`;
 }
 async function attachVLM(via,fetchResult){
  if(pendingVLM)return;
@@ -136,7 +142,7 @@ function changes(source){
  const proposed=[];
  for(const p of info.pairs){
   const value=source==='rule'?p.rule:source==='cnn'?(p.cnn===null?null:Number(p.cnn>=.5)):p.vlm?.decision;
-  if(value!=null&&!!value!==!!cuts[p.right-1])proposed.push([p.right-1,value]);
+  if(!reviews[p.right-1]&&value!=null&&!!value!==!!cuts[p.right-1])proposed.push([p.right-1,value]);
  }
  return proposed;
 }

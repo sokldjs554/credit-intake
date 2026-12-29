@@ -9,14 +9,14 @@ function reset(){
  clearModels();clearView();
  for(const p of pages)URL.revokeObjectURL(p.url);
  pages=[];cuts=[];docs=[];focus=null;num=0;zoom=1;info=null;revision++;
- $('views').hidden=$('pick').hidden=$('save').hidden=true;
+ $('analysis').hidden=$('views').hidden=$('pick').hidden=$('save').hidden=true;
 }
 function landing(error=''){
  reset();
  stage.innerHTML='<section class="landing"><div class="intro"><div><span class="badge">브라우저에서 직접 분석</span>'+
  '<h1>한 파일에 담긴 서류를<br>한 건씩 검수하세요.</h1>'+
  '<p class="lead">여신 신청서, 사업자등록증, 재무제표, 납세증명서, 거래내역서를 구분하고 추출한 값과 원문을 함께 보여줍니다.</p>'+
- '<div class="steps">CNN 경계 검토<i></i>유형 분류<i></i>정보 추출<i></i>원문 검수</div></div>'+
+ '<div class="steps">서류 분할<i></i>유형 분류<i></i>정보 추출<i></i>원문 검수</div></div>'+
  '<div class="drop" id="drop"><span class="stack"></span><h2>PDF를 여기에 놓으세요</h2><small>최대 25 MiB · 20쪽 · 암호 없는 PDF</small>'+
  (error?'<p role="alert" class="error">'+esc(error)+'</p>':'')+
  '<label class="note"><input type="checkbox" id="force"> 모든 쪽 OCR로 읽기 · 글자가 깨질 때</label><button data-do="pick" class="primary">내 PDF 선택</button><button data-do="sample">15쪽 예제 직접 분석</button>'+
@@ -103,7 +103,7 @@ async function limited(promise){
 async function recognize(job,canvas){
  if(!job.worker){
    job.problem='한글 OCR 파일을 불러오지 못했습니다. 네트워크와 브라우저의 WebAssembly 지원을 확인하세요.';
-   status(job,'한글 OCR 준비 중',job.i/job.n,'첫 실행에는 인식 엔진과 언어 파일을 받습니다.');
+   status(job,'한글 OCR 준비 중',job.i/job.n*.9,'첫 실행에는 인식 엔진과 언어 파일을 받습니다.');
    await script('reader/tesseract.min.js');check(job);
    const base=new URL('reader/',location.href).href;
    let fail;
@@ -111,7 +111,7 @@ async function recognize(job,canvas){
    const worker=Tesseract.createWorker('kor',1,{langPath:base,workerPath:base+'worker.min.js',workerBlobURL:false,
     corePath:base+'core.js',cacheMethod:'none',errorHandler:fail,
     logger:m=>{
-      if(m.status==='recognizing text')status(job,(job.i+1)+' / '+job.n+'쪽 · 한글 OCR',(job.i+m.progress*.97)/job.n,'스캔한 페이지에서 글자와 위치를 읽고 있습니다.');
+      if(m.status==='recognizing text')status(job,(job.i+1)+' / '+job.n+'쪽 · 한글 OCR',(job.i+m.progress*.97)/job.n*.9,'스캔한 페이지에서 글자와 위치를 읽고 있습니다.');
     }});
    worker.then(w=>{if(session!==job)w.terminate()},()=>{});
    job.worker=await limited(Promise.race([worker,failed]));
@@ -242,7 +242,7 @@ stage.addEventListener('input',e=>{
  if(!el.matches('[data-index]'))return;
  const d=current(),i=Number(el.dataset.index),f=d.fields[i];
  const snapshot=warningSnapshot();
- undo=null;f.value=el.value.trim();d.status='pending';$('notice').textContent='';
+ forgetUndo();f.value=el.value.trim();d.status='pending';$('notice').textContent='';
  $('why'+i).textContent=f.original===f.value?f.reason:'직접 수정';
  invalidate(snapshot);reviewState();
 });
@@ -274,18 +274,19 @@ document.addEventListener('click',e=>{
  if(a==='pick')$('file').click();
  if(a==='sample'&&(!dirty()||confirm('검수 기록을 지우고 예제를 분석할까요?')))start();
  if(a==='cancel'&&session){const old=session;session=null;stop(old);landing()}
- if(a==='doc')move(docs[n].start);
+ if(a==='doc')openDoc(docs[n]);
  if(a==='prev'||a==='next')move(num+(a==='next'?1:-1));
  if(a==='split')decide(num,cuts[num]?'join':'split')
  if(a==='zoom')enlarge(num,focus)
- if(a==='source')reveal(d.fields[n].options[Number(b.dataset.j||0)]);
+ if(a==='source')selectField(n);
  if(a==='line'){
    const l=pages[num].lines[n];reveal({page:num,box:[l.x,l.y,l.w,l.h],source:l.text});
  }
  if(a==='pdf')part();
  if(a==='done'||a==='hold'){
+   if(a==='done'&&blocking(d))return;
    if(a==='done'&&issueList(d).length&&!confirm('확인 항목이 남아 있습니다. 경고를 기록에 남기고 검수를 완료할까요?'))return;
-   undo=null;d.status=a==='done'?'checked':'hold';reviewState();
+   forgetUndo();d.status=a==='done'?'checked':'hold';reviewState();
    $('notice').textContent=range(d)+' '+labels[d.status]+'로 기록했습니다.';
  }
 });

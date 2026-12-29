@@ -12,7 +12,7 @@ with sync_playwright() as pw:
   p.route('**/*',serve)
   p.on('pageerror',lambda e:print(e))
   p.goto('https://fixture.test/index.html')
-  p.wait_for_selector('.pair')
+  p.wait_for_selector('.fieldview')
   p.click('#pick');p.click('[data-do=sample]')
   p.wait_for_selector('#meter')
   p.wait_for_selector('.work,.error',timeout=240000)

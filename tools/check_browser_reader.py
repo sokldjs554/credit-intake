@@ -86,7 +86,7 @@ def check(page, width, path):
     assert result['documents'][1]['status']=='hold'
     upload(make([['여신신청서','신청금액 : 1,000원','신청금액 : 2,000원']]))
     assert not page.locator('#val4').input_value()
-    assert '값 충돌' in page.locator('#issues').inner_text()
+    assert '값 충돌' in page.locator('#why4').inner_text()
     assert '직접수정' not in page.content()
     upload(make([[]]))
     assert page.evaluate('current().kind===5 && current().fields.length===0')

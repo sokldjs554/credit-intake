@@ -113,7 +113,11 @@ function extract(kind,pages){
       }
     }
     const val=parse(k,tail,unit);
-    if(val)add(f,val,p,l);
+    if(val){
+      // A saved row retains the human-readable spacing of the printed name.
+      const row=p.rows?.find(r=>r.slot===k&&r.value&&clean(r.value)===val);
+      add(f,row&&['상호','대표자','예금주'].includes(k)?row.value:val,p,l);
+    }
    }
   }
  }
@@ -148,6 +152,7 @@ function flags(doc,docs){
    if(f.reason==='OCR 신뢰도 낮음'&&f.value===f.original)errors.push(f.label+' 재확인');
    if(f.label.endsWith('일')&&(!day(f.value)||!/^\d{4}[.-]\d{1,2}[.-]\d{1,2}$/.test(f.value)))errors.push(f.label+' 날짜 확인');
    if(/금액|잔액|총계|이익|매출액/.test(f.label)&&!/^(-?(?:\d{1,3}(?:,\d{3})+|\d+))(?:백만원|억원|만원|천원|원)$/.test(clean(f.value)))errors.push(f.label+' 금액 또는 단위 확인');
+   if(f.label==='기업번호'&&!/^\d{6}$/.test(f.value))errors.push('기업번호 형식 확인');
    if(f.label==='사업자등록번호'&&!/^\d{3}-?\d{2}-?\d{5}$/.test(f.value))errors.push('등록번호 형식 확인');
    if(['상호','기업번호','예금주','대표자'].includes(f.label)){
      const label=f.label==='예금주'?'상호':f.label;
