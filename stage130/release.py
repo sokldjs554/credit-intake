@@ -8,7 +8,7 @@ def pack(dist):
         for folder in ('stage130','records/130'):
             for file in (ROOT/folder).glob('*'):
                 if file.is_file(): z.write(file,str(file.relative_to(ROOT)))
-        for path in ['stage119/model.py','records/119/pair.pt','webapp/models.js','webapp/reader.js',
+        for path in ['stage119/model.py','records/119/pair.pt','webapp/workspace.js','webapp/models.js','webapp/reader.js',
                      'webapp/review.html','webapp/reader.css','webapp/understand.js','tools/check_browser_reader.py']:
             z.write(ROOT/path,path)
         z.writestr('README.md',(HERE/'REPLAY.md').read_text())

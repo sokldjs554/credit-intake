@@ -1,0 +1,1 @@
+{"version": "qwen25-3b-121-v1", "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3", "device": "cpu", "precision": "torch.bfloat16", "pages": 2, "sha256": "a1f4ce943cac41be2287705077bca6bd1450f7913382fdae896ce154aa091c22", "rows": [{"right": 2, "adapted_top": ["A", "B"], "ridge": [0.1726466864347458, 0.15098170936107635], "decision": 1, "ms": 29069.04}]}

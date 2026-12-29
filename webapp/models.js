@@ -77,12 +77,14 @@ function needsReview(p){
  return p.cnn===null||Number(p.cnn>=.5)!==p.rule||!!p.vlm&&p.vlm.decision!==p.rule;
 }
 function modelFlags(d){
+ if(info.stored)return [];
  return info.pairs.filter(p=>needsReview(p)&&p.right-1>=d.start&&p.right-1<=d.end)
    .map(p=>(p.right-1)+'–'+p.right+'쪽 경계 '+(p.cnn===null?'CNN 미실행':p.vlm?.decision===null?'VLM 보류':'판정 불일치'));
 }
 const decisionLabel=v=>v===null?'보류':v?'분할':'연결';
 function modelPanel(){
  const pairs=info.pairs;
+ if(info.stored)return '<p>저장된 예제는 128단계의 분할·분류·추출 기록입니다. 대조용 상호 위치와 쪽 번호는 따로 표시했습니다. 직접 분석하면 이 기기에서 PDF를 다시 읽고 CNN을 실행합니다.</p><button data-do="sample" class="primary">예제 직접 분석</button>';
  if(!pairs.length)return '<small>단일 페이지 · 비교할 경계가 없습니다.</small>';
  const p=pairs[Math.max(0,num-1)],warn=pairs.filter(needsReview),target=warn.find(x=>x.right-1>num)||warn[0];
  const tag=info.vlm?.via||'VLM 실행 방법';
@@ -109,20 +111,20 @@ async function attachVLM(via,fetchResult){
  if(pendingVLM)return;
  const id=revision, controller=pendingVLM=new AbortController();
  info.message=via==='PC 직접 실행'?'이 PC에서 Qwen 판독 중 · 처음에는 가중치 약 7.1 GiB를 내려받습니다.':'PDF 지문과 응답을 확인합니다.';
- $('feedback').textContent=info.message;
+ if($('feedback'))$('feedback').textContent=info.message;
  try{
   const data=await fetchResult(controller.signal);
   if(id!==revision)return;
   const rows=readVLM(data);
   if(docs.some(d=>d.status==='checked')&&!confirm('새 판정으로 완료한 서류가 미검수로 돌아갑니다. 계속할까요?')){info.message='판정을 그대로 유지했습니다.';return}
-  info.pairs.forEach((p,i)=>p.vlm=rows[i]);
+  undo=null;info.pairs.forEach((p,i)=>p.vlm=rows[i]);
   info.vlm={via,device:data.device,precision:data.precision,revision:data.revision,version:data.version};
   docs.forEach(d=>{if(d.status==='checked')d.status='pending'});
   info.message=via+' · '+rows.length+'곳 확인 · 보류 '+rows.filter(r=>r.decision===null).length+'곳';
  }catch(e){
   if(id===revision)info.message=/^(현재 PDF|VLM 버전)/.test(e.message)?e.message:'판정을 연결하지 못했습니다. 파일 또는 PC 실행 로그를 확인하세요.';
  }finally{
-  if(id===revision){pendingVLM=null;draw()}
+  if(id===revision){pendingVLM=null;draw();if($('pop').open&&$('feedback'))modelDialog()}
  }
 }
 async function getResult(url,options){
@@ -144,12 +146,12 @@ function applyPlan(source){
  const summary=diff.map(([i,value])=>(i+1)+'쪽 '+decisionLabel(value)).join(', ');
  const name={rule:'규칙',cnn:'CNN',vlm:'VLM'}[source];
  if(!confirm(name+' 분할안을 적용할까요?\n'+summary+'\n범위가 달라진 문서는 편집 내용과 검수 상태를 초기화하고 다시 추출합니다.'))return;
- const prior=docs,snapshot=warningSnapshot();
- for(const [i,value] of diff)cuts[i]=value?name+' 분할안 적용':'';
+ remember();const prior=docs,snapshot=warningSnapshot();
+ for(const [i,value] of diff){delete reviews[i];cuts[i]=value?name+' 분할안 적용':''}
  docs=group(pages,cuts).map(d=>prior.find(p=>p.start===d.start&&p.end===d.end)||d);
  invalidate(snapshot);
  info.message=name+' 분할안 적용 · '+diff.length+'곳 변경 · 전체 판정은 원래 규칙 기준입니다.';
  info.actions??=[];
  info.actions.push({source,diff:diff.map(([i,v])=>({right:i+1,split:!!v}))});
- move(diff[0][0]);
+ switchView('pair',diff[0][0]);
 }

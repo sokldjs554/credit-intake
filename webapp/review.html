@@ -6,20 +6,23 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; img-src blob: data: 'self'; font-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>내 PDF 분석 · 기업여신</title>
+<title>기업여신 · 서류 검수</title>
 <link rel="stylesheet" href="reader.css">
 <script src="understand.js" defer></script>
 <script src="models.js" defer></script>
 <script src="reader.js" defer></script>
+<script src="workspace.js" defer></script>
 </head>
 <body>
 <header>
- <a class="brand" href="./"><svg viewBox="0 0 36 36" width="32" aria-hidden="true"><path fill="#ff6025" d="M1 10 20 1l15 6-19 9Z"/><path fill="#ff9154" d="M1 15l15 5 19-9v7l-19 9-15-6Z"/><path fill="#e54716" d="M1 25l15 6 19-9v5l-19 9-15-6Z"/></svg>기업여신</a>
- <a href="./" class="back">저장 예제</a>
- <div class="actions"><button id="reset" hidden>비우기</button><button id="pick" hidden>문서 바꾸기</button><button id="save" class="primary" hidden>결과 저장</button></div>
+ <button id="home" class="brand" aria-label="접수 서류 메뉴"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.7"><path d="M2 8 14 2l12 6-12 6zM2 14l12 6 12-6M2 20l12 6 12-6"/></svg>기업여신</button>
+ <nav aria-label="검수 화면" id="views" hidden>
+ <button data-view="pair">두 쪽 대조</button><button data-view="groups">서류 묶음</button><button data-view="field">원문 검수</button>
+ </nav>
+ <div class="actions"><button id="pick" hidden>PDF 열기</button><button id="save" hidden>결과 저장</button><button id="menu" aria-label="더보기">•••</button></div>
 </header>
 <input hidden type="file" id="file" accept="application/pdf,.pdf">
 <input hidden type="file" id="vlm" accept=".json,application/json">
 <main id="stage"></main>
-<noscript>PDF를 분석하려면 자바스크립트를 켜 주세요.</noscript>
-</body></html>
+<dialog id="pop" aria-labelledby="popTitle"><div class="pophead"><h2 id="popTitle"></h2><button id="close" aria-label="닫기">✕</button></div><div id="popbody"></div></dialog>
+<noscript>PDF를 분석하려면 자바스크립트를 켜 주세요.</noscript></body></html>

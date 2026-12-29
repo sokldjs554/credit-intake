@@ -53,7 +53,7 @@ def build(modules, lang, dist):
     put(modules/'pdf-lib/dist/pdf-lib.min.js',assets/'pdf-lib.js')
     put(lang.parent/'licenses/tessdata.txt',assets/'tessdata-LICENSE.txt')
     put(lang/'kor.traineddata.gz',assets/'kor.traineddata.gz')
-    for f in ('review.html','reader.js','models.js','reader.css','understand.js','PretendardVariable.woff2','Pretendard-LICENSE.txt'):
+    for f in ('review.html','reader.js','models.js','workspace.js','reader.css','understand.js','PretendardVariable.woff2','Pretendard-LICENSE.txt'):
         src=Path(__file__).resolve().parents[1]/'webapp'/f
         copyfile(src,dist/f)
 

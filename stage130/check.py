@@ -51,6 +51,7 @@ def check(root,work):
             page=browser.new_page(viewport=dict(width=width,height=844))
             errors=[]
             page.on('pageerror',lambda e:errors.append(str(e)))
+            page.set_default_timeout(5500)
             page.on('dialog',lambda d:d.accept())
             local_mode=width==900
             host='127.0.0.1:8765' if local_mode else 'fixture.test'
@@ -67,16 +68,16 @@ def check(root,work):
                 if path.is_file():return r.fulfill(path=path)
                 return r.fulfill(status=404,body='')
             page.route('**/*',route)
-            page.goto(('http://' if local_mode else 'https://')+host+'/review.html')
+            page.goto(('http://' if local_mode else 'https://')+host+'/review.html?upload')
             def upload(name):
                 page.locator('#file').set_input_files(work/(name+'.pdf'))
                 page.wait_for_selector('.work',timeout=120000)
                 assert page.evaluate('info.pairs.every(p=>p.cnn!==null&&!p.vlm)')
-                page.click('#explain summary')
+                page.locator('[data-act=model]').first.click()
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
             def attach(value):
                 page.locator('#vlm').set_input_files(dict(name='result.json',mimeType='application/json',buffer=json.dumps(value).encode()))
-                page.wait_for_timeout(200);assert page.evaluate('!pendingVLM')
+                page.wait_for_timeout(300);assert page.evaluate('!pendingVLM')
             if local_mode:
                 upload('smoke')
                 page.click('[data-do=run]')
@@ -92,10 +93,10 @@ def check(root,work):
                 attach(raw)
                 assert page.evaluate('info.pairs.every(p=>!!p.vlm)')
                 page.click('[data-do=boundary]')
-                page.click('#explain summary')
+                page.locator('[data-act=model]').first.click()
                 page.click('[data-src=cnn]')
                 assert page.evaluate('docs.length===5 && docs[1].end===2 && !cuts[2]')
-                page.click('#explain summary')
+                page.locator('[data-act=model]').first.click()
                 page.click('[data-src=rule]')
                 assert page.evaluate('docs.length===6')
                 with page.expect_download() as dl:page.click('#save')

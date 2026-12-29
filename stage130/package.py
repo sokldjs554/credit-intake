@@ -79,7 +79,7 @@ def build(dist):
         with zipfile.ZipFile(io.BytesIO(bundle)) as inner:
             for file in inner.namelist():z.writestr(file,inner.read(file))
         for file in ['local.py','requirements.txt','START.md']:z.write(HERE/file,file)
-        for file in ['review.html','reader.css','reader.js','models.js','understand.js','PretendardVariable.woff2','Pretendard-LICENSE.txt','sample.pdf']:
+        for file in ['review.html','reader.css','reader.js','models.js','workspace.js','example.json','understand.js','PretendardVariable.woff2','Pretendard-LICENSE.txt','sample.pdf']:
             if file=='review.html':
                 html=(dist/file).read_text().replace('<a href="./" class="back">저장 예제</a>','')
                 z.writestr('ui/'+file,html)

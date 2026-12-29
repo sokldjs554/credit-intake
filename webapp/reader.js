@@ -6,10 +6,10 @@ let pages=[],cuts=[],docs=[],num=0,focus=null,zoom=1,session=null,info=null,revi
 const current=()=>docs.find(d=>num>=d.start&&num<=d.end);
 const range=d=>(d.start===d.end?d.start+1:(d.start+1)+'–'+(d.end+1))+'쪽';
 function reset(){
- clearModels();
+ clearModels();clearView();
  for(const p of pages)URL.revokeObjectURL(p.url);
  pages=[];cuts=[];docs=[];focus=null;num=0;zoom=1;info=null;revision++;
- $('reset').hidden=$('pick').hidden=$('save').hidden=true;
+ $('views').hidden=$('pick').hidden=$('save').hidden=true;
 }
 function landing(error=''){
  reset();
@@ -177,105 +177,24 @@ async function start(file){
      page.cleanup();canvas.width=canvas.height=0;
    }
    check(job);cuts=boundaries(pages);docs=group(pages,cuts);
+   job.problem='문서 경계를 분석할 수 없습니다.';
    const pairs=await analyzePairs(job);check(job);
    if(localQwen)sourcePDF=file;
    info={sha256,pairs,name:file.name,elapsedMs:Math.round(performance.now()-begin),ocr:pages.filter(p=>p.mode==='OCR').length};
-   $('reset').hidden=$('pick').hidden=$('save').hidden=false;
-   draw();
+   $('views').hidden=$('pick').hidden=$('save').hidden=false;
+   job.problem='검수 화면을 열 수 없습니다. 다시 시도하세요.';
+   ready();
  }catch(e){
    if(job===session)landing(e?.name==='PasswordException'?'암호가 설정된 PDF입니다. 암호가 없는 사본을 선택하세요.':job.problem);
  }finally{stop(job);if(session===job)session=null}
 }
 
 const labels={pending:'미검수',hold:'보류',checked:'검수 완료'};
-function tabs(){
- $('counts').textContent=pages.length+'쪽 · '+docs.length+'건 · 검수 완료 '+docs.filter(d=>d.status==='checked').length+'건';
- $('tabs').innerHTML=docs.map((d,i)=>'<button data-do="doc" data-n="'+i+'" aria-pressed="'+(d===current())+'">'+
- kinds[d.kind]+'<small>'+range(d)+' · '+labels[d.status]+'</small></button>').join('');
- const tab=$('tabs').querySelector('[aria-pressed=true]');
- $('tabs').scrollLeft=tab.offsetLeft-$('tabs').offsetLeft-20;
-}
-function paint(){
- const p=pages[num],container=$('canvas'),doc=current();
- $('page').value=num;
- $('prev').disabled=num===0;$('next').disabled=num===pages.length-1;
- $('split').disabled=num===0;
- $('split').textContent=!num?'첫 쪽':cuts[num]?'앞 문서와 병합':'여기서 분할';
- const expanded=$('explain')?.open;
- $('models').innerHTML=modelPanel();
- if(expanded&&$('explain'))$('explain').open=true;
- $('method').textContent=p.mode;
- $('move').textContent=range(doc)+' · '+doc.reason+' · '+doc.basis;
- const pct=n=>Math.max(0,Math.min(1,n))*100+'%';
- let marker='';
- if(focus?.page===num){
-   const [x,y,w,h]=focus.box;
-   marker='<div class="mark" style="left:'+pct(x-.006)+';top:'+pct(y-.006)+';width:'+pct(Math.min(w+.012,1-x))+';height:'+pct(h+.012)+'"></div>';
- }
- container.innerHTML='<div class="paper" style="width:'+zoom*92+'%;max-width:'+(zoom*880)+'px;aspect-ratio:'+p.width+'/'+p.height+'"><img alt="'+(num+1)+'쪽 원문" src="'+p.url+'">'+marker+'</div>';
- const paper=container.firstElementChild;
- const mark=paper.querySelector('.mark');
- container.scrollTop=mark?mark.offsetTop-container.clientHeight*.4:0;
- container.scrollLeft=mark?mark.offsetLeft+mark.offsetWidth/2-container.clientWidth/2:0;
- $('zoom').textContent=zoom===1?'확대':'맞춤';
- $('lines').innerHTML=p.lines.map((l,i)=>'<button data-do="line" data-n="'+i+'">'+esc(l.text)+'</button>').join('')||'<p>읽을 수 있는 글자가 없습니다.</p>';
- $('quote').textContent=focus?.page===num?(num+1)+'쪽 근거　'+focus.source:'값 옆의 쪽 번호를 누르면 해당 원문이 강조됩니다.';
- document.querySelectorAll('.field').forEach((el,i)=>el.classList.toggle('active',doc.fields[i].options.includes(focus)));
-}
-function reviewState(){
- const d=current(),issues=flags(d,docs).concat(modelFlags(d));
- $('issues').textContent=issues.length?'확인 필요 · '+issues.join(' / '):'자동 점검에서 충돌을 찾지 못했습니다. 원문과 값을 대조하세요.';
- $('state').textContent=labels[d.status];
- $('done').disabled=d.kind===5;
- tabs();
-}
-function draw(){
- const d=current();
- focus=d.fields.flatMap(f=>f.options).find(o=>o.page===num)||null;
- stage.innerHTML='<div class="work"><section class="strip"><span class="note" id="counts"></span><div class="tabs" id="tabs"></div></section>'+
- '<div class="desk"><section class="viewer"><div class="tool"><div class="row"><button id="prev" aria-label="이전 쪽" data-do="prev">‹</button>'+
- '<select id="page" aria-label="원문 페이지">'+pages.map((p,i)=>'<option value="'+i+'">'+(i+1)+' / '+pages.length+'쪽</option>').join('')+'</select>'+
- '<button id="next" aria-label="다음 쪽" data-do="next">›</button></div><button id="split" data-do="split"></button><button id="zoom" data-do="zoom"></button></div>'+
- '<div class="canvas" id="canvas"></div></section>'+
- '<section class="panel"><div><div class="row"><span class="badge">직접 분석 · <span id="method"></span></span><small id="state"></small></div>'+
- '<div class="row" style="margin-top:12px"><select id="type" aria-label="문서 종류">'+kinds.map((k,i)=>'<option value="'+i+'" '+(d.kind===i?'selected':'')+'>'+k+'</option>').join('')+
- '</select><button data-do="pdf" id="part">분할 PDF 저장</button></div><p id="move" class="note"></p>'+
- '<div id="models"></div><div class="tip" id="issues" role="status"></div><div class="fields">'+
- d.fields.map((f,i)=>'<div class="field"><label for="val'+i+'">'+f.label+'</label><input id="val'+i+'" data-index="'+i+'" maxlength="120" autocomplete="off" value="'+esc(f.value)+'" placeholder="직접 입력">'+
- (f.options.length?'<button data-do="source" data-n="'+i+'" aria-label="'+f.label+' 원문">'+(f.options[0].page+1)+'쪽</button>':'<span>—</span>')+
- '<small id="why'+i+'">'+esc(f.value!==f.original?'직접 수정':f.reason)+'</small>'+
- (f.options.length>1?'<div class="candidates">'+f.options.map((o,j)=>'<button data-do="source" data-n="'+i+'" data-j="'+j+'">'+esc(o.value)+' · '+(o.page+1)+'쪽</button>').join('')+'</div>':'')+'</div>').join('')+
- (d.fields.length?'':'<p class="note">위에서 문서 종류를 지정하면 현재 쪽 묶음에서 해당 항목을 다시 찾습니다.</p>')+
- '</div><p class="quote" id="quote"></p><details><summary>현재 쪽 판독 줄 보기</summary><div id="lines" class="lines"></div></details>'+
- '<div class="decide"><button data-do="hold">보류</button><button class="primary" id="done" data-do="done">검수 완료</button></div>'+
- '<p id="notice" role="status" class="note"></p><p class="endnote">분할 PDF는 선택 문서를 이미지로 다시 저장합니다. 결과 JSON에는 원문 근거와 최종 수정값이 포함됩니다. 실제 전산 등록은 하지 않습니다.</p>'+
- '<p class="note">'+esc(info.name)+' · 텍스트 '+(pages.length-info.ocr)+'쪽 · OCR '+info.ocr+'쪽 · '+(info.elapsedMs/1000).toFixed(1)+'초</p></div></section></div></div>';
- paint();reviewState();
-}
-function reveal(item){
- num=item.page;focus=item;paint();
- const v=stage.querySelector('.viewer');
- if(v.getBoundingClientRect().top<0)v.scrollIntoView({block:'start'});
-}
-function move(to){
- if(!pages[to])return;
- num=to;draw();window.scrollTo(0,0);
-}
 function warningSnapshot(){
- return new Map(docs.filter(d=>d.status==='checked').map(d=>[d,flags(d,docs).concat(modelFlags(d)).join('|')]));
+ return new Map(docs.filter(d=>d.status==='checked').map(d=>[d,issueList(d).join('|')]));
 }
 function invalidate(snapshot){
- for(const d of docs)if(snapshot.has(d)&&flags(d,docs).concat(modelFlags(d)).join('|')!==snapshot.get(d))d.status='pending';
-}
-function recut(){
- if(num===0)return;
- const previous=docs,snapshot=warningSnapshot();
- const merged=!!cuts[num];
- const affected=merged?[docs.find(d=>d.end===num-1),current()]:[current()];
- if(affected.some(changed)&&!confirm('경계를 바꾸면 관련 문서의 편집값과 검수 상태가 초기화됩니다. 계속할까요?'))return;
- cuts[num]=merged?'':'직접 분할';
- docs=group(pages,cuts).map(d=>previous.find(p=>p.start===d.start&&p.end===d.end)||d);
- invalidate(snapshot);draw();
+ for(const d of docs)if(snapshot.has(d)&&issueList(d).join('|')!==snapshot.get(d))d.status='pending';
 }
 function changed(d){return d.status!=='pending'||d.kind!==d.initialKind||d.fields.some(f=>f.value!==f.original)}
 function download(blob,name){
@@ -290,35 +209,40 @@ async function part(){
    const pdf=await PDFLib.PDFDocument.create();
    for(const p of d.pages){
      if(id!==revision)return;
-     const img=await pdf.embedJpg(await (await fetch(p.url)).arrayBuffer());
+     let bytes;
+     if(info.stored){
+       const photo=new Image();photo.src=p.url;await photo.decode();
+       const sheet=document.createElement('canvas');sheet.width=p.width;sheet.height=p.height;
+       sheet.getContext('2d').drawImage(photo,0,0);
+       bytes=await (await new Promise(resolve=>sheet.toBlob(resolve,'image/jpeg',.97))).arrayBuffer();
+     }else bytes=await (await fetch(p.url)).arrayBuffer();
+     const img=await pdf.embedJpg(bytes);
      const width=Math.min(1440,p.width),height=width*p.height/p.width;
      pdf.addPage([width,height]).drawImage(img,{x:0,y:0,width,height});
    }
    const bytes=await pdf.save();
    if(id===revision)download(new Blob([bytes],{type:'application/pdf'}),'document-'+(d.start+1)+'-'+(d.end+1)+'.pdf');
- }catch{if(id===revision)$('notice').textContent='분할 PDF를 만들지 못했습니다. 다시 시도하세요.'}
+ }catch{if(id===revision&&$('notice'))$('notice').textContent='분할 PDF를 만들지 못했습니다. 다시 시도하세요.'}
  finally{button.disabled=false;button.textContent='분할 PDF 저장'}
 }
 function save(){
- const output={version:1,mode:'browser',source:info,generatedAt:new Date().toISOString(),
-   pages:pages.map(p=>({page:p.index+1,method:p.mode,kind:kinds[p.hint.kind],basis:p.hint.reason,split:cuts[p.index]})),
+ const output={version:1,mode:info.stored?'stored':'browser',source:info,generatedAt:new Date().toISOString(),
+   pages:pages.map(p=>({page:p.index+1,method:p.mode,kind:kinds[p.hint.kind],basis:p.hint.reason,split:cuts[p.index],review:reviews[p.index]||null})),
    documents:docs.map(d=>({first:d.start+1,last:d.end+1,kind:kinds[d.kind],initialKind:kinds[d.initialKind],status:d.status,
-    warnings:flags(d,docs).concat(modelFlags(d)),fields:d.fields.map(f=>({...f,edited:f.value!==f.original,options:f.options.map(o=>({...o,page:o.page+1}))}))}))};
+    warnings:issueList(d),fields:d.fields.map(f=>({...f,edited:f.value!==f.original,options:f.options.map(o=>({...o,page:o.page+1}))}))}))};
  download(new Blob([JSON.stringify(output,null,2)],{type:'application/json'}),'review.json');
 }
 $('save').onclick=save;
-$('pick').onclick=()=>$('file').click();
-$('reset').onclick=()=>{if(!docs.some(changed)||confirm('분석한 문서와 검수 기록을 비울까요?'))landing()};
 $('file').onchange=()=>{
  const file=$('file').files[0];$('file').value='';
- if(file&&(!docs.some(changed)||confirm('새 문서를 열면 현재 검수 기록이 지워집니다. 계속할까요?')))start(file);
+ if(file&&(!dirty()||confirm('새 문서를 열면 현재 검수 기록이 지워집니다. 계속할까요?')))start(file);
 };
 stage.addEventListener('input',e=>{
  const el=e.target;
  if(!el.matches('[data-index]'))return;
  const d=current(),i=Number(el.dataset.index),f=d.fields[i];
  const snapshot=warningSnapshot();
- f.value=el.value.trim();d.status='pending';$('notice').textContent='';
+ undo=null;f.value=el.value.trim();d.status='pending';$('notice').textContent='';
  $('why'+i).textContent=f.original===f.value?f.reason:'직접 수정';
  invalidate(snapshot);reviewState();
 });
@@ -328,41 +252,40 @@ stage.addEventListener('change',e=>{
  if(e.target.id==='type'){
    if(changed(d)&&!confirm('유형을 바꾸면 현재 문서를 다시 추출합니다. 계속할까요?')){e.target.value=d.kind;return}
    const snapshot=warningSnapshot();
-   d.kind=Number(e.target.value);d.fields=extract(d.kind,d.pages);d.status='pending';invalidate(snapshot);draw();
+   undo=null;d.kind=Number(e.target.value);d.fields=extract(d.kind,d.pages);d.status='pending';invalidate(snapshot);draw();
  }
 });
 $('vlm').onchange=()=>{
  const file=$('vlm').files[0];$('vlm').value='';
- if(file&&info)attachVLM('JSON 연결',async()=>{
+ if(file&&info&&!info.stored)attachVLM('JSON 연결',async()=>{
    if(file.size>64000)throw Error('size');
    return JSON.parse(await file.text());
  });
 };
-stage.addEventListener('click',e=>{
+document.addEventListener('click',e=>{
  const b=e.target.closest('[data-do]');if(!b)return;
  const a=b.dataset.do,n=Number(b.dataset.n),d=current();
  if(a==='apply')applyPlan(b.dataset.src);
- if(a==='boundary')move(n);
+ if(a==='boundary')switchView('pair',n);
  if(a==='import')$('vlm').click();
  if(a==='run'&&localQwen&&sourcePDF)attachVLM('PC 직접 실행',signal=>getResult('/infer',{
    method:'POST',headers:{'Content-Type':'application/pdf','X-Reader':'121'},body:sourcePDF,signal
  }));
  if(a==='pick')$('file').click();
- if(a==='sample')start();
+ if(a==='sample'&&(!dirty()||confirm('검수 기록을 지우고 예제를 분석할까요?')))start();
  if(a==='cancel'&&session){const old=session;session=null;stop(old);landing()}
  if(a==='doc')move(docs[n].start);
  if(a==='prev'||a==='next')move(num+(a==='next'?1:-1));
- if(a==='split'){info.message='';recut()}
- if(a==='zoom'){zoom=zoom===1?2:1;paint()}
+ if(a==='split')decide(num,cuts[num]?'join':'split')
+ if(a==='zoom')enlarge(num,focus)
  if(a==='source')reveal(d.fields[n].options[Number(b.dataset.j||0)]);
  if(a==='line'){
    const l=pages[num].lines[n];reveal({page:num,box:[l.x,l.y,l.w,l.h],source:l.text});
  }
  if(a==='pdf')part();
  if(a==='done'||a==='hold'){
-   if(a==='done'&&flags(d,docs).concat(modelFlags(d)).length&&!confirm('확인 항목이 남아 있습니다. 경고를 기록에 남기고 검수를 완료할까요?'))return;
-   d.status=a==='done'?'checked':'hold';reviewState();
+   if(a==='done'&&issueList(d).length&&!confirm('확인 항목이 남아 있습니다. 경고를 기록에 남기고 검수를 완료할까요?'))return;
+   undo=null;d.status=a==='done'?'checked':'hold';reviewState();
    $('notice').textContent=range(d)+' '+labels[d.status]+'로 기록했습니다.';
  }
 });
-landing();

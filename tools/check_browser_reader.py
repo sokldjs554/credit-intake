@@ -40,7 +40,7 @@ def check(page, width, path):
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
     page.on('dialog',lambda dialog:dialog.accept())
     page.set_viewport_size(dict(width=width,height=850))
-    page.goto('https://fixture.test/index.html')
+    page.goto('https://fixture.test/examples.html')
     page.wait_for_selector('#analyzeLink')
     page.wait_for_selector('.desk')
     assert page.evaluate("""() => {
@@ -53,17 +53,23 @@ def check(page, width, path):
     upload(make(packet))
     summary=page.evaluate('docs.map(d=>[d.kind,d.start,d.end])')
     assert summary==[[0,0,1],[1,2,2],[2,3,3],[3,4,4],[4,5,5]],summary
+    page.click('[data-view=groups]')
+    page.locator('.sheets .sheet').first.click()
     assert '47,900,000원' in page.evaluate('current().fields.map(f=>f.value)')
     assert page.evaluate("flags(docs[3],docs).includes('신청일 이전 만료')")
     assert page.evaluate("docs[4].fields[1].value==='2025-11-01'")
     page.locator('[aria-label="신청금액 원문"]').click()
-    assert page.evaluate("""()=>{const m=document.querySelector('.mark').getBoundingClientRect(),b=document.querySelector('.canvas').getBoundingClientRect();return m.top>=b.top-1&&m.bottom<=b.bottom+1&&m.bottom<=innerHeight}""")
+    assert page.evaluate("""()=>{const m=document.querySelector('.mark').getBoundingClientRect(),b=document.querySelector('#canvas').getBoundingClientRect();return m.top>=b.top-1&&m.bottom<=b.bottom+1&&m.bottom<=innerHeight}""")
     click('next')
-    click('split')
+    page.click('#split')
+    page.click('.decisions [data-act=split]')
+    page.click('[data-view=field]')
     assert page.evaluate('docs.length')==6
     page.select_option('#type','0')
     assert page.evaluate('current().kind')==0
-    click('split')
+    page.click('#split')
+    page.click('.decisions [data-act=join]')
+    page.click('[data-view=field]')
     assert page.evaluate('docs.length')==5
     with page.expect_download() as dl:click('pdf')
     assert len(fitz.open(dl.value.path(),filetype='pdf'))==2
@@ -71,7 +77,8 @@ def check(page, width, path):
     page.fill('#val0','직접수정')
     click('done')
     assert page.evaluate("current().status==='checked'")
-    page.locator('#tabs button').nth(1).click()
+    page.click('[data-view=groups]')
+    page.locator('.groupcap button').nth(1).click()
     click('hold')
     with page.expect_download() as dl:page.click('#save')
     result=json.loads(dl.value.path().read_text())
@@ -93,6 +100,7 @@ def check(page, width, path):
     upload(make([packet[0],packet[4]],scan=[1]))
     mixed=page.evaluate('({ocr:info.ocr, types:docs.map(d=>d.kind),fields:docs.map(d=>d.fields.map(f=>f.value))})')
     assert mixed['ocr']==1 and len(mixed['types'])==2,mixed
+    page.click('#menu')
     page.click('#reset')
     assert page.evaluate('!pages.length&&!docs.length')
     return dict(width=width,textPacket=summary,mixed=mixed)
@@ -112,8 +120,9 @@ def run(root,output):
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=shutil.which('chromium'))
         for width in [1320,390,320,900]:
-            page=browser.new_page()
-            page.on('pageerror',lambda err:errors.append(str(err)))
+            page=browser.new_page(is_mobile=width<600,has_touch=width<600)
+            page.on('pageerror',lambda err:(print('ERROR',err),errors.append(str(err))))
+            page.set_default_timeout(5500)
             page.route('**/*',serve)
             rows.append(check(page,width,root))
             print(rows[-1],flush=True)
