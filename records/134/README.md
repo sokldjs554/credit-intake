@@ -1,6 +1,6 @@
-# 기업여신 검수 화면 · 로컬 수정본 134
+# 기업여신 검수 화면 · 134단계 · 배포 버전 11
 
-기준은 5d0a55d의 비공개 데모 v10이다. 기존 호스팅과 기본 브랜치는 변경하지 않았다.
+기준은 5d0a55d의 비공개 데모 v10이다. [기존 사이트](https://credit-packet.ykh13571.chatgpt.site)에 코드 797dab8 기준 버전 11을 배포했다. 접근은 소유자 전용이다. [배포 기록](deployment.json)과 실행 ZIP의 정적 파일을 대조했다. 아래 브라우저 검증은 로컬에서 수행했다. 배포 후 미리보기 연결이 시간 초과되어 로그인한 사이트에서의 조작은 확인하지 못했다.
 
 - 처음에는 가상 신청서의 저장된 판독을 연다. 충돌 항목을 먼저 찾고 원문 근거와 선택지를 보여준다. 충돌을 풀지 않거나 잘못된 형식의 값을 입력하면 검수 완료를 막는다. 선택한 값의 진위는 검수자가 판단한다. 다른 서류와의 불일치 등 경고는 확인 후 완료할 수 있으며 결과 JSON에도 남긴다.
 - 서류 구성에서 두 쪽을 대조한다. 분리 또는 연결 유지와 상태 변경을 구별한다. 직접 결정하거나 보류한 경계는 전체 모델 적용 대상에서 제외한다. 범위를 바꾸는 경우 편집값 초기화 경고와 직전 작업 되돌리기를 유지했다.
@@ -34,3 +34,9 @@ python tools/check_browser_reader.py "$D/site" "$D/reader.json"
 python -m stage130.check "$D/site" "$WORK"
 python -m pytest -q tests/test_packet_view.py tests/test_review_app.py tests/test_packet_review.py tests/test_export_packet.py
 ```
+
+## 배포 자료 재검증
+
+- 실행 ZIP의 SHA-256을 확인한 뒤 로컬 HTTP 서버와 PC 키트를 검사했다. 6쪽 중 스캔 1쪽, CNN 5곳, 문서 5건, 외부 요청 0건이었다. 320·390·768·1024·1360px에서 5개씩 원문 근거가 보였다.
+- 회귀 시험은 Linux Python 3.12.14에서 진행했다. 웹 실행과 별도로 PyTorch 2.6.0+cpu와 torchvision 0.21.0+cpu, numpy 2.5.5, onnx 1.17.0, onnxruntime 1.21.0, pypdf 6.21.4, pypdfium2 4.30.1, Pillow 13.0.0, pytest 9.2.0을 사용했다. torchvision을 추가한 뒤 14건이 통과했고 anyio의 pytest API 관련 경고 1건이 있었다.
+- 134단계는 검수 동작을 확인한 버전이다. [경계별 정확도](../130/report.md)는 별도 130단계 실험에서 가져왔다. 모델을 재학습하거나 신규 기관 정확도를 재측정하지 않았다.

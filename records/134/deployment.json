@@ -1,0 +1,13 @@
+{
+  "stage": 134,
+  "code": "797dab8c8b3dac697734653d11a7bed8e8f38013",
+  "url": "https://credit-packet.ykh13571.chatgpt.site",
+  "access": "owner-only",
+  "version": 11,
+  "site_commit": "ade65dba5d4baa72adfe967cdad48d8c494b9bd1",
+  "status": "succeeded",
+  "portable_archive": "credit-review-134.zip",
+  "portable_sha256": "dd12b5575e31de50d3a44a8ca4811f978e72e0d31d367c59d0d97362671b342e",
+  "browser_tests": "local Chromium with touch emulation",
+  "authenticated_live_ui_verified": false
+}
