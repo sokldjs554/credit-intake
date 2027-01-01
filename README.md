@@ -2,7 +2,7 @@
 
 한 PDF에 묶인 신청서와 증빙 서류를 나누고, 추출한 기업 정보와 금액을 원문에서 확인하는 개인 프로젝트입니다. **두 모델이 같은 답을 내도 잘못된 문서에 값을 붙일 수 있습니다.** 그래서 서류의 경계와 필드의 근거를 따로 검수합니다.
 
-[**데모 ZIP 다운로드 · 134단계**](https://github.com/sokldjs554/credit-intake/releases/download/v134/credit-review-134.zip) · [실행 안내](stage134/START.md) · [모바일 화면](records/134/credit-review-390.jpg) · [검증 기록](records/134/README.md)
+[**데모 ZIP 다운로드 · 134단계**](https://raw.githubusercontent.com/sokldjs554/credit-intake/demo-134/credit-review-134.zip) · [실행 안내](stage134/START.md) · [모바일 화면](records/134/credit-review-390.jpg) · [검증 기록](records/134/README.md)
 
 **134단계** · 원본 개발 커밋 `797dab8` · [Sites 버전 11](records/134/deployment.json) · [이전 실험 목록](EXPERIMENTS-through-129.md)
 
@@ -15,7 +15,7 @@
 
 ## 내 PDF로 실행하기
 
-[실행 파일 `credit-review-134.zip`](https://github.com/sokldjs554/credit-intake/releases/download/v134/credit-review-134.zip)을 모두 풉니다. 저장소만 복제한 경우 OCR 언어 파일, 추론 엔진 등 배포 자산이 빠져 있습니다. 실행 ZIP의 SHA-256은 [배포 기록](records/134/deployment.json)에 있습니다.
+[실행 파일 `credit-review-134.zip`](https://raw.githubusercontent.com/sokldjs554/credit-intake/demo-134/credit-review-134.zip)을 모두 풉니다. main 브랜치만 복제한 경우 OCR 언어 파일, 추론 엔진 등 배포 자산이 빠져 있습니다. 실행 ZIP의 SHA-256은 [배포 기록](records/134/deployment.json)에 있습니다.
 
 ```sh
 unzip credit-review-134.zip
